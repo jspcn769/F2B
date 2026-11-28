@@ -196,3 +196,15 @@ Font: A32-01–04 aprovats; observació «Tot aprovat, valida i fes la Fase 3.3 
 | DEC-076 | A32-04: Casos, límits i continuïtat | APPROVED | 64 casos especificats, no executats; tancament F3.2 i execució F3.3 autoritzada. |
 
 F3.2 CLOSED; F3.3 READY. [Revisió](../calibration/phase-03-2-review.json). Tres blobs RC1 verificats i preservats; D26-01–06 oberts, C03 PARTIAL. No validació empírica ni canvi de catàlegs.
+
+## CCS · Fase 3.3 — aprovació explícita 2026-11-28
+Font: A33-01–04 aprovats; observacions cap.
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-077 | A33-01: Identitats AL | APPROVED | 15 identitats operatives, no etiquetes de jugadors. |
+| DEC-078 | A33-02: Identitats AP | APPROVED | 15 identitats operatives, precedència posicional F2. |
+| DEC-079 | A33-03: Identitats P | APPROVED | 15 identitats operatives i restriccions DEC-042. |
+| DEC-080 | A33-04: Fronteres, casos i continuïtat | APPROVED | 45 prioritats dirigides, 100 casos especificats no executats, limitacions i pas a F3.4. |
+
+F3.3 CLOSED; F3.4 READY. [Revisió](../calibration/phase-03-3-review.json). Sis blobs d'entrega F3.2/F3.3 verificats i preservats. 75 identitats metodològiques aprovades, 164 casos especificats, no validació empírica. D26-01–06 oberts, C03 PARTIAL; cap canvi de catàlegs ni fitxes.
