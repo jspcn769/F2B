@@ -85,7 +85,7 @@
         "H02"
       ],
       "status": "PARTIAL",
-      "disposition": "Disponibilitat documentada separada de capacitat; ajust 2–4 no aprovat.",
+      "disposition": "DEC-123: nivell representatiu temporada-etapa, disponibilitat i forma separades; sense penalització fixa automàtica. Pèrdua sostinguda documentada de capacitat permet reavaluar atributs, sense doble penalització. Implementació i proves F5.4 pendents.",
       "owner": "F5",
       "exit": "Definir efecte de forma, lesió i declivi"
     },
@@ -123,7 +123,7 @@
         "DEC-026"
       ],
       "status": "OPEN",
-      "disposition": "No inferir POT de trajectòria futura sense política explícita; conservar valors originals.",
+      "disposition": "DEC-123 ratifica modes PROSPECTIVE, RETROSPECTIVE_RECONSTRUCTION i UNKNOWN_LEGACY; definició operacional POT, horitzó i política d'ús de trajectòria posterior pendents F5.5. No adoptar pic realitzat automàticament.",
       "owner": "F5",
       "exit": "Definir data de coneixement i mode retrospectiu"
     },
