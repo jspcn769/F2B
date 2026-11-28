@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "entry": "b80acabd31d6fdea3b9e36a6523d9a646a5fc7fe",
+    "catalog": "6371d18257a4732ec99492abc1faa283f015a789",
+    "attributes": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "identitiesBAES": "fd148855ce991fcfc526887862b534ce56b1015a",
+    "identitiesALAPP": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+    "comparison": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+    "reviewF34": "9dfbbe273ce81f6fda768aca5c49763bb841bab6"
+  },
+  "weights": {
+    "defining": 0.6,
+    "support": 0.3,
+    "complementary": 0.1
+  },
+  "weightStatus": "HISTORICAL_CANDIDATE_NOT_CALIBRATED",
+  "excluded": [
+    "M2"
+  ],
+  "rows": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "origin": "ORIGINAL_PRESERVED",
+      "source": {
+        "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+        "field": "fit.rows.BA-01"
+      },
+      "mechanism": "govern global de la possessió",
+      "nuclear": [
+        "orientar costat",
+        "reiniciar davant bloqueig"
+      ],
+      "supportFunctions": [
+        "passada de seguretat",
+        "canvi de costat"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C2",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C6",
+          "A2",
+          "A5",
+          "S5"
+        ],
+        "complementary": [
+          "C3",
+          "D2",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+      },
+      "mechanism": "creació directa per passada",
+      "nuclear": [
+        "anticipar receptor",
+        "variar angle i moment"
+      ],
+      "supportFunctions": [
+        "fixar amb mirada o bot",
+        "reubicar-se"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C2",
+          "C6",
+          "S5"
+        ],
+        "complementary": [
+          "A2",
+          "S3",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+      },
+      "mechanism": "regulació temporal",
+      "nuclear": [
+        "accelerar o frenar segons context",
+        "gestionar reinici"
+      ],
+      "supportFunctions": [
+        "protegir possessió",
+        "activar sortida"
+      ],
+      "groups": {
+        "defining": [
+          "C4",
+          "C5",
+          "M1",
+          "C2"
+        ],
+        "support": [
+          "C1",
+          "A5",
+          "C6"
+        ],
+        "complementary": [
+          "A2",
+          "S5",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+      },
+      "mechanism": "lectura d'acció coordinada de dos",
+      "nuclear": [
+        "identificar resposta rival",
+        "escollir portador o continuador"
+      ],
+      "supportFunctions": [
+        "atraure segon defensor",
+        "passar a continuació curta"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C4",
+          "C5",
+          "C1"
+        ],
+        "support": [
+          "S2",
+          "F1",
+          "C3",
+          "A2"
+        ],
+        "complementary": [
+          "C6",
+          "S5",
+          "S3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+      },
+      "mechanism": "penetració i descàrrega",
+      "nuclear": [
+        "superar primera línia",
+        "fixar ajuda i descarregar"
+      ],
+      "supportFunctions": [
+        "amenaçar finalització",
+        "conservar angle de passada"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C3",
+          "C1",
+          "C4"
+        ],
+        "support": [
+          "F1",
+          "C5",
+          "A2",
+          "F7"
+        ],
+        "complementary": [
+          "S5",
+          "C6",
+          "A1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anotació principal des del base",
+      "nuclear": [
+        "assumir finalització",
+        "variar recursos anotadors"
+      ],
+      "supportFunctions": [
+        "dirigir iniciació",
+        "llegir ajudes"
+      ],
+      "groups": {
+        "defining": [
+          "S2",
+          "S3",
+          "F1",
+          "S5"
+        ],
+        "support": [
+          "C2",
+          "S1",
+          "F7",
+          "S6"
+        ],
+        "complementary": [
+          "C4",
+          "C1",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+      },
+      "mechanism": "alternança funcional BA–ES",
+      "nuclear": [
+        "dirigir trams",
+        "jugar de receptor i finalitzador en altres"
+      ],
+      "supportFunctions": [
+        "adaptar-se al manejador",
+        "defensar emparellaments contextuals"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C4",
+          "S2",
+          "S3"
+        ],
+        "support": [
+          "C1",
+          "C5",
+          "F1",
+          "C6"
+        ],
+        "complementary": [
+          "D2",
+          "S5",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+      },
+      "mechanism": "ruptura amb finalització al cèrcol",
+      "nuclear": [
+        "superar marcador",
+        "acabar a prop"
+      ],
+      "supportFunctions": [
+        "protegir pilota",
+        "adaptar angle davant ajuda"
+      ],
+      "groups": {
+        "defining": [
+          "F1",
+          "C2",
+          "C3"
+        ],
+        "support": [
+          "A2",
+          "F7",
+          "A1",
+          "S1"
+        ],
+        "complementary": [
+          "C4",
+          "A3",
+          "F2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+      },
+      "mechanism": "iniciació de transició",
+      "nuclear": [
+        "detectar sortida",
+        "avançar o distribuir ràpid"
+      ],
+      "supportFunctions": [
+        "ocupar línia de suport",
+        "decidir si frenar"
+      ],
+      "groups": {
+        "defining": [
+          "C3",
+          "C1",
+          "C4",
+          "A1"
+        ],
+        "support": [
+          "C5",
+          "A5",
+          "C2"
+        ],
+        "complementary": [
+          "F1",
+          "C6",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+      },
+      "mechanism": "fabricació de tir amb bot",
+      "nuclear": [
+        "crear distància",
+        "frenar i tirar"
+      ],
+      "supportFunctions": [
+        "castigar cobertura",
+        "passar si queda tancat"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "S2",
+          "S3",
+          "A2"
+        ],
+        "support": [
+          "S5",
+          "C3",
+          "S6"
+        ],
+        "complementary": [
+          "F1",
+          "C4",
+          "C6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+      },
+      "mechanism": "deformació defensiva per abast",
+      "nuclear": [
+        "amenaçar lluny",
+        "explotar tancaments amb creació"
+      ],
+      "supportFunctions": [
+        "reubicar-se",
+        "trobar interior lliure"
+      ],
+      "groups": {
+        "defining": [
+          "S3",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C1",
+          "S5",
+          "S2",
+          "C2"
+        ],
+        "complementary": [
+          "C6",
+          "A2",
+          "F1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+      },
+      "mechanism": "contenció del manejador",
+      "nuclear": [
+        "orientar portador",
+        "recuperar posició"
+      ],
+      "supportFunctions": [
+        "passar blocatges",
+        "forçar reinici"
+      ],
+      "groups": {
+        "defining": [
+          "D2",
+          "D7",
+          "D6"
+        ],
+        "support": [
+          "A2",
+          "A5",
+          "A3"
+        ],
+        "complementary": [
+          "D5",
+          "A6",
+          "C4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+      },
+      "mechanism": "recuperació activa sobre possessió rival",
+      "nuclear": [
+        "anticipar passada o exposició",
+        "tancar trampa"
+      ],
+      "supportFunctions": [
+        "recuperar posició",
+        "activar sortida"
+      ],
+      "groups": {
+        "defining": [
+          "D3",
+          "D5",
+          "A2"
+        ],
+        "support": [
+          "D2",
+          "D6",
+          "A1"
+        ],
+        "complementary": [
+          "D7",
+          "A6",
+          "C1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+      },
+      "mechanism": "direcció sota contacte",
+      "nuclear": [
+        "protegir pilota",
+        "trobar sortida malgrat contacte"
+      ],
+      "supportFunctions": [
+        "fixar defensor",
+        "reorganitzar angle"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "A3",
+          "C6",
+          "C4"
+        ],
+        "support": [
+          "C1",
+          "C5",
+          "A2"
+        ],
+        "complementary": [
+          "F7",
+          "A5",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+      },
+      "mechanism": "continuïtat de l'avantatge",
+      "nuclear": [
+        "rebre després de ruptura",
+        "passada extra o reinici curt"
+      ],
+      "supportFunctions": [
+        "reubicar-se",
+        "conservar temps de finestra"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C6"
+        ],
+        "support": [
+          "C5",
+          "C2",
+          "M1"
+        ],
+        "complementary": [
+          "A2",
+          "S5",
+          "S3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "origin": "ORIGINAL_PRESERVED",
+      "source": {
+        "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+        "field": "fit.rows.ES-01"
+      },
+      "mechanism": "ruptura i resolució posterior",
+      "nuclear": [
+        "trencar primera línia",
+        "decidir tir o passada"
+      ],
+      "supportFunctions": [
+        "atraure ajuda",
+        "variar finalització"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "F1",
+          "S2",
+          "S5"
+        ],
+        "support": [
+          "S3",
+          "F7",
+          "C3",
+          "A2"
+        ],
+        "complementary": [
+          "C1",
+          "S1",
+          "S6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+      },
+      "mechanism": "amenaça exterior selectiva de recepció",
+      "nuclear": [
+        "rebre preparat",
+        "amenaçar tir exterior"
+      ],
+      "supportFunctions": [
+        "reubicar-se",
+        "atacar tancament curt"
+      ],
+      "groups": {
+        "defining": [
+          "S3",
+          "S5",
+          "C6"
+        ],
+        "support": [
+          "S6",
+          "S2",
+          "A2"
+        ],
+        "complementary": [
+          "C1",
+          "S4",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+      },
+      "mechanism": "segona iniciativa",
+      "nuclear": [
+        "assumir bot quan cedeix director",
+        "seleccionar segona acció"
+      ],
+      "supportFunctions": [
+        "trobar receptors",
+        "gestionar trams sense director"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C1",
+          "S2",
+          "F1"
+        ],
+        "complementary": [
+          "C6",
+          "S3",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+      },
+      "mechanism": "duel individual de conducció",
+      "nuclear": [
+        "finta i canvi de direcció",
+        "superar emparellament"
+      ],
+      "supportFunctions": [
+        "protegir bot",
+        "aprofitar espai creat"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C3",
+          "A2"
+        ],
+        "support": [
+          "F1",
+          "S2",
+          "S5"
+        ],
+        "complementary": [
+          "F7",
+          "A1",
+          "C6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+      },
+      "mechanism": "resolució immediata de recepció",
+      "nuclear": [
+        "preparar cos",
+        "acabar abans del tancament"
+      ],
+      "supportFunctions": [
+        "ajustar angle",
+        "mínim bot funcional"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "S1",
+          "S2",
+          "F1"
+        ],
+        "support": [
+          "S3",
+          "S5",
+          "S6"
+        ],
+        "complementary": [
+          "A2",
+          "A4",
+          "F3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+      },
+      "mechanism": "desmarcatge anticipatori",
+      "nuclear": [
+        "llegir buit",
+        "sincronitzar tall"
+      ],
+      "supportFunctions": [
+        "variar ruta",
+        "coordinar receptor i passador"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "A1",
+          "M1"
+        ],
+        "support": [
+          "F1",
+          "S1",
+          "A2",
+          "S5"
+        ],
+        "complementary": [
+          "A5",
+          "F2",
+          "C4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+      },
+      "mechanism": "execució de transició",
+      "nuclear": [
+        "ocupar carril",
+        "rebre i acabar"
+      ],
+      "supportFunctions": [
+        "ajustar cursa",
+        "resoldre últim defensor"
+      ],
+      "groups": {
+        "defining": [
+          "A1",
+          "F1",
+          "F2",
+          "C6"
+        ],
+        "support": [
+          "A4",
+          "A5",
+          "C3"
+        ],
+        "complementary": [
+          "S1",
+          "A3",
+          "S5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+      },
+      "mechanism": "amenaça exterior de volum sostingut",
+      "nuclear": [
+        "buscar finestres repetides",
+        "llançar davant seguiment"
+      ],
+      "supportFunctions": [
+        "córrer rutes",
+        "reubicar-se amb fatiga"
+      ],
+      "groups": {
+        "defining": [
+          "S3",
+          "S2",
+          "S6"
+        ],
+        "support": [
+          "A5",
+          "S5",
+          "C6"
+        ],
+        "complementary": [
+          "A2",
+          "S4",
+          "C2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+      },
+      "mechanism": "contacte defensiu favorable",
+      "nuclear": [
+        "atacar trajectòria",
+        "provocar resposta sancionable"
+      ],
+      "supportFunctions": [
+        "protegir cos",
+        "evitar falta ofensiva"
+      ],
+      "groups": {
+        "defining": [
+          "F7",
+          "F1",
+          "A3"
+        ],
+        "support": [
+          "C2",
+          "A2",
+          "S4"
+        ],
+        "complementary": [
+          "S1",
+          "C3",
+          "S5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+      },
+      "mechanism": "combinació curta amb moviment",
+      "nuclear": [
+        "passar i moure's",
+        "retornar o trobar tercer"
+      ],
+      "supportFunctions": [
+        "reorientar cos",
+        "mantenir finestra"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C6"
+        ],
+        "support": [
+          "C5",
+          "A2",
+          "C2"
+        ],
+        "complementary": [
+          "A5",
+          "S1",
+          "S3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+      },
+      "mechanism": "explotació de carril baix",
+      "nuclear": [
+        "tallar o entrar per fons",
+        "acabar angle curt"
+      ],
+      "supportFunctions": [
+        "llegir orientació al centre",
+        "coordinar passador"
+      ],
+      "groups": {
+        "defining": [
+          "F1",
+          "S1",
+          "C6"
+        ],
+        "support": [
+          "A2",
+          "A1",
+          "F2"
+        ],
+        "complementary": [
+          "S5",
+          "A4",
+          "C2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+      },
+      "mechanism": "negació exterior sostinguda",
+      "nuclear": [
+        "perseguir recepció",
+        "contenir entrada preferida"
+      ],
+      "supportFunctions": [
+        "passar blocatges",
+        "contestar sense abandonar marca"
+      ],
+      "groups": {
+        "defining": [
+          "D2",
+          "D7",
+          "A2"
+        ],
+        "support": [
+          "D6",
+          "A5",
+          "A3"
+        ],
+        "complementary": [
+          "D5",
+          "A6",
+          "D3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anticipació de línia de passada",
+      "nuclear": [
+        "llegir ruta",
+        "saltar a passada"
+      ],
+      "supportFunctions": [
+        "tornar a marca",
+        "activar transició"
+      ],
+      "groups": {
+        "defining": [
+          "D5",
+          "D3"
+        ],
+        "support": [
+          "A2",
+          "A1",
+          "D6"
+        ],
+        "complementary": [
+          "D2",
+          "D7",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+      },
+      "mechanism": "finalització de segona acció",
+      "nuclear": [
+        "activar ruta després de primera acció",
+        "acabar en rotació"
+      ],
+      "supportFunctions": [
+        "coordinar temps",
+        "atacar ajuda tardana"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "F1",
+          "S1"
+        ],
+        "support": [
+          "A2",
+          "S5",
+          "S2"
+        ],
+        "complementary": [
+          "A1",
+          "F2",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+        "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+      },
+      "mechanism": "pluralitat funcional sostinguda",
+      "nuclear": [
+        "creació secundària",
+        "anotació i defensa acreditades"
+      ],
+      "supportFunctions": [
+        "canviar ús segons companys",
+        "assumir emparellaments diversos"
+      ],
+      "groups": {
+        "defining": [
+          "C4",
+          "S5",
+          "D2",
+          "D7"
+        ],
+        "support": [
+          "C2",
+          "C1",
+          "S3",
+          "F1"
+        ],
+        "complementary": [
+          "A2",
+          "A5",
+          "D6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-01",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+      },
+      "mechanism": "amenaça de profunditat",
+      "nuclear": [
+        "tall llarg o diagonal",
+        "forçar protecció anticipada"
+      ],
+      "supportFunctions": [
+        "reorientar ruta",
+        "coordinar passada"
+      ],
+      "groups": {
+        "defining": [
+          "A1",
+          "F1",
+          "C6"
+        ],
+        "support": [
+          "A2",
+          "F2",
+          "A4"
+        ],
+        "complementary": [
+          "S1",
+          "A5",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-02",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+      },
+      "mechanism": "progressió amb pilota sota contacte",
+      "nuclear": [
+        "conduir distància mitjana o llarga",
+        "protegir trajectòria"
+      ],
+      "supportFunctions": [
+        "variar acceleració",
+        "descarregar si arriba ajuda"
+      ],
+      "groups": {
+        "defining": [
+          "C3",
+          "C2",
+          "A3"
+        ],
+        "support": [
+          "A1",
+          "F1",
+          "A2"
+        ],
+        "complementary": [
+          "F7",
+          "C6",
+          "C4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-03",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+      },
+      "mechanism": "finalització aèria exterior",
+      "nuclear": [
+        "sincronitzar salt",
+        "finalitzar recepció aèria"
+      ],
+      "supportFunctions": [
+        "tallar cap al cèrcol",
+        "ajustar cos"
+      ],
+      "groups": {
+        "defining": [
+          "A4",
+          "F2",
+          "F3",
+          "C6"
+        ],
+        "support": [
+          "S1",
+          "A3",
+          "A1"
+        ],
+        "complementary": [
+          "F1",
+          "R1",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-04",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anotació multivia des de l'ala",
+      "nuclear": [
+        "finalitzar recepció",
+        "crear amb bot",
+        "atacar interior"
+      ],
+      "supportFunctions": [
+        "llegir cobertura",
+        "adaptar selecció"
+      ],
+      "groups": {
+        "defining": [
+          "S1",
+          "S2",
+          "S3",
+          "F1"
+        ],
+        "support": [
+          "C2",
+          "S5",
+          "S6",
+          "F7"
+        ],
+        "complementary": [
+          "A3",
+          "C6",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-05",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+      },
+      "mechanism": "duel físic localitzat",
+      "nuclear": [
+        "fixar amb cos",
+        "superar amb peus"
+      ],
+      "supportFunctions": [
+        "protegir recepció",
+        "aprofitar aïllament"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "C2",
+          "A2"
+        ],
+        "support": [
+          "F1",
+          "S2",
+          "F4",
+          "F7"
+        ],
+        "complementary": [
+          "S1",
+          "C6",
+          "A4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-06",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+      },
+      "mechanism": "ampliació de transició des de l'ala",
+      "nuclear": [
+        "córrer ala",
+        "oferir recepció intermèdia o finalització"
+      ],
+      "supportFunctions": [
+        "passar en cursa",
+        "ajustar carril"
+      ],
+      "groups": {
+        "defining": [
+          "A1",
+          "C6",
+          "C1"
+        ],
+        "support": [
+          "F1",
+          "F2",
+          "A5",
+          "C3"
+        ],
+        "complementary": [
+          "C4",
+          "A4",
+          "S1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-07",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+      },
+      "mechanism": "atac de segona línia",
+      "nuclear": [
+        "detectar desplaçament",
+        "atacar segona via"
+      ],
+      "supportFunctions": [
+        "rebre orientat",
+        "passar o acabar"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "F1",
+          "S1"
+        ],
+        "support": [
+          "C4",
+          "A2",
+          "S5"
+        ],
+        "complementary": [
+          "A1",
+          "C1",
+          "F2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-08",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+      },
+      "mechanism": "creació exterior des de l'ala",
+      "nuclear": [
+        "assumir iniciativa",
+        "distribuir des del perímetre"
+      ],
+      "supportFunctions": [
+        "coordinar companys",
+        "llegir cobertures"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C5",
+          "C2"
+        ],
+        "support": [
+          "C6",
+          "S3",
+          "S5"
+        ],
+        "complementary": [
+          "A2",
+          "F1",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-09",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+      },
+      "mechanism": "ruptura immediata després de recepció",
+      "nuclear": [
+        "orientar recepció",
+        "atacar primer interval"
+      ],
+      "supportFunctions": [
+        "variar primer pas",
+        "ajustar passada o acabament"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "C3",
+          "A2"
+        ],
+        "support": [
+          "C2",
+          "F1",
+          "A1"
+        ],
+        "complementary": [
+          "S1",
+          "F7",
+          "C4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-10",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+      },
+      "mechanism": "ocupació funcional del carril exterior",
+      "nuclear": [
+        "ocupar cantonada o banda",
+        "donar sortida curta"
+      ],
+      "supportFunctions": [
+        "passada de seguretat",
+        "atacar tancament"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "C1",
+          "C4"
+        ],
+        "support": [
+          "S3",
+          "S5",
+          "A2"
+        ],
+        "complementary": [
+          "D2",
+          "S2",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-11",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+      },
+      "mechanism": "aportació de dos sentits",
+      "nuclear": [
+        "assumir marca recurrent",
+        "complir funció ofensiva útil"
+      ],
+      "supportFunctions": [
+        "ajudar i recuperar",
+        "adaptar ús ofensiu"
+      ],
+      "groups": {
+        "defining": [
+          "D2",
+          "D7",
+          "D6"
+        ],
+        "support": [
+          "S5",
+          "S3",
+          "F1",
+          "A2"
+        ],
+        "complementary": [
+          "C1",
+          "A3",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-12",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anticipació de rebot exterior",
+      "nuclear": [
+        "llegir trajectòria",
+        "arribar a captura"
+      ],
+      "supportFunctions": [
+        "bloquejar rival",
+        "decidir balanç"
+      ],
+      "groups": {
+        "defining": [
+          "R1",
+          "R2"
+        ],
+        "support": [
+          "A4",
+          "A3",
+          "A6"
+        ],
+        "complementary": [
+          "C6",
+          "D6",
+          "A2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-13",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+      },
+      "mechanism": "contacte multifase",
+      "nuclear": [
+        "sostenir recepció disputada",
+        "intervenir en rebot i ajuda"
+      ],
+      "supportFunctions": [
+        "defensar canvi",
+        "protegir pilota"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "R2",
+          "D1"
+        ],
+        "support": [
+          "R1",
+          "C6",
+          "D6"
+        ],
+        "complementary": [
+          "A5",
+          "A4",
+          "F7"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-14",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+      },
+      "mechanism": "desbordament amb lectura de segona ajuda",
+      "nuclear": [
+        "superar marcador",
+        "manipular segona ajuda"
+      ],
+      "supportFunctions": [
+        "variar finalització",
+        "trobar receptor"
+      ],
+      "groups": {
+        "defining": [
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C1",
+          "F1",
+          "A2"
+        ],
+        "complementary": [
+          "S2",
+          "F7",
+          "C6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AL-15",
+      "position": "AL",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+      },
+      "mechanism": "adaptació funcional plural",
+      "nuclear": [
+        "executar papers diversos",
+        "ajustar-se a quintet"
+      ],
+      "supportFunctions": [
+        "canviar responsabilitat",
+        "cobrir emparellaments"
+      ],
+      "groups": {
+        "defining": [
+          "C4",
+          "S5",
+          "D2",
+          "D6"
+        ],
+        "support": [
+          "C1",
+          "F1",
+          "S3",
+          "R2"
+        ],
+        "complementary": [
+          "A2",
+          "A3",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-01",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+      },
+      "mechanism": "domini de contacte al quatre",
+      "nuclear": [
+        "segellar defensor",
+        "mantenir posició"
+      ],
+      "supportFunctions": [
+        "bloquejar rebot",
+        "oferir recepció"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "F4",
+          "R2"
+        ],
+        "support": [
+          "D1",
+          "R1",
+          "C6"
+        ],
+        "complementary": [
+          "S1",
+          "A6",
+          "F3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-02",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+      },
+      "mechanism": "activitat sostinguda de suport",
+      "nuclear": [
+        "ajudar i recuperar",
+        "córrer suport i balanç"
+      ],
+      "supportFunctions": [
+        "repetir esforç",
+        "ocupar espais lliures"
+      ],
+      "groups": {
+        "defining": [
+          "A5",
+          "A6",
+          "D6"
+        ],
+        "support": [
+          "A1",
+          "A2",
+          "R2"
+        ],
+        "complementary": [
+          "D7",
+          "C6",
+          "F1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-03",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+      },
+      "mechanism": "recuperació interior anticipada",
+      "nuclear": [
+        "anticipar passada curta",
+        "atacar pilota exposada"
+      ],
+      "supportFunctions": [
+        "desviar",
+        "retornar a cobertura"
+      ],
+      "groups": {
+        "defining": [
+          "D3",
+          "D5",
+          "D1"
+        ],
+        "support": [
+          "D6",
+          "A2",
+          "C6"
+        ],
+        "complementary": [
+          "A3",
+          "R2",
+          "D7"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-04",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+      },
+      "mechanism": "organització des de pal alt",
+      "nuclear": [
+        "rebre al colze",
+        "seleccionar i distribuir acció"
+      ],
+      "supportFunctions": [
+        "reorientar",
+        "coordinar talls"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C6",
+          "F4",
+          "S2"
+        ],
+        "complementary": [
+          "S3",
+          "A3",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-05",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+      },
+      "mechanism": "arribada de segona onada",
+      "nuclear": [
+        "llegir primera amenaça",
+        "arribar al buit"
+      ],
+      "supportFunctions": [
+        "coordinar temps",
+        "acabar o redistribuir"
+      ],
+      "groups": {
+        "defining": [
+          "C6",
+          "F1",
+          "S1"
+        ],
+        "support": [
+          "A1",
+          "A2",
+          "F2"
+        ],
+        "complementary": [
+          "C4",
+          "A4",
+          "R1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-06",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+      },
+      "mechanism": "creació per blocatge i moviment posterior",
+      "nuclear": [
+        "ajustar angle",
+        "triar continuació, obertura o repetició"
+      ],
+      "supportFunctions": [
+        "coordinar temps",
+        "oferir sortida"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "C4",
+          "C6"
+        ],
+        "support": [
+          "A2",
+          "F1",
+          "F3"
+        ],
+        "complementary": [
+          "C1",
+          "S3",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-07",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+      },
+      "mechanism": "protecció de zona com a segon interior",
+      "nuclear": [
+        "tancar ajuda",
+        "recuperar espai interior"
+      ],
+      "supportFunctions": [
+        "orientar penetrador",
+        "coordinar amb cinc"
+      ],
+      "groups": {
+        "defining": [
+          "D1",
+          "D6"
+        ],
+        "support": [
+          "D4",
+          "R2",
+          "D7",
+          "A3"
+        ],
+        "complementary": [
+          "A2",
+          "A4",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-08",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anotació híbrida del quatre",
+      "nuclear": [
+        "atacar de cara",
+        "explotar marca interior"
+      ],
+      "supportFunctions": [
+        "variar zona",
+        "llegir ajudes"
+      ],
+      "groups": {
+        "defining": [
+          "S1",
+          "S2",
+          "F4",
+          "F1"
+        ],
+        "support": [
+          "S3",
+          "C2",
+          "A3",
+          "S5"
+        ],
+        "complementary": [
+          "F5",
+          "F6",
+          "F7"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-09",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+      },
+      "mechanism": "responsabilitat central de rebot",
+      "nuclear": [
+        "bloquejar rival",
+        "capturar a dues cistelles"
+      ],
+      "supportFunctions": [
+        "decidir balanç",
+        "protegir sortida"
+      ],
+      "groups": {
+        "defining": [
+          "R1",
+          "R2",
+          "A3"
+        ],
+        "support": [
+          "A4",
+          "A6",
+          "C6"
+        ],
+        "complementary": [
+          "D1",
+          "D6",
+          "F3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-10",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+      },
+      "mechanism": "mobilitat interior i cobertura de cinc",
+      "nuclear": [
+        "tancar espais",
+        "canviar i recuperar"
+      ],
+      "supportFunctions": [
+        "oferir continuïtat",
+        "assumir cinc quan viable"
+      ],
+      "groups": {
+        "defining": [
+          "A2",
+          "D6",
+          "D1"
+        ],
+        "support": [
+          "D2",
+          "A5",
+          "R2"
+        ],
+        "complementary": [
+          "A3",
+          "D7",
+          "C6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-11",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+      },
+      "mechanism": "connexió mitjançant contacte",
+      "nuclear": [
+        "fixar defensor",
+        "decidir sortida curta"
+      ],
+      "supportFunctions": [
+        "protegir pilota",
+        "coordinar receptor"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "C6",
+          "C4",
+          "C1"
+        ],
+        "support": [
+          "F4",
+          "C5",
+          "A2"
+        ],
+        "complementary": [
+          "S1",
+          "A6",
+          "R2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-12",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+      },
+      "mechanism": "arribada de potència",
+      "nuclear": [
+        "entrar amb impuls",
+        "acabar amb oposició"
+      ],
+      "supportFunctions": [
+        "ajustar angle",
+        "protegir trajectòria"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "F1",
+          "F2"
+        ],
+        "support": [
+          "A4",
+          "F7",
+          "C6"
+        ],
+        "complementary": [
+          "S1",
+          "F3",
+          "A1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-13",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+      },
+      "mechanism": "correcció de desajustos defensius",
+      "nuclear": [
+        "ajustar cobertura",
+        "tornar a assignació"
+      ],
+      "supportFunctions": [
+        "comunicar canvi",
+        "tancar ajuda"
+      ],
+      "groups": {
+        "defining": [
+          "D6",
+          "D7",
+          "D2",
+          "D1"
+        ],
+        "support": [
+          "A2",
+          "A5",
+          "D5"
+        ],
+        "complementary": [
+          "R2",
+          "A6",
+          "D4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-14",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+      },
+      "mechanism": "espaiat exterior des del quatre",
+      "nuclear": [
+        "amenaçar tir de cara",
+        "modificar posició de marca"
+      ],
+      "supportFunctions": [
+        "reubicar-se",
+        "explotar tancament"
+      ],
+      "groups": {
+        "defining": [
+          "S3",
+          "S5",
+          "S2"
+        ],
+        "support": [
+          "C6",
+          "S6",
+          "C4"
+        ],
+        "complementary": [
+          "A3",
+          "D1",
+          "R2"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "AP-15",
+      "position": "AP",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+      },
+      "mechanism": "pluralitat funcional del quatre",
+      "nuclear": [
+        "executar papers diferents",
+        "mantenir contribució interior"
+      ],
+      "supportFunctions": [
+        "variar creació i cobertura",
+        "ajustar rebot"
+      ],
+      "groups": {
+        "defining": [
+          "D1",
+          "D6",
+          "R2",
+          "C4"
+        ],
+        "support": [
+          "S1",
+          "S3",
+          "C1",
+          "R1"
+        ],
+        "complementary": [
+          "A3",
+          "A2",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-01",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-01].identityMechanism/functions/constraints"
+      },
+      "mechanism": "ocupació interior de referència",
+      "nuclear": [
+        "ocupar pintura",
+        "oferir recepció recurrent"
+      ],
+      "supportFunctions": [
+        "segellar",
+        "llegir ajuda"
+      ],
+      "groups": {
+        "defining": [
+          "F4",
+          "C6",
+          "S1"
+        ],
+        "support": [
+          "A3",
+          "F3",
+          "R1"
+        ],
+        "complementary": [
+          "C4",
+          "R2",
+          "D1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-02",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-02].identityMechanism/functions/constraints"
+      },
+      "mechanism": "finalització interior sota contacte",
+      "nuclear": [
+        "protegir pilota",
+        "acabar malgrat contacte"
+      ],
+      "supportFunctions": [
+        "ajustar peus",
+        "absorbir oposició legítima"
+      ],
+      "groups": {
+        "defining": [
+          "S1",
+          "F3",
+          "A3",
+          "F7"
+        ],
+        "support": [
+          "F4",
+          "C6",
+          "F5"
+        ],
+        "complementary": [
+          "A4",
+          "R1",
+          "S4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-03",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-03].identityMechanism/functions/constraints"
+      },
+      "mechanism": "verticalitat interior",
+      "nuclear": [
+        "oferir diana alta",
+        "capturar o acabar en alçada"
+      ],
+      "supportFunctions": [
+        "sincronitzar salt",
+        "protegir recepció"
+      ],
+      "groups": {
+        "defining": [
+          "A4",
+          "F3",
+          "F2"
+        ],
+        "support": [
+          "C6",
+          "R1",
+          "R2"
+        ],
+        "complementary": [
+          "A3",
+          "S1",
+          "A1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-04",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-04].identityMechanism/functions/constraints"
+      },
+      "mechanism": "domini físic de posició com a cinc",
+      "nuclear": [
+        "segellar abans de rebre",
+        "sostenir posició i bloqueig"
+      ],
+      "supportFunctions": [
+        "defensar contacte",
+        "oferir diana"
+      ],
+      "groups": {
+        "defining": [
+          "A3",
+          "F4",
+          "D1",
+          "R2"
+        ],
+        "support": [
+          "R1",
+          "C6",
+          "S1"
+        ],
+        "complementary": [
+          "F3",
+          "A6",
+          "D7"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-05",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-05].identityMechanism/functions/constraints"
+      },
+      "mechanism": "organització interior com a cinc",
+      "nuclear": [
+        "rebre com a node",
+        "distribuir i reorganitzar"
+      ],
+      "supportFunctions": [
+        "coordinar talls",
+        "variar costat"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C5"
+        ],
+        "support": [
+          "C6",
+          "F4",
+          "A3"
+        ],
+        "complementary": [
+          "S1",
+          "S2",
+          "M1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-06",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-06].identityMechanism/functions/constraints"
+      },
+      "mechanism": "descàrrega interior immediata",
+      "nuclear": [
+        "rebre en superioritat",
+        "trobar sortida ràpida"
+      ],
+      "supportFunctions": [
+        "fixar ajuda",
+        "coordinar receptor exterior"
+      ],
+      "groups": {
+        "defining": [
+          "C1",
+          "C4",
+          "C6"
+        ],
+        "support": [
+          "C5",
+          "F4",
+          "A3"
+        ],
+        "complementary": [
+          "S1",
+          "A2",
+          "F3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-07",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-07].identityMechanism/functions/constraints"
+      },
+      "mechanism": "finalització de continuació",
+      "nuclear": [
+        "coordinar blocatge",
+        "continuar i acabar"
+      ],
+      "supportFunctions": [
+        "ajustar ruta",
+        "oferir recepció"
+      ],
+      "groups": {
+        "defining": [
+          "F1",
+          "F3",
+          "C6"
+        ],
+        "support": [
+          "F2",
+          "A3",
+          "A2"
+        ],
+        "complementary": [
+          "A4",
+          "S1",
+          "C4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-08",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-08].identityMechanism/functions/constraints"
+      },
+      "mechanism": "anotació d'esquena al pal baix",
+      "nuclear": [
+        "protegir d'esquena",
+        "girar o fintar per acabar"
+      ],
+      "supportFunctions": [
+        "llegir ajuda",
+        "descarregar si tancat"
+      ],
+      "groups": {
+        "defining": [
+          "F4",
+          "F5",
+          "F6",
+          "S1"
+        ],
+        "support": [
+          "A3",
+          "F7",
+          "C6"
+        ],
+        "complementary": [
+          "S2",
+          "C4",
+          "S4"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-09",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-09].identityMechanism/functions/constraints"
+      },
+      "mechanism": "mobilitat del cinc fora de pintura",
+      "nuclear": [
+        "sortir i recuperar zona",
+        "intervenir fora de pintura"
+      ],
+      "supportFunctions": [
+        "canviar cobertura",
+        "donar suport exterior"
+      ],
+      "groups": {
+        "defining": [
+          "A2",
+          "D1",
+          "D6"
+        ],
+        "support": [
+          "D2",
+          "A1",
+          "A5",
+          "R2"
+        ],
+        "complementary": [
+          "A3",
+          "D7",
+          "C6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-10",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-10].identityMechanism/functions/constraints"
+      },
+      "mechanism": "rebot ofensiu com a mecanisme",
+      "nuclear": [
+        "atacar captura ofensiva",
+        "prolongar possessió"
+      ],
+      "supportFunctions": [
+        "bloquejar rival",
+        "trobar segon tir"
+      ],
+      "groups": {
+        "defining": [
+          "R1",
+          "A4",
+          "A6"
+        ],
+        "support": [
+          "A3",
+          "C6",
+          "F3"
+        ],
+        "complementary": [
+          "S1",
+          "R2",
+          "D1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-11",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-11].identityMechanism/functions/constraints"
+      },
+      "mechanism": "protecció primària del cèrcol",
+      "nuclear": [
+        "ocupar última barrera",
+        "llegir penetració i tall"
+      ],
+      "supportFunctions": [
+        "contestar sense falta",
+        "recuperar posició"
+      ],
+      "groups": {
+        "defining": [
+          "D1",
+          "D4",
+          "D6"
+        ],
+        "support": [
+          "A4",
+          "R2",
+          "D7"
+        ],
+        "complementary": [
+          "A3",
+          "A2",
+          "A6"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-12",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-12].identityMechanism/functions/constraints"
+      },
+      "mechanism": "pressió interior en transició",
+      "nuclear": [
+        "córrer carril central",
+        "oferir diana primerenca"
+      ],
+      "supportFunctions": [
+        "coordinar passada",
+        "acabar o fixar"
+      ],
+      "groups": {
+        "defining": [
+          "A1",
+          "A5",
+          "C6"
+        ],
+        "support": [
+          "F2",
+          "F1",
+          "A3"
+        ],
+        "complementary": [
+          "S1",
+          "A4",
+          "R1"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-13",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-13].identityMechanism/functions/constraints"
+      },
+      "mechanism": "espaiat exterior del cinc",
+      "nuclear": [
+        "amenaçar tir exterior",
+        "forçar sortida del protector"
+      ],
+      "supportFunctions": [
+        "reubicar-se",
+        "obrir carrils als companys"
+      ],
+      "groups": {
+        "defining": [
+          "S3",
+          "S2",
+          "S5"
+        ],
+        "support": [
+          "C6",
+          "S6",
+          "C4"
+        ],
+        "complementary": [
+          "D1",
+          "R2",
+          "A3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-14",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-14].identityMechanism/functions/constraints"
+      },
+      "mechanism": "suport estructural del quintet",
+      "nuclear": [
+        "blocar i segellar rebot",
+        "cobrir i coordinar"
+      ],
+      "supportFunctions": [
+        "oferir sortida",
+        "recuperar assignació"
+      ],
+      "groups": {
+        "defining": [
+          "D6",
+          "A3",
+          "A6"
+        ],
+        "support": [
+          "R2",
+          "D1",
+          "D7"
+        ],
+        "complementary": [
+          "C4",
+          "R1",
+          "A5"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    },
+    {
+      "id": "P-15",
+      "position": "P",
+      "origin": "RECONSTRUCTED_CANDIDATE",
+      "source": {
+        "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+        "field": "rows[id=P-15].identityMechanism/functions/constraints"
+      },
+      "mechanism": "pluralitat funcional del cinc",
+      "nuclear": [
+        "executar responsabilitats diverses de cinc",
+        "adaptar cobertura i atac"
+      ],
+      "supportFunctions": [
+        "variar ocupació",
+        "donar suport al quintet"
+      ],
+      "groups": {
+        "defining": [
+          "D1",
+          "D6",
+          "R2",
+          "C4"
+        ],
+        "support": [
+          "S1",
+          "C1",
+          "R1",
+          "F4"
+        ],
+        "complementary": [
+          "A3",
+          "A2",
+          "S3"
+        ]
+      },
+      "limitations": "Proxies de capacitat; no acrediten freqüència, responsabilitat, moviment sense pilota ni tècnica no catalogada."
+    }
+  ],
+  "checks": {
+    "coverage": true,
+    "unique": true,
+    "catalog": true,
+    "groups": true,
+    "codes": true,
+    "disjoint": true,
+    "originals": true,
+    "reconstructed": true,
+    "trace": true,
+    "weights": true
+  }
+}
