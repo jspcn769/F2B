@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "4.5",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
@@ -22,22 +22,30 @@
     {
       "id": "A45-01",
       "title": "Escala universal i extrems",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-109",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A45-02",
       "title": "175 ancoratges funcionals",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-110",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A45-03",
       "title": "Agregació M1 i separació M2",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-111",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A45-04",
       "title": "Incertesa, casos i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-112",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -45,5 +53,15 @@
     "M1 equal weights candidate, no independent subcomponent empirical anchors; extreme gate and supplied intervals not yet executable",
     "No actual player ratings or OVR/POT; 195 cases specified not executed as motor"
   ],
-  "exit": "F4.5 REVIEW_REQUIRED; F4.6 PENDING until approval"
+  "exit": "F4.5 CLOSED; F4.6 READY",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A45-01–04 aprovats; usuari autoritza F4.6 completa directament",
+    "verifiedPins": {
+      "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+      "calibration/phase-04-5-cases.json": "42c13c90601452175199c272fe1ae791e277d86d",
+      "calibration/ATTRIBUTE_ANCHORS.md": "bebc0600470ec0613a15a6c8a36ecd8d5d1b852e"
+    },
+    "scope": "Escala normativa, ancoratges i M1; no calibratge empíric"
+  }
 }
