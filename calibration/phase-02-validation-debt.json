@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6",
+  "date": "2026-11-28",
+  "status": "OPEN_TRACKED_DEBT",
+  "decisionId": "DEC-064",
+  "debts": [
+    {
+      "id": "D26-01",
+      "title": "Cobertura i encert empíric",
+      "observation": "0/25 recomanacions inicials i 0/9 recontrast; encert no calculable.",
+      "owner": "F6",
+      "exitCriteria": "Mostra nova amb etiquetes admissibles, evidència suficient; registrar cobertura, acord i abstenció amb denominadors; no confondre senyal amb recomanació.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    },
+    {
+      "id": "D26-02",
+      "title": "Evidència i rivals",
+      "observation": "43/1075 selectors inicials; 25/387 al subconjunt dirigit; manca contrasta de rutes rivals.",
+      "owner": "F7",
+      "exitCriteria": "Protocol d'adquisició dirigida amb oportunitats, fonts, absències justificades i revisió de sostres; aplicar en F6.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    },
+    {
+      "id": "D26-03",
+      "title": "Incertesa i marge",
+      "observation": "Marge robust bloqueja totes les proves reals parcials; diagnòstic conservador.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar utilitat i abstenció amb dades suficients; si cal canvi de fórmula, proposta separada amb aprovació, versió i regressions.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    },
+    {
+      "id": "D26-04",
+      "title": "Polivalència",
+      "observation": "Cap llista completa certificada; capacitat, execució i episodis independents insuficients.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar secundàries i terceres amb evidència de sostenibilitat i ratificacions explícites; mesurar acord ordenat.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    },
+    {
+      "id": "D26-05",
+      "title": "Físic i excepcions",
+      "observation": "Tres discrepàncies d'alçada inicials; sensibilitat de Rodri/Foden/Doku no altera graus; C03 bases alts parcial.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar mesures d'etapa, incertesa, BA alts i excepcions; conservar restriccions i aprovar excepcions específiques.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    },
+    {
+      "id": "D26-06",
+      "title": "Independència",
+      "observation": "Etiquetes conegudes durant recontrast, mostra de conveniència i fonts no exhaustives.",
+      "owner": "F6/F7",
+      "exitCriteria": "Separar calibratge i holdout; codificador independent sense etiqueta quan sigui possible; registrar dependència i abast. No declarar cegament si no existeix.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència"
+    }
+  ],
+  "baseline": "phase-02-6-freeze.json",
+  "sources": [
+    "PHASE_02_6_CONTRAST.md",
+    "PHASE_02_6B_CONTRAST.md",
+    "phase-02-6-review.json",
+    "phase-02-6b-review.json"
+  ],
+  "note": "Assignació operativa proposada F6/F7; F2.7 ha d'integrar el registre i el bloqueig de publicació/recalibratge, no simular resolució."
+}
