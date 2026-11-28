@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "version": "1.0-RC1",
   "phase": "2.2",
-  "status": "DRAFT",
+  "status": "PARTIALLY_APPROVED",
   "sources": [
     "DEC-002",
     "DEC-003",
@@ -11,7 +11,10 @@
     "DEC-037",
     "POSITION_IDENTITIES.md",
     "phase-00-historical-recovery.md",
-    "docs/POSITION_MATRIX.md (historic)"
+    "docs/POSITION_MATRIX.md (historic)",
+    "DEC-041",
+    "DEC-042",
+    "DEC-043"
   ],
   "units": {
     "canonicalInput": "real cm",
@@ -24,7 +27,7 @@
     "V": "plausible; evidence required as usual",
     "E": "exceptional; explicit additional functional and physical justification, review before publication",
     "R": "rare/very exceptional; stronger case with independent evidence and explicit review; not a hard ban",
-    "X": "proposed hard exclusion, only P below 180 real; cannot override if approved without explicit decision",
+    "X": "Approved hard exclusion for P below 180 real; explicit case-specific decision required to override under F1",
     "U": "unknown; no classification"
   },
   "ranges": {
@@ -270,5 +273,28 @@
     "pivotBoundary": true,
     "missing": true,
     "noConfirmedExcluded": true
-  }
+  },
+  "approval": {
+    "date": "2026-11-28",
+    "reviewFile": "phase-02-2-review.json",
+    "approved": [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    "pending": [
+      "F04"
+    ]
+  },
+  "rangeStatus": {
+    "BA": "APPROVED",
+    "ES": "APPROVED",
+    "AL": "APPROVED",
+    "AP": "APPROVED",
+    "P": "APPROVED"
+  },
+  "weightPolicyStatus": "APPROVED_SCOPE_F03",
+  "exceptionPolicyStatus": "REVIEW_REQUIRED",
+  "heightUncertaintyPolicyStatus": "REVIEW_REQUIRED",
+  "gradeProcedureStatus": "REVIEW_REQUIRED_F04"
 }
