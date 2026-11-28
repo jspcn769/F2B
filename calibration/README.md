@@ -104,3 +104,9 @@ DEC-094–097, contracte universal aprovat, M2 semànticament separat; G05 PARTI
 
 ## F4.2/F4.3 · Definicions funcionals 1.0-RC1 — REVIEW_REQUIRED
 [Entrada](phase-04-2-3-entry.md) · [Tir i finalització](phase-04-2-attributes.json) · [Creació i defensa](phase-04-3-attributes.json) · [Document mestre](ATTRIBUTE_FUNCTIONS_42_43.md) · [Casos](phase-04-2-3-cases.json) · [Revisió](phase-04-2-3-review.json). 26 fitxes, 490 relacions d'encaix preservades, 10/10 controls de definició conjunts, 5/5 controls de casos, 6/6 controls de consolidació; 68 casos especificats no executats. A42-01–03, A43-01–03 i A423-01 pendents. F4.4 PENDING. No ancoratges, valoracions, validació empírica ni modificació de catàlegs, fitxes, HTML o main.
+
+## F4.2/F4.3 · Tancament aprovat
+DEC-098–104; 26 definicions ratificades, F4.2 CLOSED, F4.3 CLOSED. F4.4 autoritzada directament.
+
+## F4.4 · Rebot, atletisme i mentals/potencial 1.0-RC1 — REVIEW_REQUIRED
+[Entrada](phase-04-4-entry.md) · [Fitxes](phase-04-4-attributes.json) · [Document](ATTRIBUTE_FUNCTIONS_44.md) · [Casos](phase-04-4-cases.json) · [Revisió](phase-04-4-review.json). 10 fitxes (9 capacitats i M2 projecció), 228 relacions preservades; cobertura global 36/36 i 718 relacions. 12/12 controls definició, 5/5 casos, 6/6 consolidació; 38 casos nous, 130 acumulats especificats no executats. A44-01–04 pendents. F4.5 PENDING. M1 agregació pendent F4.5, M2 horitzó/escala/POT/OVR F5, G05/C09 PARTIAL i G08 pendent; deutes D26/D36 i C03 preservats. No canvis de catàleg, fitxes, HTML o main.
