@@ -1,37 +1,49 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "rules": [
     {
       "id": "CCS-U01",
       "block": "01",
       "title": "Identitat i filosofia",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
-        "H07"
+        "H07",
+        "DEC-034"
       ],
       "statement": "Univers F2B propi: preservar identitat esportiva, no traslladar literalment posicions o estadístiques; no equivalències NBA/FIFA per fixar OVR.",
       "scope": "global",
       "exception": "Comparables F2B i evidència futbolística; cap nota per fama.",
       "acceptanceTest": "T01",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U02",
       "block": "01",
       "title": "Identitat i filosofia",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
-        "H07"
+        "H07",
+        "DEC-034"
       ],
       "statement": "Distingir capacitats transferibles, interpretació contrafactual i incertesa; no penalitzar perquè el futbolista no practica bàsquet real.",
       "scope": "global",
       "exception": "Cap habilitat inventada com a fet REAL.",
       "acceptanceTest": "T02",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U03",
@@ -51,61 +63,85 @@
       "id": "CCS-U04",
       "block": "02",
       "title": "Elegibilitat",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-001",
         "H02",
-        "DEC-026"
+        "DEC-026",
+        "DEC-035"
       ],
       "statement": "Híbrid: avaluar funció principal documentada durant l'etapa concreta; si principalment MF/FW elegible; si DF/GK exclòs; si ambigüitat material, REVIEW_REQUIRED. No usar etiquetes F2B per decidir elegibilitat.",
       "scope": "player-membership",
       "exception": "Sense percentatge arbitrari; considerar minuts per rol, titularitats, informes i context; evidències contradictòries no resoltes per necessitat de plantilla.",
       "acceptanceTest": "T04",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-035",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U05",
       "block": "03",
       "title": "Fonts i evidència",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "F0.3",
-        "H02"
+        "H02",
+        "DEC-036"
       ],
       "statement": "Separar fonts REAL (fets) d'evidència interpretativa i decisions F2B. Prioritzar font primària pertinent a temporada, contrastar fonts independents, registrar discrepàncies i data.",
       "scope": "field",
       "exception": "Font oficial actual no garanteix pes històric; font derivada no és independent.",
       "acceptanceTest": "T05",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-036",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U06",
       "block": "03",
       "title": "Fonts i evidència",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "F0.3",
-        "H02"
+        "H02",
+        "DEC-036"
       ],
       "statement": "Dada absent = unknown/null en capa de preparació; estimació marcada amb font, raó i confiança; mai zero o valor genèric silenciós. Bloquejar publicació definitiva de camps obligatoris no resolts.",
       "scope": "field",
       "exception": "No alterar contracte del compilador actual; F7 defineix migració i validació.",
       "acceptanceTest": "T06",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-036",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U07",
       "block": "03",
       "title": "Fonts i evidència",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
-        "F0.3"
+        "F0.3",
+        "DEC-036"
       ],
       "statement": "Confiança alta/mitjana/baixa/desconeguda per camp segons evidència, no segons qualitat esportiva; conservar alternativa plausible si discrepància material.",
       "scope": "field",
       "exception": "No convertir confiança en penalització automàtica d'OVR.",
       "acceptanceTest": "T07",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-036",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U08",
@@ -126,47 +162,65 @@
       "id": "CCS-U09",
       "block": "04",
       "title": "Conversió física",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-002",
         "DEC-003",
-        "H02"
+        "H02",
+        "DEC-036"
       ],
       "statement": "Normalitzar unitats abans de derivar, conservar precisió original; no arrodonir per superar llindars. No inferir salt, força, resistència o mobilitat només d'alçada/pes; usar evidències independents.",
       "scope": "physical",
       "exception": "Si font només dóna rang, conservar rang i marcar derivació provisional.",
       "acceptanceTest": "T09",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-036",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U10",
       "block": "05",
       "title": "Conversió funcional",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
         "H06",
-        "H07"
+        "H07",
+        "DEC-034"
       ],
       "statement": "Interpretar mecanisme esportiu: què fa, com genera avantatge, quan, contra què, amb quina regularitat. Tradueix mecanisme a funció F2B abans de seleccionar atribut.",
       "scope": "profile",
       "exception": "Gols, assistències, posició futbolística i notorietat no són equivalències directes.",
       "acceptanceTest": "T10",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U11",
       "block": "05",
       "title": "Conversió funcional",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
-        "H02"
+        "H02",
+        "DEC-034"
       ],
       "statement": "Distingir capacitat, freqüència d'ús, eficiència i preferència. Una especialitat no implica domini de totes les habilitats relacionades.",
       "scope": "profile",
       "exception": "No deduir tir de tres de gols totals ni rebot de talla sola; F4 desenvolupa traduccions.",
       "acceptanceTest": "T11",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U12",
@@ -186,34 +240,46 @@
       "id": "CCS-U13",
       "block": "06",
       "title": "Precedència",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-004",
         "H01",
         "H02",
         "H06",
-        "C01"
+        "C01",
+        "DEC-037"
       ],
       "statement": "Seqüència: identificar alçada real i incertesa; aplicar només restriccions absolutes aprovades; identificar preferències físiques; ordenar posicions viables per encaix funcional i físic, amb context com a desempat; justificar alternatives i excepcions. Una preferència no és prohibició.",
       "scope": "positions",
       "exception": "Si perfil exigeix vulnerar restricció aprovada, no fer override automàtic: revisió explícita. Llindars P/BA i ponderacions a F2.",
       "acceptanceTest": "T13",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-037",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U14",
       "block": "06",
       "title": "Precedència",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
-        "DEC-015"
+        "DEC-015",
+        "DEC-037"
       ],
       "statement": "Posicions ordenades: principal més representativa; secundària capacitat sostenible, no ús puntual; tercera excepcional i argumentada. No canviar l'ordre per OVR ni per necessitat de plantilla.",
       "scope": "positions",
       "exception": "Preservar llistes explícitament aprovades, fins i tot si model futur discrepa.",
       "acceptanceTest": "T14",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-037",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U15",
@@ -233,33 +299,45 @@
       "id": "CCS-U16",
       "block": "07",
       "title": "Temporalitat",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
         "H07",
-        "DEC-026"
+        "DEC-026",
+        "DEC-038"
       ],
       "statement": "Perfil associat a jugador, temporada i etapa; edat i fonts contextuals. OVR descriu nivell d'aquella temporada, no pic de carrera; separar disponibilitat, forma i POT. Dates de tall explícites; mateixa identitat en traspassos.",
       "scope": "player-season",
       "exception": "Diferències entre etapes justificades per evidència; no canviar capacitats perquè canvia l'escut. Política retrospectiva POT a F5.",
       "acceptanceTest": "T16",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-038",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U17",
       "block": "08",
       "title": "Separació conceptual",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
         "H04",
-        "H07"
+        "H07",
+        "DEC-034"
       ],
       "statement": "Posició = encaix funcional; arquetip = estil; atribut = capacitat; OVR = qualitat actual; POT = projecció; rol = funció en equip; assignació en pista = ús situacional. Cap equivalència automàtica.",
       "scope": "profile",
       "exception": "Un arquetip no determina un rang OVR; mateix estil en nivells diferents.",
       "acceptanceTest": "T17",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U18",
@@ -279,33 +357,45 @@
       "id": "CCS-U19",
       "block": "08",
       "title": "Separació conceptual",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "H02",
         "H05",
-        "H07"
+        "H07",
+        "DEC-034"
       ],
       "statement": "No barrejar OVR amb POT o rendiment SIM ni calcular OVR amb mitjana simple. Separar capacitat i disponibilitat; efecte numèric i M2 es resolen a F4/F5.",
       "scope": "rating",
       "exception": "Cap fórmula o sostre nou; preservar notes aprovades.",
       "acceptanceTest": "T19",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-034",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U20",
       "block": "09",
       "title": "Coherència interèpoca",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-005",
         "H02",
-        "H07"
+        "H07",
+        "DEC-038"
       ],
       "statement": "Aplicar definicions F2B invariants entre èpoques; adaptar evidència a disponibilitat històrica i context competitiu; no penalitzar absència de tracking o xA, ni premiar era moderna per quantitat de dades.",
       "scope": "global",
       "exception": "Usar cròniques, vídeo, estadístiques disponibles i comparables de rol; F5 calibra escala interèpoca.",
       "acceptanceTest": "T20",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-038",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U21",
@@ -325,62 +415,86 @@
       "id": "CCS-U22",
       "block": "10",
       "title": "Independència de plantilla",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-007",
         "DEC-026",
-        "H06"
+        "H06",
+        "DEC-039"
       ],
       "statement": "Convertir individualment abans d'optimitzar plantilla; context històric informa rol però no força una etiqueta. Context tècnic pot desambiguar evidència similar, no substituir-la.",
       "scope": "team",
       "exception": "No convertir escolta en pivot perquè falten interiors.",
       "acceptanceTest": "T22",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-039",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U23",
       "block": "11",
       "title": "Excepcions",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "DEC-015",
-        "F0.3"
+        "F0.3",
+        "DEC-039"
       ],
       "statement": "Excepció documentada per jugador-temporada-etapa, regla afectada, evidència, alternatives descartades, justificació, estat, autoritat i vigència. Excepció individual no canvia norma global.",
       "scope": "governance",
       "exception": "Cap excepció a elegibilitat global o restricció aprovada sense decisió explícita; discrepància amb camp aprovat bloqueja sobreescriptura.",
       "acceptanceTest": "T23",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-039",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U24",
       "block": "11",
       "title": "Excepcions",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "F0.3",
-        "H02"
+        "H02",
+        "DEC-039"
       ],
       "statement": "En cas d'empat o baixa confiança, conservar candidats ordenats i estat REVIEW_REQUIRED; no inventar precisió ni decidir pel nom, fama o necessitat d'equip.",
       "scope": "profile",
       "exception": "Diferenciar candidatura provisional i posició publicada; F2 defineix marges.",
       "acceptanceTest": "T24",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-039",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U25",
       "block": "12",
       "title": "Governança",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "F0.3",
-        "DEC-018"
+        "DEC-018",
+        "DEC-039"
       ],
       "statement": "REAL, F2B i SIM separats, enllaçats per IDs; SIM pot motivar revisió però no sobreescriure REAL/F2B. Cada camp conserva font, estat i versió.",
       "scope": "data",
       "exception": "Sense duplicar catàlegs; desconeguts preparatoris no es publiquen com a valors definitius.",
       "acceptanceTest": "T25",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-039",
+        "previousStatus": "DRAFT"
+      }
     },
     {
       "id": "CCS-U26",
@@ -404,16 +518,22 @@
       "id": "CCS-U27",
       "block": "12",
       "title": "Governança",
-      "status": "DRAFT",
+      "status": "APPROVED",
       "sourceIds": [
         "F0.3",
-        "MASTER_BASELINE"
+        "MASTER_BASELINE",
+        "DEC-039"
       ],
       "statement": "Precedència per camp i abast: decisió explícita aplicable, normativa aprovada, correcció individual aplicable, referència validada, document revisat, històric, proposta. En conflicte de decisions aprovades, aturar i escalar; posterior només substitueix mateixa regla i abast.",
       "scope": "governance",
       "exception": "Mantenir historial; no elevar IA a cànon; publicar versió i justificació.",
       "acceptanceTest": "T27",
-      "precedence": "candidate_subordinate_to_approved_canon"
+      "precedence": "approved_canon",
+      "approval": {
+        "date": "2026-11-28",
+        "decisionId": "DEC-039",
+        "previousStatus": "DRAFT"
+      }
     }
   ]
 }
