@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.3",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "calibration/phase-04-2-3-entry.md": "4c835f6d3fe6b650f49e6741b2f914e4ab6bd93e",
+    "calibration/phase-04-1-review.json": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+    "calibration/ATTRIBUTE_CONTRACT.md": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+    "calibration/phase-04-1-inventory.json": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/phase-00-historical-recovery.md": "f947f1f7fd0aba64bd56eae0d3e2bc7d7c7321fb",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef"
+  },
+  "rows": [
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[13]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C1]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Precisió i control del lliurament de pilota cap al receptor o espai intencionat",
+      "inclusions": "Passada ajustada en força, trajectòria, temps i localització",
+      "exclusions": "Elecció C4; detecció C5; control de recepció C6",
+      "manifestationF2B": "Passada ajustada en força, trajectòria, temps i localització",
+      "footballEvidence": "Passades amb destinació observable, ajust a receptor en moviment i pressió",
+      "causalTransfer": "Transferir precisió espacial i temporal; no copiar percentatge de passades ni tècnica de peu",
+      "opportunities": "Comparar distància, pressió, risc i moviment del receptor",
+      "counterEvidence": "Errors recurrents de lliurament amb destinació clara i dificultat comparable",
+      "boundary": "C1/C4/C5: execució versus selecció versus detecció",
+      "neighbors": [
+        "C4",
+        "C5"
+      ],
+      "synthetic": {
+        "positive": "Detecta i tria malament però executa exactament la passada escollida",
+        "negative": "Percentatge alt per passades curtes sense pressió"
+      },
+      "qualityCriteria": "Precisió, força, temps i adaptació al receptor",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 14,
+        "support": 10,
+        "complementary": 7
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[14]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C2]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Control de pilota durant maneig actiu, protecció i canvis de mà/direcció contrafactuals",
+      "inclusions": "Bot, protecció, fintes i manteniment de control en espai reduït",
+      "exclusions": "Velocitat amb pilota C3; recepció C6; agilitat A2",
+      "manifestationF2B": "Bot, protecció, fintes i manteniment de control en espai reduït",
+      "footballEvidence": "Conducció ajustada, regat, protecció i control en pressió",
+      "causalTransfer": "Transferir control dinàmic i coordinació; tècnica de bot manual no observada directament",
+      "opportunities": "Separar control en espai, oposició, velocitat i risc; no només regats reeixits",
+      "counterEvidence": "Pèrdues recurrents de control davant pressió comparable",
+      "boundary": "C2/C3: control versus velocitat de progressió; C2/C6: control actiu versus recepció",
+      "neighbors": [
+        "C3",
+        "C6"
+      ],
+      "synthetic": {
+        "positive": "Manté control en espai reduït sense avançar ràpidament",
+        "negative": "Corre molt de pressa sense pilota"
+      },
+      "qualityCriteria": "Seguretat, adaptabilitat, protecció i control sota pressió",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 15,
+        "support": 11,
+        "complementary": 2
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[15]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C3]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Velocitat funcional de progressió mentre es manté el control de pilota",
+      "inclusions": "Avançar amb bot sota pressió i conservar control a ritme elevat",
+      "exclusions": "Velocitat sense pilota A1; control a ritme baix C2",
+      "manifestationF2B": "Avançar amb bot sota pressió i conservar control a ritme elevat",
+      "footballEvidence": "Conducció ràpida amb tocs controlats, progressió en transició o espai obert",
+      "causalTransfer": "Transferir pèrdua relativa de velocitat sota control i estabilitat; no copiar km/h a nota",
+      "opportunities": "Comparar recorregut, espai, pressió i control; diferenciar acceleració sense pilota",
+      "counterEvidence": "Disminució gran de ritme o pèrdues recurrents quan condueix ràpid",
+      "boundary": "C3/A1: progressió amb control versus velocitat lliure; C3/C2: velocitat aplicada versus domini",
+      "neighbors": [
+        "C2",
+        "C6",
+        "A1"
+      ],
+      "synthetic": {
+        "positive": "Progressa a ritme alt mantenint control sota persecució",
+        "negative": "Velocista sense evidència de conducció ràpida"
+      },
+      "qualityCriteria": "Ritme amb control, estabilitat i eficiència de progressió",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 7,
+        "support": 5,
+        "complementary": 2
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[16]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C4]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Qualitat de la selecció de passada entre opcions detectades i disponibles",
+      "inclusions": "Decidir receptor, moment, risc i continuïtat segons situació",
+      "exclusions": "Detectar opció C5; executar C1; decidir tir S5",
+      "manifestationF2B": "Decidir receptor, moment, risc i continuïtat segons situació",
+      "footballEvidence": "Selecció de passada, pausa, acceleració de joc, gestió de risc i alternatives",
+      "causalTransfer": "Transferir judici de decisió entre opcions reals; assistència final no prova criteri",
+      "opportunities": "Reconstruir opcions i temps disponibles, instrucció i conseqüències",
+      "counterEvidence": "Tria recurrent d'alternatives pitjors amb informació i temps suficients",
+      "boundary": "C4/C5: triar versus detectar; C4/C1: elecció versus execució",
+      "neighbors": [
+        "C1",
+        "C5",
+        "M1",
+        "D6",
+        "A6"
+      ],
+      "synthetic": {
+        "positive": "Identifica diverses opcions i escull la que conserva avantatge",
+        "negative": "Passada tècnicament perfecta cap a opció de baix valor"
+      },
+      "qualityCriteria": "Adequació de risc, moment i priorització",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 24,
+        "support": 3,
+        "complementary": 13
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[17]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C5]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de detectar opcions de passada i anticipar finestres abans que siguin evidents",
+      "inclusions": "Escaneig, anticipació, lectura de moviments i espais fora del focus immediat",
+      "exclusions": "Selecció C4; precisió C1; lectura defensiva D5/D6",
+      "manifestationF2B": "Escaneig, anticipació, lectura de moviments i espais fora del focus immediat",
+      "footballEvidence": "Escaneig previ, detecció de receptors ocults, anticipació de desmarcatges i canvis d'orientació",
+      "causalTransfer": "Transferir percepció i anticipació d'espai i temps; no deduir només d'assistències",
+      "opportunities": "Necessita oportunitats amb alternatives visibles i no trivials; distingir visió de decisió",
+      "counterEvidence": "Omissió recurrent d'opcions detectables amb temps i orientació adequats",
+      "boundary": "C5/C4/C1: percebre, decidir i executar són constructes diferents",
+      "neighbors": [
+        "C1",
+        "C4"
+      ],
+      "synthetic": {
+        "positive": "Detecta receptor anticipadament encara que la passada posterior falli",
+        "negative": "Acumula assistències en una única jugada automatitzada"
+      },
+      "qualityCriteria": "Amplitud perceptiva, anticipació i detecció de finestres",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 10,
+        "support": 8,
+        "complementary": 0
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "category": "Creació",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[18]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=C6]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de rebre, assegurar i preparar la pilota per a l'acció següent",
+      "inclusions": "Recepció en moviment o contacte, control inicial i ajust corporal",
+      "exclusions": "Maneig prolongat C2; precisió de passada C1; força A3",
+      "manifestationF2B": "Recepció en moviment o contacte, control inicial i ajust corporal",
+      "footballEvidence": "Primer toc, amortiment, control de recepció difícil i orientació sota pressió",
+      "causalTransfer": "Transferir coordinació percepció–control i preparació; no assumir literalment habilitat manual",
+      "opportunities": "Comparar qualitat de servei, pressió, angle i moviment del receptor",
+      "counterEvidence": "Errors recurrents de control inicial amb serveis manejables",
+      "boundary": "C6/C2: recepció i assegurament versus control actiu prolongat",
+      "neighbors": [
+        "C2",
+        "C3"
+      ],
+      "synthetic": {
+        "positive": "Rep servei difícil i orienta control a la següent acció",
+        "negative": "Bon regat un cop controlada la pilota sense evidència de recepció"
+      },
+      "qualityCriteria": "Seguretat inicial, adaptació i continuïtat",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 22,
+        "support": 20,
+        "complementary": 15
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[19]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D1]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de defensar accions interiors amb posició, contacte legítim i control d'espai",
+      "inclusions": "Contenir recepcions, protegir zona i dificultar resolucions properes",
+      "exclusions": "Tap D4; lectura d'ajudes D6; força A3",
+      "manifestationF2B": "Contenir recepcions, protegir zona i dificultar resolucions properes",
+      "footballEvidence": "Defensa de zona central, duel amb cos, negació d'espai i protecció d'accés",
+      "causalTransfer": "Transferir ocupació d'espai i contenció de proximitat; no copiar posició futbolística",
+      "opportunities": "Oportunitats de contenció interior, responsabilitat i suport de companys",
+      "counterEvidence": "Cedeix repetidament posició o accés central en duels comparables",
+      "boundary": "D1/D4: dificultar accés i resolució versus bloquejar tir; D1/D6: execució versus lectura d'ajuda",
+      "neighbors": [
+        "D4",
+        "D6"
+      ],
+      "synthetic": {
+        "positive": "Conserva posició interior i dificulta recepció sense tap",
+        "negative": "Jugador alt sense oportunitats de defensa interior"
+      },
+      "qualityCriteria": "Posició, contenció, ús del cos i control de zona",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 10,
+        "support": 2,
+        "complementary": 5
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[20]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D2]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de contenir i orientar adversari exterior sense perdre equilibri ni accés defensiu",
+      "inclusions": "Defensa perimetral del manejador, tancament i recuperació lateral",
+      "exclusions": "Robatori D3; lectura de línia D5; agilitat A2",
+      "manifestationF2B": "Defensa perimetral del manejador, tancament i recuperació lateral",
+      "footballEvidence": "Contenció individual, orientació del rival, ajust lateral i tancament en espai obert",
+      "causalTransfer": "Transferir control de distància i direcció sota amenaça; regles de contacte diferents",
+      "opportunities": "Comparar rival, espai, ajuda disponible i responsabilitat",
+      "counterEvidence": "Superació recurrent per mala orientació o distància en duels comparables",
+      "boundary": "D2/D3: negar progressió versus recuperar; D2/A2: aplicació defensiva versus mobilitat",
+      "neighbors": [
+        "D3",
+        "D5"
+      ],
+      "synthetic": {
+        "positive": "Orienta el rival cap a zona de menor avantatge sense robar",
+        "negative": "Molts robatoris després de riscos que deixen via oberta"
+      },
+      "qualityCriteria": "Distància, orientació, equilibri i contenció",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 6,
+        "support": 3,
+        "complementary": 4
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[21]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D3]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat d'executar recuperació directa de pilota mitjançant intervenció defensiva legítima",
+      "inclusions": "Despossessió, toc oportunista i captura directa amb control",
+      "exclusions": "Lectura anticipada D5; contenció D2; tap D4",
+      "manifestationF2B": "Despossessió, toc oportunista i captura directa amb control",
+      "footballEvidence": "Entrades i despossessions, timing de pressió i intervenció sobre pilota",
+      "causalTransfer": "Transferir timing i execució de recuperació; no sumar totes les recuperacions com robatoris",
+      "opportunities": "Distingir recuperació directa, intercepció, error rival i pilota lliure",
+      "counterEvidence": "Intents reiterats que fallen o concedeixen avantatge amb oportunitat similar",
+      "boundary": "D3/D5: recuperar executant intervenció versus anticipar línia; D3/D2: acció de recuperació versus contenció",
+      "neighbors": [
+        "D2",
+        "D5"
+      ],
+      "synthetic": {
+        "positive": "Intervé sobre pilota controlada i recupera possessió",
+        "negative": "Recull pilota abandonada sense intervenció individual"
+      },
+      "qualityCriteria": "Timing, precisió, control de risc i recuperació efectiva",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 3,
+        "support": 0,
+        "complementary": 1
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[22]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D4]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat contrafactual d'interceptar o desviar el llançament rival abans que arribi al cèrcol, legalment",
+      "inclusions": "Tap amb elevació, extensió i sincronització de gest",
+      "exclusions": "Defensa interior D1; salt A4; robatori D3",
+      "manifestationF2B": "Tap amb elevació, extensió i sincronització de gest",
+      "footballEvidence": "Intervencions sobre remat o trajectòria imminent, timing vertical i coordinació en disputa",
+      "causalTransfer": "Transferència parcial: anticipació i sincronització defensiva; legalitat i gest manual F2B inferits",
+      "opportunities": "Separar bloqueig de trajectòria, duel aeri i simple altura; considerar viabilitat",
+      "counterEvidence": "Mala sincronització recurrent davant intents de resolució amb oportunitat",
+      "boundary": "D4/D1: acció específica sobre llançament versus contenció global; D4/A4: aplicació versus elevació",
+      "neighbors": [
+        "D1",
+        "D6"
+      ],
+      "synthetic": {
+        "positive": "Sincronitza intervenció vertical sense falta sobre intent de tir",
+        "negative": "Altura elevada sense evidència d'intervenció defensiva"
+      },
+      "qualityCriteria": "Timing, abast funcional i control de la intervenció",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 1,
+        "support": 1,
+        "complementary": 1
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[23]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D5]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de percebre i anticipar línies de passada rivals i ajustar-se per negar-les",
+      "inclusions": "Lectura de trajectòria, receptor i moment abans de l'execució rival",
+      "exclusions": "Recuperació efectiva D3; contenció D2; cobertura d'ajuda D6",
+      "manifestationF2B": "Lectura de trajectòria, receptor i moment abans de l'execució rival",
+      "footballEvidence": "Intercepcions anticipades, negació de receptor i tancament de canals de passada",
+      "causalTransfer": "Transferir lectura d'intencions i espais; intercepció comptada no prova procés",
+      "opportunities": "Observar moviments previs i alternatives rivals, no sols resultat",
+      "counterEvidence": "Arriba tard repetidament a línies detectables o abandona cobertura sense justificació",
+      "boundary": "D5/D3: lectura de línia versus recuperació executada; D5/D6: canal de passada versus cobertura estructural",
+      "neighbors": [
+        "D2",
+        "D3"
+      ],
+      "synthetic": {
+        "positive": "Nega línia abans de la passada i obliga rival a canviar opció",
+        "negative": "Recupera rebot accidental sense anticipació"
+      },
+      "qualityCriteria": "Anticipació, posició preventiva i lectura de trajectòries",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 3,
+        "support": 1,
+        "complementary": 2
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[24]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D6]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de reconèixer i seleccionar ajudes, cobertures i rotacions davant amenaces col·lectives",
+      "inclusions": "Detectar desavantatge, triar ajuda, moment de retorn i prioritat espacial",
+      "exclusions": "Execució de defensa interior D1; lectura de passada D5; regularitat D7",
+      "manifestationF2B": "Detectar desavantatge, triar ajuda, moment de retorn i prioritat espacial",
+      "footballEvidence": "Cobertures, permutes, tancament d'espais i correcció de desajustos",
+      "causalTransfer": "Transferir lectura defensiva col·lectiva i responsabilitat; no confondre disciplina general amb tota la capacitat",
+      "opportunities": "Reconstruir responsabilitats, companys, amenaça i alternatives de cobertura",
+      "counterEvidence": "Ajudes tardanes o innecessàries repetides que obren avantatges rivals",
+      "boundary": "D6/D1: lectura i decisió d'ajuda versus execució interior; D6/D5: rotació col·lectiva versus línia concreta",
+      "neighbors": [
+        "D1",
+        "D4",
+        "D7",
+        "M1",
+        "C4",
+        "A6"
+      ],
+      "synthetic": {
+        "positive": "Identifica amenaça prioritària i rota amb retorn coherent",
+        "negative": "Segueix una instrucció fixa sense evidència de lectura adaptable"
+      },
+      "qualityCriteria": "Priorització, anticipació, timing i adaptació col·lectiva",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 12,
+        "support": 5,
+        "complementary": 3
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "category": "Defensa",
+      "phase": "4.3",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[25]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=D7]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Estabilitat de la qualitat d'execució i decisió defensiva en situacions comparables repetides",
+      "inclusions": "Mantenir responsabilitat, contenció i respostes coherents durant finestres representatives",
+      "exclusions": "Nivell defensiu absolut D1/D2; esforç A6; resistència A5; lectura D6",
+      "manifestationF2B": "Mantenir responsabilitat, contenció i respostes coherents durant finestres representatives",
+      "footballEvidence": "Continuïtat de disciplina, contenció, retorn i cobertures al llarg de partits",
+      "causalTransfer": "Transferir consistència ajustada per rol, dificultat i oportunitat; no equiparar minuts amb regularitat",
+      "opportunities": "Necessita mostres temporals i contextos comparables; separar lesió i canvi de funció",
+      "counterEvidence": "Omissions o errors defensius recurrents i variables sense explicació contextual",
+      "boundary": "D7/D6: estabilitat versus lectura; D7/A6: qualitat recurrent versus disposició a esforçar-se",
+      "neighbors": [
+        "D6",
+        "A5",
+        "A6",
+        "S6"
+      ],
+      "synthetic": {
+        "positive": "Manté qualitat defensiva semblant en diversos partits comparables",
+        "negative": "Treballa molt però alterna accions eficaces i errors freqüents"
+      },
+      "qualityCriteria": "Variabilitat contextualitzada i manteniment de qualitat defensiva",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 5,
+        "support": 3,
+        "complementary": 7
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    }
+  ],
+  "checks": {
+    "coverage": true,
+    "unique": true,
+    "phaseCounts": true,
+    "catalog": true,
+    "complete": true,
+    "synthetic": true,
+    "neighbors": true,
+    "noRatings": true,
+    "fitPreserved": true,
+    "noM2": true
+  },
+  "limitations": "Authored functional hypotheses; no empirical basketball technique or individual rating validation; historical summary only, no new independent sports research; numerical anchors F4.5"
+}
