@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6",
+  "status": "FROZEN_BASELINE",
+  "date": "2026-11-28",
+  "branch": "ccs-calibratge",
+  "decisions": "DEC-040–057",
+  "files": [
+    {
+      "path": "calibration/universal-rules.json",
+      "blobSha": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "path": "calibration/position-identities.json",
+      "blobSha": "af4d2070e5e95fcac5f2f4484ae3fe2a8c97f03d"
+    },
+    {
+      "path": "calibration/physical-matrix.json",
+      "blobSha": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e"
+    },
+    {
+      "path": "calibration/functional-matrix.json",
+      "blobSha": "913d8d6345e88ea82bd0d0832ed7d6f34d532571"
+    },
+    {
+      "path": "calibration/position-scoring.json",
+      "blobSha": "fc3152198a7ebcd9e14fa360889a45196269f164"
+    },
+    {
+      "path": "calibration/position-versatility.json",
+      "blobSha": "35b863e3a6ed63ec4dfaf1249423599ee657dc36"
+    },
+    {
+      "path": "calibration/reference-policy.json",
+      "blobSha": "44cfa3022ad18afaee13071c7f4a541891ab9bef"
+    },
+    {
+      "path": "calibration/prototype/position-scoring.mjs",
+      "blobSha": "4ebe3687d291e3369a02f241c2517097ea3beb41"
+    },
+    {
+      "path": "calibration/prototype/position-versatility.mjs",
+      "blobSha": "5e6f99e27d3abef07475d69ccefc2aa564a2d089"
+    },
+    {
+      "path": "calibration/prototype/test-position-scoring.mjs",
+      "blobSha": "29cedcbd7949c468d2f2182873e6499f66de6e0f"
+    },
+    {
+      "path": "calibration/prototype/test-position-versatility.mjs",
+      "blobSha": "f8c0db12f9c314db21c4978396da5891a8d681ba"
+    },
+    {
+      "path": "calibration/phase-02-4-cases.json",
+      "blobSha": "f70bad2fa4b87301c065acbe539886674721b0af"
+    },
+    {
+      "path": "calibration/phase-02-5-cases.json",
+      "blobSha": "7b0d793588a163108303c8013e6f8d4bbeae0135"
+    }
+  ],
+  "referencePolicy": {
+    "decisionId": "DEC-045",
+    "positionLabelsAvailable": 5,
+    "otherFieldLabelsExcluded": 13
+  },
+  "note": "Blob hashes identify exact inputs; verify before testing. No player labels included here. The author has seen earlier approved labels; genuine blinding requires separate evaluator or fresh isolated context. Any proposed revision must preserve baseline and be separately approved."
+}
