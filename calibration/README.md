@@ -8,8 +8,8 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
 | 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
 | 4 | 36 atributs | CLOSED_WITH_TRACKED_DEBT | Definicions, escales i traducció funcional aprovades |
-| 5 | OVR/POT | IN_PROGRESS | Fórmules, ancoratges i evolució temporal validats |
-| 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
+| 5 | OVR/POT | CLOSED_WITH_TRACKED_DEBT | Rating System 1.0 aprovat; contrast empíric F6/F7 pendent |
+| 6 | Golden Dataset | PLANNING | Referències revisades i conjunt de prova separat; execució encara no iniciada |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
 | 8 | Recalibratge 2008/09 | PENDING | 324 participacions revisades, regressions i artefacte regenerat |
 ## Governança
@@ -167,3 +167,6 @@ DEC-141–144; 13 blobs verificats. [Revisió](phase-05-6-review.json) · [Entra
 
 ## F5.7 · Rating System 1.0-RC1 — REVIEW_REQUIRED
 [Sistema mestre](RATING_SYSTEM.md) · [Consolidació](phase-05-7-consolidation.json) · [Traçabilitat](phase-05-7-case-traceability.json) · [Reexecució](phase-05-7-replay.json) · [Deutes](phase-05-validation-debt.json) · [Entrada F6](phase-06-entry.md) · [Revisió](phase-05-7-review.json). 24 decisions, 34 lliurables i 42 pins verificats; 310/310 reexecució V8 i 21/21 controls, 3365/3365 regressions F5.6 verificades documentalment. 146 casos: 39 analogies parcials, 107 documentals, 0 semàntics certificats. 16 deutes heretats + 8 workstreams F5 vinculats. C08/G07 RESOLVED normativament; C05/C09/G05 PARTIAL. A57-01–04 pendents, F5 IN_PROGRESS, F6 PENDING. No publicació.
+
+## F5.7 · Tancament aprovat 2026-11-29
+DEC-145–148; 8 blobs verificats. [Revisió](phase-05-7-review.json) · [Sistema mestre](RATING_SYSTEM.md) · [Deutes](phase-05-validation-debt.json) · [Entrada F6](phase-06-entry.md). F5.7 i F5 CLOSED_WITH_TRACKED_DEBT; Rating System 1.0 APPROVED. F6 PLANNING per ordre explícita: pla detallat abans d'executar; F6.1 NOT_STARTED. 24 entrades de deute vinculades; cap publicació.

@@ -335,3 +335,10 @@ Sis blobs verificats i preservats. F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 51
 - DEC-143 — A56-03 Doble canal, autoritat, incertesa i governança: APPROVED.
 - DEC-144 — A56-04 Proves, regressions, limitacions i continuïtat: APPROVED.
 13 blobs verificats i preservats; 310/310 proves integrals i 3365/3365 regressions V8 adaptades registrades (no reexecució en aquest tancament). F5.6 CLOSED_WITH_TRACKED_DEBT; F5.7 READY. 16 deutes preservats. No publicació.
+
+## CCS · Fase 5.7 — aprovació explícita 2026-11-29
+- DEC-145 — A57-01 Sistema mestre OVR/POT i precedència normativa: APPROVED.
+- DEC-146 — A57-02 Auditoria, reexecució i traçabilitat de casos: APPROVED.
+- DEC-147 — A57-03 Conflictes, deutes i governança de tancament: APPROVED.
+- DEC-148 — A57-04 Tancament de la Fase 5 i entrada al Golden Dataset: APPROVED.
+8 blobs verificats i preservats; 34 lliurables històrics i 42 pins d'integració intactes. 331 comprovacions F5.7 registrades i 3365 regressions F5.6 verificades documentalment; no reexecució en aquest tancament. F5.7 i F5 CLOSED_WITH_TRACKED_DEBT. 16 deutes heretats + 8 línies residuals vinculades. F6 PLANNING: desenvolupar pla detallat abans d'executar; F6.1 NOT_STARTED. No publicació ni validació empírica.

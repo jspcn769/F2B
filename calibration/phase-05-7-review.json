@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "5.7",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/RATING_SYSTEM.md": "a6c9dbd1cf4da7b327b125e1a00127a0f975a745",
@@ -42,22 +42,30 @@
     {
       "id": "A57-01",
       "title": "Sistema mestre OVR/POT i precedència normativa",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-145",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A57-02",
       "title": "Auditoria, reexecució i traçabilitat de casos",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-146",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A57-03",
       "title": "Conflictes, deutes i governança de tancament",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-147",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A57-04",
       "title": "Tancament de la Fase 5 i entrada al Golden Dataset",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-148",
+      "approvedAt": "2026-11-29"
     }
   ],
   "limitations": [
@@ -68,5 +76,20 @@
     "F6 plan proposed; no dataset or individual approval created",
     "Conflict statuses resolved only normatively where stated"
   ],
-  "exit": "F5.7 REVIEW_REQUIRED; F5 IN_PROGRESS; F6 PENDING until explicit approval; F8 gate maintained"
+  "exit": "F5.7 CLOSED_WITH_TRACKED_DEBT; F5 CLOSED_WITH_TRACKED_DEBT; F6 PLANNING; F6.1 NOT_STARTED; F8 gate maintained",
+  "approval": {
+    "date": "2026-11-29",
+    "source": "A57-01–04 aprovats explícitament; observacions cap; desenvolupar detalladament el pla F6 abans d'executar",
+    "verifiedPins": {
+      "calibration/RATING_SYSTEM.md": "a6c9dbd1cf4da7b327b125e1a00127a0f975a745",
+      "calibration/conflict-register.json": "602126500cc935173d91f7abea7a5d001d96f0cb",
+      "calibration/phase-00-gaps.json": "b4ef9d6da612bed8fc8accfac5f027dc808468fc",
+      "calibration/phase-05-7-case-traceability.json": "092fa5c75ee9a36b3b8c4380f5652459ca570499",
+      "calibration/phase-05-7-consolidation.json": "539cc063036d532ce479d5c4f0a31074e89b984b",
+      "calibration/phase-05-7-replay.json": "0fe2878bdf62d3f2bd5c83648599f03e08f1858d",
+      "calibration/phase-05-validation-debt.json": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf",
+      "calibration/phase-06-entry.md": "0843d5917d82f546a77100abde20729204a4d32d"
+    },
+    "scope": "Tancament normatiu i tècnic amb deutes registrats; F6 planificació autoritzada, execució no iniciada; no validació empírica ni publicació"
+  }
 }
