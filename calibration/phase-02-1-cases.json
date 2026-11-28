@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.1",
+  "status": "SPECIFIED_NOT_EXECUTED",
+  "confirmedBaselines": [
+    {
+      "name": "Lionel Messi",
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "season": "2008/09",
+      "expected": [
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Xavi Hernández",
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "season": "2008/09",
+      "expected": [
+        "BA"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Samuel Eto’o",
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "season": "2008/09",
+      "expected": [
+        "ES",
+        "AL"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Thierry Henry",
+      "playerId": "PLY-FCB-2008-09-011",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-011",
+      "season": "2008/09",
+      "expected": [
+        "AL",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Andrés Iniesta",
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "season": "2008/09",
+      "expected": [
+        "BA",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Yaya Touré",
+      "playerId": "PLY-FCB-2008-09-005",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-005",
+      "season": "2008/09",
+      "expected": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "season": "2008/09",
+      "expected": [
+        "P",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Arjen Robben",
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "season": "2008/09",
+      "expected": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Gonzalo Higuaín",
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "season": "2008/09",
+      "expected": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Hedwiges Maduro",
+      "playerId": "PLY-HEDWIGES-MADURO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-001",
+      "season": "2008/09",
+      "expected": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "David Albelda",
+      "playerId": "PLY-DAVID-ALBELDA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-002",
+      "season": "2008/09",
+      "expected": [
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Rubén Baraja",
+      "playerId": "PLY-RUBEN-BARAJA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-003",
+      "season": "2008/09",
+      "expected": [
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Joaquín Sánchez",
+      "playerId": "PLY-JOAQUIN-SANCHEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-005",
+      "season": "2008/09",
+      "expected": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Pablo Hernández",
+      "playerId": "PLY-PABLO-HERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-007",
+      "season": "2008/09",
+      "expected": [
+        "ES",
+        "AL"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Edu Gaspar",
+      "playerId": "PLY-EDU-GASPAR",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-009",
+      "season": "2008/09",
+      "expected": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Fernando Morientes",
+      "playerId": "PLY-FERNANDO-MORIENTES",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-013",
+      "season": "2008/09",
+      "expected": [
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Miguel Ángel Angulo",
+      "playerId": "PLY-MIGUEL-ANGEL-ANGULO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-014",
+      "season": "2008/09",
+      "expected": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    },
+    {
+      "name": "Nikola Žigić",
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-016",
+      "season": "2008/09",
+      "expected": [
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "testStatus": "NOT_EXECUTED",
+      "note": "Preserve ordered baseline; assess functional rationale independently in F2.6. No classification computed."
+    }
+  ],
+  "syntheticCases": [
+    {
+      "id": "S01",
+      "input": "Base defensiu de baixa anotació",
+      "expected": "BA possible si viabilitat i identitat primera línia; no excloure per tir o assistències baixos.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S02",
+      "input": "Escolta defensor sense tir d'elit",
+      "expected": "ES possible per funció exterior sostenible; no exigir triple.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S03",
+      "input": "Aler especialista sense polivalència universal",
+      "expected": "AL possible si identitat d'ala; no exigir totes capacitats.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S04",
+      "input": "Interior organitzador de gran passada",
+      "expected": "AP o P segons referència interior; no BA automàtic.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S05",
+      "input": "Pivot mòbil que corre i passa",
+      "expected": "P possible si identitat de referència interior; no degradar a AP per mobilitat.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S06",
+      "input": "Davanter alt amb identitat exclusivament exterior",
+      "expected": "Alçada no imposa P; aplicar viabilitat F2.2 i evidència.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S07",
+      "input": "Davanter golejador de talla reduïda",
+      "expected": "Gols no imposen P; considerar ES/AL/BA segons funció i viabilitat.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S08",
+      "input": "Jugador baix amb molt de contacte",
+      "expected": "No saltar restricció absoluta aprovada; F2.2 defineix límits.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S09",
+      "input": "Base alt o híbrid BA/AP",
+      "expected": "No prohibir automàticament per etiqueta; F2.2 i F2.5 decideixen amb evidència.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S10",
+      "input": "Equip sense P",
+      "expected": "No convertir AL/AP en P només per plantilla.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S11",
+      "input": "Jugador exerceix de base durant algunes possessions",
+      "expected": "Ús situacional no justifica posició secundària sostenible.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S12",
+      "input": "Dos candidats igualment plausibles i evidència escassa",
+      "expected": "REVIEW_REQUIRED; no inventar puntuació.",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ],
+  "checks": {
+    "fivePositions": true,
+    "allPairs": true,
+    "allArchetypes": true,
+    "eachPosition15": true
+  }
+}
