@@ -46,4 +46,7 @@ Desenvolupar D01–D10 amb indicadors observables i escales descriptives, separa
 ## F2.6 · contrast parcial
 [Contracte de contrast independent](phase-02-6-entry.md) · [manifest congelat](phase-02-6-freeze.json). DEC-045 vinculant. 25 expedients parcials executats, 0/25 recomanacions; no precisió empírica calculable. [Informe](PHASE_02_6_CONTRAST.md) · [revisió](phase-02-6-review.json). F2.6 no tancada; C03 parcial; F2.7 pendent.
 
-F2.6: 59/59 regressions, 51/51 comprovacions, 13 blobs verificats. Els 25 casos reals amb evidència parcial no certifiquen posició. F2.6-B proposada, no aprovada. No modificar fórmula per aconseguir coincidències.
+F2.6: 59/59 regressions, 51/51 comprovacions, 13 blobs verificats. Els 25 casos reals amb evidència parcial no certifiquen posició. F2.6-B autoritzada i executada com a recontrast dirigit. No modificar fórmula per aconseguir coincidències.
+
+## F2.6-B · recontrast dirigit executat
+[Informe](PHASE_02_6B_CONTRAST.md) · [referències explícites DEC-058–060](phase-02-6b-user-labels.json) · [expedients](phase-02-6b-dossiers.json) · [prediccions](phase-02-6b-predictions.json) · [contrast](phase-02-6b-contrast.json) · [revisió](phase-02-6b-review.json). 9 casos, 10→25 selectors de 387, 0 recomanacions; 4 superen mínim, 9 no superen marge. Els 3 senyals corregits coincideixen amb principals aprovades, prova dirigida no cega. 13 blobs originals intactes; 6 comprovacions agregades i 5 fixtures de priorització. F2.6 oberta amb deute; F2.7 PENDING fins decisió explícita. Proposta de contracte de traducció i doble canal expert/certificat no aprovada. No canvi de fitxes ni del classificador.
