@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6-B",
+  "status": "APPROVED_FIELD_REFERENCES_SUPPLEMENT",
+  "date": "2026-11-28",
+  "basePolicy": "reference-policy.json",
+  "basePolicyUnchanged": true,
+  "entries": [
+    {
+      "caseId": "B02",
+      "name": "Rodri",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "decisionId": "DEC-058",
+      "status": "APPROVED_USER_POSITION_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": "sobretot pel físic que té, entre d'altres motius",
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "BA"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST"
+    },
+    {
+      "caseId": "B08",
+      "name": "Phil Foden",
+      "season": "2020/21",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "ES",
+        "BA"
+      ],
+      "decisionId": "DEC-059",
+      "status": "APPROVED_USER_POSITION_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": null,
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "AL"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST"
+    },
+    {
+      "caseId": "B12",
+      "name": "Jérémy Doku",
+      "season": "2023/24",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "decisionId": "DEC-060",
+      "status": "APPROVED_USER_POSITION_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": null,
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "AL"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST"
+    }
+  ],
+  "otherFeedback": {
+    "scope": "Remaining 17 B cases: no objection expressed to exploratory leaders; not explicit validation of complete ordered lists, secondary positions or other fields",
+    "status": "GENERAL_FEEDBACK_NOT_COMPLETE_LABELS"
+  },
+  "note": "Separate supplement preserves original 13-file freeze and prior results. Case IDs uniquely identify dossiers; no invented player IDs. Eligible as named approved position field references with this scope; link canonical identities before publication."
+}
