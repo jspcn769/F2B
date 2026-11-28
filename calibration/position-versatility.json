@@ -352,7 +352,7 @@
       "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
     }
   ],
-  "ordering": "Adjusted lower descending; only strictly separated intervals certify order between registered alternatives. A stronger pending alternative blocks finalizing list; all plausible pending candidates keep list provisional.",
+  "ordering": "Descending sustainable witness lower bound, then display tie-breaks; rival upper bounds must be strictly below selected witness score to certify secondary/tertiary order. Plausible pending alternatives block finalization when they can challenge order or fill a remaining slot; candidates incapable of meeting stricter third gates do not block a completed dual list.",
   "rules": [
     "No scoring change. Use F2.4 candidate and bounds; secondary/tertiary thresholds use adjusted lower and gap principal upper minus alternative lower.",
     "A qualifying core requires centrality lower >=2, capacity and execution >=2, HIGH/MEDIUM confidence; corroboration from same core or another route selector meeting same criteria. No required all indicators. A third needs >=2 selectors of its own route, including a core.",
@@ -360,6 +360,9 @@
     "Evidence groups of primary's positive winning pair are reserved conservatively; alternatives require own groups, distinct from reserved groups; secondary witness groups reserved for third. Evidence conflict or missing identity stays review; no automatic exception override.",
     "E/R need explicit review even with score; X excluded; U review. Primary REVIEW_REQUIRED means no list recommendation. No positional balance or legacy labels. Third recommendation always requires separate human ratification, even if all gates satisfied.",
     "Unknown or contradictory capacity/exec/evidence not assumed absent. A positive documented occasional role with all other core roles documented below 2 can be situational; no position assignment. Full list is provisional if any material alternative pending.",
-    "A fourth qualifying candidate stays overflow/review, not automatically assigned. Score is not OVR; no penalty to competitive quality."
+    "A fourth qualifying candidate stays overflow/review, not automatically assigned. Score is not OVR; no penalty to competitive quality.",
+    "Choose strongest qualifying score-bearing pair across all routes, with at least one group per contributing selector. Search witnesses for required selector coverage, not only the first combination. No modification of F2.4 score or primary.",
+    "Primary evidence group reservation and subsequent witness allocation are conservative and greedy across positions; possible alternate allocations may need review, never automatic rejection or certification. No new hard pair restrictions.",
+    "Distinct evidence groups with contradictory episode metadata, or repeated evidence IDs with inconsistent metadata, halt all list proposals."
   ]
 }
