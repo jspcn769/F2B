@@ -58,3 +58,16 @@ Especificació de conjunt al [cànon històric](../docs/HISTORICAL_CANON.md).
 
 ## Change protocol
 For each new decision, add a unique ID, concise wording, status, date/context if known, rationale and affected files. If a decision is superseded, preserve it and add a replacement entry rather than deleting history.
+
+## CCS · Fase 1 — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari P01–P06, tots aprovats, observacions: cap. Àmbit: metodologia universal de conversió. Text complet de regles a [UNIVERSAL_PRINCIPLES.md](../calibration/UNIVERSAL_PRINCIPLES.md) i [universal-rules.json](../calibration/universal-rules.json); prova de l'aprovació a [phase-01-review.json](../calibration/phase-01-review.json). No s'aproven llindars, ponderacions ni conversions noves.
+
+| ID | Decisió | Estat | Regles i abast |
+|---|---|---|---|
+| DEC-034 | Identitat funcional i qualitat separada (P01) | APPROVED | CCS-U01, CCS-U02, CCS-U10, CCS-U11, CCS-U17, CCS-U19. Fixa el mètode general, no l'OVR ni traduccions individuals. |
+| DEC-035 | Elegibilitat híbrida (P02) | APPROVED | CCS-U04. Resol ambigüitat sense percentatges arbitraris; REVIEW_REQUIRED. |
+| DEC-036 | Evidència, desconeguts i físic (P03) | APPROVED | CCS-U05, CCS-U06, CCS-U07, CCS-U09. Preparació separada de publicació; confiança no és nota. |
+| DEC-037 | Precedència física/funcional (P04) | APPROVED | CCS-U13, CCS-U14. Alçada primer, restriccions aprovades, encaix funcional; llindars a F2. |
+| DEC-038 | Temporalitat i èpoques (P05) | APPROVED | CCS-U16, CCS-U20. Temporada/etapa i equivalència d'evidència; POT a F5. |
+| DEC-039 | Independència, excepcions i governança (P06) | APPROVED | CCS-U22, CCS-U23, CCS-U24, CCS-U25, CCS-U27. No forçar plantilla ni sobreescriure cànon; procedència. |
