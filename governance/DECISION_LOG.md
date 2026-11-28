@@ -184,3 +184,15 @@ Font: validació de l'usuari A31-01–04, tots aprovats, observacions cap.
 | DEC-072 | A31-04: Governança i continuïtat | APPROVED | DEC-045, doble canal, protecció de camps, abstenció, dependències F4–F8 i pas a F3.2. |
 
 F3.1 CLOSED; F3.2 READY; F3 IN_PROGRESS. [Contracte 1.0](../calibration/ARCHETYPE_IDENTITY_CONTRACT.md) · [Inventari](../calibration/phase-03-1-inventory.json) · [Validació](../calibration/phase-03-1-review.json). Quatre pins de fonts verificats; no ratificació individual, no validació empírica, no reconstrucció de matrius ni canvi de catàlegs o fitxes. D26-01–06 oberts; C03 PARTIAL.
+
+## CCS · Fase 3.2 — aprovació explícita 2026-11-28
+Font: A32-01–04 aprovats; observació «Tot aprovat, valida i fes la Fase 3.3 directament.»
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-073 | A32-01: Identitats BA | APPROVED | 15 identitats operatives, no etiquetes de jugadors. |
+| DEC-074 | A32-02: Identitats ES | APPROVED | 15 identitats operatives, no etiquetes de jugadors. |
+| DEC-075 | A32-03: Fronteres i traducció | APPROVED | 30 fronteres dirigides, hipòtesis funcionals i solapaments; contrast pendent. |
+| DEC-076 | A32-04: Casos, límits i continuïtat | APPROVED | 64 casos especificats, no executats; tancament F3.2 i execució F3.3 autoritzada. |
+
+F3.2 CLOSED; F3.3 READY. [Revisió](../calibration/phase-03-2-review.json). Tres blobs RC1 verificats i preservats; D26-01–06 oberts, C03 PARTIAL. No validació empírica ni canvi de catàlegs.
