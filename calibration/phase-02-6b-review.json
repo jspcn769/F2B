@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "phase": "2.6-B",
-  "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "date": "2026-11-28",
   "scope": "Directed execution complete; independent empirical validation still not complete",
   "userDecisions": [
@@ -81,23 +81,48 @@
     {
       "id": "P26B-01",
       "title": "Contracte de traducció funcional",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-061",
+      "approvedAt": "2026-11-28",
+      "scope": "Separar zona futbolística, mecanisme observable, responsabilitat sostinguda, transferència física/funcional F2B i evidència contrària o alternativa. Cap equivalència literal de posicions."
     },
     {
       "id": "P26B-02",
       "title": "Recerca dirigida per rutes i oportunitat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-062",
+      "approvedAt": "2026-11-28",
+      "scope": "Prioritzar rutes i selectors que bloquegen el diagnòstic, documentar oportunitat representativa i independència; no imputar absències ni zeros per manca d'informació."
     },
     {
       "id": "P26B-03",
       "title": "Canals expert i certificat, sense confondre senyal i posició",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-063",
+      "approvedAt": "2026-11-28",
+      "scope": "Proposta experta argumentada subjecta a ratificació, separada de candidatura que supera F2.4/F2.5. Mateix cànon, restriccions i excepcions; cap publicació automàtica de senyals. Acreditar nucli per presentar un senyal significatiu; concreció operativa F2.7."
     },
     {
       "id": "P26B-04",
       "title": "Tancament amb deute explícit o contrast independent addicional",
-      "status": "PENDING_USER_DECISION"
+      "status": "APPROVED",
+      "decisionId": "DEC-064",
+      "approvedAt": "2026-11-28",
+      "scope": "F2.6 i F2.6-B tancades documentalment amb deutes D26-01–06 oberts; F2.7 READY. Traslladar contrast independent a F6/F7, resoldre o decidir explícitament deutes abans del recalibratge F8. No validació empírica inferida."
     }
   ],
-  "exit": "F2.6 open, F2.7 pending decision; no empirical approval inferred."
+  "exit": "F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY; empirical accuracy not established.",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Explicit user validation P26B-01–04, no observations",
+    "observations": null,
+    "decisionIds": [
+      "DEC-061",
+      "DEC-062",
+      "DEC-063",
+      "DEC-064"
+    ],
+    "frozenVerified": 13
+  },
+  "validationDebt": "phase-02-validation-debt.json"
 }
