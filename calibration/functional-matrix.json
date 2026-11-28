@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.3",
-  "status": "REVIEW_REQUIRED",
+  "status": "APPROVED",
   "sources": [
     "DEC-034",
     "DEC-036",
@@ -14,7 +14,11 @@
     "DEC-045",
     "position-identities.json",
     "physical-matrix.json",
-    "reference-policy.json"
+    "reference-policy.json",
+    "DEC-046",
+    "DEC-047",
+    "DEC-048",
+    "DEC-049"
   ],
   "dimensions": [
     {
@@ -764,25 +768,33 @@
       "id": "M01",
       "title": "10 dimensions i 40 indicadors",
       "scope": "Definicions, indicadors, fonts i controls de solapament.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-046",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "M02",
       "title": "Escales separades i evidència",
       "scope": "Centralitat, capacitat, execució, preferència, confiança i null; registre i doble recompte.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-047",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "M03",
       "title": "Matriu qualitativa i rutes",
       "scope": "50 relacions i 15 rutes alternatives, sense pesos ni requisits absoluts.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-048",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "M04",
       "title": "Protocol i incertesa",
       "scope": "Integració F2.2, candidats, revisió i casos sintètics, DEC-045.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-049",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -790,5 +802,16 @@
     "No numeric weights or aggregate scoring.",
     "Synthetic expected hypotheses are designed illustrations, not validated predictions.",
     "No external source audit or real conversion performed."
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "decisionIds": [
+      "DEC-046",
+      "DEC-047",
+      "DEC-048",
+      "DEC-049"
+    ],
+    "reviewFile": "phase-02-3-review.json",
+    "previousVersion": "1.0-RC1"
+  }
 }
