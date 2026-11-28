@@ -34,7 +34,7 @@
       "development": 27,
       "holdout": 45
     },
-    "splitStatus": "PROPOSED_F6_2_CONFIRM",
+    "splitStatus": "APPROVED_PRELIMINARY_F6_2_HOLDOUT_NOT_CLEARED",
     "knownReferenceHoldoutEligible": false,
     "holdoutReuseForFitting": false
   },
@@ -45,11 +45,11 @@
     },
     {
       "name": "6.2 sampling",
-      "status": "REVIEW_REQUIRED"
+      "status": "CLOSED_WITH_TRACKED_DEBT"
     },
     {
       "name": "6.3 dossiers",
-      "status": "NOT_STARTED"
+      "status": "READY"
     },
     {
       "name": "6.4 labels",

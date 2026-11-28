@@ -356,3 +356,10 @@ Pla 1.0 aprovat; 180 jugadors/220 expedients objectiu orientatiu, particions per
 - DEC-155 — A61-03 Recuperació històrica, fonts i incidències: APPROVED.
 - DEC-156 — A61-04 Marc mostral candidat, deutes i continuïtat: APPROVED.
 10 lliurables i 16 fonts verificades; 28 comprovacions registrades, 24 deutes preservats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 READY. Sense canvis de fitxes ni ratificacions noves.
+
+## CCS · Fase 6.2 — aprovació explícita 2026-11-29
+- DEC-157 — A62-01 Dimensionament, selecció i cobertura d'estrats: APPROVED.
+- DEC-158 — A62-02 Particions, exposició i quarantena holdout: APPROVED.
+- DEC-159 — A62-03 Casos límit, lot pilot, reserves i protocol de fonts: APPROVED.
+- DEC-160 — A62-04 Traçabilitat, deutes i autorització F6.3: APPROVED.
+Observacions: cap. 11 lliurables RC1 verificats i preservats; 23/23 controls estàtics registrats (no reexecució). F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY, exclusivament primer lot de 24 expedients de desenvolupament. Holdout en quarantena; 24 deutes preservats; cap publicació.

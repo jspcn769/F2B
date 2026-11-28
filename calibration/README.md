@@ -185,3 +185,6 @@ DEC-153–156; 10 lliurables verificats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 REA
 
 ## F6.2 · Mostreig 1.0-RC1 — REVIEW_REQUIRED
 [Protocol](GOLDEN_DATASET_SAMPLING.md) · [Config](phase-06-2-config.json) · [Resultats](phase-06-2-results.json) · [Revisió](phase-06-2-review.json). 180 grups, 220 expedients, 108/27/45 grups, 30 casos límit, 24 expedients pilot, 15 reserves. 45 holdout candidats, 0 acreditats. 146 casos F5 + 634 files prèvies traçades, 24 deutes mapats. 23 controls estàtics superats. F6.3 NOT_STARTED; cap etiqueta ni predicció.
+
+## F6.2 · Tancament aprovat 2026-11-29
+DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (només primer lot de 24). [Revisió](phase-06-2-review.json) · [Entrada F6.3](phase-06-3-entry.md). Holdout candidat en quarantena; 24 deutes oberts; sense labels ni prediccions.
