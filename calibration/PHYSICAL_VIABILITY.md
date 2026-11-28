@@ -1,5 +1,5 @@
-# CCS Fase 2.2 — Matriu de viabilitat física v1.0-RC1
-2026-11-28 · PARTIALLY_APPROVED. F2.1 aprovada (DEC-040). F01–F03 aprovats (DEC-041–043): franges i restricció P, pes contextual. F04 pendent de revisió; procediments detallats d'excepció i incertesa són candidats, sense perjudici de les regles F1 aprovades. Font de veritat: [physical-matrix.json](physical-matrix.json).
+# CCS Fase 2.2 — Matriu de viabilitat física v1.0
+2026-11-28 · APPROVED (DEC-041–044). F2.1 aprovada (DEC-040). Font de veritat: [physical-matrix.json](physical-matrix.json). Política DEC-045: dades del pilot i experiments antics només auditoria, no exemples correctes ni justificació normativa.
 ## Principis
 Alçada REAL primer (DEC-004/037); +15 cm/+7 kg (DEC-002/003). La talla classifica viabilitat/preferència, no identitat. Les restriccions absolutes només entren en vigor amb aprovació. Pes no genera portes d'exclusió. No aplicar puntuacions, no modificar conversions.
 ## Graus
@@ -7,7 +7,7 @@ Alçada REAL primer (DEC-004/037); +15 cm/+7 kg (DEC-002/003). La talla classifi
 - V: plausible; evidence required as usual
 - E: exceptional; explicit additional functional and physical justification, review before publication
 - R: rare/very exceptional; stronger case with independent evidence and explicit review; not a hard ban
-- X: proposed hard exclusion, only P below 180 real; cannot override if approved without explicit decision
+- X: approved hard exclusion, only P below 180 real; cannot override if approved without explicit decision
 - U: unknown; no classification
 ## Intervals per posició
 Intervals amb inclusivitat explícita. ∞ indica absència de límit; només alçades positives finites. P 180–182 inclusiu (195–197 F2B); >182 és viable. No arrodonir.
@@ -225,7 +225,7 @@ Alçada desconeguda U; rang que travessa graus: conservar graus i REVIEW_REQUIRE
 }
 Els 594 registres són assignacions posicionals (principal i alternatives), no persones úniques. F2.2 no prediu posicions ni valida la qualitat de les mesures. No usar la coincidència com a prova d'encert esportiu. Audit complet a phase-02-2-audit.json.
 ## Conflictes
-C02/G04: proposta P llindar inclusiu exacta. C03: BA alts no exclosos, evidència i revisió; F2.5 concretarà polivalència. C10: intervals exhaustius i ES alt explícit. C02 i C10 resolts en llindars i intervals; C03 parcial (franges BA aprovades, criteris funcionals i polivalència pendents), G04 parcial (procediment d'excepció pendent). F2.3 pendent de F04.
+C02/G04: proposta P llindar inclusiu exacta. C03: BA alts no exclosos, evidència i revisió; F2.5 concretarà polivalència. C10: intervals exhaustius i ES alt explícit. C02 i C10 resolts en llindars i intervals; C03 parcial (franges BA aprovades, criteris funcionals i polivalència pendents), G04 resolt per DEC-044. F2.3 preparada.
 
-## Validació parcial
-F01, F02 i F03 aprovats sense modificació de les franges. F04 REVIEW_REQUIRED. Observació literal: «No vs»; no interpretada. [Registre de validació](phase-02-2-review.json). Les descripcions RC1 de procediment E/R/U continuen com a proposta; no es modifiquen les regles F1 aprovades. L'auditoria anterior es conserva com a fotografia RC1. No es recalibren jugadors.
+## Validació final
+F01–F04 aprovats (DEC-041–044). L'observació anterior queda superada per l'aclariment explícit. L'auditoria RC1 es conserva com a fotografia diagnòstica, no validació esportiva, ni justificació de llindars ni conjunt d'entrenament. DEC-045 és vinculant: [política de referències](reference-policy.json). No es recalibren jugadors.
