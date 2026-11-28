@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6",
+  "version": "0.1",
+  "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+  "date": "2026-11-28",
+  "scope": "Initial partial real-evidence execution, not completed empirical validation",
+  "regressions": {
+    "frozenVerified": 13,
+    "scoring": {
+      "cases": 28,
+      "passed": 28,
+      "properties": 23,
+      "propertyPassed": 23
+    },
+    "versatility": {
+      "cases": 31,
+      "passed": 31,
+      "properties": 28,
+      "propertyPassed": 28
+    }
+  },
+  "realSummary": {
+    "count": 25,
+    "assessed": 43,
+    "possible": 1075,
+    "totalSelectors": 43,
+    "primaryRecommended": 0,
+    "completeLists": 0,
+    "review": 25,
+    "nonzeroUniqueLowerLeader": 23,
+    "noPositiveLower": 2,
+    "tiedLower": 0,
+    "reasonCounts": {
+      "INSUFFICIENT_LOWER_BOUND": 25,
+      "AMBIGUOUS_MARGIN": 25,
+      "EXCEPTION_REVIEW": 5,
+      "HEIGHT_UNCERTAINTY": 3
+    }
+  },
+  "comparison": {
+    "A": {
+      "n": 5,
+      "admissibleLabels": 5,
+      "primaryCoverage": {
+        "num": 0,
+        "den": 5
+      },
+      "principalAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "orderedListAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "descriptiveLowerLeader": {
+        "matching": 3,
+        "withUniqueLeader": 3
+      },
+      "abstentions": 5
+    },
+    "B": {
+      "n": 20,
+      "admissibleLabels": 0,
+      "primaryCoverage": {
+        "num": 0,
+        "den": 20
+      },
+      "principalAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "orderedListAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "abstentions": 20,
+      "lowerLeaders": {
+        "BA": 4,
+        "ES": 2,
+        "AL": 7,
+        "AP": 3,
+        "P": 4
+      }
+    }
+  },
+  "stressCoverage": {
+    "COMPLETE": {
+      "recommended": 5,
+      "n": 5
+    },
+    "OWN_POSITION_ONLY": {
+      "recommended": 0,
+      "n": 5
+    },
+    "WINNING_PAIR_ONLY": {
+      "recommended": 0,
+      "n": 5
+    },
+    "OWN_AND_RIVAL_CORES": {
+      "recommended": 5,
+      "n": 5
+    },
+    "OWN_AND_RIVAL_SUPPORTS": {
+      "recommended": 5,
+      "n": 5
+    }
+  },
+  "decisions": [
+    {
+      "id": "R01",
+      "title": "Integritat i regressions",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "R02",
+      "title": "Resultats parcials i limitacions",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "R03",
+      "title": "Diagnòstic de cobertura i congelació de fórmula",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "R04",
+      "title": "Continuació dirigida F2.6-B abans de F2.7",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "exit": "F2.6 remains open; F2.7 pending. No empirical approval inferred."
+}
