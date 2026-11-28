@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-28",
+  "status": "REVIEWED_WORKING_REGISTER",
+  "conflicts": [
+    {
+      "id": "C01",
+      "title": "Alçada dura vs flexible",
+      "sources": [
+        "DEC-004",
+        "H01",
+        "H02",
+        "H06"
+      ],
+      "status": "PARTIAL",
+      "disposition": "Alçada real primer; funció després. No automatitzar exclusions no aprovades.",
+      "owner": "F2",
+      "exit": "Matriu amb filtres, preferències i excepcions diferenciats"
+    },
+    {
+      "id": "C02",
+      "title": "Llindar pivot",
+      "sources": [
+        "H02",
+        "H05",
+        "H06"
+      ],
+      "status": "PENDING_CONFIRMATION",
+      "disposition": "195 F2B = 180 real; 195–197 F2B = 180–182 real. Criteri posterior recuperat, pendent font explícita; no aplicar retroactivament.",
+      "owner": "F2",
+      "exit": "Confirmar límits inclusius i casos P aprovats"
+    },
+    {
+      "id": "C03",
+      "title": "Bases alts",
+      "sources": [
+        "H01",
+        "H04",
+        "H02"
+      ],
+      "status": "OPEN",
+      "disposition": "184 i 187 no són un únic límit; distingir posició principal i secundària. Rego és evidència històrica, no excepció aprovada.",
+      "owner": "F2",
+      "exit": "Validar criteris de creació i alternatives a xA"
+    },
+    {
+      "id": "C04",
+      "title": "Escales OVR i sostre",
+      "sources": [
+        "DEC-012",
+        "H02",
+        "H03",
+        "H07"
+      ],
+      "status": "OPEN",
+      "disposition": "Conservar ancoratges revisats 96/96/95; no adoptar 97 ni canviar notes aprovades.",
+      "owner": "F5",
+      "exit": "Escala disjunta, sostre i ancoratges aprovats"
+    },
+    {
+      "id": "C05",
+      "title": "Disponibilitat",
+      "sources": [
+        "DEC-026",
+        "H02"
+      ],
+      "status": "PARTIAL",
+      "disposition": "Disponibilitat documentada separada de capacitat; ajust 2–4 no aprovat.",
+      "owner": "F5",
+      "exit": "Definir efecte de forma, lesió i declivi"
+    },
+    {
+      "id": "C06",
+      "title": "Arquetips oberts vs 75",
+      "sources": [
+        "DEC-014",
+        "H02",
+        "H04"
+      ],
+      "status": "RESOLVED",
+      "disposition": "75 codis vigents; noms antics només àlies candidats, sense equivalències automàtiques.",
+      "owner": "F3",
+      "exit": "Reconstruir 73 files de cada matriu amb estat provisional"
+    },
+    {
+      "id": "C07",
+      "title": "Xavi DRAFT vs BA aprovat",
+      "sources": [
+        "DEC-010",
+        "DEC-013",
+        "H06"
+      ],
+      "status": "RESOLVED",
+      "disposition": "DEC-013 substitueix DEC-010 per al pilot 2008/09; preservar historial.",
+      "owner": "F0.3",
+      "exit": "Anotar document antic i comprovar perfil abans de migrar"
+    },
+    {
+      "id": "C08",
+      "title": "POT prospectiu vs retrospectiu",
+      "sources": [
+        "H02",
+        "DEC-026"
+      ],
+      "status": "OPEN",
+      "disposition": "No inferir POT de trajectòria futura sense política explícita; conservar valors originals.",
+      "owner": "F5",
+      "exit": "Definir data de coneixement i mode retrospectiu"
+    },
+    {
+      "id": "C09",
+      "title": "M2 i OVR",
+      "sources": [
+        "H05",
+        "H07"
+      ],
+      "status": "PARTIAL",
+      "disposition": "M2 exclòs de fórmula d'encaix recuperada; exclusió OVR és proposta, no regla aprovada.",
+      "owner": "F4–5",
+      "exit": "Separar potencial i capacitat i aprovar fórmula"
+    },
+    {
+      "id": "C10",
+      "title": "Franges solapades i ES alt absent",
+      "sources": [
+        "H06",
+        "H04"
+      ],
+      "status": "OPEN",
+      "disposition": "No convertir guia antiga en condicions executables; unitats cm reals i F2B explícites.",
+      "owner": "F2",
+      "exit": "Intervals exhaustius i no solapats"
+    },
+    {
+      "id": "C11",
+      "title": "40 vs 48 minuts",
+      "sources": [
+        "DEC-006",
+        "H05"
+      ],
+      "status": "RESOLVED",
+      "disposition": "48/240 estàndard; 40/200 només experiments històrics, no reescalar resultats.",
+      "owner": "F7",
+      "exit": "Tests de durada i minuts per configuració"
+    },
+    {
+      "id": "C12",
+      "title": "1974/75 vs 2008/09",
+      "sources": [
+        "DEC-005",
+        "DEC-033"
+      ],
+      "status": "RESOLVED",
+      "disposition": "1974/75 abast històric; 2008/09 primera edició de construcció.",
+      "owner": "F0.3",
+      "exit": "Conservar ambdós camps"
+    },
+    {
+      "id": "C13",
+      "title": "Correccions i efectes derivats",
+      "sources": [
+        "DEC-015",
+        "DEC-016",
+        "H05"
+      ],
+      "status": "RESOLVED",
+      "disposition": "13 OVR i 3 posicions aprovats; POT/arquetip derivats no aprovats.",
+      "owner": "F6",
+      "exit": "Protegir camps aprovats i revisar derivats"
+    },
+    {
+      "id": "C14",
+      "title": "Ritme i anotació",
+      "sources": [
+        "DEC-017",
+        "H05"
+      ],
+      "status": "PARTIAL",
+      "disposition": "100+ habitual és direcció aprovada; 94–96 possessions, 109–113 punts i 80–85% són hipòtesis.",
+      "owner": "F7",
+      "exit": "Calibrar distribució amb experiments"
+    }
+  ]
+}
