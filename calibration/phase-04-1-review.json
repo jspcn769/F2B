@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.1",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "phase-04-1-inventory.json": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+    "ATTRIBUTE_CONTRACT.md": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+    "phase-04-1-cases.json": "66898c37df80237c9fbd33f4cfc19af95794bf68"
+  },
+  "checks": {
+    "structural": "12/12",
+    "casesSpecified": 24,
+    "casesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A41-01",
+      "title": "Inventari i dependències",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A41-02",
+      "title": "Contracte universal de definició i valoració",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A41-03",
+      "title": "Separació semàntica M2 i governança G05/C09",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A41-04",
+      "title": "Evidència, doble canal i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "No individual attribute definitions or anchors approved yet",
+    "Historical hints from F0 summary, not exhaustive recovery",
+    "M2 semantic separation candidate; OVR exclusion deferred to F5",
+    "24 cases specified only; no executable translator"
+  ],
+  "exit": "F4.1 REVIEW_REQUIRED; F4.2 PENDING until approval; G05 CONFLICT, C09 PARTIAL, G08 MISSING"
+}
