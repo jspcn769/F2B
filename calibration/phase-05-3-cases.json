@@ -1,0 +1,158 @@
+{
+  "phase": "5.3",
+  "sources": {
+    "weights": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "diagnostics": "4d3afe9b44c096a887725626b64ef15661d0274b"
+  },
+  "cases": [
+    {
+      "id": "R53-M2",
+      "scenario": "M2 changes alone",
+      "expected": "No change to diagnostic quality index",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-PRIMARY",
+      "scenario": "Secondary index exceeds primary",
+      "expected": "Preserve F2 primary; diagnostic only",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-INELIGIBLE",
+      "scenario": "P not viable",
+      "expected": "Do not use P score to assign position",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-UNKNOWN_POSITION",
+      "scenario": "No supported primary",
+      "expected": "Abstain from primary OVR",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-UNKNOWN",
+      "scenario": "Missing attribute",
+      "expected": "No point; propagate full unknown range",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-INTERVAL",
+      "scenario": "Known interval without point",
+      "expected": "Propagate bounds; no midpoint",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-CONFLICT",
+      "scenario": "Unresolved attribute contradiction",
+      "expected": "Do not treat as reliable point",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-PROTECTED",
+      "scenario": "Approved OVR differs from candidate",
+      "expected": "Preserve approved value",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-SPECIALIST_BA",
+      "scenario": "Defensive specialist",
+      "expected": "Assess relevant strengths; no mandatory elite creation",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-SPECIALIST_ES",
+      "scenario": "Defensive specialist",
+      "expected": "No mandatory elite shooting; compare model alternatives",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-SPECIALIST_P",
+      "scenario": "Interior dominant, weak three-point shot",
+      "expected": "No minimum external shooting threshold",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-SPECIALIST_AP",
+      "scenario": "Connector, low post scoring",
+      "expected": "No mandatory post scoring",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-SPECIALIST_AL",
+      "scenario": "Offensive specialist",
+      "expected": "No mandatory elite defensive threshold",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-DUPLICATE",
+      "scenario": "One source informs agility and defense",
+      "expected": "Distinguish mechanisms, avoid duplicate inference",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-COGNITION",
+      "scenario": "Pass perception/decision/execution",
+      "expected": "Separate constructs; combined exposure sensitivity",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-PHYSICAL",
+      "scenario": "Height or body mass alone",
+      "expected": "No additional quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-REGULARITY",
+      "scenario": "High stable low execution",
+      "expected": "Do not infer high absolute quality",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-INTANGIBLES",
+      "scenario": "Leadership reputation",
+      "expected": "No automatic M1",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-ROLE",
+      "scenario": "Team changes without ability change",
+      "expected": "No fixed OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-ERA",
+      "scenario": "Historical evidence less granular",
+      "expected": "No era penalty; uncertainty separate",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-ARCTYPE",
+      "scenario": "F3 fit changes without capacities",
+      "expected": "No automatic OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-POT",
+      "scenario": "High POT but low current capacities",
+      "expected": "No quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-ANCHOR",
+      "scenario": "Uniform diagnostic index 99",
+      "expected": "Not an OVR 99; F5.4 domain and extreme gates",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R53-HOLDOUT",
+      "scenario": "Known 13 approvals used for calibration",
+      "expected": "Not independent holdout",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ],
+  "checks": {
+    "count": true,
+    "unique": true,
+    "documentary": true
+  }
+}
