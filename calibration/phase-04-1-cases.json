@@ -1,0 +1,176 @@
+{
+  "phase": "4.1",
+  "status": "SPECIFICATION_ONLY",
+  "contract": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+  "inventory": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+  "cases": [
+    {
+      "id": "U41-01",
+      "scenario": "Absent tracking historical",
+      "expected": "UNKNOWN; value null; no penalty by era",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-02",
+      "scenario": "No shots because role excludes opportunity",
+      "expected": "UNKNOWN for shot capacity; no zero",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-03",
+      "scenario": "Repeated high-quality shots under comparable pressure",
+      "expected": "Evidence for relevant shot construct only; candidate after anchors",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-04",
+      "scenario": "Many goals but unknown distance/technique",
+      "expected": "No direct S3 rating",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-05",
+      "scenario": "Tall player, no jump measurement or evidence",
+      "expected": "A4 unknown; no inference from height",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-06",
+      "scenario": "Same observed pass accurately executed but poor choice",
+      "expected": "C1 and C4 evaluated separately",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-07",
+      "scenario": "Identifies receiver but pass fails",
+      "expected": "C5 separate from C1; assess context",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-08",
+      "scenario": "Many steals with unknown mechanism",
+      "expected": "D3/D5 differentiation requires episode evidence",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-09",
+      "scenario": "One source copied by several reports",
+      "expected": "One dependent evidence group, not independent confirmations",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-10",
+      "scenario": "Conflicting same-stage evidence",
+      "expected": "REVIEW_REQUIRED; retain alternatives; value null if unresolved material conflict",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-11",
+      "scenario": "Player transfers with no evidence of capacity change",
+      "expected": "No automatic change due to club",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-12",
+      "scenario": "Later career peak used to value earlier season",
+      "expected": "Reject temporal leakage; POT policy deferred F5",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-13",
+      "scenario": "Approved OVR and position, no attribute approval",
+      "expected": "No inherited attribute approval",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-14",
+      "scenario": "M2 increases while 35 current capacities unchanged",
+      "expected": "F3 fit invariant; no OVR formula implemented",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-15",
+      "scenario": "Simulated shooting percentages",
+      "expected": "SIM evidence only; cannot overwrite F2B",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-16",
+      "scenario": "High reputation and team need",
+      "expected": "No rating from reputation or roster need",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-17",
+      "scenario": "Documented fatigue or injury limits appearances",
+      "expected": "Separate availability and current capacity; no automatic decrement",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-18",
+      "scenario": "Point estimate 85 outside [65,80]",
+      "expected": "Invalid preparatory rating",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-19",
+      "scenario": "Value absent but interval [60,85] defensible",
+      "expected": "No midpoint imputation; retain interval and review status",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-20",
+      "scenario": "Expert and computational proposals disagree",
+      "expected": "Preserve both; REVIEW_REQUIRED",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-21",
+      "scenario": "Unverified source claims a rating is approved",
+      "expected": "No trusted field-specific decision; no APPROVED_FIELD",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-22",
+      "scenario": "Excellent off-ball cuts but no corresponding catalog code",
+      "expected": "Preserve functional evidence; no invented code or automatic M1 inflation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-23",
+      "scenario": "High confidence in modest capacity",
+      "expected": "Confidence and quality independent",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "U41-24",
+      "scenario": "Same attribute in BA and P under comparable task",
+      "expected": "Common construct and scale; no automatic position-based rating",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    }
+  ]
+}
