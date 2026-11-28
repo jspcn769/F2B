@@ -1,0 +1,1225 @@
+{
+  "status": "TESTED_SYNTHETIC",
+  "source": "189983e6ecf4006800f69d245e3a983a99715ea2",
+  "config": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+  "execution": "Exact fetched JS source executed in V8 after stripping export declarations; same test function persisted. F2 output fixtures, not end-to-end F2 or independent observations.",
+  "results": [
+    {
+      "id": "BA-01-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-01"
+    },
+    {
+      "id": "BA-01-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-02-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-02"
+    },
+    {
+      "id": "BA-02-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-03-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-03"
+    },
+    {
+      "id": "BA-03-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-04-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-04"
+    },
+    {
+      "id": "BA-04-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-05-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-05"
+    },
+    {
+      "id": "BA-05-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-06-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-06"
+    },
+    {
+      "id": "BA-06-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-07-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-07"
+    },
+    {
+      "id": "BA-07-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-08-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-08"
+    },
+    {
+      "id": "BA-08-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-09-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-09"
+    },
+    {
+      "id": "BA-09-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-10-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-10"
+    },
+    {
+      "id": "BA-10-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-11-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-11"
+    },
+    {
+      "id": "BA-11-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-12-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-12"
+    },
+    {
+      "id": "BA-12-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-13-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-13"
+    },
+    {
+      "id": "BA-13-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-14-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-14"
+    },
+    {
+      "id": "BA-14-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "BA-15-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "BA-15"
+    },
+    {
+      "id": "BA-15-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-01-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-01"
+    },
+    {
+      "id": "ES-01-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-02-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-02"
+    },
+    {
+      "id": "ES-02-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-03-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-03"
+    },
+    {
+      "id": "ES-03-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-04-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-04"
+    },
+    {
+      "id": "ES-04-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-05-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-05"
+    },
+    {
+      "id": "ES-05-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-06-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-06"
+    },
+    {
+      "id": "ES-06-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-07-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-07"
+    },
+    {
+      "id": "ES-07-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-08-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-08"
+    },
+    {
+      "id": "ES-08-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-09-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-09"
+    },
+    {
+      "id": "ES-09-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-10-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-10"
+    },
+    {
+      "id": "ES-10-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-11-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-11"
+    },
+    {
+      "id": "ES-11-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-12-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-12"
+    },
+    {
+      "id": "ES-12-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-13-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-13"
+    },
+    {
+      "id": "ES-13-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-14-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-14"
+    },
+    {
+      "id": "ES-14-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "ES-15-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "ES-15"
+    },
+    {
+      "id": "ES-15-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "F32-ABSTAIN-01",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F32-ABSTAIN-02",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F32-GATE-01",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F32-GATE-02",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "id": "AL-01-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-01"
+    },
+    {
+      "id": "AL-01-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-02-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-02"
+    },
+    {
+      "id": "AL-02-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-03-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-03"
+    },
+    {
+      "id": "AL-03-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-04-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-04"
+    },
+    {
+      "id": "AL-04-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-05-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-05"
+    },
+    {
+      "id": "AL-05-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-06-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-06"
+    },
+    {
+      "id": "AL-06-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-07-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-07"
+    },
+    {
+      "id": "AL-07-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-08-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-08"
+    },
+    {
+      "id": "AL-08-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-09-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-09"
+    },
+    {
+      "id": "AL-09-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-10-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-10"
+    },
+    {
+      "id": "AL-10-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-11-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-11"
+    },
+    {
+      "id": "AL-11-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-12-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-12"
+    },
+    {
+      "id": "AL-12-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-13-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-13"
+    },
+    {
+      "id": "AL-13-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-14-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-14"
+    },
+    {
+      "id": "AL-14-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AL-15-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AL-15"
+    },
+    {
+      "id": "AL-15-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-01-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-01"
+    },
+    {
+      "id": "AP-01-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-02-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-02"
+    },
+    {
+      "id": "AP-02-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-03-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-03"
+    },
+    {
+      "id": "AP-03-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-04-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-04"
+    },
+    {
+      "id": "AP-04-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-05-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-05"
+    },
+    {
+      "id": "AP-05-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-06-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-06"
+    },
+    {
+      "id": "AP-06-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-07-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-07"
+    },
+    {
+      "id": "AP-07-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-08-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-08"
+    },
+    {
+      "id": "AP-08-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-09-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-09"
+    },
+    {
+      "id": "AP-09-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-10-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-10"
+    },
+    {
+      "id": "AP-10-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-11-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-11"
+    },
+    {
+      "id": "AP-11-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-12-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-12"
+    },
+    {
+      "id": "AP-12-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-13-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-13"
+    },
+    {
+      "id": "AP-13-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-14-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-14"
+    },
+    {
+      "id": "AP-14-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "AP-15-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "AP-15"
+    },
+    {
+      "id": "AP-15-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-01-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-01"
+    },
+    {
+      "id": "P-01-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-02-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-02"
+    },
+    {
+      "id": "P-02-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-03-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-03"
+    },
+    {
+      "id": "P-03-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-04-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-04"
+    },
+    {
+      "id": "P-04-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-05-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-05"
+    },
+    {
+      "id": "P-05-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-06-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-06"
+    },
+    {
+      "id": "P-06-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-07-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-07"
+    },
+    {
+      "id": "P-07-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-08-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-08"
+    },
+    {
+      "id": "P-08-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-09-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-09"
+    },
+    {
+      "id": "P-09-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-10-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-10"
+    },
+    {
+      "id": "P-10-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-11-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-11"
+    },
+    {
+      "id": "P-11-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-12-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-12"
+    },
+    {
+      "id": "P-12-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-13-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-13"
+    },
+    {
+      "id": "P-13-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-14-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-14"
+    },
+    {
+      "id": "P-14-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "P-15-POS",
+      "category": "conditional-positive",
+      "pass": true,
+      "actual": "P-15"
+    },
+    {
+      "id": "P-15-NEG",
+      "category": "conditional-counterexample",
+      "pass": true,
+      "actual": "ABSTAIN"
+    },
+    {
+      "id": "F33-GATE-01",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-GATE-02",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-GATE-03",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-GATE-04",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-GATE-05",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-GATE-06",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "id": "F33-GATE-07",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-ABSTAIN-01",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-ABSTAIN-02",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F33-ABSTAIN-03",
+      "category": "adapted-gate-or-abstention",
+      "pass": true,
+      "actual": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "T01-quality-invariance",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T02-fit-alone",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T03-unknown-rivals",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T04-one-episode",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T05-duplicate",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T06-conflicting-duplicate",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T07-same-source-relabel",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T08-conflict",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T09-low-confidence",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T10-inadequate-opportunity",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T11-audit-only",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T12-synthetic-real",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T13-stage",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T14-scope",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T15-invalid-attribute",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T16-M2",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T17-provisional",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T18-cross-family",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T19-agree",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T20-expert-abstention",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T21-expert-malformed",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T22-disagreement",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T23-invalid-position-state",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T24-two-supported",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T25-read-only",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T26-no-automatic-inheritance",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T27-input-order",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "T28-invalid-mode",
+      "category": "adversarial",
+      "pass": true,
+      "actual": null
+    }
+  ],
+  "sensitivity": [
+    {
+      "threshold": 1,
+      "supplied": 1,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "threshold": 1,
+      "supplied": 2,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "threshold": 1,
+      "supplied": 3,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "threshold": 2,
+      "supplied": 1,
+      "candidates": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "threshold": 2,
+      "supplied": 2,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "threshold": 2,
+      "supplied": 3,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "threshold": 3,
+      "supplied": 1,
+      "candidates": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "threshold": 3,
+      "supplied": 2,
+      "candidates": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "threshold": 3,
+      "supplied": 3,
+      "candidates": 75,
+      "expected": 75,
+      "pass": true
+    }
+  ]
+}
