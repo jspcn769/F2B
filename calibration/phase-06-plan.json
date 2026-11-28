@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.2_READY",
+  "execution": "F6.2_REVIEW_REQUIRED",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -45,7 +45,7 @@
     },
     {
       "name": "6.2 sampling",
-      "status": "READY"
+      "status": "REVIEW_REQUIRED"
     },
     {
       "name": "6.3 dossiers",

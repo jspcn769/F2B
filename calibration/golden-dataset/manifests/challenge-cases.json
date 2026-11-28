@@ -1,0 +1,382 @@
+{
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "groups": 30,
+  "dossiers": 45,
+  "rows": [
+    {
+      "id": "GD-CH01",
+      "groupId": "GD-G027",
+      "dossierIds": [
+        "GD-G027-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed defensive/attacking role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH02",
+      "groupId": "GD-G028",
+      "dossierIds": [
+        "GD-G028-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH03",
+      "groupId": "GD-G029",
+      "dossierIds": [
+        "GD-G029-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH04",
+      "groupId": "GD-G030",
+      "dossierIds": [
+        "GD-G030-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH05",
+      "groupId": "GD-G031",
+      "dossierIds": [
+        "GD-G031-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH06",
+      "groupId": "GD-G032",
+      "dossierIds": [
+        "GD-G032-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH07",
+      "groupId": "GD-G033",
+      "dossierIds": [
+        "GD-G033-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH08",
+      "groupId": "GD-G034",
+      "dossierIds": [
+        "GD-G034-01"
+      ],
+      "type": "ELIGIBILITY",
+      "question": "Mixed role",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH09",
+      "groupId": "GD-G024",
+      "dossierIds": [
+        "GD-G024-01"
+      ],
+      "type": "PHYSICAL_P",
+      "question": "Exception band",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH10",
+      "groupId": "GD-G025",
+      "dossierIds": [
+        "GD-G025-01",
+        "GD-G025-02"
+      ],
+      "type": "PHYSICAL_P",
+      "question": "Exception band and later stage",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH11",
+      "groupId": "GD-G026",
+      "dossierIds": [
+        "GD-G026-01"
+      ],
+      "type": "PHYSICAL_P",
+      "question": "Exception band",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH12",
+      "groupId": "GD-G023",
+      "dossierIds": [
+        "GD-G023-01",
+        "GD-G023-02"
+      ],
+      "type": "TRANSFER",
+      "question": "Two same-season club stages and tall profile",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH13",
+      "groupId": "GD-G001",
+      "dossierIds": [
+        "GD-G001-01",
+        "GD-G001-02"
+      ],
+      "type": "EXTREMES",
+      "question": "Current quality versus peak and scope",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH14",
+      "groupId": "GD-G002",
+      "dossierIds": [
+        "GD-G002-01",
+        "GD-G002-02"
+      ],
+      "type": "SPECIALIZATION",
+      "question": "Creation versus scoring",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH15",
+      "groupId": "GD-G007",
+      "dossierIds": [
+        "GD-G007-01",
+        "GD-G007-02"
+      ],
+      "type": "POSITION_BOUNDARY",
+      "question": "Tall organizer/defensive functions",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH16",
+      "groupId": "GD-G038",
+      "dossierIds": [
+        "GD-G038-01"
+      ],
+      "type": "PHYSICAL",
+      "question": "Small creator, physical viability",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH17",
+      "groupId": "GD-G035",
+      "dossierIds": [
+        "GD-G035-01"
+      ],
+      "type": "SPECIALIZATION",
+      "question": "Defensive specialist versus scoring",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH18",
+      "groupId": "GD-G013",
+      "dossierIds": [
+        "GD-G013-01",
+        "GD-G013-02"
+      ],
+      "type": "VERSATILITY",
+      "question": "Ordered positions and creator/scorer boundary",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH19",
+      "groupId": "GD-G014",
+      "dossierIds": [
+        "GD-G014-01",
+        "GD-G014-02"
+      ],
+      "type": "VERSATILITY",
+      "question": "Ordered primary and secondary viability",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH20",
+      "groupId": "GD-G011",
+      "dossierIds": [
+        "GD-G011-01",
+        "GD-G011-02"
+      ],
+      "type": "POT",
+      "question": "Youth and subsequent development",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH21",
+      "groupId": "GD-G021",
+      "dossierIds": [
+        "GD-G021-01",
+        "GD-G021-02"
+      ],
+      "type": "POT",
+      "question": "Early versus later development",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH22",
+      "groupId": "GD-G015",
+      "dossierIds": [
+        "GD-G015-01",
+        "GD-G015-02"
+      ],
+      "type": "AVAILABILITY",
+      "question": "Availability versus representative quality",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH23",
+      "groupId": "GD-G068",
+      "dossierIds": [
+        "GD-G068-01",
+        "GD-G068-02"
+      ],
+      "type": "POT",
+      "question": "Development and transfer context",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH24",
+      "groupId": "GD-G053",
+      "dossierIds": [
+        "GD-G053-01",
+        "GD-G053-02"
+      ],
+      "type": "TEMPORAL",
+      "question": "Known prior label scope and different stage",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH25",
+      "groupId": "GD-G062",
+      "dossierIds": [
+        "GD-G062-01",
+        "GD-G062-02"
+      ],
+      "type": "SPECIALIZATION",
+      "question": "Finishing and physical specialization",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH26",
+      "groupId": "GD-G071",
+      "dossierIds": [
+        "GD-G071-01",
+        "GD-G071-02"
+      ],
+      "type": "HISTORICAL",
+      "question": "Historical source limits and extremes",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH27",
+      "groupId": "GD-G107",
+      "dossierIds": [
+        "GD-G107-01"
+      ],
+      "type": "SPECIALIZATION",
+      "question": "Interior/finishing transfer and age",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "CALIBRATION"
+    },
+    {
+      "id": "GD-CH28",
+      "groupId": "GD-G158",
+      "dossierIds": [
+        "GD-G158-01"
+      ],
+      "type": "POT",
+      "question": "Late-career stage; no age automatic deduction",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "HOLDOUT_CANDIDATE"
+    },
+    {
+      "id": "GD-CH29",
+      "groupId": "GD-G110",
+      "dossierIds": [
+        "GD-G110-01"
+      ],
+      "type": "HISTORICAL",
+      "question": "Historical coverage and incomplete modern metrics",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "DEVELOPMENT"
+    },
+    {
+      "id": "GD-CH30",
+      "groupId": "GD-G175",
+      "dossierIds": [
+        "GD-G175-01",
+        "GD-G175-02"
+      ],
+      "type": "SPECIALIZATION",
+      "question": "Defensive contribution across stages",
+      "status": "PREREGISTERED_NOT_EXECUTED",
+      "expectedF2B": null,
+      "partition": "HOLDOUT_CANDIDATE"
+    }
+  ]
+}

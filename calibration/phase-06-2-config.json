@@ -1,0 +1,70 @@
+{
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "phase": "6.2",
+  "baseCommit": "334e222da9d3b585ad19a3527c90775053744597",
+  "sourcePins": {
+    "calibration/phase-06-1-review.json": "2153155b66b86a5eb20df028f33f718ba3d81226",
+    "calibration/phase-06-1-inventory.json": "df5fb4184124af209466763532b8027c04435bac",
+    "calibration/phase-05-7-case-traceability.json": "092fa5c75ee9a36b3b8c4380f5652459ca570499",
+    "calibration/phase-05-validation-debt.json": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf",
+    "calibration/golden-dataset/inventory/field-authority.json": "88dc63512861dbe08548e0667f308390073eebe6",
+    "calibration/phase-06-plan.json": "840aabf114d2298592b5868dfd7cdc5eb2a33750",
+    "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037",
+    "calibration/phase-01-acceptance-cases.json": "e0e37b8c098e87069459b49cf451744681ab1d64",
+    "calibration/phase-02-1-cases.json": "ece3348682be23a85b51b3ad04028435ba6a9504",
+    "calibration/phase-02-3-cases.json": "7d1c767abec8c50c5ee62b7b8d4ee64a0b73de19",
+    "calibration/phase-02-4-cases.json": "f70bad2fa4b87301c065acbe539886674721b0af",
+    "calibration/phase-02-5-cases.json": "7b0d793588a163108303c8013e6f8d4bbeae0135",
+    "calibration/phase-03-2-cases.json": "6be395a6e5e5fef60d21a3516d3bccca73a841ce",
+    "calibration/phase-03-3-cases.json": "9d775ee653987ca2c2cc7eac3e94c3b47f611dd5",
+    "calibration/phase-04-1-cases.json": "66898c37df80237c9fbd33f4cfc19af95794bf68",
+    "calibration/phase-04-2-3-cases.json": "85cb51fec5b23788de72e07828810f0204be8c60",
+    "calibration/phase-04-4-cases.json": "36967e341b1b69c6a893663852db4688efb61cf6",
+    "calibration/phase-04-5-cases.json": "42c13c90601452175199c272fe1ae791e277d86d"
+  },
+  "seed": "CCS-GD-F62-20261129-v1",
+  "allocation": "PURPOSIVE_STRATIFIED_EXPLICIT; deterministic seed ranks processing and reserves, not randomized allocation",
+  "targets": {
+    "groups": 180,
+    "dossiers": 220,
+    "split": {
+      "calibration": 108,
+      "development": 27,
+      "holdoutCandidate": 45
+    },
+    "challengeGroups": 30,
+    "developmentPilot": 24,
+    "reserve": 15
+  },
+  "eligibility": "Sampling hypotheses only; eight mixed-role cases may be excluded after investigation. Keep exclusions and denominators; replacements require explicit change log and matched stratum before labels/predictions.",
+  "holdout": {
+    "status": "QUARANTINED",
+    "cleared": 0,
+    "scope": "Exact-name/known alias screen against F6.1 only; no exhaustive prior-conversation check; identities/stages not fully verified. No labels or prediction. Never treat name absence as independence.",
+    "replacement": "Before label/prediction exposure, use preordered reserve matched era and role; recheck aliases, playerId, historic conversions, and source availability. If no suitable reserve, log unresolved and request approval; never replace due to bad score."
+  },
+  "sampling": {
+    "strata": [
+      "era",
+      "football role hypothesis",
+      "legacy physical and age bands",
+      "career stage pair",
+      "eligibility and specialization challenges"
+    ],
+    "quality": "No OVR quotas. Known references diverse; quality/age/physical strata outside pilot pending source-backed F6.3. No claim five F2B families or 75 archetypes covered until labels.",
+    "sourceBudget": {
+      "initialLot": 24,
+      "sourceFamiliesTarget": 2,
+      "searchPasses": 3,
+      "rule": "Identity/stage + source/date screen; search official and archive/independent contextual sources; third targeted search for gaps; if no adequate evidence, record failed queries and missing fields, do not impute. No arbitrary minimum sources for a rating; CCS gates govern field-specific sufficiency. Review 24-lot feasibility and actual resource use before scaling."
+    }
+  },
+  "gates": [
+    "F6.2 approve preregister; F6.3 verify identities, stages, roles, dates, source availability and exposure",
+    "F6.4 independent labels per field; known references diagnostic only",
+    "F6.5 freeze hashes and clear holdout or report limitation",
+    "F6.6 exact case tests and contrast; no inferred empirical results",
+    "F7 new confirmation sample if holdout guides fitting; F8 publication blocked"
+  ]
+}

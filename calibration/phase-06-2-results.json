@@ -1,0 +1,396 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "summary": {
+    "groups": 180,
+    "dossiers": 220,
+    "partitions": {
+      "CALIBRATION": 108,
+      "DEVELOPMENT": 27,
+      "HOLDOUT_CANDIDATE": 45
+    },
+    "dossiersByPartition": {
+      "CALIBRATION": 137,
+      "DEVELOPMENT": 32,
+      "HOLDOUT_CANDIDATE": 51
+    },
+    "primaryEra": {
+      "2005/06–2014/15": 66,
+      "2015/16–2025/26": 41,
+      "1974/75–1989/90": 41,
+      "1990/91–2004/05": 32
+    },
+    "dossierEra": {
+      "2005/06–2014/15": 83,
+      "2015/16–2025/26": 53,
+      "1974/75–1989/90": 44,
+      "1990/91–2004/05": 40
+    },
+    "primaryRole": {
+      "FW_UNSPECIFIED": 20,
+      "MF_UNSPECIFIED": 25,
+      "DM": 17,
+      "CM": 34,
+      "W": 19,
+      "AM": 29,
+      "CF": 36
+    },
+    "eraByPartition": {
+      "CALIBRATION": {
+        "2005/06–2014/15": 53,
+        "2015/16–2025/26": 27,
+        "1974/75–1989/90": 18,
+        "1990/91–2004/05": 10
+      },
+      "DEVELOPMENT": {
+        "1974/75–1989/90": 8,
+        "1990/91–2004/05": 8,
+        "2005/06–2014/15": 4,
+        "2015/16–2025/26": 7
+      },
+      "HOLDOUT_CANDIDATE": {
+        "1974/75–1989/90": 15,
+        "1990/91–2004/05": 14,
+        "2005/06–2014/15": 9,
+        "2015/16–2025/26": 7
+      }
+    },
+    "roleByPartition": {
+      "CALIBRATION": {
+        "FW_UNSPECIFIED": 20,
+        "MF_UNSPECIFIED": 25,
+        "DM": 12,
+        "CM": 11,
+        "W": 8,
+        "AM": 15,
+        "CF": 17
+      },
+      "DEVELOPMENT": {
+        "CM": 10,
+        "W": 5,
+        "CF": 6,
+        "AM": 5,
+        "DM": 1
+      },
+      "HOLDOUT_CANDIDATE": {
+        "CM": 13,
+        "CF": 13,
+        "AM": 9,
+        "DM": 4,
+        "W": 6
+      }
+    },
+    "knownExposure": {
+      "KNOWN_REPOSITORY_REFERENCE": 87,
+      "NOT_FOUND_EXACT_NAME_IN_F61_UNIVERSE": 48,
+      "NO_EXACT_F61_MATCH_NOT_PROOF_OF_INDEPENDENCE": 45
+    },
+    "holdoutCleared": 0,
+    "knownHoldoutExactMatches": 0,
+    "existingCanonicalPointers": 52,
+    "identityPending": 128,
+    "challengeGroups": 30,
+    "challengeDossiers": 45,
+    "challengeByType": {
+      "ELIGIBILITY": 8,
+      "PHYSICAL_P": 3,
+      "TRANSFER": 1,
+      "EXTREMES": 1,
+      "SPECIALIZATION": 5,
+      "POSITION_BOUNDARY": 1,
+      "PHYSICAL": 1,
+      "VERSATILITY": 2,
+      "POT": 4,
+      "AVAILABILITY": 1,
+      "TEMPORAL": 1,
+      "HISTORICAL": 2
+    },
+    "developmentPilot": 24,
+    "reserves": 15,
+    "priorF5Cases": 146,
+    "priorF5AnalogyMapped": 54,
+    "earlierCaseRows": 634,
+    "debts": 24,
+    "sourceSpotChecks": 4,
+    "actualLabels": 0,
+    "predictions": 0,
+    "fullDossiersAcquired": 0,
+    "pilotAgeBands": {
+      "21–24": 13,
+      "25–29": 18,
+      "30+": 8,
+      "U21": 6
+    },
+    "pilotHeightBands": {
+      "<174": 13,
+      "180–187": 20,
+      "188–193": 6,
+      "194+": 1,
+      "174–179": 5
+    },
+    "pilotClubs": 14,
+    "pilotLotNames": [
+      {
+        "id": "GD-G110-01",
+        "name": "Herbert Wimmer"
+      },
+      {
+        "id": "GD-G111-01",
+        "name": "Uli Hoeneß"
+      },
+      {
+        "id": "GD-G112-01",
+        "name": "Dieter Müller"
+      },
+      {
+        "id": "GD-G113-01",
+        "name": "Steve Coppell"
+      },
+      {
+        "id": "GD-G114-01",
+        "name": "Ray Wilkins"
+      },
+      {
+        "id": "GD-G115-01",
+        "name": "Jesper Olsen"
+      },
+      {
+        "id": "GD-G116-01",
+        "name": "Jan Mølby"
+      },
+      {
+        "id": "GD-G117-01",
+        "name": "Michael Laudrup"
+      },
+      {
+        "id": "GD-G118-01",
+        "name": "Hristo Stoichkov"
+      },
+      {
+        "id": "GD-G134-01",
+        "name": "Wout Weghorst"
+      },
+      {
+        "id": "GD-G119-01",
+        "name": "Dejan Savićević"
+      },
+      {
+        "id": "GD-G135-01",
+        "name": "Teun Koopmeiners"
+      },
+      {
+        "id": "GD-G129-01",
+        "name": "Mousa Dembélé"
+      },
+      {
+        "id": "GD-G132-01",
+        "name": "Josip Iličić"
+      },
+      {
+        "id": "GD-G128-01",
+        "name": "Ivica Olić"
+      },
+      {
+        "id": "GD-G133-01",
+        "name": "James Ward-Prowse"
+      },
+      {
+        "id": "GD-G130-01",
+        "name": "Dimitri Payet"
+      },
+      {
+        "id": "GD-G109-01",
+        "name": "Rainer Bonhof"
+      },
+      {
+        "id": "GD-G131-01",
+        "name": "Bas Dost"
+      },
+      {
+        "id": "GD-G121-01",
+        "name": "Giuseppe Signori"
+      },
+      {
+        "id": "GD-G120-01",
+        "name": "Roberto Baggio"
+      },
+      {
+        "id": "GD-G123-01",
+        "name": "David Beckham"
+      },
+      {
+        "id": "GD-G122-01",
+        "name": "Demetrio Albertini"
+      },
+      {
+        "id": "GD-G125-01",
+        "name": "Juninho Pernambucano"
+      }
+    ],
+    "pilotLotEra": {
+      "1974/75–1989/90": 8,
+      "1990/91–2004/05": 7,
+      "2005/06–2014/15": 2,
+      "2015/16–2025/26": 7
+    }
+  },
+  "checks": [
+    {
+      "id": "180_groups",
+      "pass": true,
+      "actual": 180
+    },
+    {
+      "id": "220_dossiers",
+      "pass": true,
+      "actual": 220
+    },
+    {
+      "id": "split_108_27_45",
+      "pass": true,
+      "actual": {
+        "CALIBRATION": 108,
+        "DEVELOPMENT": 27,
+        "HOLDOUT_CANDIDATE": 45
+      }
+    },
+    {
+      "id": "group_unique",
+      "pass": true,
+      "actual": 180
+    },
+    {
+      "id": "canonical_ids_unique",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "dossier_unique",
+      "pass": true,
+      "actual": 220
+    },
+    {
+      "id": "trajectory_split",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "id": "second_stage_40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "no_known_holdout",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "id": "all_known_authority_in_cal",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "challenge_30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "development_lot",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "all_eras_per_partition",
+      "pass": true,
+      "actual": {
+        "CALIBRATION": {
+          "2005/06–2014/15": 53,
+          "2015/16–2025/26": 27,
+          "1974/75–1989/90": 18,
+          "1990/91–2004/05": 10
+        },
+        "DEVELOPMENT": {
+          "1974/75–1989/90": 8,
+          "1990/91–2004/05": 8,
+          "2005/06–2014/15": 4,
+          "2015/16–2025/26": 7
+        },
+        "HOLDOUT_CANDIDATE": {
+          "1974/75–1989/90": 15,
+          "1990/91–2004/05": 14,
+          "2005/06–2014/15": 9,
+          "2015/16–2025/26": 7
+        }
+      }
+    },
+    {
+      "id": "no_labels",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "id": "all_debts",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "F5_case_trace",
+      "pass": true,
+      "actual": 146
+    },
+    {
+      "id": "prior_cases_source_qualified",
+      "pass": true,
+      "actual": 634
+    },
+    {
+      "id": "reserve_not_selected",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "explicit_eligibility_review",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "no_fake_canonical_ids",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "id": "pilot_lot_all_eras",
+      "pass": true,
+      "actual": {
+        "1974/75–1989/90": 8,
+        "1990/91–2004/05": 7,
+        "2005/06–2014/15": 2,
+        "2015/16–2025/26": 7
+      }
+    },
+    {
+      "id": "age_physical_pilot_strata",
+      "pass": true,
+      "actual": {
+        "age": {
+          "21–24": 13,
+          "25–29": 18,
+          "30+": 8,
+          "U21": 6
+        },
+        "height": {
+          "<174": 13,
+          "180–187": 20,
+          "188–193": 6,
+          "194+": 1,
+          "174–179": 5
+        }
+      }
+    },
+    {
+      "id": "no_authority_in_holdout",
+      "pass": true,
+      "actual": 0
+    }
+  ],
+  "notes": "Purposive stratified allocation, not random representative sample. Seed FNV-1a used for stable within-partition processing and reserve ordering, not random split. Holdout candidate only; no clearance."
+}

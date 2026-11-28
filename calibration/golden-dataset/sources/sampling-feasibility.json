@@ -1,0 +1,44 @@
+{
+  "status": "PARTIAL_SPOT_CHECKS_ONLY",
+  "archivePointers": [
+    {
+      "url": "https://www.bdfutbol.com/",
+      "scope": "historical squads and lineups"
+    },
+    {
+      "url": "https://rsssf.org/archive.html",
+      "scope": "historical competitions and results"
+    }
+  ],
+  "spotChecks": [
+    {
+      "name": "Stefan Beinlich",
+      "season": "1996/97",
+      "team": "Hansa Rostock",
+      "url": "https://datencenter.dfb.de/datencenter/personen/stefan-beinlich/spieler/spiele-in-saison/bundesliga/1996-1997/hansa-rostock",
+      "kind": "FEDERATION_SEASON_POINTER"
+    },
+    {
+      "name": "Herbert Wimmer",
+      "season": "1976/77",
+      "team": "Borussia Mönchengladbach",
+      "url": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1976-1977/teams/borussia-moenchengladbach",
+      "kind": "FEDERATION_ROSTER_POINTER"
+    },
+    {
+      "name": "Dario Hübner",
+      "season": "2001/02",
+      "team": "Piacenza",
+      "url": "https://fbref.com/en/squads/81e923a1/2001-2002/Piacenza-Stats",
+      "kind": "STATISTICAL_ROSTER_POINTER"
+    },
+    {
+      "name": "Nicolas de Préville",
+      "season": "2016/17",
+      "team": "Lille",
+      "url": "https://fbref.com/en/players/b0547a87/Nicolas-de-Preville",
+      "kind": "STATISTICAL_PLAYER_POINTER"
+    }
+  ],
+  "remaining": "Identity, stage, scope and availability not fully checked for all selected; F6.3 required. These pointers do not verify functional evidence."
+}

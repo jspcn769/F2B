@@ -1,0 +1,332 @@
+{
+  "status": "MAPPED_NOT_RESOLVED",
+  "rows": [
+    {
+      "id": "D26-01",
+      "title": "Cobertura i encert empíric",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH01",
+        "GD-CH02",
+        "GD-CH03",
+        "GD-CH04",
+        "GD-CH05",
+        "GD-CH06",
+        "GD-CH07",
+        "GD-CH08"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D26-02",
+      "title": "Evidència i rivals",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH14",
+        "GD-CH17",
+        "GD-CH25",
+        "GD-CH27",
+        "GD-CH30"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D26-03",
+      "title": "Incertesa i marge",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH09",
+        "GD-CH10",
+        "GD-CH11",
+        "GD-CH15"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D26-04",
+      "title": "Polivalència",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH12",
+        "GD-CH15",
+        "GD-CH18",
+        "GD-CH19"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D26-05",
+      "title": "Físic i excepcions",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH01",
+        "GD-CH02",
+        "GD-CH03",
+        "GD-CH04",
+        "GD-CH05",
+        "GD-CH06",
+        "GD-CH07",
+        "GD-CH08",
+        "GD-CH09",
+        "GD-CH10",
+        "GD-CH11",
+        "GD-CH16"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D26-06",
+      "title": "Independència",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH12",
+        "GD-CH24"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D36-01",
+      "title": "Calibratge de llindars, cobertura i abstenció",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH14",
+        "GD-CH15",
+        "GD-CH17",
+        "GD-CH18",
+        "GD-CH19",
+        "GD-CH25",
+        "GD-CH27",
+        "GD-CH30"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D36-02",
+      "title": "Independència real i traducció funcional",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH26",
+        "GD-CH29"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D36-03",
+      "title": "Integració i execució de runners",
+      "status": "PARTIAL",
+      "stage": "F7/F8_TECHNICAL_GATE",
+      "challengeIds": [],
+      "coveragePlan": "Retain native/contract/publication gate; not satisfied by sample",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D36-04",
+      "title": "Protecció d'etiquetes individuals d'arquetip",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-01",
+      "title": "Contrast empíric dels ancoratges i llindars",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH13",
+        "GD-CH14",
+        "GD-CH16",
+        "GD-CH17",
+        "GD-CH25",
+        "GD-CH27",
+        "GD-CH30"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-02",
+      "title": "Traçabilitat i interpretació de casos",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH26",
+        "GD-CH29"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-03",
+      "title": "Execució Node i integració completa",
+      "status": "PARTIAL",
+      "stage": "F7/F8_TECHNICAL_GATE",
+      "challengeIds": [],
+      "coveragePlan": "Retain native/contract/publication gate; not satisfied by sample",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-04",
+      "title": "Autoritat i procedència",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-05",
+      "title": "Temporalitat i projecció",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH20",
+        "GD-CH21",
+        "GD-CH22",
+        "GD-CH23",
+        "GD-CH24",
+        "GD-CH28"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D46-06",
+      "title": "Robustesa de contractes i incertesa",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-01",
+      "title": "Calibratge OVR i especialització",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH09",
+        "GD-CH10",
+        "GD-CH11",
+        "GD-CH13",
+        "GD-CH14",
+        "GD-CH17",
+        "GD-CH25",
+        "GD-CH27",
+        "GD-CH30"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-02",
+      "title": "POT, trajectòries i sostenibilitat",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH20",
+        "GD-CH21",
+        "GD-CH23",
+        "GD-CH28"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-03",
+      "title": "Autoritat, extrems i identitat d'etapa",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH01",
+        "GD-CH02",
+        "GD-CH03",
+        "GD-CH04",
+        "GD-CH05",
+        "GD-CH06",
+        "GD-CH07",
+        "GD-CH08",
+        "GD-CH12",
+        "GD-CH13",
+        "GD-CH24"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-04",
+      "title": "Traçabilitat semàntica i cobertura documental",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH26",
+        "GD-CH29"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-05",
+      "title": "Node CLI, pins i integració executable",
+      "status": "OPEN",
+      "stage": "F7/F8_TECHNICAL_GATE",
+      "challengeIds": [],
+      "coveragePlan": "Retain native/contract/publication gate; not satisfied by sample",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-06",
+      "title": "Temporalitat actual, disponibilitat i forma",
+      "status": "OPEN",
+      "stage": "F6/F7_REFERENCE_AND_CONTRAST",
+      "challengeIds": [
+        "GD-CH12",
+        "GD-CH20",
+        "GD-CH21",
+        "GD-CH22",
+        "GD-CH23",
+        "GD-CH24",
+        "GD-CH26",
+        "GD-CH28",
+        "GD-CH29"
+      ],
+      "coveragePlan": "Evaluate through dossier, evidence or authority protocol; no case is considered resolved",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-07",
+      "title": "Incertesa, doble canal i robustesa de contractes",
+      "status": "OPEN",
+      "stage": "F7/F8_TECHNICAL_GATE",
+      "challengeIds": [],
+      "coveragePlan": "Retain native/contract/publication gate; not satisfied by sample",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    },
+    {
+      "id": "D57-08",
+      "title": "Migració i publicació operativa M2/POT",
+      "status": "OPEN",
+      "stage": "F7/F8_TECHNICAL_GATE",
+      "challengeIds": [],
+      "coveragePlan": "Retain native/contract/publication gate; not satisfied by sample",
+      "statusF62": "MAPPED_NOT_RESOLVED"
+    }
+  ]
+}

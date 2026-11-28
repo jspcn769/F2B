@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "phase": "6.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-29",
+  "summary": {
+    "groups": 180,
+    "dossiers": 220,
+    "partitions": {
+      "CALIBRATION": 108,
+      "DEVELOPMENT": 27,
+      "HOLDOUT_CANDIDATE": 45
+    },
+    "dossiersByPartition": {
+      "CALIBRATION": 137,
+      "DEVELOPMENT": 32,
+      "HOLDOUT_CANDIDATE": 51
+    },
+    "primaryEra": {
+      "2005/06–2014/15": 66,
+      "2015/16–2025/26": 41,
+      "1974/75–1989/90": 41,
+      "1990/91–2004/05": 32
+    },
+    "dossierEra": {
+      "2005/06–2014/15": 83,
+      "2015/16–2025/26": 53,
+      "1974/75–1989/90": 44,
+      "1990/91–2004/05": 40
+    },
+    "primaryRole": {
+      "FW_UNSPECIFIED": 20,
+      "MF_UNSPECIFIED": 25,
+      "DM": 17,
+      "CM": 34,
+      "W": 19,
+      "AM": 29,
+      "CF": 36
+    },
+    "eraByPartition": {
+      "CALIBRATION": {
+        "2005/06–2014/15": 53,
+        "2015/16–2025/26": 27,
+        "1974/75–1989/90": 18,
+        "1990/91–2004/05": 10
+      },
+      "DEVELOPMENT": {
+        "1974/75–1989/90": 8,
+        "1990/91–2004/05": 8,
+        "2005/06–2014/15": 4,
+        "2015/16–2025/26": 7
+      },
+      "HOLDOUT_CANDIDATE": {
+        "1974/75–1989/90": 15,
+        "1990/91–2004/05": 14,
+        "2005/06–2014/15": 9,
+        "2015/16–2025/26": 7
+      }
+    },
+    "roleByPartition": {
+      "CALIBRATION": {
+        "FW_UNSPECIFIED": 20,
+        "MF_UNSPECIFIED": 25,
+        "DM": 12,
+        "CM": 11,
+        "W": 8,
+        "AM": 15,
+        "CF": 17
+      },
+      "DEVELOPMENT": {
+        "CM": 10,
+        "W": 5,
+        "CF": 6,
+        "AM": 5,
+        "DM": 1
+      },
+      "HOLDOUT_CANDIDATE": {
+        "CM": 13,
+        "CF": 13,
+        "AM": 9,
+        "DM": 4,
+        "W": 6
+      }
+    },
+    "knownExposure": {
+      "KNOWN_REPOSITORY_REFERENCE": 87,
+      "NOT_FOUND_EXACT_NAME_IN_F61_UNIVERSE": 48,
+      "NO_EXACT_F61_MATCH_NOT_PROOF_OF_INDEPENDENCE": 45
+    },
+    "holdoutCleared": 0,
+    "knownHoldoutExactMatches": 0,
+    "existingCanonicalPointers": 52,
+    "identityPending": 128,
+    "challengeGroups": 30,
+    "challengeDossiers": 45,
+    "challengeByType": {
+      "ELIGIBILITY": 8,
+      "PHYSICAL_P": 3,
+      "TRANSFER": 1,
+      "EXTREMES": 1,
+      "SPECIALIZATION": 5,
+      "POSITION_BOUNDARY": 1,
+      "PHYSICAL": 1,
+      "VERSATILITY": 2,
+      "POT": 4,
+      "AVAILABILITY": 1,
+      "TEMPORAL": 1,
+      "HISTORICAL": 2
+    },
+    "developmentPilot": 24,
+    "reserves": 15,
+    "priorF5Cases": 146,
+    "priorF5AnalogyMapped": 54,
+    "earlierCaseRows": 634,
+    "debts": 24,
+    "sourceSpotChecks": 4,
+    "actualLabels": 0,
+    "predictions": 0,
+    "fullDossiersAcquired": 0,
+    "pilotAgeBands": {
+      "21–24": 13,
+      "25–29": 18,
+      "30+": 8,
+      "U21": 6
+    },
+    "pilotHeightBands": {
+      "<174": 13,
+      "180–187": 20,
+      "188–193": 6,
+      "194+": 1,
+      "174–179": 5
+    },
+    "pilotClubs": 14,
+    "pilotLotNames": [
+      {
+        "id": "GD-G110-01",
+        "name": "Herbert Wimmer"
+      },
+      {
+        "id": "GD-G111-01",
+        "name": "Uli Hoeneß"
+      },
+      {
+        "id": "GD-G112-01",
+        "name": "Dieter Müller"
+      },
+      {
+        "id": "GD-G113-01",
+        "name": "Steve Coppell"
+      },
+      {
+        "id": "GD-G114-01",
+        "name": "Ray Wilkins"
+      },
+      {
+        "id": "GD-G115-01",
+        "name": "Jesper Olsen"
+      },
+      {
+        "id": "GD-G116-01",
+        "name": "Jan Mølby"
+      },
+      {
+        "id": "GD-G117-01",
+        "name": "Michael Laudrup"
+      },
+      {
+        "id": "GD-G118-01",
+        "name": "Hristo Stoichkov"
+      },
+      {
+        "id": "GD-G134-01",
+        "name": "Wout Weghorst"
+      },
+      {
+        "id": "GD-G119-01",
+        "name": "Dejan Savićević"
+      },
+      {
+        "id": "GD-G135-01",
+        "name": "Teun Koopmeiners"
+      },
+      {
+        "id": "GD-G129-01",
+        "name": "Mousa Dembélé"
+      },
+      {
+        "id": "GD-G132-01",
+        "name": "Josip Iličić"
+      },
+      {
+        "id": "GD-G128-01",
+        "name": "Ivica Olić"
+      },
+      {
+        "id": "GD-G133-01",
+        "name": "James Ward-Prowse"
+      },
+      {
+        "id": "GD-G130-01",
+        "name": "Dimitri Payet"
+      },
+      {
+        "id": "GD-G109-01",
+        "name": "Rainer Bonhof"
+      },
+      {
+        "id": "GD-G131-01",
+        "name": "Bas Dost"
+      },
+      {
+        "id": "GD-G121-01",
+        "name": "Giuseppe Signori"
+      },
+      {
+        "id": "GD-G120-01",
+        "name": "Roberto Baggio"
+      },
+      {
+        "id": "GD-G123-01",
+        "name": "David Beckham"
+      },
+      {
+        "id": "GD-G122-01",
+        "name": "Demetrio Albertini"
+      },
+      {
+        "id": "GD-G125-01",
+        "name": "Juninho Pernambucano"
+      }
+    ],
+    "pilotLotEra": {
+      "1974/75–1989/90": 8,
+      "1990/91–2004/05": 7,
+      "2005/06–2014/15": 2,
+      "2015/16–2025/26": 7
+    },
+    "checks": 23,
+    "passed": 23
+  },
+  "deliverables": {
+    "calibration/GOLDEN_DATASET_SAMPLING.md": "a44a6d265a33895ca66794ad642e45765819b35b",
+    "calibration/golden-dataset/case-trace/f62-preregister.json": "1a6e130a005a50f16f6912f6ed9ef1cd38877741",
+    "calibration/golden-dataset/debt-map/f62-sampling.json": "19e6fbe3a377b7ebc69d0d3be1ca72626cf9bcb8",
+    "calibration/golden-dataset/manifests/challenge-cases.json": "c16212e6f8fc67a954d29c6beb75ffe715ddfb95",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef",
+    "calibration/golden-dataset/manifests/sample-dossiers.jsonl": "10a8ffb3b2a1708829896cef73a745e69fdc7b94",
+    "calibration/golden-dataset/manifests/sample-groups.jsonl": "fb8d2060e83ecc1d8038018e0fd098224b9687b0",
+    "calibration/golden-dataset/sources/sampling-feasibility.json": "41b56ccdd5a95e21fccfe6761e1e77d6d1cb07f5",
+    "calibration/golden-dataset/splits/preliminary-partitions.json": "26c94cb29560567f2174e863db793ef6850742bd",
+    "calibration/phase-06-2-config.json": "50bde6d106b11335695535ee312bc19516ae2859",
+    "calibration/phase-06-2-results.json": "d74a4c06ef302687bdffd6056e1a9f7642df9338"
+  },
+  "decisions": [
+    {
+      "id": "A62-01",
+      "title": "Dimensionament, selecció i cobertura d'estrats",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A62-02",
+      "title": "Particions, exposició i quarantena holdout",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A62-03",
+      "title": "Casos límit, lot pilot, reserves i protocol de fonts",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A62-04",
+      "title": "Traçabilitat, deutes i autorització F6.3",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Purposive stratification rather than random allocation; seed for deterministic processing/reserves",
+    "45 holdout candidates, zero cleared; no exhaustive prior conversation exposure screening",
+    "128 canonical links pending, all proposed stages require F6.3 source review; four spot checks only",
+    "Role hypotheses not F2B labels; nonpilot age/height/quality coverage unverified; eligibility may reduce comparable sample",
+    "No labels/predictions/empirical validation; 24 debts open; 146 and 634 rows not executed semantically"
+  ],
+  "exit": "F6.2 REVIEW_REQUIRED; F6.3 NOT_STARTED; no publication"
+}

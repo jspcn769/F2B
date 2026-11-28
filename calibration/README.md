@@ -182,3 +182,6 @@ DEC-149–152; [pla](GOLDEN_DATASET_PLAN.md) i [configuració](phase-06-plan.jso
 
 ## F6.1 · Tancament aprovat 2026-11-29
 DEC-153–156; 10 lliurables verificats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 READY. 463 files candidates de procedència, no mostra independent. [Entrada F6.2](phase-06-2-entry.md).
+
+## F6.2 · Mostreig 1.0-RC1 — REVIEW_REQUIRED
+[Protocol](GOLDEN_DATASET_SAMPLING.md) · [Config](phase-06-2-config.json) · [Resultats](phase-06-2-results.json) · [Revisió](phase-06-2-review.json). 180 grups, 220 expedients, 108/27/45 grups, 30 casos límit, 24 expedients pilot, 15 reserves. 45 holdout candidats, 0 acreditats. 146 casos F5 + 634 files prèvies traçades, 24 deutes mapats. 23 controls estàtics superats. F6.3 NOT_STARTED; cap etiqueta ni predicció.
