@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "phase": "5.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-05-2-scale.json": "9a36f0b8963de80c4e00b2b24058fce5b90153f0",
+    "calibration/phase-05-2-cases.json": "3a4b2019abfe4758fec008e319ed1ea88b1880ea",
+    "calibration/OVR_SCALE.md": "aaab9a1bad6ff3c9b5222692b4545a036deb3a7d"
+  },
+  "summary": {
+    "bands": 10,
+    "syntheticAnchors": 50,
+    "approvedOVR": 13,
+    "approvedJointPositionOVR": 1,
+    "positionUnknown": 12,
+    "flagCandidates": 8,
+    "reviewedHistorical": 6,
+    "structuralChecks": "16/16",
+    "domainChecks": "100/100",
+    "casesSpecified": 70,
+    "globalCasesSpecified": 98,
+    "casesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A52-01",
+      "title": "Escala universal i bandes",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A52-02",
+      "title": "Sostre ordinari 96 i 97 reservat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A52-03",
+      "title": "50 ancoratges sintètics i comparabilitat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A52-04",
+      "title": "Autoritat, casos i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "optionalRatification": [
+    {
+      "id": "R52-P01",
+      "name": "Lionel Messi",
+      "field": "ovr",
+      "value": 92,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P02",
+      "name": "Lionel Messi",
+      "field": "pot",
+      "value": 96,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P03",
+      "name": "Xavi Hernández",
+      "field": "ovr",
+      "value": 90,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P04",
+      "name": "Xavi Hernández",
+      "field": "pot",
+      "value": 91,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P05",
+      "name": "Samuel Eto’o",
+      "field": "ovr",
+      "value": 90,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P06",
+      "name": "Samuel Eto’o",
+      "field": "pot",
+      "value": 90,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P07",
+      "name": "Andrés Iniesta",
+      "field": "ovr",
+      "value": 88,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    },
+    {
+      "id": "R52-P08",
+      "name": "Andrés Iniesta",
+      "field": "pot",
+      "value": 92,
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "season": "2008/09",
+      "status": "SEPARATE_EXPLICIT_APPROVAL_REQUIRED"
+    }
+  ],
+  "limitations": [
+    "No historical H07 individual ratification without resolving stage and identity",
+    "No new field approvals; optional candidate decisions separate",
+    "No mathematical model or empirical calibration"
+  ],
+  "exit": "F5.2 REVIEW_REQUIRED; F5.3 PENDING; C04 resolution candidate; G07 remains CONFLICT pending approval and POT"
+}
