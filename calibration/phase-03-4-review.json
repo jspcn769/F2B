@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "3.4",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
@@ -70,22 +70,30 @@
     {
       "id": "A34-01",
       "title": "Semàntica dels graus i dimensions",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-081",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A34-02",
       "title": "Matriu de 75 files i reconstrucció explícita",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-082",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A34-03",
       "title": "Fronteres i col·lisions",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-083",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A34-04",
       "title": "Límits, governança i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-084",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -93,5 +101,15 @@
     "365 cells reconstructed as candidates, no empirical tests",
     "No classifier, weights, changes to original catalog or G02 resolution"
   ],
-  "exit": "F3.4 REVIEW_REQUIRED; F3.5 PENDING until approval."
+  "exit": "F3.4 CLOSED; F3.5 READY",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A34-01–04 aprovats; observació: Valida la fase 3.4 i prepara i fes directament la Fase 3.5",
+    "verifiedPins": {
+      "phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+      "phase-03-4-audit.json": "1034c1efc729eaa6c09471a56115ddaec279758a",
+      "ARCHETYPE_COMPARISON.md": "fd81886c6d1ae8eef6168c70dd86be9fb02c5176"
+    },
+    "scope": "Matriu metodològica, no validació empírica"
+  }
 }
