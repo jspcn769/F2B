@@ -50,9 +50,10 @@
     },
     {
       "id": "G07",
-      "status": "CONFLICT",
+      "status": "PARTIAL",
       "description": "Límits OVR i convenció POT",
-      "targetPhase": 5
+      "targetPhase": 5,
+      "disposition": "DEC-125–126: límits i escala OVR ratificats; convenció POT pendent F5.5. No validació empírica."
     },
     {
       "id": "G08",
