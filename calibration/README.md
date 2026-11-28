@@ -110,3 +110,9 @@ DEC-098–104; 26 definicions ratificades, F4.2 CLOSED, F4.3 CLOSED. F4.4 autori
 
 ## F4.4 · Rebot, atletisme i mentals/potencial 1.0-RC1 — REVIEW_REQUIRED
 [Entrada](phase-04-4-entry.md) · [Fitxes](phase-04-4-attributes.json) · [Document](ATTRIBUTE_FUNCTIONS_44.md) · [Casos](phase-04-4-cases.json) · [Revisió](phase-04-4-review.json). 10 fitxes (9 capacitats i M2 projecció), 228 relacions preservades; cobertura global 36/36 i 718 relacions. 12/12 controls definició, 5/5 casos, 6/6 consolidació; 38 casos nous, 130 acumulats especificats no executats. A44-01–04 pendents. F4.5 PENDING. M1 agregació pendent F4.5, M2 horitzó/escala/POT/OVR F5, G05/C09 PARTIAL i G08 pendent; deutes D26/D36 i C03 preservats. No canvis de catàleg, fitxes, HTML o main.
+
+## F4.4 · Tancament aprovat
+DEC-105–108, 36 definicions funcionals ratificades; F4.4 CLOSED, F4.5 autoritzada.
+
+## F4.5 · Escales i ancoratges 1.0-RC1 — REVIEW_REQUIRED
+[Entrada](phase-04-5-entry.md) · [Ancoratges](phase-04-5-anchors.json) · [Contracte](ATTRIBUTE_ANCHORS.md) · [Casos](phase-04-5-cases.json) · [Revisió](phase-04-5-review.json). 10 bandes disjuntes, 175 ancoratges de 35 capacitats, M1 mitjana igualitària candidata, M2 diferit F5. 10/10 controls, 6/6 controls de casos, 105/105 comprovacions aritmètiques, 195 casos nous i 325 acumulats especificats no executats com a motor. A45-01–04 pendents, F4.6 PENDING. No calibratge empíric, notes reals ni OVR/POT; G05/C09 PARTIAL, G08 pendent. Catàlegs, fitxes, HTML i main intactes.
