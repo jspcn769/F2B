@@ -143,3 +143,6 @@ DEC-125–128; tres blobs verificats i preservats. [Revisió aprovada](phase-05-
 
 ## F5.3 · Matriu de ponderacions OVR 1.0-RC1 — REVIEW_REQUIRED
 [Matriu](phase-05-3-weights.json) · [Contracte](OVR_WEIGHTS.md) · [Diagnòstics](phase-05-3-diagnostics.json) · [Casos](phase-05-3-cases.json) · [Revisió](phase-05-3-review.json). 175 pesos normatius, 5 vectors exactes de 10.000 punts bàsics, 35 capacitats; exclusió M2 candidata. 16/16 controls, 420/420 comprovacions aritmètiques, 8 perfils sintètics i 14 grups d'exposició combinada; 24 casos semàntics especificats no executats (122 acumulats F5). Índex diagnòstic no OVR, especialistes i calibratge F5.4/F6 pendents. A53-01–04 pendents, F5.4 PENDING. G06 pendent ratificació de reconstrucció, G05/C09/G07 PARTIAL; 16 deutes preservats. No canvis de fitxes, catàlegs, HTML o main, ni publicació.
+
+## F5.3 · Tancament aprovat 2026-11-28
+DEC-129–132; quatre blobs verificats. F5.3 CLOSED_WITH_TRACKED_DEBT; F5.4 READY. G06 RESOLVED normativament, G05/C09 PARTIAL fins POT. [Revisió](phase-05-3-review.json) · [Entrada F5.4](phase-05-4-entry.md). 16 deutes preservats; no publicació.
