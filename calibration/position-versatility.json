@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.5",
+  "status": "REVIEW_REQUIRED",
+  "referencePolicy": "DEC-045",
+  "scoringVersion": "1.0",
+  "maxPositions": 3,
+  "secondary": {
+    "minimumLower": 60,
+    "maximumGap": 40,
+    "minimumGroups": 2,
+    "minimumEpisodes": 2,
+    "minimumSelectors": 1
+  },
+  "tertiary": {
+    "minimumLower": 65,
+    "maximumGap": 35,
+    "minimumGroups": 3,
+    "minimumEpisodes": 2,
+    "minimumSelectors": 2
+  },
+  "minimumRoleLower": 2,
+  "minimumCapacity": 2,
+  "minimumExecution": 2,
+  "confidence": [
+    "HIGH",
+    "MEDIUM"
+  ],
+  "contextEvidence": {
+    "required": [
+      "id",
+      "groupId",
+      "primaryKey",
+      "episodeId",
+      "opportunity"
+    ],
+    "opportunity": "ADEQUATE",
+    "notes": "Episode = independent observation window (different matches or documented non-overlapping contexts); no fixed minutes. Identity and source provenance reviewed upstream. Same group cannot be credited to two positions; same episode may contain distinct groups."
+  },
+  "pairs": [
+    {
+      "positions": [
+        "BA",
+        "ES"
+      ],
+      "identity": "Gestió exterior i execució exterior",
+      "contrast": "Distingir iniciació estructural de creació puntual.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "BA",
+        "AL"
+      ],
+      "identity": "Direcció exterior i identitat d'ala",
+      "contrast": "Acreditar direcció i amplitud/profunditat separadament.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "BA",
+        "AP"
+      ],
+      "identity": "Gestió exterior i suport central",
+      "contrast": "Acreditar responsabilitats exteriors i interiors diferenciades.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "BA",
+        "P"
+      ],
+      "identity": "Gestió exterior i referència central",
+      "contrast": "Exigència de viabilitat simultània; contrast de funcions molt diferents.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "ES",
+        "AL"
+      ],
+      "identity": "Execució exterior i ala",
+      "contrast": "No duplicar el mateix regat o desmarcatge.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "ES",
+        "AP"
+      ],
+      "identity": "Execució exterior i suport interior",
+      "contrast": "Contacte puntual no acredita interior híbrid.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "ES",
+        "P"
+      ],
+      "identity": "Execució exterior i referència central",
+      "contrast": "Separar finalització exterior de fixació central.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "AL",
+        "AP"
+      ],
+      "identity": "Ala i suport interior",
+      "contrast": "Cobertura auxiliar no acredita identitat interior.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "AL",
+        "P"
+      ],
+      "identity": "Ala i referència central",
+      "contrast": "Separar atac de profunditat de responsabilitat central.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    },
+    {
+      "positions": [
+        "AP",
+        "P"
+      ],
+      "identity": "Suport interior i referència central",
+      "contrast": "Distingir connexió compartida d'ancoratge primari.",
+      "policy": "Allowed subject to physical and functional evidence; no adjacency bonus or hard pair prohibition"
+    }
+  ],
+  "triples": [
+    {
+      "positions": [
+        "BA",
+        "ES",
+        "AL"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "ES"
+        ],
+        [
+          "BA",
+          "AL"
+        ],
+        [
+          "ES",
+          "AL"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "BA",
+        "ES",
+        "AP"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "ES"
+        ],
+        [
+          "BA",
+          "AP"
+        ],
+        [
+          "ES",
+          "AP"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "BA",
+        "ES",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "ES"
+        ],
+        [
+          "BA",
+          "P"
+        ],
+        [
+          "ES",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "BA",
+        "AL",
+        "AP"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "AL"
+        ],
+        [
+          "BA",
+          "AP"
+        ],
+        [
+          "AL",
+          "AP"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "BA",
+        "AL",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "AL"
+        ],
+        [
+          "BA",
+          "P"
+        ],
+        [
+          "AL",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "BA",
+        "AP",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "BA",
+          "AP"
+        ],
+        [
+          "BA",
+          "P"
+        ],
+        [
+          "AP",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "ES",
+        "AL",
+        "AP"
+      ],
+      "pairChecks": [
+        [
+          "ES",
+          "AL"
+        ],
+        [
+          "ES",
+          "AP"
+        ],
+        [
+          "AL",
+          "AP"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "ES",
+        "AL",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "ES",
+          "AL"
+        ],
+        [
+          "ES",
+          "P"
+        ],
+        [
+          "AL",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "ES",
+        "AP",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "ES",
+          "AP"
+        ],
+        [
+          "ES",
+          "P"
+        ],
+        [
+          "AP",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    },
+    {
+      "positions": [
+        "AL",
+        "AP",
+        "P"
+      ],
+      "pairChecks": [
+        [
+          "AL",
+          "AP"
+        ],
+        [
+          "AL",
+          "P"
+        ],
+        [
+          "AP",
+          "P"
+        ]
+      ],
+      "policy": "Exceptional third, all three individually viable, distinct evidence, robust alternative order, no position-count incentive"
+    }
+  ],
+  "ordering": "Adjusted lower descending; only strictly separated intervals certify order between registered alternatives. A stronger pending alternative blocks finalizing list; all plausible pending candidates keep list provisional.",
+  "rules": [
+    "No scoring change. Use F2.4 candidate and bounds; secondary/tertiary thresholds use adjusted lower and gap principal upper minus alternative lower.",
+    "A qualifying core requires centrality lower >=2, capacity and execution >=2, HIGH/MEDIUM confidence; corroboration from same core or another route selector meeting same criteria. No required all indicators. A third needs >=2 selectors of its own route, including a core.",
+    "Assessments and evidence are contextual. For a supporting selector, core condition is role>=2 and capability/execution>=2; MEDIUM centrality lower role=role-1. Capacity/exec ordinal not scored.",
+    "Evidence groups of primary's positive winning pair are reserved conservatively; alternatives require own groups, distinct from reserved groups; secondary witness groups reserved for third. Evidence conflict or missing identity stays review; no automatic exception override.",
+    "E/R need explicit review even with score; X excluded; U review. Primary REVIEW_REQUIRED means no list recommendation. No positional balance or legacy labels. Third recommendation always requires separate human ratification, even if all gates satisfied.",
+    "Unknown or contradictory capacity/exec/evidence not assumed absent. A positive documented occasional role with all other core roles documented below 2 can be situational; no position assignment. Full list is provisional if any material alternative pending.",
+    "A fourth qualifying candidate stays overflow/review, not automatically assigned. Score is not OVR; no penalty to competitive quality."
+  ]
+}
