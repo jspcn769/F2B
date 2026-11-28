@@ -1,0 +1,2 @@
+# F3.6 — Assignació i incertesa
+2026-11-28 · READY. DEC-069–088 i Position Assignment 1.0 vinculants. Revisió F3.5 651934dd34123c32ed52e6f92850f88fbecf3b8c; encaix 22cf8bb6177711dc14a1bcd1c49f53b0683ae284. Integrar les cinc famílies i identitats aprovades; posició principal i restriccions F2 precedents; no inferir identitat d'OVR o encaix. Prototip executable de només lectura, doble canal, evidència contextual per mecanisme, rivals, intervals i abstenció. Llindars candidats explícits i proves sintètiques; no validació empírica ni publicació. F3.7 després d'aprovació.
