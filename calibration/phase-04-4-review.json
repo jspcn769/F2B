@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.4",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "calibration/phase-04-4-cases.json": "36967e341b1b69c6a893663852db4688efb61cf6",
+    "calibration/ATTRIBUTE_FUNCTIONS_44.md": "fc81116f3f3b09019b856233b44f58fee08c2fce"
+  },
+  "checks": {
+    "definitions": true,
+    "cases": true,
+    "casePin": true,
+    "scope": true,
+    "fitRelations": true,
+    "priorApproval": true
+  },
+  "summary": {
+    "definitions": 10,
+    "currentCapacity": 9,
+    "projection": 1,
+    "globalDefinitions": 36,
+    "fitRelations": 228,
+    "globalFitRelations": 718,
+    "definitionChecks": "12/12",
+    "caseChecks": "5/5",
+    "consolidationChecks": "6/6",
+    "casesSpecified": 38,
+    "globalCasesSpecified": 130,
+    "casesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A44-01",
+      "title": "Definicions R1/R2",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A44-02",
+      "title": "Definicions A1–A6",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A44-03",
+      "title": "Delimitació M1 i M2",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A44-04",
+      "title": "Fronteres, casos i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "No numeric anchors or player ratings",
+    "38 cases specified, not executed",
+    "No empirical validation or new physical measurements",
+    "M1 aggregation F4.5; M2 horizon, scale and POT/OVR policy F5; G05/C09 PARTIAL, G08 pending"
+  ],
+  "exit": "F4.4 REVIEW_REQUIRED; F4.5 PENDING until explicit approval"
+}
