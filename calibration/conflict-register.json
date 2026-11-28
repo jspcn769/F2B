@@ -29,7 +29,7 @@
         "DEC-042"
       ],
       "status": "RESOLVED",
-      "disposition": "DEC-042 aprova llindar P: <195 F2B X; 195–197 inclosos E; >197–<200 V; >=200 N. Procediment d'excepció segueix G04/F04.",
+      "disposition": "DEC-042 aprova llindar P: <195 F2B X; 195–197 inclosos E; >197–<200 V; >=200 N. Procediment d'excepció aprovat DEC-044.",
       "owner": "F2",
       "exit": "Confirmar límits inclusius i casos P aprovats",
       "resolvedAt": "2026-11-28"
@@ -41,10 +41,11 @@
         "H01",
         "H04",
         "H02",
-        "DEC-041"
+        "DEC-041",
+        "DEC-044"
       ],
       "status": "PARTIAL",
-      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. Criteris funcionals, excepcions i polivalència pendents F04/F2.3–2.5.",
+      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. Procediment d'excepció aprovat DEC-044; criteris funcionals i polivalència pendents F2.3–2.5.",
       "owner": "F2",
       "exit": "Validar criteris de creació i alternatives a xA"
     },
