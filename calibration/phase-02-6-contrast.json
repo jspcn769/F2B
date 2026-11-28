@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6",
+  "status": "PARTIAL_EMPIRICAL_CONTRAST_AND_SYNTHETIC_DIAGNOSTICS",
+  "predictionsBlob": "6de80b27b3b5ead3cd8e10dc9611a22e032eeee8",
+  "referencePolicy": "DEC-045",
+  "A": {
+    "summary": {
+      "n": 5,
+      "admissibleLabels": 5,
+      "primaryCoverage": {
+        "num": 0,
+        "den": 5
+      },
+      "principalAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "orderedListAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "descriptiveLowerLeader": {
+        "matching": 3,
+        "withUniqueLeader": 3
+      },
+      "abstentions": 5
+    },
+    "comparisons": [
+      {
+        "id": "A01",
+        "name": "Lionel Messi",
+        "season": "2008/09",
+        "decisionId": "DEC-009",
+        "playerId": "PLY-FCB-2008-09-009",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+        "approvedPositions": [
+          "ES"
+        ],
+        "primaryRecommended": null,
+        "completeList": false,
+        "proposedPositions": [],
+        "lowerLeader": [
+          "ES"
+        ],
+        "lowerLeaderAgreement": true,
+        "principalAgreement": null,
+        "orderedListAgreement": null,
+        "independence": "KNOWN_LABELS_PROCEDURAL_SEPARATION_ONLY"
+      },
+      {
+        "id": "A02",
+        "name": "Xavi Hernández",
+        "season": "2008/09",
+        "decisionId": "DEC-013",
+        "playerId": "PLY-FCB-2008-09-001",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+        "approvedPositions": [
+          "BA"
+        ],
+        "primaryRecommended": null,
+        "completeList": false,
+        "proposedPositions": [],
+        "lowerLeader": [
+          "BA"
+        ],
+        "lowerLeaderAgreement": true,
+        "principalAgreement": null,
+        "orderedListAgreement": null,
+        "independence": "KNOWN_LABELS_PROCEDURAL_SEPARATION_ONLY"
+      },
+      {
+        "id": "A03",
+        "name": "Eiður Guðjohnsen",
+        "season": "2008/09",
+        "decisionId": "DEC-015",
+        "playerId": "PLY-FCB-2008-09-007",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+        "approvedPositions": [
+          "P",
+          "AP"
+        ],
+        "primaryRecommended": null,
+        "completeList": false,
+        "proposedPositions": [],
+        "lowerLeader": [],
+        "lowerLeaderAgreement": null,
+        "principalAgreement": null,
+        "orderedListAgreement": null,
+        "independence": "KNOWN_LABELS_PROCEDURAL_SEPARATION_ONLY"
+      },
+      {
+        "id": "A04",
+        "name": "Gonzalo Higuaín",
+        "season": "2008/09",
+        "decisionId": "DEC-015",
+        "playerId": "PLY-GONZALO-HIGUAIN",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+        "approvedPositions": [
+          "P",
+          "AL",
+          "AP"
+        ],
+        "primaryRecommended": null,
+        "completeList": false,
+        "proposedPositions": [],
+        "lowerLeader": [],
+        "lowerLeaderAgreement": null,
+        "principalAgreement": null,
+        "orderedListAgreement": null,
+        "independence": "KNOWN_LABELS_PROCEDURAL_SEPARATION_ONLY"
+      },
+      {
+        "id": "A05",
+        "name": "Arjen Robben",
+        "season": "2008/09",
+        "decisionId": "DEC-015",
+        "playerId": "PLY-ARJEN-ROBBEN",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+        "approvedPositions": [
+          "AL",
+          "ES"
+        ],
+        "primaryRecommended": null,
+        "completeList": false,
+        "proposedPositions": [],
+        "lowerLeader": [
+          "AL"
+        ],
+        "lowerLeaderAgreement": true,
+        "principalAgreement": null,
+        "orderedListAgreement": null,
+        "independence": "KNOWN_LABELS_PROCEDURAL_SEPARATION_ONLY"
+      }
+    ]
+  },
+  "B": {
+    "summary": {
+      "n": 20,
+      "admissibleLabels": 0,
+      "primaryCoverage": {
+        "num": 0,
+        "den": 20
+      },
+      "principalAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "orderedListAgreement": {
+        "num": 0,
+        "den": 0
+      },
+      "abstentions": 20,
+      "lowerLeaders": {
+        "BA": 4,
+        "ES": 2,
+        "AL": 7,
+        "AP": 3,
+        "P": 4
+      }
+    },
+    "labels": "NONE_VALIDATED"
+  },
+  "C": {
+    "stress": [
+      {
+        "id": "T01",
+        "expected": "BA",
+        "variant": "COMPLETE",
+        "observed": 43,
+        "total": 43,
+        "recommendation": "BA",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 95,
+        "reasons": []
+      },
+      {
+        "id": "T01",
+        "expected": "BA",
+        "variant": "OWN_POSITION_ONLY",
+        "observed": 8,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 95,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T01",
+        "expected": "BA",
+        "variant": "WINNING_PAIR_ONLY",
+        "observed": 2,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 100,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T01",
+        "expected": "BA",
+        "variant": "OWN_AND_RIVAL_CORES",
+        "observed": 26,
+        "total": 43,
+        "recommendation": "BA",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 70,
+        "reasons": []
+      },
+      {
+        "id": "T01",
+        "expected": "BA",
+        "variant": "OWN_AND_RIVAL_SUPPORTS",
+        "observed": 30,
+        "total": 43,
+        "recommendation": "BA",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 20,
+        "reasons": []
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "variant": "COMPLETE",
+        "observed": 43,
+        "total": 43,
+        "recommendation": "ES",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 95,
+        "reasons": []
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "variant": "OWN_POSITION_ONLY",
+        "observed": 10,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 95,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "variant": "WINNING_PAIR_ONLY",
+        "observed": 2,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 100,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "variant": "OWN_AND_RIVAL_CORES",
+        "observed": 26,
+        "total": 43,
+        "recommendation": "ES",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 70,
+        "reasons": []
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "variant": "OWN_AND_RIVAL_SUPPORTS",
+        "observed": 33,
+        "total": 43,
+        "recommendation": "ES",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 20,
+        "reasons": []
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "variant": "COMPLETE",
+        "observed": 43,
+        "total": 43,
+        "recommendation": "AL",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 100,
+        "reasons": []
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "variant": "OWN_POSITION_ONLY",
+        "observed": 9,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 100,
+        "upper": 100,
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "variant": "WINNING_PAIR_ONLY",
+        "observed": 2,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 100,
+        "upper": 100,
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "variant": "OWN_AND_RIVAL_CORES",
+        "observed": 27,
+        "total": 43,
+        "recommendation": "AL",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 75,
+        "reasons": []
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "variant": "OWN_AND_RIVAL_SUPPORTS",
+        "observed": 31,
+        "total": 43,
+        "recommendation": "AL",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 25,
+        "reasons": []
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "variant": "COMPLETE",
+        "observed": 43,
+        "total": 43,
+        "recommendation": "AP",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 83,
+        "reasons": []
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "variant": "OWN_POSITION_ONLY",
+        "observed": 8,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 95,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "variant": "WINNING_PAIR_ONLY",
+        "observed": 2,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 95,
+        "upper": 100,
+        "margin": -5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "variant": "OWN_AND_RIVAL_CORES",
+        "observed": 26,
+        "total": 43,
+        "recommendation": "AP",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 58,
+        "reasons": []
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "variant": "OWN_AND_RIVAL_SUPPORTS",
+        "observed": 30,
+        "total": 43,
+        "recommendation": "AP",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 95,
+        "upper": 95,
+        "margin": 20,
+        "reasons": []
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "variant": "COMPLETE",
+        "observed": 43,
+        "total": 43,
+        "recommendation": "P",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 100,
+        "reasons": []
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "variant": "OWN_POSITION_ONLY",
+        "observed": 8,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 100,
+        "upper": 100,
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "variant": "WINNING_PAIR_ONLY",
+        "observed": 2,
+        "total": 43,
+        "recommendation": null,
+        "status": "REVIEW_REQUIRED",
+        "lower": 100,
+        "upper": 100,
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ]
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "variant": "OWN_AND_RIVAL_CORES",
+        "observed": 26,
+        "total": 43,
+        "recommendation": "P",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 75,
+        "reasons": []
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "variant": "OWN_AND_RIVAL_SUPPORTS",
+        "observed": 31,
+        "total": 43,
+        "recommendation": "P",
+        "status": "PRIMARY_CANDIDATE",
+        "lower": 100,
+        "upper": 100,
+        "margin": 25,
+        "reasons": []
+      }
+    ],
+    "coverage": {
+      "COMPLETE": {
+        "recommended": 5,
+        "n": 5
+      },
+      "OWN_POSITION_ONLY": {
+        "recommended": 0,
+        "n": 5
+      },
+      "WINNING_PAIR_ONLY": {
+        "recommended": 0,
+        "n": 5
+      },
+      "OWN_AND_RIVAL_CORES": {
+        "recommended": 5,
+        "n": 5
+      },
+      "OWN_AND_RIVAL_SUPPORTS": {
+        "recommended": 5,
+        "n": 5
+      }
+    },
+    "notes": [
+      "Masking removes documented synthetic assessments, does not impute zeros to real profiles.",
+      "Uses five original design fixtures, not independent holdout.",
+      "Only tests sensitivity to evidence availability; no change to formula."
+    ]
+  },
+  "findings": [
+    "25/25 real partial profiles abstain; exact accuracy not estimable (zero recommended labelled cases).",
+    "43/1075 contextual selectors coded (4.0%); all 43 medium confidence; capacity/execution unknown; no alternative certification possible.",
+    "Missing rival cores retain potential upper scores near 100. Upper-bound margin is therefore extremely conservative under sparse evidence.",
+    "Medium-confidence definitive role maps lower to 80, 75% core with unverified support lower 0 gives 60 before physical penalty; cannot reach 65.",
+    "Documented source grouping limits independent support. This is correct for evidence integrity, but signals need for action-level observation.",
+    "Height discrepancy crosses physical bands in 3 dossiers, including P boundary in Luis Díaz; no rounding.",
+    "C03 tall BA remains partial; evidence of build-up roles does not certify F2B BA or alternatives."
+  ],
+  "limitations": [
+    "No genuinely blind evaluator",
+    "No full-season scouting or event-level source audit",
+    "B has no independently validated outcomes",
+    "Do not use descriptive lower-bound leader as recommendation or correctness metric",
+    "No alteration to baseline or player data"
+  ]
+}
