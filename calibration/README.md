@@ -56,3 +56,6 @@ DEC-061–064: contracte de traducció funcional, investigació dirigida i doble
 
 ## Tancament final F2 · 2026-11-28
 C27-01–04 aprovats sense observacions (DEC-065–068). Position Assignment 1.0 APPROVED; F2.7 CLOSED; F2 CLOSED_WITH_TRACKED_DEBT; F3 READY. [Validació](phase-02-7-review.json) · [matriu](position-matrix.json) · [contracte F3](phase-03-entry.md). 21 pins RC1 verificats abans d'actualitzar metadades; fórmules, codi i resultats conservats. Sis deutes D26-01–06 oberts i C03 PARTIAL. Contrast independent F6/F7 abans F8; cap publicació automàtica ni validació empírica inferida. 75 noms/codis i perfils descriptius existents, 2/75 files de cadascuna de les dues matrius; 146 files mancants G01/G02 pendents de recuperació o reconstrucció candidata a F3. No canvi de catàlegs, fitxes, HTML ni main.
+
+## F3.1 · Inventari i contracte identitari 1.0-RC1 — REVIEW_REQUIRED
+[Inventari](phase-03-1-inventory.json) · [Contracte identitari](ARCHETYPE_IDENTITY_CONTRACT.md) · [Revisió](phase-03-1-review.json). 75/75 codis i perfils, 221 connexions vàlides, 129 referències audit-only per defecte (28 pilot, 101 contrast), 146 files mancants G01/G02. 9/9 comprovacions estructurals, no validació empírica. A31-01–04 pendents d'aprovació; F3.2 després de ratificació. Catàlegs i fitxes intactes; F2 i deutes preservats.
