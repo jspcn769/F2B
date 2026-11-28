@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "phase-03-2-identities.json": "fd148855ce991fcfc526887862b534ce56b1015a",
+    "phase-03-2-cases.json": "6be395a6e5e5fef60d21a3516d3bccca73a841ce",
+    "PHASE_03_2_BOUNDARIES.md": "bee4d18d6c12dbc65570bb526b0702528c0f65c2"
+  },
+  "summary": {
+    "rows": 30,
+    "prioritizedDirectedBoundaries": 30,
+    "uniquePriorityPairs": 20,
+    "originalDirectedEdges": 91,
+    "nonReciprocalOriginalEdges": 33,
+    "references": 44,
+    "crossPositionPriority": 2
+  },
+  "checks": {
+    "identityStructural": "10/10",
+    "caseStructural": "4/4",
+    "syntheticCasesSpecified": 64,
+    "syntheticCasesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A32-01",
+      "title": "Identitats operatives BA (15)",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A32-02",
+      "title": "Identitats operatives ES (15)",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A32-03",
+      "title": "Fronteres prioritzades i traducció funcional",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A32-04",
+      "title": "Casos, límits i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Only 20 unique priority pairs formalized; other original edges retained for later review",
+    "Football-to-basketball transfer hypotheses not empirically verified",
+    "No classifier execution or individual player ratification",
+    "D26-01–06 and C03 PARTIAL remain"
+  ],
+  "exit": "F3.2 REVIEW_REQUIRED; F3.3 only READY after explicit approval."
+}
