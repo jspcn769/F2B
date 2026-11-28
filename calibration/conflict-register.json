@@ -72,10 +72,11 @@
         "H03",
         "H07"
       ],
-      "status": "OPEN",
-      "disposition": "Conservar ancoratges revisats 96/96/95; no adoptar 97 ni canviar notes aprovades.",
+      "status": "RESOLVED",
+      "disposition": "DEC-125–126: escala normativa disjunta 0–97, 0–96 ordinari, 97 reservat a ratificació individual extraordinària; 98/99 exclosos. Referències històriques individuals no ratificades automàticament; contrast empíric F6/F7 pendent.",
       "owner": "F5",
-      "exit": "Escala disjunta, sostre i ancoratges aprovats"
+      "exit": "Escala disjunta, sostre i ancoratges aprovats",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "C05",
