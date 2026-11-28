@@ -54,12 +54,13 @@
         "DEC-054",
         "DEC-055",
         "DEC-056",
-        "DEC-057"
+        "DEC-057",
+        "DEC-058"
       ],
       "status": "PARTIAL",
-      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes; DEC-050–053 aproven puntuació, ajust físic i revisió; DEC-054–057 aproven criteris de sostenibilitat i alternatives. Contrast independent de BA alts pendent F2.6. F2.6 execució parcial: els casos d'alçada excepcional i discrepàncies romanen REVIEW_REQUIRED; no hi ha certificació de BA alts ni polivalència. [Informe] calibration/PHASE_02_6_CONTRAST.md.",
+      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes; DEC-050–053 aproven puntuació, ajust físic i revisió; DEC-054–057 aproven criteris de sostenibilitat i alternatives. Contrast independent de BA alts pendent F2.6. F2.6 execució parcial: els casos d'alçada excepcional i discrepàncies romanen REVIEW_REQUIRED; no hi ha certificació de BA alts ni polivalència. [Informe] calibration/PHASE_02_6_CONTRAST.md. F2.6-B: Rodri AP/P aprovat DEC-058; BA exploratori canvia a AP amb evidència ampliada però classificació automàtica continua REVIEW_REQUIRED. Rang 205–206 F2B no altera graus. Això no resol validació general de BA alts.",
       "owner": "F2",
-      "exit": "Completar contrast dirigit F2.6-B amb evidència suficient i independent de funció/sostenibilitat; si no, acord explícit de deute a F2.7. No usar etiquetes no validades."
+      "exit": "Contrast independent amb evidència suficient o tancament explícit amb deute a F2.7/F6/F7. No usar etiquetes no validades."
     },
     {
       "id": "C04",
