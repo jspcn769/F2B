@@ -13,10 +13,11 @@
     },
     {
       "id": "G02",
-      "status": "MISSING",
+      "status": "RESOLVED",
       "description": "73 files originals encaix",
       "targetPhase": 3,
-      "disposition": "Recover if available; otherwise reconstruct explicitly in F3, draft until approved"
+      "disposition": "DEC-085/088: reconstrucció ratificada; originals no localitzats, dues files originals preservades.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "G03",
