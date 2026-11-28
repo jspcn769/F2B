@@ -1,0 +1,2 @@
+# F4.4 — Rebot, atletisme i mentals/potencial
+2026-11-28 · READY. Revisió conjunta F4.2/F4.3 6bc6487b0c4302d741769dc44704dca0a4d28c11; DEC-094–104 vinculants. R1/R2, A1–A6, M1/M2: 10 fitxes amb contracte F4.1. Distingir mesures, capacitat, esforç, oportunitat, responsabilitat i projecció. M2 preservat com a camp de projecció, exclòs encaix; relació POT, horitzó i exclusió OVR pendents F5. M1 no residu d'altres atributs. Revisar fronteres amb S/F/C/D, preservar 718 relacions, ancoratges F4.5, motor F4.6. No canvis de catàleg ni fitxes; F4.5 pendent d'aprovació.
