@@ -1,0 +1,3161 @@
+{
+  "execution": "Exact F2 and F3 functions executed in V8 with direct output chaining; stipulated synthetic selectors; Node CLI not executed",
+  "summary": {
+    "total": 449,
+    "passed": 449,
+    "empty": 59,
+    "positive": 390,
+    "families": [
+      "BA",
+      "ES",
+      "AL",
+      "AP",
+      "P"
+    ]
+  },
+  "results": [
+    {
+      "id": "T01:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T05:P-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T05:P-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AP",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T10:P-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T10:P-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T11:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T12:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T13:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T14:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T15:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T16:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T18:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T19:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "ES",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T20:P-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T20:P-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T21:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T22:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T23:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T24:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T25:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T26:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "T27:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T28:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "T29:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V01:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V03:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V04:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V05:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V06:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "AL",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V07:P-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V07:P-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V10:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V11:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V12:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V13:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V13:P-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V13:P-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "P",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V14:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V15:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V16:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V17:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V18:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V20:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V21:empty",
+      "positionStatus": "EXCLUDED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V22:empty",
+      "positionStatus": "INPUT_REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V23:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V24:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V25:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V26:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:empty",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-01",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-02",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-03",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-04",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-05",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-06",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-07",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-08",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-09",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-10",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-11",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-12",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-13",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-14",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-15",
+      "positionStatus": "COMPUTATIONAL_CANDIDATE",
+      "family": "BA",
+      "archetypeStatus": "PROVISIONAL_CANDIDATE",
+      "pass": true
+    },
+    {
+      "id": "V30:empty",
+      "positionStatus": "INPUT_REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "id": "V31:empty",
+      "positionStatus": "REVIEW_REQUIRED",
+      "family": null,
+      "archetypeStatus": "REVIEW_REQUIRED",
+      "pass": true
+    }
+  ]
+}
