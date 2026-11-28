@@ -122,3 +122,16 @@ Font: validació de l'usuari Q01–Q04, tots aprovats, observacions: cap. [Espec
 | DEC-053 | Q04: Prototip i proves | APPROVED | Contracte de sortida, proves sintètiques, sensibilitat i límits. |
 
 F2.4 tancada documentalment i tècnicament com a prototip; F2.5 READY. Escala 0–100, correspondència 0/20/50/80/100, nucli/suport 75/25, ajust N/V/E/R 0/−3/−7/−12, mínim inferior 65 i marge robust 8. X exclòs i E/R/U subjectes a revisió segons F2.2. No es valida encara precisió empírica, ni posicions secundàries/terciàries, ni conversions individuals. DEC-045 vinculant.
+
+## CCS · Fase 2.5 — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari V01–V04, tots aprovats, observacions: cap. [Especificació](../calibration/POSITION_VERSATILITY.md) · [Configuració](../calibration/position-versatility.json) · [Validació](../calibration/phase-02-5-review.json).
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-054 | V01: Identitat i sostenibilitat | APPROVED | Posició principal, alternativa sostenible, ús situacional, mínims de capacitat i execució, evidència contextual. |
+| DEC-055 | V02: Llindars i independència | APPROVED | Secundària 60/40, terciària 65/35, grups i episodis, ordre robust, ratificació de tercera. |
+| DEC-056 | V03: Combinacions i excepcions | APPROVED | 10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa. |
+| DEC-057 | V04: Prototip i proves | APPROVED | Contracte de sortida, proves sintètiques, sensibilitat i limitacions. |
+
+F2.5 tancada documentalment i tècnicament com a prototip; F2.6 READY. Secundària: mínim 60, distància màxima 40, 2 grups, 2 episodis, 1 selector. Terciària: mínim 65, distància màxima 35, 3 grups, 2 episodis, 2 selectors i ratificació específica. Centralitat inferior, capacitat i execució mínimes 2; confiança alta/mitjana i oportunitat adequada. Els marges relatius són redundants amb els mínims absoluts a escala 0–100. Màxim tres posicions; ordre justificat, X exclòs, excepcions i incertesa revisades. Cap canvi de puntuació F2.4, cap conversió individual ni validació empírica. DEC-045 vinculant.
