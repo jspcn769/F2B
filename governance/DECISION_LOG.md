@@ -321,3 +321,10 @@ Quatre blobs verificats i preservats. 175 pesos, cinc vectors 10.000 BP, M2 excl
 - DEC-135 — A54-03 Prototip, autoritat i doble canal preliminar: APPROVED.
 - DEC-136 — A54-04 Proves, limitacions i continuïtat: APPROVED.
 Cinc blobs verificats. Model B normatiu, 1054/1054 proves V8; no calibratge empíric ni integració completa. F5.4 CLOSED_WITH_TRACKED_DEBT; F5.5 READY. 16 deutes preservats i nous deutes OVR a consolidar F5.7. No publicació.
+
+## CCS · Fase 5.5 — aprovació explícita 2026-11-28
+- DEC-137 — A55-01 Definició POT, sòl OVR i horitzó: APPROVED.
+- DEC-138 — A55-02 Temporalitat i desenvolupament per escenaris: APPROVED.
+- DEC-139 — A55-03 M2 alias derivat i preservació del llegat: APPROVED.
+- DEC-140 — A55-04 Prototip, incertesa, autoritat i continuïtat: APPROVED.
+Sis blobs verificats i preservats. F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 510/510 proves registrades, no reexecució; 16 deutes preservats. Sense publicació.

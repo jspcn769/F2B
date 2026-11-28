@@ -155,3 +155,6 @@ DEC-133–136; cinc blobs verificats. F5.4 CLOSED_WITH_TRACKED_DEBT; F5.5 READY.
 
 ## F5.5 · Sistema POT i desenvolupament 1.0-RC1 — REVIEW_REQUIRED
 [Configuració](phase-05-5-config.json) · [Motor](prototype/pot-assignment.mjs) · [Contracte](POT_SYSTEM.md) · [Resultats](phase-05-5-results.json) · [Casos](phase-05-5-cases.json) · [Revisió](phase-05-5-review.json). POT sostenible futur amb sòl OVR, horitzó mòbil candidat 10 anys, tres escenaris, modes temporals, M2 alias derivat candidat; llegat preservat. 510/510 proves V8, 24 casos semàntics especificats no executats (146 acumulats F5). Cap calibratge empíric, fites OVR human-coded, Node CLI i integració completa pendents. A55-01–04 pendents; F5.6 PENDING. 16 deutes preservats. No canvis de fitxes, catàlegs, HTML o main, ni publicació.
+
+## F5.5 · Tancament aprovat 2026-11-28
+DEC-137–140; sis blobs verificats. [Revisió](phase-05-5-review.json) · [Entrada F5.6](phase-05-6-entry.md). F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 510/510 proves registrades; 16 deutes preservats; no publicació.
