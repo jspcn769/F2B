@@ -300,3 +300,10 @@ Autorització explícita: completar definitivament F4.7 i tancar F4. Correcció 
 - DEC-123 — A51-03 Temporalitat i disponibilitat: APPROVED.
 - DEC-124 — A51-04 Governança, conflictes i continuïtat: APPROVED.
 Tres blobs verificats i preservats. 648 camps auditats, 13 OVR DEC-016, 0 POT allowlisted, 8 flags sense decisió vinculada; 28 casos especificats no executats. Nivell representatiu temporada-etapa, tres modes de coneixement i disponibilitat sense penalització fixa ratificats conceptualment; implementació F5.4/F5.5/F7 pendent. F5.1 CLOSED; F5.2 READY. No nous ancoratges, pesos, fórmula ni sostre; 16 deutes preservats. No publicació.
+
+## CCS · Fase 5.2 — aprovació explícita 2026-11-28
+- DEC-125 — A52-01 Escala universal i bandes: APPROVED.
+- DEC-126 — A52-02 Sostre ordinari 96 i 97 reservat: APPROVED.
+- DEC-127 — A52-03 50 ancoratges sintètics i comparabilitat: APPROVED.
+- DEC-128 — A52-04 Autoritat, casos i continuïtat: APPROVED.
+Tres blobs verificats i preservats. Domini OVR 0–97, 0–96 ordinari, 97 reservat amb ratificació específica, 98/99 exclosos; 10 bandes i 50 ancoratges normatius. 13 OVR aprovats previs, 0 POT allowlisted; cap ratificació individual opcional en aquesta aprovació. 100/100 controls de domini, 70 casos nous especificats no executats. C04 resolt normativament, G07 PARTIAL fins POT F5.5. F5.2 CLOSED; F5.3 READY. 16 deutes preservats; no publicació.
