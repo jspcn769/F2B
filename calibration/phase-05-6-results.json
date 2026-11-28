@@ -1,0 +1,3525 @@
+{
+  "phase": "5.6",
+  "runner": "V8 adapted imports; original module bodies, in-memory pinned configs; native Node CLI not executed",
+  "initialExpandedRun": {
+    "total": 310,
+    "passed": 295,
+    "failures": [
+      {
+        "id": "archetype:P-01",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-02",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-03",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-04",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-05",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-06",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-07",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-08",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-09",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-10",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-11",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-12",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-13",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-14",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      },
+      {
+        "id": "archetype:P-15",
+        "pass": false,
+        "actual": {
+          "primary": "P",
+          "archetype": null,
+          "issues": []
+        }
+      }
+    ],
+    "cause": "Test fixture selected P- rather than P; corrected family parsing only; engine unchanged."
+  },
+  "results": [
+    {
+      "id": "T01:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T01:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T01:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T02:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T02:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T02:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T03:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T03:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T03:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T04:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T04:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T04:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T05:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T05:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T05:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T06:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T06:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T06:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T07:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T07:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T07:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T08:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T08:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T08:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T09:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T09:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T09:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T10:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T10:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T10:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T11:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T11:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T11:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T12:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T12:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T12:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T13:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T13:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T13:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T14:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T14:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T14:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T15:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T15:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T15:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T16:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T16:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T16:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T18:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T18:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T18:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T19:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T19:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T19:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T20:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T20:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T20:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T21:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T21:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T21:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T22:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T22:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T22:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T23:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T23:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T23:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T24:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T24:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T24:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T25:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T25:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T25:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T26:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T26:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "T26:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "T27:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T27:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T27:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T28:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T28:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T28:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T29:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T29:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "T29:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V01:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V01:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V01:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V02:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V02:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V02:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V03:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V03:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V03:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V04:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V04:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V04:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V05:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V05:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V05:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V06:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V06:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V06:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V07:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V07:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V07:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V08:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V08:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V08:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V09:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V09:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V09:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V10:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V10:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V10:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V11:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V11:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V11:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V12:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V12:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V12:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V13:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V13:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V13:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V14:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V14:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V14:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V15:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V15:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V15:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V16:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V16:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V16:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V17:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V17:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V17:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V18:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V18:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V18:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V19:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V19:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V19:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V20:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V20:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V20:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V21:unknown",
+      "pass": true,
+      "actual": {
+        "position": null,
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V21:interval",
+      "pass": true,
+      "actual": {
+        "position": null,
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V21:point",
+      "pass": true,
+      "actual": {
+        "position": null,
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V22:unknown",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:GROUP_EPISODE_CONFLICT:V22:I05@EXEC:1",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V22:interval",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:GROUP_EPISODE_CONFLICT:V22:I05@EXEC:1",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V22:point",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:GROUP_EPISODE_CONFLICT:V22:I05@EXEC:1",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V23:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V23:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V23:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V24:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V24:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V24:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V25:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V25:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V25:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V26:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V26:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V26:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V27:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V27:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V27:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V28:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V28:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V28:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V29:unknown",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V29:interval",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": null,
+        "pot": null,
+        "issues": []
+      }
+    },
+    {
+      "id": "V29:point",
+      "pass": true,
+      "actual": {
+        "position": "COMPUTATIONAL_CANDIDATE",
+        "ovr": 85,
+        "pot": 89,
+        "issues": []
+      }
+    },
+    {
+      "id": "V30:unknown",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:DUPLICATE_EVIDENCE_CONFLICT:V30:I05@EXEC:1",
+          "position:EVIDENCE_LINK:I05@EXEC:V30:I05@EXEC:1",
+          "position:POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I05@EXEC",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V30:interval",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:DUPLICATE_EVIDENCE_CONFLICT:V30:I05@EXEC:1",
+          "position:EVIDENCE_LINK:I05@EXEC:V30:I05@EXEC:1",
+          "position:POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I05@EXEC",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V30:point",
+      "pass": true,
+      "actual": {
+        "position": "INPUT_REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "position:DUPLICATE_EVIDENCE_CONFLICT:V30:I05@EXEC:1",
+          "position:EVIDENCE_LINK:I05@EXEC:V30:I05@EXEC:1",
+          "position:POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I05@EXEC",
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V31:unknown",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V31:interval",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "V31:point",
+      "pass": true,
+      "actual": {
+        "position": "REVIEW_REQUIRED",
+        "ovr": null,
+        "pot": null,
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ]
+      }
+    },
+    {
+      "id": "full-chain",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": []
+      }
+    },
+    {
+      "id": "identity-mismatch",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "future-position",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "future-archetype",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "future-attribute",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "future-development",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "pot:EVIDENCE_CONTRACT:P1",
+          "pot:MILESTONE_CONTRACT:CONSERVATIVE",
+          "pot:MILESTONE_CONTRACT:CONSERVATIVE",
+          "pot:INCOMPLETE_HORIZON:CONSERVATIVE",
+          "pot:MILESTONE_CONTRACT:REFERENCE",
+          "pot:MILESTONE_CONTRACT:REFERENCE",
+          "pot:INCOMPLETE_HORIZON:REFERENCE",
+          "pot:MILESTONE_CONTRACT:FAVORABLE",
+          "pot:MILESTONE_CONTRACT:FAVORABLE",
+          "pot:INCOMPLETE_HORIZON:FAVORABLE"
+        ],
+        "ovr": 85,
+        "pot": null
+      }
+    },
+    {
+      "id": "excluded",
+      "pass": true,
+      "actual": {
+        "status": "EXCLUDED",
+        "issues": [],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "eligibility-unknown",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "ELIGIBILITY_UNRESOLVED"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "legacy-M2",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "LEGACY_M2_POT_CONFLICT"
+        ],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "no-archetype",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "no-development",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": 85,
+        "pot": null
+      }
+    },
+    {
+      "id": "age",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "career-peak",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "spoof-authority",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "INPUT_CONTRACT"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "spoof-synthetic-real",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "expert-disagreement",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "invalid-height",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "SECTION_CONTRACT"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "prospective-leak",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_KNOWLEDGE_CUTOFF"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "reproducibility",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-010",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 79,
+          "lower": 79,
+          "upper": 79,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-010",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-012",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 77,
+          "lower": 77,
+          "upper": 77,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-012",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-004",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 81,
+          "lower": 81,
+          "upper": 81,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-004",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-003",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 83,
+          "lower": 83,
+          "upper": 83,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-003",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-007",
+      "pass": true,
+      "actual": {
+        "issues": [],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 81,
+          "lower": 81,
+          "upper": 81,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-007",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-003",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 85,
+          "lower": 85,
+          "upper": 85,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-003",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-017",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 85,
+          "lower": 85,
+          "upper": 85,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-017",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-015",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 84,
+          "lower": 84,
+          "upper": 84,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-015",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-001",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 82,
+          "lower": 82,
+          "upper": 82,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-001",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-016",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 81,
+          "lower": 81,
+          "upper": 81,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-016",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-008",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 78,
+          "lower": 78,
+          "upper": 78,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-008",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-011",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 76,
+          "lower": 76,
+          "upper": 76,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-011",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-012",
+      "pass": true,
+      "actual": {
+        "issues": [
+          "ovr:POSITION_UNRESOLVED"
+        ],
+        "ovr": {
+          "status": "APPROVED_FIELD",
+          "value": 74,
+          "lower": 74,
+          "upper": 74,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "PROTECTED_FIELD_COMPARISON_REQUIRED"
+          ],
+          "decisionIds": [
+            "DEC-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-012",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "monotonic",
+      "pass": true,
+      "actual": [
+        {
+          "level": 70,
+          "ovr": 72,
+          "pot": 89
+        },
+        {
+          "level": 75,
+          "ovr": 79,
+          "pot": 89
+        },
+        {
+          "level": 80,
+          "ovr": 85,
+          "pot": 89
+        },
+        {
+          "level": 85,
+          "ovr": 89,
+          "pot": 89
+        },
+        {
+          "level": 90,
+          "ovr": 93,
+          "pot": 93
+        }
+      ]
+    },
+    {
+      "id": "archetype:BA-01",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-01",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-02",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-02",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-03",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-03",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-04",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-04",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-05",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-05",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-06",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-06",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-07",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-07",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-08",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-08",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-09",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-09",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-10",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-10",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-11",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-11",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-12",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-12",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-13",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-13",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-14",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-14",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:BA-15",
+      "pass": true,
+      "actual": {
+        "primary": "BA",
+        "archetype": "BA-15",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-01",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-01",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-02",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-02",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-03",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-03",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-04",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-04",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-05",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-05",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-06",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-06",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-07",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-07",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-08",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-08",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-09",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-09",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-10",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-10",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-11",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-11",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-12",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-12",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-13",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-13",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-14",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-14",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:ES-15",
+      "pass": true,
+      "actual": {
+        "primary": "ES",
+        "archetype": "ES-15",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-01",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-01",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-02",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-02",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-03",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-03",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-04",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-04",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-05",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-05",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-06",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-06",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-07",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-07",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-08",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-08",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-09",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-09",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-10",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-10",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-11",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-11",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-12",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-12",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-13",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-13",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-14",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-14",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AL-15",
+      "pass": true,
+      "actual": {
+        "primary": "AL",
+        "archetype": "AL-15",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-01",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-01",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-02",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-02",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-03",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-03",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-04",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-04",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-05",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-05",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-06",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-06",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-07",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-07",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-08",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-08",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-09",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-09",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-10",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-10",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-11",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-11",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-12",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-12",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-13",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-13",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-14",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-14",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:AP-15",
+      "pass": true,
+      "actual": {
+        "primary": "AP",
+        "archetype": "AP-15",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-01",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-01",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-02",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-02",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-03",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-03",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-04",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-04",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-05",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-05",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-06",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-06",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-07",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-07",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-08",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-08",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-09",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-09",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-10",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-10",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-11",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-11",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-12",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-12",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-13",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-13",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-14",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-14",
+        "issues": []
+      }
+    },
+    {
+      "id": "archetype:P-15",
+      "pass": true,
+      "actual": {
+        "primary": "P",
+        "archetype": "P-15",
+        "issues": []
+      }
+    },
+    {
+      "id": "weighted:BA",
+      "pass": true,
+      "actual": {
+        "expected": 80.096,
+        "actual": 80.096
+      }
+    },
+    {
+      "id": "weighted:ES",
+      "pass": true,
+      "actual": {
+        "expected": 80.584,
+        "actual": 80.584
+      }
+    },
+    {
+      "id": "weighted:AL",
+      "pass": true,
+      "actual": {
+        "expected": 79.954,
+        "actual": 79.954
+      }
+    },
+    {
+      "id": "weighted:AP",
+      "pass": true,
+      "actual": {
+        "expected": 79.451,
+        "actual": 79.451
+      }
+    },
+    {
+      "id": "weighted:P",
+      "pass": true,
+      "actual": {
+        "expected": 79.266,
+        "actual": 79.266
+      }
+    },
+    {
+      "id": "secondary-diagnostic",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "expert-agreement",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "pot-expert-disagreement",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": 85,
+        "pot": null
+      }
+    },
+    {
+      "id": "retrospective",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "earlier-prospective-cutoff",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    },
+    {
+      "id": "physical-conversion",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "legacy-only",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": 85,
+        "pot": null
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "level": 70,
+      "ovr": 72,
+      "pot": 89
+    },
+    {
+      "level": 75,
+      "ovr": 79,
+      "pot": 89
+    },
+    {
+      "level": 80,
+      "ovr": 85,
+      "pot": 89
+    },
+    {
+      "level": 85,
+      "ovr": 89,
+      "pot": 89
+    },
+    {
+      "level": 90,
+      "ovr": 93,
+      "pot": 93
+    }
+  ]
+}

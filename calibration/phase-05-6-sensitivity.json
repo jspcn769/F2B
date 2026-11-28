@@ -1,0 +1,166 @@
+{
+  "phase": "5.6",
+  "type": "synthetic deterministic",
+  "uniform": [
+    {
+      "level": 70,
+      "ovr": 72,
+      "pot": 89
+    },
+    {
+      "level": 75,
+      "ovr": 79,
+      "pot": 89
+    },
+    {
+      "level": 80,
+      "ovr": 85,
+      "pot": 89
+    },
+    {
+      "level": 85,
+      "ovr": 89,
+      "pot": 89
+    },
+    {
+      "level": 90,
+      "ovr": 93,
+      "pot": 93
+    }
+  ],
+  "nonUniform": [
+    {
+      "id": "weighted:BA",
+      "pass": true,
+      "actual": {
+        "expected": 80.096,
+        "actual": 80.096
+      }
+    },
+    {
+      "id": "weighted:ES",
+      "pass": true,
+      "actual": {
+        "expected": 80.584,
+        "actual": 80.584
+      }
+    },
+    {
+      "id": "weighted:AL",
+      "pass": true,
+      "actual": {
+        "expected": 79.954,
+        "actual": 79.954
+      }
+    },
+    {
+      "id": "weighted:AP",
+      "pass": true,
+      "actual": {
+        "expected": 79.451,
+        "actual": 79.451
+      }
+    },
+    {
+      "id": "weighted:P",
+      "pass": true,
+      "actual": {
+        "expected": 79.266,
+        "actual": 79.266
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "legacy-M2",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "LEGACY_M2_POT_CONFLICT"
+        ],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "no-archetype",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "age",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "career-peak",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_DOSSIER",
+        "issues": [],
+        "ovr": 85,
+        "pot": 89
+      }
+    },
+    {
+      "id": "monotonic",
+      "pass": true,
+      "actual": [
+        {
+          "level": 70,
+          "ovr": 72,
+          "pot": 89
+        },
+        {
+          "level": 75,
+          "ovr": 79,
+          "pot": 89
+        },
+        {
+          "level": 80,
+          "ovr": 85,
+          "pot": 89
+        },
+        {
+          "level": 85,
+          "ovr": 89,
+          "pot": 89
+        },
+        {
+          "level": 90,
+          "ovr": 93,
+          "pot": 93
+        }
+      ]
+    },
+    {
+      "id": "secondary-diagnostic",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "earlier-prospective-cutoff",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+          "CURRENT_EVIDENCE_SCOPE_OR_TIME"
+        ],
+        "ovr": null,
+        "pot": null
+      }
+    }
+  ],
+  "note": "Normative model, not statistical calibration"
+}

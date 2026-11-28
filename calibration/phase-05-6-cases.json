@@ -1,0 +1,1250 @@
+{
+  "phase": "5.6",
+  "version": "1.0-RC1",
+  "caseCount": 310,
+  "cases": [
+    {
+      "id": "T01:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T01:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T01:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T02:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T02:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T02:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T03:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T03:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T03:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T04:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T04:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T04:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T05:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T05:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T05:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T06:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T06:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T06:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T07:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T07:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T07:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T08:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T08:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T08:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T09:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T09:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T09:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T10:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T10:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T10:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T11:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T11:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T11:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T12:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T12:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T12:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T13:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T13:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T13:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T14:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T14:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T14:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T15:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T15:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T15:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T16:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T16:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T16:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T18:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T18:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T18:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T19:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T19:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T19:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T20:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T20:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T20:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T21:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T21:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T21:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T22:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T22:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T22:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T23:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T23:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T23:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T24:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T24:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T24:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T25:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T25:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T25:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T26:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T26:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T26:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T27:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T27:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T27:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T28:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T28:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T28:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T29:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T29:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "T29:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V01:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V01:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V01:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V02:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V02:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V02:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V03:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V03:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V03:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V04:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V04:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V04:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V05:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V05:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V05:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V06:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V06:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V06:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V07:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V07:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V07:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V08:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V08:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V08:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V09:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V09:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V09:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V10:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V10:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V10:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V11:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V11:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V11:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V12:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V12:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V12:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V13:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V13:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V13:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V14:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V14:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V14:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V15:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V15:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V15:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V16:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V16:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V16:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V17:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V17:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V17:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V18:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V18:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V18:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V19:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V19:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V19:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V20:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V20:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V20:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V21:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V21:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V21:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V22:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V22:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V22:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V23:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V23:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V23:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V24:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V24:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V24:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V25:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V25:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V25:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V26:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V26:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V26:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V27:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V27:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V27:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V28:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V28:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V28:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V29:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V29:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V29:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V30:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V30:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V30:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V31:unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V31:interval",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "V31:point",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "full-chain",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "identity-mismatch",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "future-position",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "future-archetype",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "future-attribute",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "future-development",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "excluded",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "eligibility-unknown",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "legacy-M2",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "no-archetype",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "no-development",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "age",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "career-peak",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "spoof-authority",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "spoof-synthetic-real",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "expert-disagreement",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "invalid-height",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "prospective-leak",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "reproducibility",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-010",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-010",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-012",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-012",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-004",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-004",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-003",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-003",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-FCB-007",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-FCB-007",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-003",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-003",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-017",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-017",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-015",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-015",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-001",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-001",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-016",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-016",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-008",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-008",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-011",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-011",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority:PS-ESP-PRI-2008-09-RMA-012",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "authority-wrong-stage:PS-ESP-PRI-2008-09-RMA-012",
+      "kind": "SCOPED_REFERENCE_LOOKUP"
+    },
+    {
+      "id": "monotonic",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-01",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-02",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-03",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-04",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-05",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-06",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-07",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-08",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-09",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-10",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-11",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-12",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-13",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-14",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:BA-15",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-01",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-02",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-03",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-04",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-05",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-06",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-07",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-08",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-09",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-10",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-11",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-12",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-13",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-14",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:ES-15",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-01",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-02",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-03",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-04",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-05",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-06",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-07",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-08",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-09",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-10",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-11",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-12",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-13",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-14",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AL-15",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-01",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-02",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-03",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-04",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-05",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-06",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-07",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-08",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-09",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-10",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-11",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-12",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-13",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-14",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:AP-15",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-01",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-02",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-03",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-04",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-05",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-06",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-07",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-08",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-09",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-10",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-11",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-12",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-13",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-14",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "archetype:P-15",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "weighted:BA",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "weighted:ES",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "weighted:AL",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "weighted:AP",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "weighted:P",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "secondary-diagnostic",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "expert-agreement",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "pot-expert-disagreement",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "retrospective",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "earlier-prospective-cutoff",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "physical-conversion",
+      "kind": "SYNTHETIC_INTEGRATION"
+    },
+    {
+      "id": "legacy-only",
+      "kind": "SYNTHETIC_INTEGRATION"
+    }
+  ],
+  "priorF5DocumentaryCases": 146,
+  "semanticCasesExecuted": 0,
+  "note": "Synthetic technical tests and authority lookups; not independent semantic validation"
+}

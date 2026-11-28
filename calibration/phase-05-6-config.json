@@ -1,7 +1,7 @@
 {
   "phase": "5.6",
   "version": "1.0-RC1",
-  "status": "IMPLEMENTATION_PENDING_TESTS",
+  "status": "REVIEW_REQUIRED",
   "readOnly": true,
   "publication": false,
   "sequence": [
@@ -14,5 +14,11 @@
   ],
   "authority": "PINNED_POLICY_AND_INVENTORY",
   "scope": "Canonical club code for membership, exact team for supplementary case",
-  "sourcePins": "phase-05-6-source-pins.json"
+  "sourcePins": "phase-05-6-source-pins.json",
+  "tests": {
+    "integration": 310,
+    "regression": 3365,
+    "runner": "V8_ADAPTED",
+    "nodeCLI": false
+  }
 }

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "phase": "5.6",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "summary": {
+    "sourcePins": 42,
+    "sourcePinsVerified": true,
+    "integrationTests": 310,
+    "integrationPassed": 310,
+    "regressionTests": 3365,
+    "regressionPassed": 3365,
+    "archetypes": 75,
+    "protectedOVR": 13,
+    "approvedPOT": 0,
+    "semanticCasesExecuted": 0,
+    "priorF5DocumentaryCases": 146,
+    "nodeCLI": false,
+    "empiricalValidation": false,
+    "debts": 16
+  },
+  "decisions": [
+    {
+      "id": "A56-01",
+      "title": "Arquitectura, contractes i orquestrador integral",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A56-02",
+      "title": "Integració posicional, arquetips, atributs, OVR i POT",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A56-03",
+      "title": "Doble canal, autoritat, incertesa i governança",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A56-04",
+      "title": "Proves, regressions, limitacions i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Adapted V8 runner; native Node CLI and loader not executed",
+    "No empirical calibration; evidence is structured expert input; F5 documentary cases not semantically executed",
+    "External trust boundary; no authentication; no new authority for extreme ratings or attributes",
+    "Membership teamStage exact canonical club code; aliases and exact stage date boundaries deferred",
+    "No automatic publication or changes to pilot"
+  ],
+  "exit": "F5.6 REVIEW_REQUIRED; F5.7 PENDING; 16 debts preserved; F5 residuals to consolidate",
+  "deliverables": {
+    "calibration/CCS_INTEGRATION.md": "ce45f9f99114588bd5ae1211ba38a37d3b18304c",
+    "calibration/ccs-input-contract.json": "9811c330a12bc355a7ec8124826ca22f9d62e7af",
+    "calibration/ccs-output-contract.json": "c06350968ceb787bbb7906a30635e428c95ea602",
+    "calibration/phase-05-6-cases.json": "12f34b8cb6ad9c4c726915abdc2ac619f6523ecf",
+    "calibration/phase-05-6-config.json": "11b94809cf41cf5e863afc74c6dac6cc5a41a65a",
+    "calibration/phase-05-6-regressions.json": "d36308aff9bf06064ddf0411d7277b0272b3d6b8",
+    "calibration/phase-05-6-results.json": "994d550bd59af0422d8959659a2075be54b43714",
+    "calibration/phase-05-6-sensitivity.json": "26a65895af4f0f53216d2f67bdd539d2bd8b3253",
+    "calibration/phase-05-6-source-pins.json": "6662fb3dc3b85482c10bebb842b4640222547caa",
+    "calibration/prototype/ccs-authority.mjs": "bffc7b2bc524d436f428b35ecd7a2ec34d3a34bb",
+    "calibration/prototype/ccs-conversion.mjs": "6766a365d5ca7ff188f38600804f062664780eab",
+    "calibration/prototype/ccs-load.mjs": "f2f0c765baac7f6717bb24f1a2a5c707848b2090",
+    "calibration/prototype/test-ccs-conversion.mjs": "9c1541c34b2217458cb1aae85f934d93aa95ec25"
+  }
+}
