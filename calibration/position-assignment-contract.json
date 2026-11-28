@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.7",
+  "status": "REVIEW_REQUIRED",
+  "decisions": [
+    "DEC-061",
+    "DEC-062",
+    "DEC-063",
+    "DEC-064"
+  ],
+  "input": {
+    "profile": [
+      "identity",
+      "eligibility",
+      "heightRealCm",
+      "assessments",
+      "evidenceRecords"
+    ],
+    "identity": [
+      "name",
+      "season",
+      "teamStage",
+      "playerId",
+      "membershipId",
+      "caseId"
+    ],
+    "evidenceRecord": [
+      "id",
+      "groupId",
+      "primaryKey",
+      "sourceId",
+      "sourceLocator",
+      "season",
+      "teamStage",
+      "observation",
+      "sampleScope",
+      "polarity",
+      "confidence",
+      "episodeId",
+      "opportunity",
+      "translation"
+    ],
+    "translation": {
+      "zone": "Espai futbolístic observat; no equivalència posicional.",
+      "mechanism": "Acció observable i mecanisme d'avantatge o contenció.",
+      "responsibility": "Funció sostinguda, oportunitat i abast.",
+      "transfer": "Inferència F2B amb context, físic i funció; no dada REAL.",
+      "counterEvidence": "Contraevidència, alternatives o manca explícita de contrast."
+    },
+    "unknown": "null; no zero imputed",
+    "roleZero": "Only supported by CONTRADICTS with ADEQUATE representative opportunity and nonblank mechanism/responsibility/counterEvidence."
+  },
+  "exploratory": {
+    "minimumCoreRoleLower": 2,
+    "confidence": [
+      "HIGH",
+      "MEDIUM"
+    ],
+    "requireUniquePositiveLeader": true,
+    "requireWinningRouteCore": true,
+    "requirePhysicalNonExcluded": true,
+    "note": "Presentation gate only. No numerical change; strong complementary or structural core, not support-only or arbitrary ties. E/R can be signals with explicit review; U uncertain."
+  },
+  "expert": {
+    "required": [
+      "author",
+      "positions",
+      "rationale",
+      "positionArguments"
+    ],
+    "positionArguments": [
+      "position",
+      "routeId",
+      "evidenceIds",
+      "rationale",
+      "sustainability",
+      "physicalRationale",
+      "counterEvidence"
+    ],
+    "statuses": [
+      "NOT_REQUESTED",
+      "INCOMPLETE_PROPOSAL",
+      "BLOCKED_PROPOSAL",
+      "PENDING_RATIFICATION"
+    ],
+    "rules": [
+      "Expert proposal never certified by merely matching numerical leader. Must document a positive qualifying core per proposed position and route, alternative sustainability and independent evidence as per F2.5; if missing, retain proposal as incomplete, not a registered field.",
+      "E/R need position-specific ratification; X blocked, U unresolved; no exception override supplied by input. Third always separately ratified. No score threshold for expert proposal, numerical discrepancy explicitly recorded. An existing approved field is protected, not automatically replaced.",
+      "Authority is read from pinned source registries, not a claim in a profile. No actual user approval or write endpoint in this prototype."
+    ]
+  },
+  "computational": {
+    "states": [
+      "NO_DIAGNOSTIC",
+      "EXCLUDED",
+      "REVIEW_REQUIRED",
+      "PRIMARY_CANDIDATE",
+      "COMPLETE_CANDIDATE",
+      "TERTIARY_PENDING"
+    ],
+    "note": "Underlying scorePosition and recommendVersatility outputs preserved verbatim. Complete candidate means F2.4/F2.5 passed, not validated or published."
+  },
+  "publication": {
+    "allowIndividualWrite": false,
+    "allowBulkWrite": false,
+    "reason": "F2.7 prototype read-only; F8 gated by F6/F7 and explicit debt resolution or acceptance.",
+    "trustedApprovals": "Read-only base policy and supplement. Exact membership/player/season/name matching or pending case/name/season/team match; never infer a canonical ID or inherit field approvals.",
+    "debt": "All six D26 debt records remain OPEN; no input-level waiver."
+  },
+  "validation": [
+    {
+      "id": "C27-01",
+      "title": "Matriu mestra i precedència",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "C27-02",
+      "title": "Contracte de traducció i evidència dirigida",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "C27-03",
+      "title": "Doble canal, protecció i publicació",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "C27-04",
+      "title": "Proves i tancament amb deute; entrada F3",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ]
+}
