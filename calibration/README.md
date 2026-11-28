@@ -131,3 +131,6 @@ DEC-117–120. [Attribute System 1.0](ATTRIBUTE_SYSTEM.md) · [Revisió](phase-0
 
 ## F5.1 · Inventari i contracte universal OVR/POT 1.0-RC1 — REVIEW_REQUIRED
 [Inventari](phase-05-1-inventory.json) · [Contracte](RATING_CONTRACT.md) · [Casos](phase-05-1-cases.json) · [Revisió](phase-05-1-review.json). 324 participacions, 648 camps, 13 OVR aprovats DEC-016, 0 POT allowlisted, 8 flags sense decisió vinculada, 90 camps històrics/revisats audit-only; M2=POT 324/324 observació no regla. 10/10 controls inventari, 4/4 casos, 28 casos especificats no executats. A51-01–04 pendents; F5 IN_PROGRESS, F5.2 PENDING. G06 MISSING, G07 CONFLICT, C04/C08 OPEN, C05/C09/G05/G08 PARTIAL; 16 deutes preservats. No fórmules, pesos, sostre, notes noves ni publicació. Catàlegs, fitxes, HTML i main intactes.
+
+## F5.1 · Tancament aprovat 2026-11-28
+DEC-121–124; tres blobs verificats i preservats. [Revisió aprovada](phase-05-1-review.json) · [Entrada F5.2](phase-05-2-entry.md). F5.1 CLOSED; F5.2 READY; F5 IN_PROGRESS. C05 política conceptual ratificada, implementació pendent; C08 modes ratificats, POT F5.5 pendent. 13 OVR aprovats, 0 POT allowlisted; 28 casos especificats no executats; 16 deutes preservats. No canvis de fitxes ni publicació.
