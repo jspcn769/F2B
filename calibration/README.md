@@ -98,3 +98,9 @@ DEC-090–093, A37-01–04 aprovats sense observacions; onze blobs verificats i 
 
 ## F4.1 · Inventari i contracte universal 1.0-RC1 — REVIEW_REQUIRED
 [Inventari](phase-04-1-inventory.json) · [Contracte](ATTRIBUTE_CONTRACT.md) · [Casos](phase-04-1-cases.json) · [Revisió](phase-04-1-review.json). 36 codis preservats, 718 dependències, 35 elegibles, 6 indicacions històriques específiques, 12/12 controls estructurals, 24 casos especificats no executats. A41-01–04 pendents. M2 separació semàntica candidata, exclusió OVR F5; G05 CONFLICT, C09 PARTIAL, G08 MISSING. F4 IN_PROGRESS; F4.2 PENDING. No valoracions, ancoratges, canvis de catàleg ni publicació.
+
+## F4.1 · Tancament aprovat
+DEC-094–097, contracte universal aprovat, M2 semànticament separat; G05 PARTIAL, C09 PARTIAL, G08 MISSING. F4.1 CLOSED; F4.2/F4.3 autoritzades conjuntament.
+
+## F4.2/F4.3 · Definicions funcionals 1.0-RC1 — REVIEW_REQUIRED
+[Entrada](phase-04-2-3-entry.md) · [Tir i finalització](phase-04-2-attributes.json) · [Creació i defensa](phase-04-3-attributes.json) · [Document mestre](ATTRIBUTE_FUNCTIONS_42_43.md) · [Casos](phase-04-2-3-cases.json) · [Revisió](phase-04-2-3-review.json). 26 fitxes, 490 relacions d'encaix preservades, 10/10 controls de definició conjunts, 5/5 controls de casos, 6/6 controls de consolidació; 68 casos especificats no executats. A42-01–03, A43-01–03 i A423-01 pendents. F4.4 PENDING. No ancoratges, valoracions, validació empírica ni modificació de catàlegs, fitxes, HTML o main.
