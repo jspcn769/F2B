@@ -1,0 +1,11 @@
+export function evidencePriorities(profile,diagnostic,config){
+ const available=new Map((profile.assessments??[]).map(a=>[a.key,a])),s=diagnostic.scoring,viable=s.candidates.filter(c=>c.grade!=="X"),top=Math.max(...viable.map(c=>c.lower)),leaders=top>0?viable.filter(c=>c.lower===top):[],leader=leaders.length===1?leaders[0]:null;
+ const target=leader?leader.lower-config.minimumMargin:null;
+ const critical=viable.filter(c=>!leader||c.position!==leader.position).flatMap(c=>c.routes.filter(r=>target===null||Math.max(0,r.upper-(config.physicalPenalty[c.grade]??0))>target).map(r=>{
+  const rr=config.routes.find(x=>x.id===r.id);const k=[...rr.core,...rr.support];
+  return {position:c.position,grade:c.grade,route:r.id,upper:r.upper,adjustedUpper:Math.max(0,r.upper-(config.physicalPenalty[c.grade]??0)),unknownCore:rr.core.filter(k=>!available.has(k)||available.get(k).role==null||["LOW","UNKNOWN"].includes(available.get(k).confidence)),unknownSupport:rr.support.filter(k=>!available.has(k)||available.get(k).role==null||["LOW","UNKNOWN"].includes(available.get(k).confidence)),medium:k.filter(k=>available.get(k)?.confidence==="MEDIUM"),upperPair:r.bestUpperPair};
+ }));
+ const priorities=new Map();for(const r of critical)for(const [kind,ks] of [["CORE",r.unknownCore],["SUPPORT",r.unknownSupport],["REFINE",r.medium]])for(const key of ks){const x=priorities.get(key)??{key,blockingRoutes:[],priority:0};x.blockingRoutes.push(r.route);x.priority+=kind==="CORE"?3:kind==="SUPPORT"?1:2;priorities.set(key,x);}
+ const own=leader?config.routes.filter(r=>r.position===leader.position).map(r=>({route:r.id,unknownCore:r.core.filter(k=>!available.has(k)),unknownSupport:r.support.filter(k=>!available.has(k)),medium:[...r.core,...r.support].filter(k=>available.get(k)?.confidence==="MEDIUM")})):[]; 
+ return {leader:leader?.position??null,necessaryRivalUpperAtCurrentLower:target,leaderNeedsMinimum:leader?Math.max(0,config.minimumLower-leader.lower):null,criticalRivalRoutes:critical,prioritySelectors:[...priorities.values()].sort((a,b)=>b.priority-a.priority||a.key.localeCompare(b.key)),ownRouteEvidenceGaps:own,warning:"Priority is a heuristic count of unresolved route exposure, not a forecast of the result or permission to code absence. Investigate roles and adequate opportunity; all competitors may change."};
+}
