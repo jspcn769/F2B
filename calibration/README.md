@@ -65,3 +65,9 @@ A31-01–04 aprovats sense observacions (DEC-069–072). [Contracte identitari 1
 
 ## F3.2 · Identitats BA i ES 1.0-RC1 — REVIEW_REQUIRED
 [Identitats](phase-03-2-identities.json) · [Fronteres](PHASE_03_2_BOUNDARIES.md) · [Casos](phase-03-2-cases.json) · [Revisió](phase-03-2-review.json). 30/30 identitats, 91 connexions originals revisades (33 no recíproques), 30 fronteres dirigides prioritzades (20 parelles), 44 referències audit-only, 64 casos sintètics especificats no executats, 10/10 i 4/4 controls estructurals. A32-01–04 pendents d'aprovació; F3.3 encara PENDING. No canvis de catàlegs, fitxes, HTML ni main; F6/F7 contrast empíric pendent.
+
+## F3.2 · Tancament aprovat 2026-11-28
+A32-01–04 aprovats DEC-073–076; tres blobs RC1 verificats i preservats. [Revisió aprovada](phase-03-2-review.json) · [Entrada F3.3](phase-03-3-entry.md). F3.2 CLOSED; F3.3 autoritzada directament. No validació empírica.
+
+## F3.3 · Identitats AL/AP/P 1.0-RC1 — REVIEW_REQUIRED
+[Identitats](phase-03-3-identities.json) · [Fronteres](PHASE_03_3_BOUNDARIES.md) · [Casos](phase-03-3-cases.json) · [Revisió](phase-03-3-review.json). 45/45 identitats, 130 connexions originals (48 no recíproques), 45 prioritats dirigides (32 parelles), 85 referències audit-only, 100 casos especificats no executats, 12/12 i 7/7 comprovacions estructurals. Total F3.2/F3.3: 75/75 identitats, 221 connexions, 129 referències, 52 parelles prioritzades, 164 casos especificats. A33-01–04 pendents; F3.4 PENDING. DEC-042 vinculant, D26-01–06 oberts i C03 PARTIAL. No canvis de catàlegs, fitxes, HTML ni main.
