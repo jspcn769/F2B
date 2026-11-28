@@ -1,0 +1,1177 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.1",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "calibration/phase-04-entry.md": "e46eee1319a1c6969a1d2d0e7826fb3c7b004936",
+    "calibration/phase-03-7-review.json": "bd7a8c12235ffe3d4ecaafc741761e2b2b4a7eaa",
+    "calibration/ARCHETYPE_SYSTEM.md": "f151fd266f5af60a3a8a661b539a4f002a05060b",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-03-validation-debt.json": "d46035274b992ba8149580c43cbdf9151956b836",
+    "calibration/phase-00-gaps.json": "f3ebb9e9f07e5ba5e42fe87338da4845013ef04e",
+    "calibration/conflict-register.json": "eeb079341ffbc40d9b609a5434303eb68e0f7ecc",
+    "calibration/universal-rules.json": "3120f5b986049c5fa8a71644fa22c93d1ff4693b",
+    "calibration/phase-00-historical-recovery.md": "f947f1f7fd0aba64bd56eae0d3e2bc7d7c7321fb",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "docs/RATING_FRAMEWORK.md": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284"
+  },
+  "rows": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "index": 0,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 10,
+        "support": 7,
+        "complementary": 17
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F1",
+        "F3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 0
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "index": 1,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 10,
+        "support": 8,
+        "complementary": 4
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F6",
+        "S3",
+        "S5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 1
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "index": 2,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 9,
+        "support": 9,
+        "complementary": 8
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S2",
+        "S5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 2
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "index": 3,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 0,
+        "support": 1,
+        "complementary": 4
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F7"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 3
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "index": 4,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 7,
+        "support": 15,
+        "complementary": 8
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S3",
+        "S2",
+        "S6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 4
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "index": 5,
+      "category": "Tir",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 1,
+        "support": 7,
+        "complementary": 1
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S5",
+        "A5",
+        "A6",
+        "D7"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 5
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "index": 6,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 15,
+        "support": 16,
+        "complementary": 6
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S1",
+        "F3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 6
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "index": 7,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 4,
+        "support": 6,
+        "complementary": 4
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F3",
+        "A4"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 7
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "index": 8,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 4,
+        "support": 3,
+        "complementary": 6
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S1",
+        "F1",
+        "F2",
+        "A4"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 8
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "index": 9,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 5,
+        "support": 7,
+        "complementary": 0
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F5",
+        "F6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 9
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "index": 10,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 1,
+        "support": 1,
+        "complementary": 1
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F4",
+        "F6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 10
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "index": 11,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 1,
+        "support": 0,
+        "complementary": 1
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S2",
+        "F4",
+        "F5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 11
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "index": 12,
+      "category": "Finalització",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.2",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 2,
+        "support": 8,
+        "complementary": 7
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "S4"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 12
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "index": 13,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 14,
+        "support": 10,
+        "complementary": 7
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "C4",
+        "C5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 13
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "index": 14,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 15,
+        "support": 11,
+        "complementary": 2
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "C3",
+        "C6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 14
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "index": 15,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 7,
+        "support": 5,
+        "complementary": 2
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "C2",
+        "C6",
+        "A1"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 15
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "index": 16,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 24,
+        "support": 3,
+        "complementary": 13
+      },
+      "historicHint": "H02 lectura, anticipació, selecció de passada i espais",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "C1",
+        "C5",
+        "M1",
+        "D6",
+        "A6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 16
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "index": 17,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 10,
+        "support": 8,
+        "complementary": 0
+      },
+      "historicHint": "H02 visió perifèrica i detecció d'espais",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "C1",
+        "C4"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 17
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "index": 18,
+      "category": "Creació",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 22,
+        "support": 20,
+        "complementary": 15
+      },
+      "historicHint": "H02 control, coordinació i recepció sota pressió",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "C2",
+        "C3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 18
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "index": 19,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 10,
+        "support": 2,
+        "complementary": 5
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "D4",
+        "D6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 19
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "index": 20,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 6,
+        "support": 3,
+        "complementary": 4
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "D3",
+        "D5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 20
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "index": 21,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 3,
+        "support": 0,
+        "complementary": 1
+      },
+      "historicHint": "H02 timing, pressió i intercepció; revisar frontera D5",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "D2",
+        "D5"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 21
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "index": 22,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 1,
+        "support": 1,
+        "complementary": 1
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "D1",
+        "D6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 22
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "index": 23,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 3,
+        "support": 1,
+        "complementary": 2
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "D2",
+        "D3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 23
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "index": 24,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 12,
+        "support": 5,
+        "complementary": 3
+      },
+      "historicHint": "H02 posicionament, cobertura, disciplina i anticipació; no exclusiu",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "D1",
+        "D4",
+        "D7",
+        "M1",
+        "C4",
+        "A6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 24
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "index": 25,
+      "category": "Defensa",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.3",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 5,
+        "support": 3,
+        "complementary": 7
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "D6",
+        "A5",
+        "A6",
+        "S6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 25
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "index": 26,
+      "category": "Rebot",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 3,
+        "support": 7,
+        "complementary": 5
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "R2",
+        "A4",
+        "A3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 26
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "index": 27,
+      "category": "Rebot",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 7,
+        "support": 8,
+        "complementary": 7
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "R1",
+        "A4",
+        "A3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 27
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "index": 28,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 6,
+        "support": 10,
+        "complementary": 6
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "C3",
+        "A2"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 28
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "index": 29,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 8,
+        "support": 27,
+        "complementary": 20
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "A1"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 29
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "index": 30,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 13,
+        "support": 13,
+        "complementary": 15
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "R1",
+        "R2",
+        "A4"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 30
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "index": 31,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 3,
+        "support": 6,
+        "complementary": 10
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "F2",
+        "F3",
+        "R1",
+        "R2",
+        "A3"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 31
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "index": 32,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 2,
+        "support": 11,
+        "complementary": 12
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "A6",
+        "S6",
+        "D7"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 32
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "index": 33,
+      "category": "Atletisme",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 3,
+        "support": 2,
+        "complementary": 13
+      },
+      "historicHint": "H02 intensitat, treball, retorn i sacrifici",
+      "historicHintStatus": "HISTORICAL_NOT_RATIFIED_AS_DEFINITION",
+      "overlapReview": [
+        "A5",
+        "S6",
+        "D7",
+        "M1",
+        "C4",
+        "D6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 33
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "index": 34,
+      "category": "Mentals i potencial",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "CURRENT_CAPACITY_CANDIDATE",
+      "fitEligibility": true,
+      "fitUsage": {
+        "defining": 2,
+        "support": 1,
+        "complementary": 8
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [
+        "C4",
+        "D6",
+        "A6"
+      ],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 34
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "M2",
+      "name": "Potencial",
+      "index": 35,
+      "category": "Mentals i potencial",
+      "catalogStatus": "PRESERVED",
+      "semanticStatus": "CANDIDATE_PENDING_DETAIL",
+      "subphase": "4.4",
+      "kind": "PROJECTION_LEGACY_SLOT",
+      "fitEligibility": false,
+      "fitUsage": {
+        "defining": 0,
+        "support": 0,
+        "complementary": 0
+      },
+      "historicHint": null,
+      "historicHintStatus": "NO_SPECIFIC_HINT_IN_F0_SUMMARY",
+      "overlapReview": [],
+      "source": {
+        "path": "data/catalog/attributes.json",
+        "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+        "index": 35
+      },
+      "definitionStatus": "PENDING_DETAIL",
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "PENDING_F4_2_TO_4_6",
+      "individualApprovalStatus": "NOT_ESTABLISHED"
+    }
+  ],
+  "checks": {
+    "pins": true,
+    "f3approved": true,
+    "count": true,
+    "unique": true,
+    "order": true,
+    "categories": true,
+    "fitEligible": true,
+    "fitTotal": true,
+    "m2zero": true,
+    "phases": true,
+    "validOverlap": true,
+    "noInventedAnchor": true
+  },
+  "limitations": "F0 historical summary consulted, not exhaustive recovery or independent football research; no new attribute values or approved anchors."
+}
