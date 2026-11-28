@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "phase": "5.7",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/RATING_SYSTEM.md": "a6c9dbd1cf4da7b327b125e1a00127a0f975a745",
+    "calibration/conflict-register.json": "602126500cc935173d91f7abea7a5d001d96f0cb",
+    "calibration/phase-00-gaps.json": "b4ef9d6da612bed8fc8accfac5f027dc808468fc",
+    "calibration/phase-05-7-case-traceability.json": "092fa5c75ee9a36b3b8c4380f5652459ca570499",
+    "calibration/phase-05-7-consolidation.json": "539cc063036d532ce479d5c4f0a31074e89b984b",
+    "calibration/phase-05-7-replay.json": "0fe2878bdf62d3f2bd5c83648599f03e08f1858d",
+    "calibration/phase-05-validation-debt.json": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf",
+    "calibration/phase-06-entry.md": "0843d5917d82f546a77100abde20729204a4d32d"
+  },
+  "summary": {
+    "approvedDecisions": 24,
+    "approvedReviews": 6,
+    "originalDeliverables": 34,
+    "integrationPins": 42,
+    "replayTests": 310,
+    "replayPassed": 310,
+    "consolidationChecks": 21,
+    "consolidationPassed": 21,
+    "previousRegressions": 3365,
+    "previousRegressionsPassed": 3365,
+    "previousRegressionsRerun": false,
+    "documentaryCases": 146,
+    "partialAnalogies": 39,
+    "documentaryOnly": 107,
+    "semanticExecuted": 0,
+    "inheritedDebts": 16,
+    "newLinkedWorkstreams": 8,
+    "totalTracked": 24,
+    "approvedOVR": 13,
+    "approvedPOT": 0,
+    "nodeCLI": false,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A57-01",
+      "title": "Sistema mestre OVR/POT i precedència normativa",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A57-02",
+      "title": "Auditoria, reexecució i traçabilitat de casos",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A57-03",
+      "title": "Conflictes, deutes i governança de tancament",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A57-04",
+      "title": "Tancament de la Fase 5 i entrada al Golden Dataset",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Native Node CLI and loader not executed",
+    "331 new technical checks/replay; 3365 prior regression outcomes verified as recorded, not rerun here",
+    "No empirical calibration; 146 semantic cases not executed as such",
+    "Eight workstreams linked to inherited debts, not independent problems",
+    "F6 plan proposed; no dataset or individual approval created",
+    "Conflict statuses resolved only normatively where stated"
+  ],
+  "exit": "F5.7 REVIEW_REQUIRED; F5 IN_PROGRESS; F6 PENDING until explicit approval; F8 gate maintained"
+}

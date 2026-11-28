@@ -164,3 +164,6 @@ DEC-137–140; sis blobs verificats. [Revisió](phase-05-5-review.json) · [Entr
 
 ## F5.6 · Tancament aprovat 2026-11-28
 DEC-141–144; 13 blobs verificats. [Revisió](phase-05-6-review.json) · [Entrada F5.7](phase-05-7-entry.md). F5.6 CLOSED_WITH_TRACKED_DEBT; F5.7 READY. 310/310 proves integrals i 3365/3365 regressions registrades. 16 deutes preservats; no publicació.
+
+## F5.7 · Rating System 1.0-RC1 — REVIEW_REQUIRED
+[Sistema mestre](RATING_SYSTEM.md) · [Consolidació](phase-05-7-consolidation.json) · [Traçabilitat](phase-05-7-case-traceability.json) · [Reexecució](phase-05-7-replay.json) · [Deutes](phase-05-validation-debt.json) · [Entrada F6](phase-06-entry.md) · [Revisió](phase-05-7-review.json). 24 decisions, 34 lliurables i 42 pins verificats; 310/310 reexecució V8 i 21/21 controls, 3365/3365 regressions F5.6 verificades documentalment. 146 casos: 39 analogies parcials, 107 documentals, 0 semàntics certificats. 16 deutes heretats + 8 workstreams F5 vinculats. C08/G07 RESOLVED normativament; C05/C09/G05 PARTIAL. A57-01–04 pendents, F5 IN_PROGRESS, F6 PENDING. No publicació.

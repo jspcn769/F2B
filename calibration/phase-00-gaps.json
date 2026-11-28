@@ -40,7 +40,7 @@
       "status": "PARTIAL",
       "description": "M2 potencial dins atributs actuals",
       "targetPhase": 4,
-      "disposition": "DEC-096/130: M2 separat, exclòs de l'encaix i OVR; preservat al catàleg. Relació POT i migració F5.5 pendents."
+      "disposition": "DEC-139: M2 àlies derivat de POT, separat de qualitat i preservat al catàleg; prototip F5.6 operatiu. Migració física F8 pendent; D57-08."
     },
     {
       "id": "G06",
@@ -52,10 +52,11 @@
     },
     {
       "id": "G07",
-      "status": "PARTIAL",
+      "status": "RESOLVED",
       "description": "Límits OVR i convenció POT",
       "targetPhase": 5,
-      "disposition": "DEC-125–126: límits i escala OVR ratificats; convenció POT pendent F5.5. No validació empírica."
+      "disposition": "DEC-125–126 i DEC-137–140: escala OVR/POT 0–96 ordinària, 97 reservat, definició POT i horitzó ratificats normativament. Contrast empíric F6/F7 pendent D57-01/02.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "G08",

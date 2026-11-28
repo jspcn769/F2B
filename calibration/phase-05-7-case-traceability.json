@@ -1,0 +1,1773 @@
+{
+  "phase": "5.7",
+  "summary": {
+    "total": 146,
+    "unique": 146,
+    "partial": 39,
+    "documentary": 107,
+    "semanticExecuted": 0,
+    "byPhase": [
+      {
+        "phase": "5.1",
+        "count": 28
+      },
+      {
+        "phase": "5.2",
+        "count": 70
+      },
+      {
+        "phase": "5.3",
+        "count": 24
+      },
+      {
+        "phase": "5.5",
+        "count": 24
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "R51-01",
+      "field": "OVR",
+      "scenario": "Same abilities, different club",
+      "expected": "No automatic OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-02",
+      "field": "OVR",
+      "scenario": "One excellent match",
+      "expected": "Do not substitute peak for representative stage",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-03",
+      "field": "OVR",
+      "scenario": "Temporary injury, capacities unchanged",
+      "expected": "Availability separate, no fixed deduction",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "BA-separation",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-04",
+      "field": "OVR",
+      "scenario": "Sustained documented loss of mobility",
+      "expected": "Reevaluate affected capacities, no duplicate penalty",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-05",
+      "field": "OVR",
+      "scenario": "High market value",
+      "expected": "No automatic quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-06",
+      "field": "OVR",
+      "scenario": "Great arquetip fit, modest abilities",
+      "expected": "Fit not OVR",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "no-archetype",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-07",
+      "field": "OVR",
+      "scenario": "Strong secondary position",
+      "expected": "No automatic reordering or bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "secondary-diagnostic",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-08",
+      "field": "OVR",
+      "scenario": "Missing attributes",
+      "expected": "No zero or midpoint imputation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "unknown-all",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-09",
+      "field": "OVR",
+      "scenario": "Approved rating contradicts candidate",
+      "expected": "Preserve approved field and record discrepancy",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-10",
+      "field": "POT",
+      "scenario": "Approved OVR, unratified POT",
+      "expected": "No inherited approval",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "authority:PS-ESP-PRI-2008-09-FCB-010",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-11",
+      "field": "POT",
+      "scenario": "Young player without development evidence",
+      "expected": "No automatic high POT",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-12",
+      "field": "POT",
+      "scenario": "Veteran with past higher peak",
+      "expected": "Separate peak and future projection; policy F5.5",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "career-peak",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-13",
+      "field": "POT",
+      "scenario": "Prospective evaluation uses later career",
+      "expected": "Reject temporal leakage",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "future-development",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-14",
+      "field": "POT",
+      "scenario": "Retrospective use of future trajectory",
+      "expected": "Explicit mode and provenance; policy F5.5",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "retrospective",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-15",
+      "field": "POT",
+      "scenario": "Legacy record lacks knowledge date",
+      "expected": "UNKNOWN_LEGACY, no invented date",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "legacy-only",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-16",
+      "field": "M2",
+      "scenario": "Legacy M2 equals POT",
+      "expected": "Observation only; no semantic equivalence inferred",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-17",
+      "field": "M2",
+      "scenario": "M2 changes alone",
+      "expected": "No approved OVR formula; test exclusion candidate F5.3",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "legacy-M2",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-18",
+      "field": "OVR",
+      "scenario": "Historical 97 vs reviewed 96",
+      "expected": "C04 remains open; no new ceiling",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-19",
+      "field": "OVR",
+      "scenario": "Overlapping bands at 90",
+      "expected": "No silent boundary choice",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-20",
+      "field": "OVR",
+      "scenario": "Confirmed flag without decision",
+      "expected": "Audit only; preserve field",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-21",
+      "field": "OVR",
+      "scenario": "Same player different membership",
+      "expected": "Exact scope; no inheritance",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-22",
+      "field": "OVR",
+      "scenario": "Same ability different era",
+      "expected": "Same construct; alternative sources",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-23",
+      "field": "OVR",
+      "scenario": "SIM output implies higher rating",
+      "expected": "Research trigger only",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-24",
+      "field": "OVR",
+      "scenario": "Formula fitted to approved examples",
+      "expected": "Do not label those same examples independent holdout",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-25",
+      "field": "POT",
+      "scenario": "Point outside interval",
+      "expected": "Reject invalid record",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-26",
+      "field": "OVR",
+      "scenario": "Unknown dates for reconstructed stage",
+      "expected": "Preserve null; review if necessary",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-27",
+      "field": "OVR",
+      "scenario": "Expert and computer disagree",
+      "expected": "Retain alternatives; no average",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "expert-disagreement",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R51-28",
+      "field": "OVR",
+      "scenario": "Position provisional",
+      "expected": "Candidate only; no publication",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC",
+      "source": "phase-05-1-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté control i decisió elemental",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Direcció elemental intermitent, errors importants",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Organitza seqüències senzilles amb suport i limitacions",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Dirigeix possessions ordinàries i conserva control",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Crea avantatges i gestiona ritme amb solidesa",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Dirigeix i crea contra pressió diversa, limita errors",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Genera avantatges diferencials i resol defenses exigents",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Controla ritme, creació i decisions de gran impacte contra màxima oposició",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Direcció i creació extraordinàries, transforma capacitat col·lectiva sense requerir gran anotació",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-BA-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini històric extrem de creació i govern del joc en contextos comparables",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté control o finalització elemental",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació i continuïtat parcials en oportunitats favorables",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aporta anotació delimitada amb suport",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Amenaça anotadora funcional i continuïtat ordinària",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Crea o aprofita avantatges amb fiabilitat",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació i desequilibri sòlids davant oposició diversa",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació o desequilibri diferencial sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona defenses amb amenaça i resolució extraordinàries",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini anotador o creador des de l'exterior excepcional històric",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-ES-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència extrema de qualitat exterior, contrast global i històric",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté funcions exteriors elementals",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Execució exterior parcial i molt dependent de suport",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Contribució delimitada en transició, tir o defensa",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funcions exteriors ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació sòlida en responsabilitats exteriors pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte rellevant exterior en contextos exigents",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme diferencial exterior, ofensiu o defensiu, sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc exterior i respostes rivals en màxima exigència",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Qualitat exterior històrica en mecanismes determinants",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AL-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema en impacte funcional exterior",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté responsabilitats interiors/híbrides elementals",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació híbrida parcial i molt limitada",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funció interior o híbrida delimitada amb suport",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Responsabilitats híbrides ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini consolidat de funcions interiors o híbrides pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte sòlid en espais i responsabilitats híbrides exigents",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme híbrid diferencial sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc interior o híbrid en màxima exigència",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini híbrid excepcional amb contrast històric",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-AP-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema de qualitat híbrida",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté responsabilitats interiors elementals viables",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Execució interior parcial i molt dependent de suport",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació interior delimitada en tasques favorables",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funcions interiors ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini interior consolidat dins responsabilitats pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte interior rellevant davant oposició exigent",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme interior diferencial sostingut, ofensiu o defensiu",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc interior davant màxima oposició",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini interior excepcional històric, sense exigir tir exterior",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-P-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema de qualitat interior",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Zero",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Unknown evidence",
+      "expected": "Null, not zero",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "unknown-all",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Reserved",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Formula produces 97",
+      "expected": "No automatic assignment, review",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Outside",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "98 or 99 in OVR",
+      "expected": "Reject, no silent clamp",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "reject98",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Extreme",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "95 from fame only",
+      "expected": "Insufficient historical contrast",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Specialist",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Interior expert with poor exterior shot",
+      "expected": "No universal requirement of outside shot",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Position",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Same quality across viable positions",
+      "expected": "Same OVR meaning, no position bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Era",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Older player lacks tracking",
+      "expected": "Alternative evidence or abstention, no era penalty",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Role",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Reserve in elite team",
+      "expected": "No automatic OVR deduction",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Team",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Transfer without capacity change",
+      "expected": "No automatic rating change",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Authority",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Confirmed flag only",
+      "expected": "No approval inherited",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Scope",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Approved 2008/09 OVR used in 2009/10",
+      "expected": "Reject cross-season transfer",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-POT",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Approved OVR implies POT",
+      "expected": "Reject inheritance",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "authority:PS-ESP-PRI-2008-09-FCB-010",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Holdout",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Known approved anchors reused as test",
+      "expected": "Not blind holdout",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Historical",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "H03 Messi 97 conflicts with H07 96",
+      "expected": "Preserve both as audit only",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Intervals",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Range spans reserved 97",
+      "expected": "Do not publish 97 automatically",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Identity",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Position and OVR not both ratified",
+      "expected": "No joint positional calibration label",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Archetype",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "High fit with low capacity",
+      "expected": "Not OVR proxy",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "no-archetype",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Precision",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Qualitative anchor matches broadly",
+      "expected": "No forced exact point",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Distribution",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Many players in same band",
+      "expected": "No quotas",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R52-G-Temporal",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Short peak vs representative season",
+      "expected": "Use representative scope",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-2-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-M2",
+      "scenario": "M2 changes alone",
+      "expected": "No change to diagnostic quality index",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "BA-separation",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-PRIMARY",
+      "scenario": "Secondary index exceeds primary",
+      "expected": "Preserve F2 primary; diagnostic only",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-INELIGIBLE",
+      "scenario": "P not viable",
+      "expected": "Do not use P score to assign position",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-UNKNOWN_POSITION",
+      "scenario": "No supported primary",
+      "expected": "Abstain from primary OVR",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "position-unresolved",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-UNKNOWN",
+      "scenario": "Missing attribute",
+      "expected": "No point; propagate full unknown range",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "unknown-all",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-INTERVAL",
+      "scenario": "Known interval without point",
+      "expected": "Propagate bounds; no midpoint",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "BA-interval-S1",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-CONFLICT",
+      "scenario": "Unresolved attribute contradiction",
+      "expected": "Do not treat as reliable point",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "conflict",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-PROTECTED",
+      "scenario": "Approved OVR differs from candidate",
+      "expected": "Preserve approved value",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "protect",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-SPECIALIST_BA",
+      "scenario": "Defensive specialist",
+      "expected": "Assess relevant strengths; no mandatory elite creation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-SPECIALIST_ES",
+      "scenario": "Defensive specialist",
+      "expected": "No mandatory elite shooting; compare model alternatives",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-SPECIALIST_P",
+      "scenario": "Interior dominant, weak three-point shot",
+      "expected": "No minimum external shooting threshold",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-SPECIALIST_AP",
+      "scenario": "Connector, low post scoring",
+      "expected": "No mandatory post scoring",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-SPECIALIST_AL",
+      "scenario": "Offensive specialist",
+      "expected": "No mandatory elite defensive threshold",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-DUPLICATE",
+      "scenario": "One source informs agility and defense",
+      "expected": "Distinguish mechanisms, avoid duplicate inference",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-COGNITION",
+      "scenario": "Pass perception/decision/execution",
+      "expected": "Separate constructs; combined exposure sensitivity",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-PHYSICAL",
+      "scenario": "Height or body mass alone",
+      "expected": "No additional quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-REGULARITY",
+      "scenario": "High stable low execution",
+      "expected": "Do not infer high absolute quality",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-INTANGIBLES",
+      "scenario": "Leadership reputation",
+      "expected": "No automatic M1",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-ROLE",
+      "scenario": "Team changes without ability change",
+      "expected": "No fixed OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-ERA",
+      "scenario": "Historical evidence less granular",
+      "expected": "No era penalty; uncertainty separate",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-ARCTYPE",
+      "scenario": "F3 fit changes without capacities",
+      "expected": "No automatic OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "no-archetype",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-POT",
+      "scenario": "High POT but low current capacities",
+      "expected": "No quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "BA-separation",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-ANCHOR",
+      "scenario": "Uniform diagnostic index 99",
+      "expected": "Not an OVR 99; F5.4 domain and extreme gates",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-ovr-assignment",
+        "test": "extreme-missing",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R53-HOLDOUT",
+      "scenario": "Known 13 approvals used for calibration",
+      "expected": "Not independent holdout",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-3-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Youth",
+      "scenario": "Jove amb OVR 70, sense evidència de desenvolupament",
+      "expected": "POT desconegut, interval 70–96, no increment per edat",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "no-development",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Late",
+      "scenario": "Maduració tardana amb canvi funcional acreditat",
+      "expected": "Admetre progressió sense límit d'edat fix",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Decline",
+      "scenario": "Veterà OVR 85, pic passat 94, escenaris futurs <=85",
+      "expected": "POT 85 si trajectòries suficients; pic passat separat",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "decline",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-NoDeclineEvidence",
+      "scenario": "Veterà sense projecció documentada",
+      "expected": "No fixar POT=OVR per edat",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "no-development",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-EarlyPeak",
+      "scenario": "Jove amb deteriorament funcional sostingut",
+      "expected": "POT inclou nivell actual, no increment obligatori",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Opportunity",
+      "scenario": "Canvi de minuts sense canvi de capacitat",
+      "expected": "No bonus automàtic de POT",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Injury",
+      "scenario": "Lesió i incertesa de recuperació",
+      "expected": "Escenaris condicionats, no descompte fix",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Technical",
+      "scenario": "Millora tècnica i rol nou",
+      "expected": "Justificar mecanisme, no arquetip bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Physical",
+      "scenario": "Declivi físic compensat per tècnica",
+      "expected": "Projectar capacitats diferenciades, no corba rígida",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Hindsight",
+      "scenario": "Carrera posterior disponible",
+      "expected": "Retrospectiu explícit; no confondre amb predicció",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "retrospective",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Leak",
+      "scenario": "Font posterior al cutoff prospectiu",
+      "expected": "Rebutjar",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "future-development",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Horizon",
+      "scenario": "Pic més enllà de 10 anys",
+      "expected": "No incloure ara; reavaluar posteriorment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Retirement",
+      "scenario": "Final de carrera acreditat",
+      "expected": "Escurçar horitzó amb evidència",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "career-end",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-CareerPeak",
+      "scenario": "Pic passat superior a projecció",
+      "expected": "No usar com sòl",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "career-peak",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-M2",
+      "scenario": "M2 i POT llegats discrepants",
+      "expected": "Preservar ambdós, registrar conflicte, no migrar automàticament",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "legacy-M2",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Alias",
+      "scenario": "POT canvia amb ratificació",
+      "expected": "M2 derivat reflecteix POT canònic; no editar M2 independentment",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Authority",
+      "scenario": "POT ratificat inferior OVR nou",
+      "expected": "Preservar i registrar conflicte, no corregir silenciosament",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "protect-below-floor",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Historic",
+      "scenario": "POT 95 sense contrast extraordinari",
+      "expected": "Abstenir-se de punt",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Reserved",
+      "scenario": "POT 97",
+      "expected": "Només ratificació extraordinària específica",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "protect97",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Unknown",
+      "scenario": "OVR sense punt",
+      "expected": "No POT puntual computacional",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "unknown-ovr",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Scenarios",
+      "scenario": "Escenaris incomplets",
+      "expected": "No inferir nivell actual com sostre",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "no-scenarios",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Order",
+      "scenario": "Pics conservador > referència",
+      "expected": "Revisió",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "order",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Evidence",
+      "scenario": "Mateixa font reetiquetada",
+      "expected": "No independència fictícia",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "test-pot-assignment",
+        "test": "relabel",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    },
+    {
+      "id": "R55-Expert",
+      "scenario": "Expert discrepa del model",
+      "expected": "No mitjana automàtica",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "source": "phase-05-5-cases.json",
+      "technicalAnalogy": {
+        "suite": "integral",
+        "test": "pot-expert-disagreement",
+        "status": "PASSED_RECORDED"
+      },
+      "coverage": "PARTIAL_TECHNICAL_ANALOGY",
+      "semanticExecution": false
+    }
+  ],
+  "method": "Conservative explicit analogies only, verified by recorded test ID and pass flag. No full semantic equivalence or independent empirical test claimed."
+}
