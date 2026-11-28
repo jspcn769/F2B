@@ -1,0 +1,89 @@
+{
+  "config": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+  "pins": [
+    {
+      "path": "calibration/phase-03-2-identities.json",
+      "expected": "fd148855ce991fcfc526887862b534ce56b1015a",
+      "actual": "fd148855ce991fcfc526887862b534ce56b1015a",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-3-identities.json",
+      "expected": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+      "actual": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-4-comparison.json",
+      "expected": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+      "actual": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-5-fit.json",
+      "expected": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "actual": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-2-review.json",
+      "expected": "e733b2da67f4a6f87ae5dd72e89c7be994de9893",
+      "actual": "e733b2da67f4a6f87ae5dd72e89c7be994de9893",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-3-review.json",
+      "expected": "55ed07d4ed8acc91cbed8c2a2db537e3d54d7732",
+      "actual": "55ed07d4ed8acc91cbed8c2a2db537e3d54d7732",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-4-review.json",
+      "expected": "9dfbbe273ce81f6fda768aca5c49763bb841bab6",
+      "actual": "9dfbbe273ce81f6fda768aca5c49763bb841bab6",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-5-review.json",
+      "expected": "651934dd34123c32ed52e6f92850f88fbecf3b8c",
+      "actual": "651934dd34123c32ed52e6f92850f88fbecf3b8c",
+      "pass": true
+    },
+    {
+      "path": "calibration/position-assignment-contract.json",
+      "expected": "959014901e33941efd2fac87350b0f27d922a385",
+      "actual": "959014901e33941efd2fac87350b0f27d922a385",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/position-assignment.mjs",
+      "expected": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "actual": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-2-cases.json",
+      "expected": "6be395a6e5e5fef60d21a3516d3bccca73a841ce",
+      "actual": "6be395a6e5e5fef60d21a3516d3bccca73a841ce",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-3-cases.json",
+      "expected": "9d775ee653987ca2c2cc7eac3e94c3b47f611dd5",
+      "actual": "9d775ee653987ca2c2cc7eac3e94c3b47f611dd5",
+      "pass": true
+    },
+    {
+      "path": "data/catalog/attributes.json",
+      "expected": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+      "actual": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+      "pass": true
+    },
+    {
+      "path": "calibration/reference-policy.json",
+      "expected": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "actual": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "pass": true
+    }
+  ]
+}
