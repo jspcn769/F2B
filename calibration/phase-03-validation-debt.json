@@ -1,0 +1,115 @@
+{
+  "phase": 3,
+  "status": "OPEN_TRACKED_DEBT",
+  "sources": {
+    "F2": "30eb249864c9e1b2c11a9268009d5d84d02b7544",
+    "F36": "00603ee205aedc1fdf58bfc83b3013e495d4e0be"
+  },
+  "debts": [
+    {
+      "id": "D26-01",
+      "title": "Cobertura i encert empíric",
+      "observation": "0/25 recomanacions inicials i 0/9 recontrast; encert no calculable.",
+      "owner": "F6",
+      "exitCriteria": "Mostra nova amb etiquetes admissibles, evidència suficient; registrar cobertura, acord i abstenció amb denominadors; no confondre senyal amb recomanació.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D26-02",
+      "title": "Evidència i rivals",
+      "observation": "43/1075 selectors inicials; 25/387 al subconjunt dirigit; manca contrasta de rutes rivals.",
+      "owner": "F7",
+      "exitCriteria": "Protocol d'adquisició dirigida amb oportunitats, fonts, absències justificades i revisió de sostres; aplicar en F6.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D26-03",
+      "title": "Incertesa i marge",
+      "observation": "Marge robust bloqueja totes les proves reals parcials; diagnòstic conservador.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar utilitat i abstenció amb dades suficients; si cal canvi de fórmula, proposta separada amb aprovació, versió i regressions.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D26-04",
+      "title": "Polivalència",
+      "observation": "Cap llista completa certificada; capacitat, execució i episodis independents insuficients.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar secundàries i terceres amb evidència de sostenibilitat i ratificacions explícites; mesurar acord ordenat.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D26-05",
+      "title": "Físic i excepcions",
+      "observation": "Tres discrepàncies d'alçada inicials; sensibilitat de Rodri/Foden/Doku no altera graus; C03 bases alts parcial.",
+      "owner": "F6/F7",
+      "exitCriteria": "Contrastar mesures d'etapa, incertesa, BA alts i excepcions; conservar restriccions i aprovar excepcions específiques.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D26-06",
+      "title": "Independència",
+      "observation": "Etiquetes conegudes durant recontrast, mostra de conveniència i fonts no exhaustives.",
+      "owner": "F6/F7",
+      "exitCriteria": "Separar calibratge i holdout; codificador independent sense etiqueta quan sigui possible; registrar dependència i abast. No declarar cegament si no existeix.",
+      "status": "OPEN",
+      "gate": "F8: resoldre o acceptació explícita de deute residual; no declarar validació empírica sense evidència",
+      "source": "phase-02-validation-debt.json"
+    },
+    {
+      "id": "D36-01",
+      "status": "OPEN",
+      "owner": "F6/F7",
+      "title": "Calibratge de llindars, cobertura i abstenció",
+      "exitCriteria": "Mostra real admissible i separada; mesurar cobertura, encert condicional, abstenció, cost de contrastar rivals i sensibilitat; qualsevol ajust requereix decisió explícita."
+    },
+    {
+      "id": "D36-02",
+      "status": "OPEN",
+      "owner": "F6/F7",
+      "title": "Independència real i traducció funcional",
+      "exitCriteria": "Auditar fonts, oportunitats, episodis, contradiccions i traducció; no tractar IDs diferents com a prova d'independència."
+    },
+    {
+      "id": "D36-03",
+      "status": "PARTIAL",
+      "owner": "F3.7/F7",
+      "title": "Integració i execució de runners",
+      "resolved": [
+        "Regressions F2/F3 en V8",
+        "Encadenament directe F2→F3 449/449",
+        "35 verificacions de pins"
+      ],
+      "remaining": [
+        "Execució dels runners CLI Node en checkout real"
+      ],
+      "evidence": "10b14d03d88bc9815632f991035af0d8f5996b91",
+      "exitCriteria": "Executar runners originals en Node amb dependències versionades, registrar versió Node, sortida i codi de retorn. No substituir V8 per afirmació d'execució Node."
+    },
+    {
+      "id": "D36-04",
+      "status": "OPEN",
+      "owner": "F6/F7",
+      "title": "Protecció d'etiquetes individuals d'arquetip",
+      "exitCriteria": "Allowlist de decisions explícites amb camp/temporada/etapa i identificadors, verificació de procedència i prova de protecció; cap herència des de posició."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C03",
+      "status": "PARTIAL",
+      "owner": "F6/F7"
+    }
+  ],
+  "gate": "F8 blocked until F6/F7 and explicit resolution or acceptance of residual debt; no publication or empirical validation inferred."
+}
