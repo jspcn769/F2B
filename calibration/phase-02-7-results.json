@@ -1,0 +1,1234 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.7",
+  "version": "1.0-RC1",
+  "status": "EXECUTED_IN_JS_ISOLATE",
+  "summary": {
+    "cases": 28,
+    "passed": 28,
+    "properties": 8,
+    "propertyPassed": 8,
+    "referenceLookups": 8,
+    "referenceLookupsPassed": 8
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "note": "Complete synthetic principal; candidate is not an approval.",
+      "expected": {
+        "status": "COMPUTATIONAL_CANDIDATE",
+        "computational": "COMPLETE_CANDIDATE",
+        "signal": "BA",
+        "f3": "PROVISIONAL_BRANCH_ONLY"
+      },
+      "actual": {
+        "status": "COMPUTATIONAL_CANDIDATE",
+        "computational": "COMPLETE_CANDIDATE",
+        "expert": "NOT_REQUESTED",
+        "signal": "BA",
+        "computed": [
+          "BA"
+        ],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "note": "Complete synthetic dual.",
+      "expected": {
+        "status": "COMPUTATIONAL_CANDIDATE",
+        "computational": "COMPLETE_CANDIDATE",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES"
+        ]
+      },
+      "actual": {
+        "status": "COMPUTATIONAL_CANDIDATE",
+        "computational": "COMPLETE_CANDIDATE",
+        "expert": "NOT_REQUESTED",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES"
+        ],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "note": "Third remains pending.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "TERTIARY_PENDING",
+        "computed": [
+          "BA",
+          "ES",
+          "AL"
+        ]
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "TERTIARY_PENDING",
+        "expert": "NOT_REQUESTED",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "note": "Third requires separate ratification even with expert.",
+      "expected": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "expert": "PENDING_RATIFICATION",
+        "ratification": "THIRD_POSITION:AL"
+      },
+      "actual": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "TERTIARY_PENDING",
+        "expert": "PENDING_RATIFICATION",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "comparison": "AGREE_PREFIX",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD",
+          "THIRD_POSITION:AL"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "note": "Expert can argue with partial rival coverage without changing score.",
+      "expected": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "REVIEW_REQUIRED",
+        "signal": "BA",
+        "comparison": "COMPUTATIONAL_ABSTENTION"
+      },
+      "actual": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "PENDING_RATIFICATION",
+        "signal": "BA",
+        "computed": [],
+        "comparison": "COMPUTATIONAL_ABSTENTION",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "note": "Expert chooses alternative under uncertain computational margin.",
+      "expected": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "PENDING_RATIFICATION"
+      },
+      "actual": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "PENDING_RATIFICATION",
+        "signal": "BA",
+        "computed": [],
+        "comparison": "COMPUTATIONAL_ABSTENTION",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "note": "Positive support only must not display meaningful signal.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "signal": null
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "note": "Exact leader tie not an exploratory label.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "signal": null
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C09",
+      "note": "No imputed negative evidence.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "ABSENCE_WITHOUT_OPPORTUNITY"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "ABSENCE_WITHOUT_OPPORTUNITY:I25@FIRST_LINE"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C10",
+      "note": "Evidence must match stage.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "EVIDENCE_CONTRACT"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "EVIDENCE_CONTRACT:T01:I01@INIT",
+          "EVIDENCE_LINK:I01@INIT:T01:I01@INIT",
+          "POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I01@INIT"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C11",
+      "note": "No legacy label inputs.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "FORBIDDEN_CONVERSION_INPUT"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "FORBIDDEN_CONVERSION_INPUT"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C12",
+      "note": "Evidence metadata must match.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "EVIDENCE_LINK"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "EVIDENCE_LINK:I01@INIT:T01:I01@INIT",
+          "POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I01@INIT"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C13",
+      "note": "Second must be sustainable.",
+      "expected": {
+        "expert": "INCOMPLETE_PROPOSAL",
+        "expertReason": "EXPERT_SUSTAINABILITY_UNRESOLVED:ES"
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "PRIMARY_CANDIDATE",
+        "expert": "INCOMPLETE_PROPOSAL",
+        "signal": "BA",
+        "computed": [
+          "BA"
+        ],
+        "comparison": "AGREE_PREFIX",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "EXPERT_SUSTAINABILITY_UNRESOLVED:ES"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C14",
+      "note": "Expert cannot bypass P restriction.",
+      "expected": {
+        "expert": "BLOCKED_PROPOSAL",
+        "expertReason": "PHYSICAL_EXCLUSION:P"
+      },
+      "actual": {
+        "status": "CHANNEL_DISAGREEMENT",
+        "computational": "COMPLETE_CANDIDATE",
+        "expert": "BLOCKED_PROPOSAL",
+        "signal": "BA",
+        "computed": [
+          "BA"
+        ],
+        "comparison": "DISAGREE_COMPLETE",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "PHYSICAL_EXCLUSION:P"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C15",
+      "note": "Exceptional P requires targeted review.",
+      "expected": {
+        "expert": "PENDING_RATIFICATION",
+        "ratification": "PHYSICAL_EXCEPTION:P"
+      },
+      "actual": {
+        "status": "EXPERT_PENDING_RATIFICATION",
+        "computational": "PRIMARY_CANDIDATE",
+        "expert": "PENDING_RATIFICATION",
+        "signal": "BA",
+        "computed": [
+          "BA"
+        ],
+        "comparison": "AGREE_PREFIX",
+        "protected": null,
+        "f3": "PROVISIONAL_BRANCH_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD",
+          "PHYSICAL_EXCEPTION:P"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C16",
+      "note": "Unknown height is not a resolved grade.",
+      "expected": {
+        "expert": "INCOMPLETE_PROPOSAL",
+        "expertReason": "HEIGHT_UNCERTAINTY:BA"
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "INCOMPLETE_PROPOSAL",
+        "signal": "BA",
+        "computed": [],
+        "comparison": "COMPUTATIONAL_ABSTENTION",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "HEIGHT_UNCERTAINTY:BA"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C17",
+      "note": "Complete computational candidate conflicts with expert, no precedence by score.",
+      "expected": {
+        "status": "CHANNEL_DISAGREEMENT",
+        "comparison": "DISAGREE_COMPLETE",
+        "f3": "NO_POSITION_INPUT"
+      },
+      "actual": {
+        "status": "CHANNEL_DISAGREEMENT",
+        "computational": "COMPLETE_CANDIDATE",
+        "expert": "PENDING_RATIFICATION",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES"
+        ],
+        "comparison": "DISAGREE_COMPLETE",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C18",
+      "note": "Read-only exact dossier lookup; no synthetic football claim about the named person.",
+      "expected": {
+        "status": "PROTECTED_FIELD_RETAINED",
+        "protected": [
+          "AP",
+          "P"
+        ],
+        "f3": "APPROVED_POSITION_FIELD_ONLY"
+      },
+      "actual": {
+        "status": "PROTECTED_FIELD_RETAINED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": "NOT_REQUESTED",
+        "protected": [
+          "AP",
+          "P"
+        ],
+        "f3": "APPROVED_POSITION_FIELD_ONLY",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C19",
+      "note": "Wrong season cannot inherit approval.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "protected": null
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C20",
+      "note": "Approved field protected, hypothetical conflict not a conversion.",
+      "expected": {
+        "status": "PROTECTED_FIELD_CONFLICT",
+        "protected": [
+          "AP",
+          "P"
+        ],
+        "f3": "NO_POSITION_INPUT"
+      },
+      "actual": {
+        "status": "PROTECTED_FIELD_CONFLICT",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "BLOCKED_PROPOSAL",
+        "signal": null,
+        "computed": [],
+        "comparison": "COMPUTATIONAL_ABSTENTION",
+        "protected": [
+          "AP",
+          "P"
+        ],
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "ELIGIBILITY_UNRESOLVED"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C21",
+      "note": "Caller cannot grant its own authority.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "FORBIDDEN_CONVERSION_INPUT"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "FORBIDDEN_CONVERSION_INPUT"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C22",
+      "note": "Eligibility precedes expert proposal.",
+      "expected": {
+        "status": "EXCLUDED",
+        "expert": "BLOCKED_PROPOSAL"
+      },
+      "actual": {
+        "status": "EXCLUDED",
+        "computational": "EXCLUDED",
+        "expert": "BLOCKED_PROPOSAL",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "INELIGIBLE"
+        ],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C23",
+      "note": "Assessment cannot claim higher confidence than source evidence.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "ASSESSMENT_CONFIDENCE_EXCEEDS_EVIDENCE"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "ASSESSMENT_CONFIDENCE_EXCEEDS_EVIDENCE:I05@EXEC"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C24",
+      "note": "Positive role needs actual transfer argument.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "POSITIVE_ROLE_WITHOUT_TRANSLATED_EVIDENCE:I01@INIT"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C25",
+      "note": "No duplicate positions.",
+      "expected": {
+        "expert": "BLOCKED_PROPOSAL",
+        "expertReason": "INVALID_POSITION_LIST"
+      },
+      "actual": {
+        "status": "CHANNEL_DISAGREEMENT",
+        "computational": "TERTIARY_PENDING",
+        "expert": "BLOCKED_PROPOSAL",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "comparison": "DISAGREE_PREFIX",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "INVALID_POSITION_LIST"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C26",
+      "note": "No contradictory group episode identity.",
+      "expected": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "error": "GROUP_EPISODE_CONFLICT"
+      },
+      "actual": {
+        "status": "INPUT_REVIEW_REQUIRED",
+        "computational": "NO_DIAGNOSTIC",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": null,
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [
+          "GROUP_EPISODE_CONFLICT:V02:I05@EXEC:1"
+        ],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C27",
+      "note": "Material counterevidence prevents meaningful signal.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "signal": null
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "REVIEW_REQUIRED",
+        "expert": "NOT_REQUESTED",
+        "signal": null,
+        "computed": [],
+        "comparison": "NOT_REQUESTED",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [],
+        "ratificationRequired": [],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "id": "C28",
+      "note": "Wrong route from initial C04: its support not accredited; do not certify third.",
+      "expected": {
+        "status": "REVIEW_REQUIRED",
+        "expert": "INCOMPLETE_PROPOSAL",
+        "expertReason": "EXPERT_SUSTAINABILITY_UNRESOLVED:AL",
+        "ratification": "THIRD_POSITION:AL"
+      },
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "computational": "TERTIARY_PENDING",
+        "expert": "INCOMPLETE_PROPOSAL",
+        "signal": "BA",
+        "computed": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "comparison": "AGREE_PREFIX",
+        "protected": null,
+        "f3": "NO_POSITION_INPUT",
+        "errors": [],
+        "expertReasons": [
+          "EXPERT_SUSTAINABILITY_UNRESOLVED:AL"
+        ],
+        "ratificationRequired": [
+          "EXPERT_POSITION_FIELD",
+          "THIRD_POSITION:AL"
+        ],
+        "publication": {
+          "allowed": false,
+          "bulkAllowed": false,
+          "openDebts": [
+            "D26-01",
+            "D26-02",
+            "D26-03",
+            "D26-04",
+            "D26-05",
+            "D26-06"
+          ],
+          "reason": "READ_ONLY_F2_7; F6/F7_AND_DEBT_GATE"
+        },
+        "unchanged": true
+      },
+      "pass": true
+    }
+  ],
+  "properties": [
+    {
+      "id": "no_publication",
+      "pass": true
+    },
+    {
+      "id": "all_six_debts",
+      "pass": true
+    },
+    {
+      "id": "no_input_mutation",
+      "pass": true
+    },
+    {
+      "id": "all_eight_scoped_reference_lookups",
+      "pass": true
+    },
+    {
+      "id": "frozen_diagnostic_exact",
+      "pass": true
+    },
+    {
+      "id": "research_prioritizer",
+      "pass": true
+    },
+    {
+      "id": "no_archetype_assignment",
+      "pass": true
+    },
+    {
+      "id": "f3_scope_only",
+      "pass": true
+    }
+  ],
+  "referenceLookups": [
+    {
+      "decision": "DEC-015",
+      "scope": "Eiður Guðjohnsen 2008/09",
+      "pass": true
+    },
+    {
+      "decision": "DEC-015",
+      "scope": "Gonzalo Higuaín 2008/09",
+      "pass": true
+    },
+    {
+      "decision": "DEC-015",
+      "scope": "Arjen Robben 2008/09",
+      "pass": true
+    },
+    {
+      "decision": "DEC-009",
+      "scope": "Lionel Messi 2008/09",
+      "pass": true
+    },
+    {
+      "decision": "DEC-013",
+      "scope": "Xavi Hernández 2008/09",
+      "pass": true
+    },
+    {
+      "decision": "DEC-058",
+      "scope": "Rodri 2022/23",
+      "pass": true
+    },
+    {
+      "decision": "DEC-059",
+      "scope": "Phil Foden 2020/21",
+      "pass": true
+    },
+    {
+      "decision": "DEC-060",
+      "scope": "Jérémy Doku 2023/24",
+      "pass": true
+    }
+  ],
+  "initialRun": {
+    "passed": 26,
+    "total": 27,
+    "discrepancy": "C04 used AL-CRE route with no accredited support instead of AL-PRO. Corrected fixture to AL-PRO; preserved former input as C28 negative case, no change to frozen formulas."
+  },
+  "regressionFile": "phase-02-7-regressions.json",
+  "limitations": [
+    "Synthetic and read-only identity lookup tests, not empirical validation.",
+    "Exact functions and suite re-read from repository and run in isolated JavaScript; Node CLI not executed in checkout.",
+    "Evidence provenance and adequacy are structurally checked, not independently verified; human review required.",
+    "Expert testimony allocation is conservative by position order; alternate valid allocations may need review.",
+    "No trusted ratification/write integration yet; all output read-only. F6/F7 outstanding."
+  ]
+}
