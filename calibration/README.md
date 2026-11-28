@@ -170,3 +170,6 @@ DEC-141–144; 13 blobs verificats. [Revisió](phase-05-6-review.json) · [Entra
 
 ## F5.7 · Tancament aprovat 2026-11-29
 DEC-145–148; 8 blobs verificats. [Revisió](phase-05-7-review.json) · [Sistema mestre](RATING_SYSTEM.md) · [Deutes](phase-05-validation-debt.json) · [Entrada F6](phase-06-entry.md). F5.7 i F5 CLOSED_WITH_TRACKED_DEBT; Rating System 1.0 APPROVED. F6 PLANNING per ordre explícita: pla detallat abans d'executar; F6.1 NOT_STARTED. 24 entrades de deute vinculades; cap publicació.
+
+## F6 · Pla director 0.1 — PROPOSED
+[Pla detallat](GOLDEN_DATASET_PLAN.md) · [Configuració candidata](phase-06-plan.json). F6 PLANNING, F6.1–6.7 NOT_STARTED. Proposta de dimensionament 180 grups de jugador, 220 expedients, 30 casos límit potencialment solapats; partició per grup, independència i congelació; F6.2 confirmarà segons evidència. P6-01–04 pendents. No recollida ni etiquetatge, no publicació.

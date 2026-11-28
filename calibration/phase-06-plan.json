@@ -1,0 +1,100 @@
+{
+  "phase": 6,
+  "version": "0.1",
+  "status": "PROPOSED",
+  "execution": "NOT_STARTED",
+  "authority": "DEC-145–148",
+  "sourceApproval": {
+    "date": "2026-11-29",
+    "source": "A57-01–04 aprovats explícitament; observacions cap; desenvolupar detalladament el pla F6 abans d'executar",
+    "verifiedPins": {
+      "calibration/RATING_SYSTEM.md": "a6c9dbd1cf4da7b327b125e1a00127a0f975a745",
+      "calibration/conflict-register.json": "602126500cc935173d91f7abea7a5d001d96f0cb",
+      "calibration/phase-00-gaps.json": "b4ef9d6da612bed8fc8accfac5f027dc808468fc",
+      "calibration/phase-05-7-case-traceability.json": "092fa5c75ee9a36b3b8c4380f5652459ca570499",
+      "calibration/phase-05-7-consolidation.json": "539cc063036d532ce479d5c4f0a31074e89b984b",
+      "calibration/phase-05-7-replay.json": "0fe2878bdf62d3f2bd5c83648599f03e08f1858d",
+      "calibration/phase-05-validation-debt.json": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf",
+      "calibration/phase-06-entry.md": "0843d5917d82f546a77100abde20729204a4d32d"
+    },
+    "scope": "Tancament normatiu i tècnic amb deutes registrats; F6 planificació autoritzada, execució no iniciada; no validació empírica ni publicació"
+  },
+  "proposal": {
+    "uniquePlayers": 180,
+    "dossiers": 220,
+    "challengeCases": 30,
+    "challengeMayOverlap": true,
+    "developmentPilot": [
+      20,
+      25
+    ],
+    "constrainedMinimum": 120,
+    "splitByPlayerGroup": {
+      "calibration": 108,
+      "development": 27,
+      "holdout": 45
+    },
+    "splitStatus": "PROPOSED_F6_2_CONFIRM",
+    "knownReferenceHoldoutEligible": false,
+    "holdoutReuseForFitting": false
+  },
+  "subphases": [
+    {
+      "name": "6.1 inventory",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.2 sampling",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.3 dossiers",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.4 labels",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.5 freeze",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.6 contrast",
+      "status": "NOT_STARTED"
+    },
+    {
+      "name": "6.7 consolidation",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P6-01",
+      "title": "Arquitectura i abast",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "P6-02",
+      "title": "Dimensionament i mostreig",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "P6-03",
+      "title": "Independència, etiquetatge i partició",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "P6-04",
+      "title": "Proves, deutes i gates",
+      "status": "PROPOSED"
+    }
+  ],
+  "limitations": [
+    "No labels or evidence acquired",
+    "No claim of independent reviewers",
+    "Target sample size and splits proposed, not statistical power calculation",
+    "No empirical result, native Node CLI pending",
+    "No change to frozen F5 deliverables"
+  ]
+}
