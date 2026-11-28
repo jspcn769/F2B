@@ -22,8 +22,11 @@ APPROVED: decisió explícita; REVIEWED: referència revisada; DRAFT: proposta; 
 [Principis universals](UNIVERSAL_PRINCIPLES.md) · [27 regles](universal-rules.json) · [27 casos d'acceptació](phase-01-acceptance-cases.json) · [6 grups aprovats](phase-01-review.json). 7 regles heretades i 20 aprovades explícitament (DEC-034–039), P01–P06 sense observacions. C01/G03 resolts en precedència general; C02/C03/C10 pendents F2. F1 tancada documentalment i F2 preparada. No s'han executat proves esportives ni compilació.
 
 ## Fase 2 · IN_PROGRESS
-[Contracte d'entrada F2](phase-02-entry.md). Bloc 2.1 aprovat (DEC-040); bloc 2.2 parcialment aprovat; la matriu completa encara no està aprovada.
+[Contracte d'entrada F2](phase-02-entry.md). Bloc 2.1 aprovat (DEC-040); bloc 2.2 aprovat i tancat; la matriu completa encara no està aprovada.
 
-[Identitats posicionals](POSITION_IDENTITIES.md) · [5 posicions, 10 fronteres, 75 codis referenciats](position-identities.json) · [18 referències confirmades i 12 casos sintètics](phase-02-1-cases.json). F2.1 APPROVED (DEC-040), F2.2 PARTIALLY_APPROVED; cap canvi de fitxes. Validació final de la matriu a F2.7.
+[Identitats posicionals](POSITION_IDENTITIES.md) · [5 posicions, 10 fronteres, 75 codis referenciats](position-identities.json) · [18 referències confirmades i 12 casos sintètics](phase-02-1-cases.json). F2.1 APPROVED (DEC-040), F2.2 CLOSED; cap canvi de fitxes. Validació final de la matriu a F2.7.
 
-[Viabilitat física](PHYSICAL_VIABILITY.md) · [matriu parcialment aprovada](physical-matrix.json) · [auditoria de 594 assignacions](phase-02-2-audit.json). Restricció P aprovada DEC-042, franges DEC-041, pes contextual DEC-043. Auditoria RC1: 65 E/R, cap X. C02/C10 resolts; C03/G04 parcials. [Validació parcial](phase-02-2-review.json): F04 REVIEW_REQUIRED, observació literal «No vs» pendent aclariment. F2.2 no tancada; F2.3 pendent.
+[Viabilitat física](PHYSICAL_VIABILITY.md) · [matriu aprovada](physical-matrix.json) · [auditoria de 594 assignacions](phase-02-2-audit.json). Restricció P aprovada DEC-042, franges DEC-041, pes contextual DEC-043. Auditoria RC1: 65 E/R, cap X. C02/C10/G04 resolts; C03 parcial. [Validació final](phase-02-2-review.json): F01–F04 aprovats (DEC-041–044). F2.3 READY.
+
+## Política transversal de referències (DEC-045)
+[reference-policy.json](reference-policy.json): només camps de conversions explícitament validades com a exemples positius. Proves antigues i conversions provisionals són exclusivament material d'auditoria/recalibratge. La llista inicial conservadora conté 18 camps amb decisió documentada, no és exhaustiva. Els 39 flags de confirmació no equivalen a 39 aprovacions documentades. Aplica també a les referències il·lustratives de documents anteriors: no reutilitzar si no compleixen la política. No s'alteren fitxes ni catàlegs.
