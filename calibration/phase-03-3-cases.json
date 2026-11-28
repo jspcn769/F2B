@@ -1,0 +1,953 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.3",
+  "status": "REVIEW_REQUIRED",
+  "identityBlob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+  "execution": "SPECIFICATION_ONLY_NO_CLASSIFIER",
+  "checks": {
+    "uniqueCases": true,
+    "coverage": true,
+    "synthetic": true,
+    "validTargets": true,
+    "all75": true,
+    "globalEdges": true,
+    "globalReferences": true
+  },
+  "cases": [
+    {
+      "id": "AL-01-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra tall llarg o diagonal i forçar protecció anticipada; context: defensa establerta, espai darrere ajuda i passador.",
+      "expected": {
+        "candidate": "AL-01",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-01-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep al peu i supera immediatament el marcador, sense amenaça profunda prèvia.",
+      "expected": {
+        "doNotCertify": "AL-01",
+        "rivalToInvestigate": "AL-09",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-02-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra conduir distància mitjana o llarga i protegir trajectòria; context: carrils de progressió i oposició lateral.",
+      "expected": {
+        "candidate": "AL-02",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-02-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep estàtic i guanya un aïllament per joc de peus sense conducció progressiva.",
+      "expected": {
+        "doNotCertify": "AL-02",
+        "rivalToInvestigate": "AL-05",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-03-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra sincronitzar salt i finalitzar recepció aèria; context: passades altes i oportunitats reals d'acabament.",
+      "expected": {
+        "candidate": "AL-03",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-03-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Anticipa rebots llargs i captura sense ser diana de passada aèria.",
+      "expected": {
+        "doNotCertify": "AL-03",
+        "rivalToInvestigate": "AL-12",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-04-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra finalitzar recepció i crear amb bot i atacar interior; context: defenses diverses i oportunitats de finalització.",
+      "expected": {
+        "candidate": "AL-04",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-04-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Genera ocasions sobretot desbordant i passant quan arriba ajuda.",
+      "expected": {
+        "doNotCertify": "AL-04",
+        "rivalToInvestigate": "AL-14",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-05-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra fixar amb cos i superar amb peus; context: emparellaments identificables i espai de duel.",
+      "expected": {
+        "candidate": "AL-05",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-05-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Guanya rebots disputats i ajudes interiors però no busca aïllaments.",
+      "expected": {
+        "doNotCertify": "AL-05",
+        "rivalToInvestigate": "AL-13",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-06-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra córrer ala i oferir recepció intermèdia o finalització; context: canvis de possessió amb diverses opcions de cursa.",
+      "expected": {
+        "candidate": "AL-06",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-06-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Corre sempre per rebre i acabar, sense aportar enllaç ni redistribució.",
+      "expected": {
+        "doNotCertify": "AL-06",
+        "rivalToInvestigate": "ES-07",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-07-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra detectar desplaçament i atacar segona via; context: primera amenaça observable i defensa desplaçada.",
+      "expected": {
+        "candidate": "AL-07",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-07-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Acaba únicament com a segon receptor sense assumir nova via d'atac.",
+      "expected": {
+        "doNotCertify": "AL-07",
+        "rivalToInvestigate": "ES-14",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-08-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra assumir iniciativa i distribuir des del perímetre; context: possessions amb base compartint o cedint iniciativa.",
+      "expected": {
+        "candidate": "AL-08",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-08-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Necessita superar primer el defensor per generar una passada útil.",
+      "expected": {
+        "doNotCertify": "AL-08",
+        "rivalToInvestigate": "AL-14",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-09-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra orientar recepció i atacar primer interval; context: recepcions amb ajuda encara no col·locada.",
+      "expected": {
+        "candidate": "AL-09",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-09-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Conducció prolongada protegint pilota davant càrrega lateral.",
+      "expected": {
+        "doNotCertify": "AL-09",
+        "rivalToInvestigate": "AL-02",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-10-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra ocupar cantonada o banda i donar sortida curta; context: atac posicional amb amplitud i opcions de suport.",
+      "expected": {
+        "candidate": "AL-10",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-10-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "El seu valor exterior depèn gairebé només del llançament de recepció.",
+      "expected": {
+        "doNotCertify": "AL-10",
+        "rivalToInvestigate": "ES-02",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-11-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra assumir marca recurrent i complir funció ofensiva útil; context: rivals diferents, possessions completes a banda i banda.",
+      "expected": {
+        "candidate": "AL-11",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-11-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Canvia entre tres papers ofensius segons quintet però no acredita defensa exigent.",
+      "expected": {
+        "doNotCertify": "AL-11",
+        "rivalToInvestigate": "AL-15",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-12-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra llegir trajectòria i arribar a captura; context: tirs, trajectòries i responsabilitat de balanç.",
+      "expected": {
+        "candidate": "AL-12",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-12-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep passades altes per acabar però no anticipa pilotes després del tir.",
+      "expected": {
+        "doNotCertify": "AL-12",
+        "rivalToInvestigate": "AL-03",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-13-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra sostenir recepció disputada i intervenir en rebot i ajuda; context: accions disputades en atac i defensa.",
+      "expected": {
+        "candidate": "AL-13",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-13-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Ataca una marca concreta amb força però no aporta contacte en defensa ni rebot.",
+      "expected": {
+        "doNotCertify": "AL-13",
+        "rivalToInvestigate": "AL-05",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-14-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra superar marcador i manipular segona ajuda; context: duels amb cobertura i opcions de resolució.",
+      "expected": {
+        "candidate": "AL-14",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-14-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Distribueix des de l'ala mitjançant lectures i passades sense superar marcador.",
+      "expected": {
+        "doNotCertify": "AL-14",
+        "rivalToInvestigate": "AL-08",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AL-15-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AL establerta i viable. En episodis representatius mostra executar papers diversos i ajustar-se a quintet; context: quintets i sistemes contrastats amb oportunitat.",
+      "expected": {
+        "candidate": "AL-15",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AL-15-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Assumeix sempre la mateixa funció ofensiva i marca exigent, sense evidència d'altres papers.",
+      "expected": {
+        "doNotCertify": "AL-15",
+        "rivalToInvestigate": "AL-11",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-01-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra segellar defensor i mantenir posició; context: duels de posició amb responsabilitat AP acreditada.",
+      "expected": {
+        "candidate": "AP-01",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-01-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És referència central de cinc i sosté duel interior primari, no segon interior.",
+      "expected": {
+        "doNotCertify": "AP-01",
+        "rivalToInvestigate": "P-04",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-02-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra ajudar i recuperar i córrer suport i balanç; context: transicions i possessions amb oportunitats de suport.",
+      "expected": {
+        "candidate": "AP-02",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-02-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Només destaca arribant a la segona onada ofensiva.",
+      "expected": {
+        "doNotCertify": "AP-02",
+        "rivalToInvestigate": "AP-05",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-03-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra anticipar passada curta i atacar pilota exposada; context: línies curtes, pilota exposada i cost de fallada.",
+      "expected": {
+        "candidate": "AP-03",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-03-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Tanca l'ajuda i dissuadeix tir sense intentar recuperació.",
+      "expected": {
+        "doNotCertify": "AP-03",
+        "rivalToInvestigate": "AP-07",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-04-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra rebre al colze i seleccionar i distribuir acció; context: recepcions centrals amb múltiples receptors.",
+      "expected": {
+        "candidate": "AP-04",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-04-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Fixa un defensor i descarrega de seguida sense dirigir la seqüència.",
+      "expected": {
+        "doNotCertify": "AP-04",
+        "rivalToInvestigate": "AP-11",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-05-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra llegir primera amenaça i arribar al buit; context: primera acció identificable i oportunitat de segona arribada.",
+      "expected": {
+        "candidate": "AP-05",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-05-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Arriba en marxa i finalitza amb força sense dependre d'una primera amenaça.",
+      "expected": {
+        "doNotCertify": "AP-05",
+        "rivalToInvestigate": "AP-12",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-06-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra ajustar angle i triar continuació, obertura o repetició; context: accions coordinades davant cobertures diferents.",
+      "expected": {
+        "candidate": "AP-06",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-06-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "El valor principal és convertir la recepció després de continuar cap al cèrcol.",
+      "expected": {
+        "doNotCertify": "AP-06",
+        "rivalToInvestigate": "P-07",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-07-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra tancar ajuda i recuperar espai interior; context: penetracions i talls amb responsabilitat d'ajuda.",
+      "expected": {
+        "candidate": "AP-07",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-07-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És protector primari del cèrcol i sosté la darrera línia.",
+      "expected": {
+        "doNotCertify": "AP-07",
+        "rivalToInvestigate": "P-11",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-08-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra atacar de cara i explotar marca interior; context: emparellaments interiors i exteriors reals.",
+      "expected": {
+        "candidate": "AP-08",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-08-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Principalment obre la pintura amb amenaça exterior, sense atac interior acreditat.",
+      "expected": {
+        "doNotCertify": "AP-08",
+        "rivalToInvestigate": "AP-14",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-09-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra bloquejar rival i capturar a dues cistelles; context: tirs, captures i assignacions de balanç.",
+      "expected": {
+        "candidate": "AP-09",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-09-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Concentra aportació en captures ofensives com a referència de cinc.",
+      "expected": {
+        "doNotCertify": "AP-09",
+        "rivalToInvestigate": "P-10",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-10-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra tancar espais i canviar i recuperar; context: trams AP/P documentats i viabilitat DEC-042.",
+      "expected": {
+        "candidate": "AP-10",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-10-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És cinc principal i recupera zona després de sortir, no quatre.",
+      "expected": {
+        "doNotCertify": "AP-10",
+        "rivalToInvestigate": "P-09",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-11-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra fixar defensor i decidir sortida curta; context: contacte real i receptor disponible.",
+      "expected": {
+        "candidate": "AP-11",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-11-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep al pal alt i ordena talls i canvis de costat sense fixació física central.",
+      "expected": {
+        "doNotCertify": "AP-11",
+        "rivalToInvestigate": "AP-04",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-12-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra entrar amb impuls i acabar amb oposició; context: recepcions en marxa i oposició real.",
+      "expected": {
+        "candidate": "AP-12",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-12-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Arriba al buit després del primer corredor i resol sense contacte com a mecanisme principal.",
+      "expected": {
+        "doNotCertify": "AP-12",
+        "rivalToInvestigate": "AP-05",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-13-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra ajustar cobertura i tornar a assignació; context: quintets i cobertures contrastats.",
+      "expected": {
+        "candidate": "AP-13",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-13-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Es manté al costat feble i tanca penetracions però no executa ajustos diversos.",
+      "expected": {
+        "doNotCertify": "AP-13",
+        "rivalToInvestigate": "AP-07",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-14-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra amenaçar tir de cara i modificar posició de marca; context: evidència de canvi de marca i responsabilitat AP.",
+      "expected": {
+        "candidate": "AP-14",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-14-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És cinc principal i obliga el protector del cèrcol rival a sortir.",
+      "expected": {
+        "doNotCertify": "AP-14",
+        "rivalToInvestigate": "P-13",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "AP-15-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP establerta i viable. En episodis representatius mostra executar papers diferents i mantenir contribució interior; context: quintets contrastats i responsabilitats reals.",
+      "expected": {
+        "candidate": "AP-15",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "AP-15-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Sosté responsabilitat principal de cinc en totes les configuracions.",
+      "expected": {
+        "doNotCertify": "AP-15",
+        "rivalToInvestigate": "P-15",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-01-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra ocupar pintura i oferir recepció recurrent; context: atac posicional i ajudes modificades per ocupació.",
+      "expected": {
+        "candidate": "P-01",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-01-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Guanya espai pel cos i bloqueja rebot però no és diana recurrent d'atac.",
+      "expected": {
+        "doNotCertify": "P-01",
+        "rivalToInvestigate": "P-04",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-02-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra protegir pilota i acabar malgrat contacte; context: recepcions comparables amb i sense oposició.",
+      "expected": {
+        "candidate": "P-02",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-02-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Guanya posició i bloqueja rebot repetidament però no finalitza sota contacte.",
+      "expected": {
+        "doNotCertify": "P-02",
+        "rivalToInvestigate": "P-04",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-03-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra oferir diana alta i capturar o acabar en alçada; context: oportunitats de recepció alta i captures.",
+      "expected": {
+        "candidate": "P-03",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-03-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Protegeix l'anella amb posicionament i altera tirs sense ser diana aèria.",
+      "expected": {
+        "doNotCertify": "P-03",
+        "rivalToInvestigate": "P-11",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-04-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra segellar abans de rebre i sostenir posició i bloqueig; context: duels abans i després de recepció.",
+      "expected": {
+        "candidate": "P-04",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-04-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Acaba recepcions pròximes amb contacte però no domina posició prèvia.",
+      "expected": {
+        "doNotCertify": "P-04",
+        "rivalToInvestigate": "P-02",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-05-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra rebre com a node i distribuir i reorganitzar; context: recepcions recurrents amb opcions múltiples.",
+      "expected": {
+        "candidate": "P-05",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-05-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep en superioritat i descarrega de seguida sense sostenir direcció.",
+      "expected": {
+        "doNotCertify": "P-05",
+        "rivalToInvestigate": "P-06",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-06-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra rebre en superioritat i trobar sortida ràpida; context: ajuda compromesa i receptor disponible.",
+      "expected": {
+        "candidate": "P-06",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-06-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És node de distribució que decideix diverses accions fins i tot sense superioritat prèvia.",
+      "expected": {
+        "doNotCertify": "P-06",
+        "rivalToInvestigate": "P-05",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-07-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra coordinar blocatge i continuar i acabar; context: accions coordinades i oportunitats de continuació.",
+      "expected": {
+        "candidate": "P-07",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-07-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep en continuació curta i genera el tir d'un company amb passada immediata.",
+      "expected": {
+        "doNotCertify": "P-07",
+        "rivalToInvestigate": "P-06",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-08-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra protegir d'esquena i girar o fintar per acabar; context: recepcions d'esquena amb defensor i opcions de gir.",
+      "expected": {
+        "candidate": "P-08",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-08-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Fixa la defensa i rep passades pròximes sense crear tirs amb girs o fintes.",
+      "expected": {
+        "doNotCertify": "P-08",
+        "rivalToInvestigate": "P-01",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-09-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra sortir i recuperar zona i intervenir fora de pintura; context: trams de cinc amb sortides i recuperacions.",
+      "expected": {
+        "candidate": "P-09",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-09-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "És quatre principal i només assumeix cinc en configuracions específiques.",
+      "expected": {
+        "doNotCertify": "P-09",
+        "rivalToInvestigate": "AP-10",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-10-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra atacar captura ofensiva i prolongar possessió; context: tirs fallats i oportunitats de segona possessió.",
+      "expected": {
+        "candidate": "P-10",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-10-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "El valor de rebot es distribueix entre dues cistelles des d'AP.",
+      "expected": {
+        "doNotCertify": "P-10",
+        "rivalToInvestigate": "AP-09",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-11-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra ocupar última barrera i llegir penetració i tall; context: penetracions amb responsabilitat de darrera línia.",
+      "expected": {
+        "candidate": "P-11",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-11-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Tanca costat feble com a quatre mentre un altre jugador protegeix l'anella.",
+      "expected": {
+        "doNotCertify": "P-11",
+        "rivalToInvestigate": "AP-07",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-12-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra córrer carril central i oferir diana primerenca; context: canvis de possessió i replegament rival.",
+      "expected": {
+        "candidate": "P-12",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-12-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Surt a defensar i recupera zona en mitja pista però no lidera arribades primerenques.",
+      "expected": {
+        "doNotCertify": "P-12",
+        "rivalToInvestigate": "P-09",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-13-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra amenaçar tir exterior i forçar sortida del protector; context: marca del protector i canvi observable de posició.",
+      "expected": {
+        "candidate": "P-13",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-13-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Obre la pintura des d'AP però el protector principal rival continua dins.",
+      "expected": {
+        "doNotCertify": "P-13",
+        "rivalToInvestigate": "AP-14",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-14-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra blocar i segellar rebot i cobrir i coordinar; context: possessions completes amb efecte sobre companys.",
+      "expected": {
+        "candidate": "P-14",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-14-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "La seva aportació central és alterar tirs interiors, sense altres suports acreditats.",
+      "expected": {
+        "doNotCertify": "P-14",
+        "rivalToInvestigate": "P-11",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "P-15-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal P establerta i viable. En episodis representatius mostra executar responsabilitats diverses de cinc i adaptar cobertura i atac; context: sistemes contrastats amb responsabilitat P real.",
+      "expected": {
+        "candidate": "P-15",
+        "condition": "Només si recurrència i rivals contrastats; no certificació automàtica."
+      }
+    },
+    {
+      "id": "P-15-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Adapta papers de quatre però no acredita responsabilitat principal de cinc.",
+      "expected": {
+        "doNotCertify": "P-15",
+        "rivalToInvestigate": "AP-15",
+        "condition": "Verificar posició i evidència abans de qualsevol proposta."
+      }
+    },
+    {
+      "id": "F33-GATE-01",
+      "type": "SYNTHETIC",
+      "scenario": "Alçada F2B 194 cm; mecanisme de protecció primària del cèrcol.",
+      "expected": {
+        "outcome": "P_EXCLUDED"
+      }
+    },
+    {
+      "id": "F33-GATE-02",
+      "type": "SYNTHETIC",
+      "scenario": "Alçada F2B 195 cm; mecanisme P-11 aparent.",
+      "expected": {
+        "outcome": "P_EXCEPTION_REVIEW"
+      }
+    },
+    {
+      "id": "F33-GATE-03",
+      "type": "SYNTHETIC",
+      "scenario": "Alçada F2B 197 cm; AP-10 amb trams P proposats.",
+      "expected": {
+        "outcome": "P_EXCEPTION_REVIEW"
+      }
+    },
+    {
+      "id": "F33-GATE-04",
+      "type": "SYNTHETIC",
+      "scenario": "Alçada F2B 198 cm; cap evidència funcional de cinc.",
+      "expected": {
+        "outcome": "PHYSICALLY_VIABLE_NOT_CERTIFIED"
+      }
+    },
+    {
+      "id": "F33-GATE-05",
+      "type": "SYNTHETIC",
+      "scenario": "Alçada F2B 200 cm; cap evidència de funció principal P.",
+      "expected": {
+        "outcome": "NATURAL_PHYSICAL_BAND_NOT_CERTIFIED"
+      }
+    },
+    {
+      "id": "F33-GATE-06",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP provisional; evidència d'espaiat exterior.",
+      "expected": {
+        "outcome": "PROVISIONAL_ONLY"
+      }
+    },
+    {
+      "id": "F33-GATE-07",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal AP/P en conflicte; mecanisme de mobilitat interior.",
+      "expected": {
+        "outcome": "NO_OPERATIONAL_ENTRY"
+      }
+    },
+    {
+      "id": "F33-ABSTAIN-01",
+      "type": "SYNTHETIC",
+      "scenario": "AL-06 i ES-07: només punts en transició; no es coneix qui inicia o amplia opcions.",
+      "expected": {
+        "outcome": "ABSTAIN"
+      }
+    },
+    {
+      "id": "F33-ABSTAIN-02",
+      "type": "SYNTHETIC",
+      "scenario": "OVR elevat i gran alçada, sense diversitat funcional observada.",
+      "expected": {
+        "outcome": "ABSTAIN"
+      }
+    },
+    {
+      "id": "F33-ABSTAIN-03",
+      "type": "SYNTHETIC",
+      "scenario": "AP-07 i P-11: dissuasió interior sense responsabilitat de darrera línia documentada.",
+      "expected": {
+        "outcome": "ABSTAIN"
+      }
+    }
+  ]
+}
