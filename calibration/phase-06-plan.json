@@ -1,8 +1,8 @@
 {
   "phase": 6,
-  "version": "0.1",
-  "status": "PROPOSED",
-  "execution": "NOT_STARTED",
+  "version": "1.0",
+  "status": "APPROVED",
+  "execution": "F6.1_READY",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -41,7 +41,7 @@
   "subphases": [
     {
       "name": "6.1 inventory",
-      "status": "NOT_STARTED"
+      "status": "READY"
     },
     {
       "name": "6.2 sampling",
@@ -72,22 +72,30 @@
     {
       "id": "P6-01",
       "title": "Arquitectura i abast",
-      "status": "PROPOSED"
+      "status": "APPROVED",
+      "decisionId": "DEC-149",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "P6-02",
       "title": "Dimensionament i mostreig",
-      "status": "PROPOSED"
+      "status": "APPROVED",
+      "decisionId": "DEC-150",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "P6-03",
       "title": "Independència, etiquetatge i partició",
-      "status": "PROPOSED"
+      "status": "APPROVED",
+      "decisionId": "DEC-151",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "P6-04",
       "title": "Proves, deutes i gates",
-      "status": "PROPOSED"
+      "status": "APPROVED",
+      "decisionId": "DEC-152",
+      "approvedAt": "2026-11-29"
     }
   ],
   "limitations": [
@@ -96,5 +104,14 @@
     "Target sample size and splits proposed, not statistical power calculation",
     "No empirical result, native Node CLI pending",
     "No change to frozen F5 deliverables"
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-29",
+    "source": "P6-01–04 aprovats explícitament; observacions cap; executar íntegrament F6.1",
+    "pins": {
+      "calibration/phase-06-plan.json": "d3fb7f13e7cf36329a870d3bb8b026afed4e62f4",
+      "calibration/GOLDEN_DATASET_PLAN.md": "b35cb397a0de4d4fe82b029ac821e918ce604b5d"
+    },
+    "scope": "Dimensionament orientatiu subjecte F6.2; autorització F6.1, no recollida massiva ni etiquetatge"
+  }
 }

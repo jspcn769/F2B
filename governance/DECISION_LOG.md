@@ -342,3 +342,10 @@ Sis blobs verificats i preservats. F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 51
 - DEC-147 — A57-03 Conflictes, deutes i governança de tancament: APPROVED.
 - DEC-148 — A57-04 Tancament de la Fase 5 i entrada al Golden Dataset: APPROVED.
 8 blobs verificats i preservats; 34 lliurables històrics i 42 pins d'integració intactes. 331 comprovacions F5.7 registrades i 3365 regressions F5.6 verificades documentalment; no reexecució en aquest tancament. F5.7 i F5 CLOSED_WITH_TRACKED_DEBT. 16 deutes heretats + 8 línies residuals vinculades. F6 PLANNING: desenvolupar pla detallat abans d'executar; F6.1 NOT_STARTED. No publicació ni validació empírica.
+
+## CCS · Pla director F6 — aprovació explícita 2026-11-29
+- DEC-149 — P6-01 Arquitectura i abast: APPROVED.
+- DEC-150 — P6-02 Dimensionament i mostreig: APPROVED.
+- DEC-151 — P6-03 Independència, etiquetatge i partició: APPROVED.
+- DEC-152 — P6-04 Proves, deutes i gates: APPROVED.
+Pla 1.0 aprovat; 180 jugadors/220 expedients objectiu orientatiu, particions per grup a ratificar F6.2. F6 IN_PROGRESS; F6.1 READY. Sense noves etiquetes individuals ni publicació.

@@ -9,7 +9,7 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
 | 4 | 36 atributs | CLOSED_WITH_TRACKED_DEBT | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | CLOSED_WITH_TRACKED_DEBT | Rating System 1.0 aprovat; contrast empíric F6/F7 pendent |
-| 6 | Golden Dataset | PLANNING | Referències revisades i conjunt de prova separat; execució encara no iniciada |
+| 6 | Golden Dataset | IN_PROGRESS | Pla aprovat; F6.1 inventari autoritzat |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
 | 8 | Recalibratge 2008/09 | PENDING | 324 participacions revisades, regressions i artefacte regenerat |
 ## Governança
@@ -173,3 +173,6 @@ DEC-145–148; 8 blobs verificats. [Revisió](phase-05-7-review.json) · [Sistem
 
 ## F6 · Pla director 0.1 — PROPOSED
 [Pla detallat](GOLDEN_DATASET_PLAN.md) · [Configuració candidata](phase-06-plan.json). F6 PLANNING, F6.1–6.7 NOT_STARTED. Proposta de dimensionament 180 grups de jugador, 220 expedients, 30 casos límit potencialment solapats; partició per grup, independència i congelació; F6.2 confirmarà segons evidència. P6-01–04 pendents. No recollida ni etiquetatge, no publicació.
+
+## Pla director F6 · APPROVED 2026-11-29
+DEC-149–152; [pla](GOLDEN_DATASET_PLAN.md) i [configuració](phase-06-plan.json). F6.1 READY; F6.2–6.7 NOT_STARTED. No canvis de fitxes.
