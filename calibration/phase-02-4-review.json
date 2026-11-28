@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.4",
+  "version": "1.0",
+  "status": "APPROVED",
+  "date": "2026-11-28",
+  "source": "Explicit user validation in ChatGPT: Q01–Q04 all approved, no observations",
+  "observations": null,
+  "groups": [
+    {
+      "id": "Q01",
+      "title": "Escala i centralitat",
+      "scope": "0–100, mapping ordinal i separació de qualitat/confiança.",
+      "status": "APPROVED",
+      "decisionId": "DEC-050",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "Q02",
+      "title": "Agregació de rutes i context",
+      "scope": "75/25, max de parells independents, max de rutes i contextos.",
+      "status": "APPROVED",
+      "decisionId": "DEC-051",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "Q03",
+      "title": "Viabilitat i incertesa",
+      "scope": "Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció.",
+      "status": "APPROVED",
+      "decisionId": "DEC-052",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "Q04",
+      "title": "Prototip i proves",
+      "scope": "Contracte de sortida, proves sintètiques, sensibilitat i límits.",
+      "status": "APPROVED",
+      "decisionId": "DEC-053",
+      "approvedAt": "2026-11-28"
+    }
+  ],
+  "scope": "Approved scoring specification and prototype, not empirical accuracy or final full positional system",
+  "tests": {
+    "routeRefs": true,
+    "cases": 28,
+    "passed": 28,
+    "primary": 15,
+    "review": 13,
+    "properties": 23,
+    "propertyPassed": 23,
+    "sensitivityCombinations": 9,
+    "sensitivitySame": 249,
+    "sensitivityTotal": 252,
+    "readbackVerified": true
+  },
+  "limitations": [
+    "Synthetic cases, not independent empirical holdout",
+    "Node runner not executed in repository checkout",
+    "Upstream evidence/context coding and alternative sustainability not yet fully implemented"
+  ],
+  "referencePolicy": "DEC-045",
+  "closure": "CLOSED; F2.5 READY"
+}
