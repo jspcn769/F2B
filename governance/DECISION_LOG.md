@@ -208,3 +208,13 @@ Font: A33-01–04 aprovats; observacions cap.
 | DEC-080 | A33-04: Fronteres, casos i continuïtat | APPROVED | 45 prioritats dirigides, 100 casos especificats no executats, limitacions i pas a F3.4. |
 
 F3.3 CLOSED; F3.4 READY. [Revisió](../calibration/phase-03-3-review.json). Sis blobs d'entrega F3.2/F3.3 verificats i preservats. 75 identitats metodològiques aprovades, 164 casos especificats, no validació empírica. D26-01–06 oberts, C03 PARTIAL; cap canvi de catàlegs ni fitxes.
+
+## CCS · Fase 3.4 — aprovació explícita 2026-11-28
+A34-01–04 aprovats; usuari autoritza execució directa F3.5.
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-081 | A34-01 Semàntica | APPROVED | Cinc dimensions i quatre graus de centralitat, no qualitat. |
+| DEC-082 | A34-02 Matriu | APPROVED | 375 cel·les, 10 originals i 365 reconstruïdes ratificades. G01 resolt per reconstrucció, originals absents. |
+| DEC-083 | A34-03 Fronteres | APPROVED | 52 parelles i col·lisions; mecanismes discriminatoris. |
+| DEC-084 | A34-04 Governança | APPROVED | Tancament F3.4 i execució F3.5; límits empírics preservats. |
+F3.4 CLOSED, F3.5 READY. Tres blobs RC1 verificats i preservats. D26-01–06 oberts; C03 PARTIAL.
