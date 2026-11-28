@@ -1,5 +1,5 @@
 # CCS Fase 2.5 — Polivalència i posicions alternatives: contracte d'entrada
-2026-11-28 · REVIEW_REQUIRED. Prototip RC1 desenvolupat i comprovat sintèticament, pendent d'aprovació.
+2026-11-28 · CLOSED. Prototip v1.0 aprovat (DEC-054–057).
 ## Entrades vinculants
 F1 (27 regles, especialment U14/U17/U22/U23/U24), F2.1 DEC-040, F2.2 DEC-041–044, F2.3 DEC-046–049, F2.4 DEC-050–053 (position-scoring.json v1.0 i prototip), DEC-045 reference-policy.json. C03 parcial. F2.4 només recomana candidat principal, no publica posicions; 28 casos sintètics i 23 invariants superats, no contrast empíric.
 ## Blocs de treball proposats
@@ -18,4 +18,4 @@ POSITION_VERSATILITY.md, position-versatility.json, prototip complementari, fixt
 Criteris explícits per una, dues o tres posicions, matriu de combinacions, mecanisme executable, proves executades i limitacions, aprovació explícita. F2.6 READY només després de tancar F2.5. C03 continua parcial fins contrast independent.
 
 ## Entrega RC1
-[Especificació](POSITION_VERSATILITY.md) · [configuració](position-versatility.json) · [casos](phase-02-5-cases.json) · [resultats](phase-02-5-results.json) · [prototip](prototype/position-versatility.mjs) · [runner](prototype/test-position-versatility.mjs). 31/31 hipòtesis i 28/28 invariants superats, 267/279 coincidències de sensibilitat; relectura i reexecució verificades. V01–V04 pendents d'aprovació. F2.6 PENDING. No contrast empíric ni canvi de fitxes; C03 parcial.
+[Especificació](POSITION_VERSATILITY.md) · [configuració](position-versatility.json) · [casos](phase-02-5-cases.json) · [resultats](phase-02-5-results.json) · [prototip](prototype/position-versatility.mjs) · [runner](prototype/test-position-versatility.mjs). 31/31 hipòtesis i 28/28 invariants superats, 267/279 coincidències de sensibilitat; relectura i reexecució verificades. V01–V04 aprovats sense observacions. [Validació](phase-02-5-review.json). F2.6 READY. No contrast empíric ni canvi de fitxes; C03 parcial.
