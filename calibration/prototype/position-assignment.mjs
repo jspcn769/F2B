@@ -69,7 +69,7 @@ export function assignPosition(profile,expert,deps){
     const fresh=admissible.filter(x=>!used.has(x.groupId));
     if(!fresh.some(x=>r.core.includes(x.primaryKey)))e.reasons.push("EXPERT_CORE_OR_INDEPENDENCE_MISSING:"+p);
     if(i>0){const rule=i===1?vc.secondary:vc.tertiary,usable=fresh.filter(x=>x.episodeId&&x.opportunity==="ADEQUATE"&&byKey.get(x.primaryKey)?.capacity>=vc.minimumCapacity&&byKey.get(x.primaryKey)?.execution>=vc.minimumExecution);
-     if(new Set(usable.map(x=>x.groupId)).size<rule.minimumGroups||new Set(usable.map(x=>x.episodeId)).size<rule.minimumEpisodes||new Set(usable.map(x=>x.primaryKey)).size<rule.minimumSelectors||!usable.some(x=>r.core.includes(x.primaryKey))||(i===2&&!usable.some(x=>r.support.includes(x.primaryKey))))e.reasons.push("EXPERT_SUSTAINABILITY_UNRESOLVED:"+p);
+     let witness=null;const unique=[...new Map(usable.map(x=>[x.id,x])).values()].sort((a,b)=>a.id.localeCompare(b.id));function find(start,chosen){if(witness)return;if(chosen.length===rule.minimumGroups){if(new Set(chosen.map(x=>x.episodeId)).size>=rule.minimumEpisodes&&new Set(chosen.map(x=>x.primaryKey)).size>=rule.minimumSelectors&&chosen.some(x=>r.core.includes(x.primaryKey))&&(i!==2||chosen.some(x=>r.support.includes(x.primaryKey))))witness=chosen;return;}for(let k=start;k<unique.length;k++){if(chosen.some(x=>x.groupId===unique[k].groupId))continue;find(k+1,[...chosen,unique[k]]);if(witness)return;}}find(0,[]);if(!witness)e.reasons.push("EXPERT_SUSTAINABILITY_UNRESOLVED:"+p);
     }
     for(const x of admissible)used.add(x.groupId);
    }
