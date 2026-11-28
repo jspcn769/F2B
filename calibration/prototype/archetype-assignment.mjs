@@ -17,15 +17,16 @@ export function assignArchetype(positionResult,profile,expert,deps){
  const txt=x=>typeof x==="string"&&x.trim().length>0;
  const pf=positionResult?.f3;
  const fail=(reason)=>{out.computational.reasons.push(reason);if(expert)out.expert={state:"BLOCKED_PROPOSAL",candidate:null,reasons:[reason]};return out;};
- if(!pf||!["APPROVED_POSITION_FIELD_ONLY","PROVISIONAL_BRANCH_ONLY"].includes(pf.state)||["CHANNEL_DISAGREEMENT","PROTECTED_FIELD_CONFLICT","EXCLUDED","INPUT_REVIEW_REQUIRED"].includes(positionResult.status))return fail("POSITION_GATE");
+ if(!pf||!["APPROVED_POSITION_FIELD_ONLY","PROVISIONAL_BRANCH_ONLY"].includes(pf.state)||!(pf.state==="APPROVED_POSITION_FIELD_ONLY"?positionResult.status==="PROTECTED_FIELD_RETAINED":["EXPERT_PENDING_RATIFICATION","COMPUTATIONAL_CANDIDATE"].includes(positionResult.status)))return fail("POSITION_GATE");
  const family=pf.positions?.[0];if(!["BA","ES","AL","AP","P"].includes(family)||pf.archetypePrefixes?.[0]!==family+"-")return fail("POSITION_CONTRACT");
  // F2 owns physical restrictions and exceptional-position ratification. Never override them here.
  out.family=family;out.positionStatus=pf.state;
  const scope=profile?.identity, posIdentity=positionResult.identity;
- if(!scope||!posIdentity||!["name","season","teamStage","playerId","membershipId","caseId"].every(k=>Object.hasOwn(scope,k)&&Object.hasOwn(posIdentity,k)&&scope[k]===posIdentity[k])||!txt(scope.season)||!txt(scope.teamStage))return fail("IDENTITY_SCOPE");
+ if(!scope||!posIdentity||!txt(scope.name)||!["name","season","teamStage","playerId","membershipId","caseId"].every(k=>Object.hasOwn(scope,k)&&Object.hasOwn(posIdentity,k)&&scope[k]===posIdentity[k])||!txt(scope.season)||!txt(scope.teamStage))return fail("IDENTITY_SCOPE");
  const rows=config.identities.filter(r=>r.position===family),selectors=new Map(rows.flatMap(r=>r.conditions.map(c=>[c.id,r.id]))),records=profile.evidenceRecords??[],attrs=profile.attributes??{};
  if(!Array.isArray(records)||!attrs||typeof attrs!=="object"||Array.isArray(attrs))return fail("INPUT_CONTRACT");
  for(const [k,v] of Object.entries(attrs))if(!config.attributes.includes(k)||v!=null&&(typeof v!=="number"||!Number.isFinite(v)||v<0||v>99))out.errors.push("INVALID_ATTRIBUTE:"+k);
+ if(profile.mode!==undefined&&!["SYNTHETIC_TEST","REAL_REVIEW"].includes(profile.mode))return fail("INPUT_MODE");
  const byId=new Map(),groupEpisode=new Map(),episodeGroup=new Map(),sourceEpisode=new Map(),usable=[];
  for(const r of records){
   if(!r||!txt(r.id)||!selectors.has(r.selector)||!txt(r.groupId)||!txt(r.episodeId)||!txt(r.sourceId)||!txt(r.sourceLocator)||r.season!==scope.season||r.teamStage!==scope.teamStage||!txt(r.observation)||!txt(r.sampleScope)||!["SUPPORTS","CONTRADICTS","NEUTRAL"].includes(r.polarity)||!["HIGH","MEDIUM","LOW","UNKNOWN"].includes(r.confidence)||!["ADEQUATE","INADEQUATE","UNKNOWN"].includes(r.opportunity)||!["OBSERVATION","SYNTHETIC","AUDIT_ONLY"].includes(r.kind)||!r.translation||!["zone","mechanism","responsibility","transfer","counterEvidence"].every(k=>txt(r.translation[k]))){out.errors.push("EVIDENCE_CONTRACT:"+String(r?.id));continue;}
@@ -64,13 +65,13 @@ export function assignArchetype(positionResult,profile,expert,deps){
   else{
    if(!txt(expert.author)||!txt(expert.rationale)||!txt(expert.counterEvidence)||!Array.isArray(expert.evidenceIds))reasons.push("EXPERT_CONTRACT");
    if(c.state!=="SUPPORTED")reasons.push("CORE_UNRESOLVED");
-   const links=new Set(expert.evidenceIds??[]);
+   const links=new Set(Array.isArray(expert.evidenceIds)?expert.evidenceIds:[]);
    if(!c.conditions.every(x=>x.positive.length>=2&&x.positive.every(id=>links.has(id)))||[...links].some(id=>!byId.has(id)||selectors.get(byId.get(id).selector)!==c.id||!usable.some(r=>r.id===id)))reasons.push("EXPERT_EVIDENCE_LINK");
    out.expert={state:reasons.length?"INCOMPLETE_PROPOSAL":"PENDING_RATIFICATION",candidate:c.id,reasons};
   }
  }
- out.comparison=out.expert.state!=="PENDING_RATIFICATION"?"NOT_COMPARABLE":!out.computational.candidate?"COMPUTATIONAL_ABSTENTION":out.expert.candidate===out.computational.candidate?"AGREE":"DISAGREE";
- if(out.comparison==="DISAGREE")out.status="CHANNEL_DISAGREEMENT";
+ out.comparison=out.expert.state==="NOT_REQUESTED"?"NOT_REQUESTED":out.expert.state==="BLOCKED_PROPOSAL"?"EXPERT_BLOCKED":out.expert.state!=="PENDING_RATIFICATION"?(out.computational.candidate&&out.expert.candidate!==out.computational.candidate?"UNRESOLVED_EXPERT_DISAGREEMENT":"EXPERT_INCOMPLETE"):!out.computational.candidate?"COMPUTATIONAL_ABSTENTION":out.expert.candidate===out.computational.candidate?"AGREE":"DISAGREE";
+ if(["DISAGREE","UNRESOLVED_EXPERT_DISAGREEMENT"].includes(out.comparison))out.status="CHANNEL_DISAGREEMENT";
  if(profile.mode==="SYNTHETIC_TEST")out.synthetic=true;
  return out;
 }
