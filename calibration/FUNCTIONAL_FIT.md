@@ -1,5 +1,5 @@
-# CCS Fase 2.3 — Matriu d'encaix funcional · v1.0-RC1
-2026-11-28 · REVIEW_REQUIRED. Entrades aprovades: F1, F2.1 DEC-040, F2.2 DEC-041–044, DEC-045. Font estructurada [functional-matrix.json](functional-matrix.json). No calibrar amb conversions antigues; només casos sintètics en aquesta entrega.
+# CCS Fase 2.3 — Matriu d'encaix funcional · v1.0
+2026-11-28 · APPROVED (DEC-046–049). Entrades aprovades: F1, F2.1 DEC-040, F2.2 DEC-041–044, DEC-045. Font estructurada [functional-matrix.json](functional-matrix.json). No calibrar amb conversions antigues; només casos sintètics en aquesta entrega.
 ## Objectiu
 Identificar naturalesa funcional, no nivell esportiu. Cap indicador individual determina posició. L'alçada real i restriccions F2.2 precedeixen la comparació; grau natural no obliga a assignar posició.
 ## Escales independents
@@ -159,9 +159,11 @@ Camps mínims: evidenceId, sourceId, sourceLocator, season, teamStage, observati
 6. F2.4 defines scoring, margin and handling uncertainty; F2.5 secondary/tertiary sustainability; F2.6 independent contrast.
 ## Casos i comprovacions
 [phase-02-3-cases.json](phase-02-3-cases.json): 20 perfils sintètics; s'ha executat el filtre físic aprovat, no una classificació funcional. 8 comprovacions estructurals i de guardes físiques, totes satisfactòries. Els resultats esperats són hipòtesis d'especificació, no encerts empírics. No s'han llegit conversions antigues per ajustar la matriu; no s'han verificat fonts futbolístiques externes, executat compilador ni modificat perfils.
-## Validació
+## Validació — aprovació explícita
 - M01 10 dimensions i 40 indicadors: Definicions, indicadors, fonts i controls de solapament.
 - M02 Escales separades i evidència: Centralitat, capacitat, execució, preferència, confiança i null; registre i doble recompte.
 - M03 Matriu qualitativa i rutes: 50 relacions i 15 rutes alternatives, sense pesos ni requisits absoluts.
 - M04 Protocol i incertesa: Integració F2.2, candidats, revisió i casos sintètics, DEC-045.
-F2.3 pendent d'aprovació; F2.4 després de validar. C03 continua parcial fins concretar criteris de puntuació i polivalència.
+F2.3 aprovada i tancada documentalment; F2.4 READY. C03 continua parcial fins concretar criteris de puntuació i polivalència.
+
+M01–M04 aprovats sense observacions: DEC-046–049. [Registre de validació](phase-02-3-review.json). L'aprovació de la metodologia no converteix les hipòtesis sintètiques en resultats verificats. No s'aproven pesos ni llindars de puntuació.
