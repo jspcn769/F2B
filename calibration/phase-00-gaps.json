@@ -27,9 +27,10 @@
     },
     {
       "id": "G04",
-      "status": "DRAFT",
+      "status": "PARTIAL",
       "description": "Restriccions P i justificació excepcions",
-      "targetPhase": 2
+      "targetPhase": 2,
+      "disposition": "DEC-042 aprova restricció P i franges; justificació i procediment d'excepcions F04 pendent."
     },
     {
       "id": "G05",
