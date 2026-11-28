@@ -96,3 +96,16 @@ F04 (excepcions i incertesa) queda REVIEW_REQUIRED, observació literal «No vs�
 | DEC-045 | Referències positives exclusivament de conversions explícitament validades; no usar proves antigues o conversions no validades com a exemples correctes. | APPROVED | Totes les fases CCS. Validació per camp/temporada; els flags sols no acrediten aprovació. Dades provisionals i proves antigues només per auditoria i recalibratge, no per ajustar regles com a veritat de referència. Casos sintètics i evidència futbolística independent per desenvolupar metodologia. [Política](../calibration/reference-policy.json). |
 
 L'observació anterior «No vs» i estat REVIEW_REQUIRED es mantenen com a historial superat per l'aclariment explícit. F2.2 tancada documentalment; F2.3 READY.
+
+## CCS · Fase 2.3 — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari M01–M04, tots aprovats, observacions: cap. [Especificació](../calibration/FUNCTIONAL_FIT.md) · [Matriu](../calibration/functional-matrix.json) · [Validació](../calibration/phase-02-3-review.json).
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-046 | M01: 10 dimensions i 40 indicadors | APPROVED | Definicions, indicadors, fonts i controls de solapament. |
+| DEC-047 | M02: Escales separades i evidència | APPROVED | Centralitat, capacitat, execució, preferència, confiança i null; registre i doble recompte. |
+| DEC-048 | M03: Matriu qualitativa i rutes | APPROVED | 50 relacions i 15 rutes alternatives, sense pesos ni requisits absoluts. |
+| DEC-049 | M04: Protocol i incertesa | APPROVED | Integració F2.2, candidats, revisió i casos sintètics, DEC-045. |
+
+F2.3 tancada documentalment. F2.4 READY. No s'aproven pesos, llindars de puntuació, conversions individuals ni encerts empírics. DEC-045 continua vinculant.
