@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6-B",
+  "status": "IN_PROGRESS",
+  "date": "2026-11-28",
+  "baseline": "phase-02-6-freeze.json",
+  "initialPredictionsBlob": "6de80b27b3b5ead3cd8e10dc9611a22e032eeee8",
+  "targetCases": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "B02",
+    "B08",
+    "B12",
+    "B17"
+  ],
+  "reason": "All 5 initial approved fields, 3 explicit new corrections, one central reference comparison without approved label.",
+  "rules": [
+    "No formula/config changes; no old conversion lookups.",
+    "Directed source review, not blinded; labels known and separate from executable input. Do not select role values to meet target.",
+    "Preserve prior dossiers and record individual changes; use source-level groups unless distinct match evidence, no invented opportunity, negative observations or full-season role from single action.",
+    "Contrast positive evidence and alternative-role evidence; document contradictions, incomplete evidence and context confusion. Use physical band only as approved.",
+    "Compute exact blockers and unresolved route ceilings; propose research prioritization without imputing negative evidence.",
+    "Evaluate all target cases with frozen model, preserve baseline results; do not claim empirical accuracy on post-feedback sample."
+  ]
+}
