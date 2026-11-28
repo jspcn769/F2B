@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.4",
-  "status": "REVIEW_REQUIRED",
+  "status": "APPROVED",
   "referencePolicy": "DEC-045",
   "roleMap": [
     0,
@@ -242,25 +242,45 @@
       "id": "Q01",
       "title": "Escala i centralitat",
       "scope": "0–100, mapping ordinal i separació de qualitat/confiança.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-050",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "Q02",
       "title": "Agregació de rutes i context",
       "scope": "75/25, max de parells independents, max de rutes i contextos.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-051",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "Q03",
       "title": "Viabilitat i incertesa",
       "scope": "Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-052",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "Q04",
       "title": "Prototip i proves",
       "scope": "Contracte de sortida, proves sintètiques, sensibilitat i límits.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-053",
+      "approvedAt": "2026-11-28"
     }
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "decisionIds": [
+      "DEC-050",
+      "DEC-051",
+      "DEC-052",
+      "DEC-053"
+    ],
+    "reviewFile": "phase-02-4-review.json",
+    "previousVersion": "1.0-RC1",
+    "scope": "F2.4 scoring methodology and prototype; empirical contrast F2.6"
+  }
 }
