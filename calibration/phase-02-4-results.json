@@ -418,7 +418,7 @@
       "expected": "REVIEW_REQUIRED",
       "actual": "REVIEW_REQUIRED",
       "pass": true,
-      "leading": "AL",
+      "leading": null,
       "margin": 0,
       "reasons": [
         "INSUFFICIENT_LOWER_BOUND",
@@ -681,7 +681,7 @@
       "expected": "REVIEW_REQUIRED",
       "actual": "REVIEW_REQUIRED",
       "pass": true,
-      "leading": "AL",
+      "leading": null,
       "margin": -100,
       "reasons": [
         "INSUFFICIENT_LOWER_BOUND",
@@ -801,6 +801,388 @@
           0
         ]
       ]
+    },
+    {
+      "id": "T21",
+      "expected": "BA",
+      "actual": "BA",
+      "pass": true,
+      "leading": "BA",
+      "margin": 15,
+      "reasons": [],
+      "scores": [
+        [
+          "BA",
+          "N",
+          95,
+          95
+        ],
+        [
+          "ES",
+          "N",
+          80,
+          80
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T22",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "BA",
+      "margin": 7.5,
+      "reasons": [
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "BA",
+          "N",
+          95,
+          95
+        ],
+        [
+          "ES",
+          "N",
+          87.5,
+          87.5
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T23",
+      "expected": "AL",
+      "actual": "AL",
+      "pass": true,
+      "leading": "AL",
+      "margin": 15,
+      "reasons": [],
+      "scores": [
+        [
+          "AL",
+          "N",
+          95,
+          95
+        ],
+        [
+          "ES",
+          "N",
+          80,
+          80
+        ],
+        [
+          "AP",
+          "V",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "E",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T24",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "AP",
+      "margin": 0,
+      "reasons": [
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "AP",
+          "N",
+          95,
+          95
+        ],
+        [
+          "P",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T25",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "BA",
+      "margin": 50,
+      "reasons": [
+        "INSUFFICIENT_LOWER_BOUND"
+      ],
+      "scores": [
+        [
+          "BA",
+          "N",
+          50,
+          50
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "V",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "E",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T26",
+      "expected": "BA",
+      "actual": "BA",
+      "pass": true,
+      "leading": "BA",
+      "margin": 80,
+      "reasons": [],
+      "scores": [
+        [
+          "BA",
+          "N",
+          80,
+          80
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T27",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "AL",
+      "margin": 0,
+      "reasons": [
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "AL",
+          "N",
+          80,
+          80
+        ],
+        [
+          "AP",
+          "N",
+          80,
+          80
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ],
+        [
+          "P",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T28",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "BA",
+      "margin": 8.5,
+      "reasons": [
+        "EXCEPTION_REVIEW"
+      ],
+      "scores": [
+        [
+          "BA",
+          "E",
+          93,
+          93
+        ],
+        [
+          "ES",
+          "V",
+          84.5,
+          84.5
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T29",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "AP",
+      "margin": 88,
+      "reasons": [
+        "EXCEPTION_REVIEW",
+        "EXCLUDED_FUNCTIONAL_CANDIDATE"
+      ],
+      "scores": [
+        [
+          "AP",
+          "E",
+          88,
+          88
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
     }
   ],
   "propertyTests": [
@@ -814,7 +1196,11 @@
     },
     {
       "id": "quality_invariance",
-      "pass": false
+      "pass": true
+    },
+    {
+      "id": "capacity_zero_review",
+      "pass": true
     },
     {
       "id": "monotonic_core_support",
@@ -826,6 +1212,10 @@
     },
     {
       "id": "conflict_abstains",
+      "pass": true
+    },
+    {
+      "id": "reused_evidence_conflict",
       "pass": true
     },
     {
@@ -845,11 +1235,19 @@
       "pass": true
     },
     {
+      "id": "unknown_eligibility",
+      "pass": true
+    },
+    {
       "id": "no_evidence",
       "pass": true
     },
     {
-      "id": "all_route_indicator_refs",
+      "id": "medium_interval",
+      "pass": true
+    },
+    {
+      "id": "low_confidence_interval",
       "pass": true
     },
     {
@@ -863,6 +1261,22 @@
     {
       "id": "range_invariants",
       "pass": true
+    },
+    {
+      "id": "equal_route_ceiling",
+      "pass": true
+    },
+    {
+      "id": "context_not_transfer",
+      "pass": true
+    },
+    {
+      "id": "route_max_not_sum",
+      "pass": true
+    },
+    {
+      "id": "no_automatic_secondary",
+      "pass": true
     }
   ],
   "sensitivity": [
@@ -874,9 +1288,14 @@
         "E": 6,
         "R": 11
       },
-      "sameAsBaseline": 19,
-      "total": 19,
-      "changed": []
+      "sameAsBaseline": 27,
+      "total": 28,
+      "changed": [
+        {
+          "id": "T22",
+          "actual": "BA"
+        }
+      ]
     },
     {
       "coreWeight": 0.7,
@@ -886,9 +1305,14 @@
         "E": 7,
         "R": 12
       },
-      "sameAsBaseline": 19,
-      "total": 19,
-      "changed": []
+      "sameAsBaseline": 27,
+      "total": 28,
+      "changed": [
+        {
+          "id": "T22",
+          "actual": "BA"
+        }
+      ]
     },
     {
       "coreWeight": 0.7,
@@ -898,9 +1322,14 @@
         "E": 8,
         "R": 13
       },
-      "sameAsBaseline": 19,
-      "total": 19,
-      "changed": []
+      "sameAsBaseline": 27,
+      "total": 28,
+      "changed": [
+        {
+          "id": "T22",
+          "actual": "BA"
+        }
+      ]
     },
     {
       "coreWeight": 0.75,
@@ -910,8 +1339,8 @@
         "E": 6,
         "R": 11
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     },
     {
@@ -922,8 +1351,8 @@
         "E": 7,
         "R": 12
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     },
     {
@@ -934,8 +1363,8 @@
         "E": 8,
         "R": 13
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     },
     {
@@ -946,8 +1375,8 @@
         "E": 6,
         "R": 11
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     },
     {
@@ -958,8 +1387,8 @@
         "E": 7,
         "R": 12
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     },
     {
@@ -970,8 +1399,8 @@
         "E": 8,
         "R": 13
       },
-      "sameAsBaseline": 19,
-      "total": 19,
+      "sameAsBaseline": 28,
+      "total": 28,
       "changed": []
     }
   ],
@@ -979,6 +1408,16 @@
     "No real player evaluated",
     "Hypotheses encoded by designer, not independent holdout",
     "Node runner not executed in repository checkout",
-    "Full ingestion/evidence verification and alternative sustainability deferred"
-  ]
+    "Full ingestion/evidence verification and alternative sustainability deferred",
+    "Controlled zero-filled synthetic cases explicitly assume documented absence; not evidence from real players",
+    "Context tagging and role assessment are upstream human/AI judgments; numeric prototype does not independently classify raw football evidence",
+    "Sensitivity varies core weight and penalties only; not empirical calibration"
+  ],
+  "initialRun": {
+    "casePassed": 19,
+    "caseCount": 19,
+    "propertyPassed": 14,
+    "propertyCount": 15,
+    "failed": "quality_invariance compared full route records including capacity metadata instead of score projection; corrected test compares numeric bounds and recommendation. Also removed arbitrary zero-evidence leading candidate."
+  }
 }
