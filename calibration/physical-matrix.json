@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.2",
+  "status": "DRAFT",
+  "sources": [
+    "DEC-002",
+    "DEC-003",
+    "DEC-004",
+    "DEC-036",
+    "DEC-037",
+    "POSITION_IDENTITIES.md",
+    "phase-00-historical-recovery.md",
+    "docs/POSITION_MATRIX.md (historic)"
+  ],
+  "units": {
+    "canonicalInput": "real cm",
+    "display": "F2B cm",
+    "heightOffset": 15,
+    "weightOffset": 7
+  },
+  "grades": {
+    "N": "natural height suitability; not a position assignment",
+    "V": "plausible; evidence required as usual",
+    "E": "exceptional; explicit additional functional and physical justification, review before publication",
+    "R": "rare/very exceptional; stronger case with independent evidence and explicit review; not a hard ban",
+    "X": "proposed hard exclusion, only P below 180 real; cannot override if approved without explicit decision",
+    "U": "unknown; no classification"
+  },
+  "ranges": {
+    "BA": [
+      {
+        "minRealCm": null,
+        "maxRealCm": 182,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "N",
+        "minF2bCm": null,
+        "maxF2bCm": 197
+      },
+      {
+        "minRealCm": 182,
+        "maxRealCm": 188,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "E",
+        "minF2bCm": 197,
+        "maxF2bCm": 203
+      },
+      {
+        "minRealCm": 188,
+        "maxRealCm": 194,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": 203,
+        "maxF2bCm": 209
+      },
+      {
+        "minRealCm": 194,
+        "maxRealCm": null,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": 209,
+        "maxF2bCm": null
+      }
+    ],
+    "ES": [
+      {
+        "minRealCm": null,
+        "maxRealCm": 182,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "N",
+        "minF2bCm": null,
+        "maxF2bCm": 197
+      },
+      {
+        "minRealCm": 182,
+        "maxRealCm": 188,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 197,
+        "maxF2bCm": 203
+      },
+      {
+        "minRealCm": 188,
+        "maxRealCm": 194,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "E",
+        "minF2bCm": 203,
+        "maxF2bCm": 209
+      },
+      {
+        "minRealCm": 194,
+        "maxRealCm": null,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": 209,
+        "maxF2bCm": null
+      }
+    ],
+    "AL": [
+      {
+        "minRealCm": null,
+        "maxRealCm": 174,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": null,
+        "maxF2bCm": 189
+      },
+      {
+        "minRealCm": 174,
+        "maxRealCm": 178,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 189,
+        "maxF2bCm": 193
+      },
+      {
+        "minRealCm": 178,
+        "maxRealCm": 189,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "N",
+        "minF2bCm": 193,
+        "maxF2bCm": 204
+      },
+      {
+        "minRealCm": 189,
+        "maxRealCm": 194,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 204,
+        "maxF2bCm": 209
+      },
+      {
+        "minRealCm": 194,
+        "maxRealCm": null,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": 209,
+        "maxF2bCm": null
+      }
+    ],
+    "AP": [
+      {
+        "minRealCm": null,
+        "maxRealCm": 174,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "R",
+        "minF2bCm": null,
+        "maxF2bCm": 189
+      },
+      {
+        "minRealCm": 174,
+        "maxRealCm": 180,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "E",
+        "minF2bCm": 189,
+        "maxF2bCm": 195
+      },
+      {
+        "minRealCm": 180,
+        "maxRealCm": 183,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 195,
+        "maxF2bCm": 198
+      },
+      {
+        "minRealCm": 183,
+        "maxRealCm": 194,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "N",
+        "minF2bCm": 198,
+        "maxF2bCm": 209
+      },
+      {
+        "minRealCm": 194,
+        "maxRealCm": null,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 209,
+        "maxF2bCm": null
+      }
+    ],
+    "P": [
+      {
+        "minRealCm": null,
+        "maxRealCm": 180,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "X",
+        "minF2bCm": null,
+        "maxF2bCm": 195
+      },
+      {
+        "minRealCm": 180,
+        "maxRealCm": 182,
+        "minInclusive": true,
+        "maxInclusive": true,
+        "grade": "E",
+        "minF2bCm": 195,
+        "maxF2bCm": 197
+      },
+      {
+        "minRealCm": 182,
+        "maxRealCm": 185,
+        "minInclusive": false,
+        "maxInclusive": false,
+        "grade": "V",
+        "minF2bCm": 197,
+        "maxF2bCm": 200
+      },
+      {
+        "minRealCm": 185,
+        "maxRealCm": null,
+        "minInclusive": true,
+        "maxInclusive": false,
+        "grade": "N",
+        "minF2bCm": 200,
+        "maxF2bCm": null
+      }
+    ]
+  },
+  "weightPolicy": {
+    "absoluteWeightGates": false,
+    "reason": "Weight and body composition are contextual, not direct measures of strength, mobility or contact capacity. No reliable universal thresholds; no BMI-based position.",
+    "evidence": [
+      "verified season-specific mass and height",
+      "contact balance and protection",
+      "acceleration and agility",
+      "aerial coordination and reach if documented",
+      "endurance and sustained role"
+    ],
+    "unknown": "Never fabricate; distinguish missing from weak. Weight absence does not change height grade but prevents final evaluation of required physical fields.",
+    "heightUncertainty": "Evaluate all intersected grades using source-supported interval; if different grades, record candidates and REVIEW_REQUIRED; if entirely below P threshold then X candidate; if entirely within one grade retain with measurement uncertainty. No rounding."
+  },
+  "exceptionPolicy": {
+    "E": "Record season-specific function, physical mechanism, evidence against competing positions, review decision.",
+    "R": "Same as E plus corroborating independent evidence where possible; if unavailable keep REVIEW_REQUIRED, not automatic exclusion.",
+    "X": "After approval, applies to primary and alternative positions alike; only explicit case-specific canon decision may override.",
+    "role": "Situational assignments do not create positions; physical grade independent of primary/secondary, role suitability F2.5."
+  },
+  "pending": [
+    "F2.3 functional evidence and scales",
+    "F2.4 scoring",
+    "F2.5 alternative sustainability",
+    "F2.6 independent contrast",
+    "F2.7 final consolidation"
+  ],
+  "checks": {
+    "partition": true,
+    "endpoints": true,
+    "conversion": true,
+    "pivotBoundary": true,
+    "missing": true,
+    "noConfirmedExcluded": true
+  }
+}
