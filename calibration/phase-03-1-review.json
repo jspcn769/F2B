@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.1",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": [
+    "phase-03-1-inventory.json",
+    "ARCHETYPE_IDENTITY_CONTRACT.md"
+  ],
+  "decisions": [
+    {
+      "id": "A31-01",
+      "title": "Inventari i preservació",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A31-02",
+      "title": "Identitat, rol, capacitat i qualitat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A31-03",
+      "title": "Esquema universal i fronteres",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A31-04",
+      "title": "Governança i dependències",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "checks": {
+    "structuralPassed": 9,
+    "structuralTotal": 9,
+    "empiricalValidation": false
+  },
+  "limitations": [
+    "No individual identity ratified",
+    "No missing matrix rows reconstructed",
+    "References audit-only by default",
+    "No empirical tests; F6/F7 outstanding"
+  ],
+  "exit": "F3.1 requires explicit approval; F3.2 follows approval."
+}
