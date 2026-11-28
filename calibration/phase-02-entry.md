@@ -23,8 +23,8 @@ Cinc posicions amb regles consistents, intervals i unitats explícits, criteris 
 | 2.3 | CLOSED — M01–M04 aprovats (DEC-046–049) — [especificació](FUNCTIONAL_FIT.md), [matriu](functional-matrix.json), [casos](phase-02-3-cases.json) |
 | 2.4 | CLOSED — Q01–Q04 aprovats (DEC-050–053) — [especificació](POSITION_SCORING.md), [configuració](position-scoring.json), [resultats](phase-02-4-results.json) |
 | 2.5 | CLOSED — V01–V04 aprovats (DEC-054–057) — [especificació](POSITION_VERSATILITY.md), [configuració](position-versatility.json), [resultats](phase-02-5-results.json) |
-| 2.6 | REVIEW_REQUIRED_WITH_VALIDATION_DEBT — [contracte de contrast](phase-02-6-entry.md), [versió congelada](phase-02-6-freeze.json) |
-| 2.7 | PENDING |
+| 2.6 | CLOSED_WITH_TRACKED_DEBT — DEC-064 — [contracte de contrast](phase-02-6-entry.md), [versió congelada](phase-02-6-freeze.json) |
+| 2.7 | READY — [contracte de consolidació](phase-02-7-entry.md) |
 Llindars F2.2 aprovats DEC-041–042, pes contextual DEC-043; procediment DEC-044 aprovat; puntuació F2.4 aprovada DEC-050–053. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
 
 F2.2: 324 participacions, 594 assignacions, 65 E/R, cap X; 31 assignacions de 18 camps confirmats, una R (Pablo Hernández AL secundari) preservada. C02/C10/G04 resolts; C03 parcial. No recalibratge.
@@ -41,12 +41,15 @@ Desenvolupar D01–D10 amb indicadors observables i escales descriptives, separa
 [Contracte d'entrada](phase-02-4-entry.md). Fórmula, pesos, marges i prototip aprovats (DEC-050–053). [Validació](phase-02-4-review.json). 28 casos sintètics i 23 invariants superats; sensibilitat 249/252; no contrast real. F2.5 READY.
 
 ## F2.5 · v1.0 aprovada
-[Contracte d'entrada](phase-02-5-entry.md). Criteris de sostenibilitat, 10 parelles i 10 triples, excepcions i prototip desenvolupats. 31 casos sintètics, 28 invariants superats; V01–V04 aprovats (DEC-054–057). [Validació](phase-02-5-review.json). F2.6 READY. DEC-045 vinculant.
+[Contracte d'entrada](phase-02-5-entry.md). Criteris de sostenibilitat, 10 parelles i 10 triples, excepcions i prototip desenvolupats. 31 casos sintètics, 28 invariants superats; V01–V04 aprovats (DEC-054–057). [Validació](phase-02-5-review.json). F2.6 CLOSED_WITH_TRACKED_DEBT. DEC-045 vinculant.
 
 ## F2.6 · contrast parcial
-[Contracte de contrast independent](phase-02-6-entry.md) · [manifest congelat](phase-02-6-freeze.json). DEC-045 vinculant. 25 expedients parcials executats, 0/25 recomanacions; no precisió empírica calculable. [Informe](PHASE_02_6_CONTRAST.md) · [revisió](phase-02-6-review.json). F2.6 no tancada; C03 parcial; F2.7 pendent.
+[Contracte de contrast independent](phase-02-6-entry.md) · [manifest congelat](phase-02-6-freeze.json). DEC-045 vinculant. 25 expedients parcials executats, 0/25 recomanacions; no precisió empírica calculable. [Informe](PHASE_02_6_CONTRAST.md) · [revisió](phase-02-6-review.json). F2.6 tancada amb deute; C03 parcial; F2.7 READY.
 
 F2.6: 59/59 regressions, 51/51 comprovacions, 13 blobs verificats. Els 25 casos reals amb evidència parcial no certifiquen posició. F2.6-B autoritzada i executada com a recontrast dirigit. No modificar fórmula per aconseguir coincidències.
 
 ## F2.6-B · recontrast dirigit executat
-[Informe](PHASE_02_6B_CONTRAST.md) · [referències explícites DEC-058–060](phase-02-6b-user-labels.json) · [expedients](phase-02-6b-dossiers.json) · [prediccions](phase-02-6b-predictions.json) · [contrast](phase-02-6b-contrast.json) · [revisió](phase-02-6b-review.json). 9 casos, 10→25 selectors de 387, 0 recomanacions; 4 superen mínim, 9 no superen marge. Els 3 senyals corregits coincideixen amb principals aprovades, prova dirigida no cega. 13 blobs originals intactes; 6 comprovacions agregades i 5 fixtures de priorització. F2.6 oberta amb deute; F2.7 PENDING fins decisió explícita. Proposta de contracte de traducció i doble canal expert/certificat no aprovada. No canvi de fitxes ni del classificador.
+[Informe](PHASE_02_6B_CONTRAST.md) · [referències explícites DEC-058–060](phase-02-6b-user-labels.json) · [expedients](phase-02-6b-dossiers.json) · [prediccions](phase-02-6b-predictions.json) · [contrast](phase-02-6b-contrast.json) · [revisió](phase-02-6b-review.json). 9 casos, 10→25 selectors de 387, 0 recomanacions; 4 superen mínim, 9 no superen marge. Els 3 senyals corregits coincideixen amb principals aprovades, prova dirigida no cega. 13 blobs originals intactes; 6 comprovacions agregades i 5 fixtures de priorització. F2.6 tancada amb deute DEC-064; F2.7 READY. Contracte de traducció, investigació dirigida i doble canal aprovats DEC-061–063. No canvi de fitxes ni del classificador.
+
+## Tancament aprovat · 2026-11-28
+DEC-061–064: contracte de traducció funcional, investigació dirigida i doble canal aprovats; F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY. [Registre de validació](phase-02-6b-review.json) · [sis deutes oberts](phase-02-validation-debt.json) · [contracte F2.7](phase-02-7-entry.md). La validació empírica no està acreditada. Contrast independent F6/F7 abans F8; C03 continua PARTIAL. Cap canvi de fórmules, classificadors, fitxes o catàlegs.
