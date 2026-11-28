@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.6",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/prototype/attribute-assignment.mjs": "2045d59d99f3e7c205b43556e2a8ad759e8862f3",
+    "calibration/prototype/test-attribute-assignment.mjs": "c5b04093aabff1ef310869a94d14811953a6a407",
+    "calibration/phase-04-6-results.json": "8d1db61da5335e53d85def0b5a78f4517dc686f8",
+    "calibration/ATTRIBUTE_ASSIGNMENT.md": "d2e2c23fe7b6085739417ed70a8d2fd2dde42111"
+  },
+  "checks": {
+    "executed": "215/215",
+    "anchorTests": "170/170",
+    "additionalTests": "45/45",
+    "priorApproval": true,
+    "empiricalValidation": false,
+    "nodeRunnerExecuted": false,
+    "documentaryCasesFullyMapped": false
+  },
+  "decisions": [
+    {
+      "id": "A46-01",
+      "title": "Motor de traducció estructurada i evidència",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A46-02",
+      "title": "Doble canal, incertesa i protecció de camps",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A46-03",
+      "title": "Agregació M1 i encaix amb intervals",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A46-04",
+      "title": "Proves, limitacions i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Human-coded anchor comparisons; no automatic semantic translation or source verification",
+    "325 documentary cases not individually mapped or fully executed",
+    "Authority must be supplied by trusted caller, no real approved attribute allowlist",
+    "Strict prospective date gate and two-episode threshold candidate; retrospective policy F5/F7",
+    "Node runner not executed; F2/F3 regressions F4.7"
+  ],
+  "exit": "F4.6 REVIEW_REQUIRED; F4.7 PENDING until approval; G08 PARTIAL proposed"
+}
