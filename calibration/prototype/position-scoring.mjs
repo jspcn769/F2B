@@ -48,5 +48,5 @@ export function scorePosition(profile,config,physical){
  if(best.capacityConcern)reasons.push("CORE_CAPACITY_CONCERN");
  if(candidates.some(c=>c.grade==="X"&&c.functionalLower>=config.minimumLower&&c.functionalLower>=best.lower-config.minimumMargin))reasons.push("EXCLUDED_FUNCTIONAL_CANDIDATE");
  if(viable.some(c=>c.position!==best.position&&["E","R"].includes(c.grade)&&c.functionalLower>=config.minimumLower&&c.functionalLower>=best.functionalLower-config.minimumMargin))reasons.push("EXCEPTIONAL_COMPETITOR");
- return {status:reasons.length?"REVIEW_REQUIRED":"PRIMARY_CANDIDATE",recommendation:reasons.length?null:best.position,leadingCandidate:best.position,margin,runnerUpper,reasons,candidates:[...viable,...candidates.filter(c=>c.grade==="X")],errors,conflicts};
+ return {status:reasons.length?"REVIEW_REQUIRED":"PRIMARY_CANDIDATE",recommendation:reasons.length?null:best.position,leadingCandidate:best.lower>0?best.position:null,margin,runnerUpper,reasons,candidates:[...viable,...candidates.filter(c=>c.grade==="X")],errors,conflicts};
 }
