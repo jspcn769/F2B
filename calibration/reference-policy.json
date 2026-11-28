@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "status": "APPROVED",
+  "decisionId": "DEC-045",
+  "date": "2026-11-28",
+  "scope": "All CCS phases and examples",
+  "rules": [
+    "Only use recent or still explicitly ratified, traceable user-approved conversion fields as positive named examples; verify player/season/field/value and applicable decision.",
+    "A confirmed dataset flag alone is not proof of explicit approval. Other fields of the same player do not inherit approval.",
+    "Old experiments and historical unratified conversions are audit-only; never use as correct labels, targets, positive examples or basis to fit weights/thresholds. Preserve without deletion.",
+    "For developing methodology use synthetic profiles, independently sourced real football evidence (not as validated F2B output) and approved field references. If no approved example for a position, use synthetic cases rather than assume.",
+    "Freeze predicted outputs before comparing with approved labels in F2.6. Legacy 324 memberships are candidates for review, not training truth; compare only for diagnostic audit. F6 separates calibration and holdout sets; F8 recalibrates without silently changing approved fields."
+  ],
+  "allowlistStatus": "CONSERVATIVE_INITIAL_SUBSET_NOT_EXHAUSTIVE",
+  "allowlist": [
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "decisionId": "DEC-009",
+      "source": "governance/DECISION_LOG.md"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA"
+      ],
+      "decisionId": "DEC-013",
+      "source": "governance/DECISION_LOG.md"
+    }
+  ],
+  "excludedSourcesForPositiveExamples": [
+    "historical-cases.json unapproved references/positionCases/seasonReferences",
+    "data/seasons/laliga/2008-09/conversions.json unapproved fields",
+    "old LAB experiments",
+    "confirmed-field-baseline.json records lacking explicit linked approval"
+  ],
+  "note": "Additional user-approved references can be added only with traceable provenance; not declaring all other fields wrong or removing them."
+}
