@@ -126,8 +126,17 @@
     {
       "id": "R04",
       "title": "Continuació dirigida F2.6-B abans de F2.7",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "AUTHORIZED_AND_EXECUTED_DIRECTED_RETEST"
     }
   ],
-  "exit": "F2.6 remains open; F2.7 pending. No empirical approval inferred."
+  "exit": "F2.6 remains open; F2.7 pending. No empirical approval inferred.",
+  "followup": {
+    "file": "phase-02-6b-review.json",
+    "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+    "userApprovedPositionFields": [
+      "DEC-058",
+      "DEC-059",
+      "DEC-060"
+    ]
+  }
 }
