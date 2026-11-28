@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "5.1",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-05-1-inventory.json": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
@@ -42,29 +42,47 @@
     {
       "id": "A51-01",
       "title": "Inventari i autoritat per camp",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-121",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A51-02",
       "title": "Contracte conceptual OVR/POT",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-122",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A51-03",
       "title": "Temporalitat i disponibilitat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-123",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A51-04",
       "title": "Governança, conflictes i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-124",
+      "approvedAt": "2026-11-28"
     }
   ],
-  "exit": "F5.1 REVIEW_REQUIRED; F5.2 PENDING until approval; G06 MISSING, G07 CONFLICT, C04/C08 OPEN, C05/C09/G05/G08 PARTIAL",
+  "exit": "F5.1 CLOSED; F5.2 READY; G06 MISSING, G07 CONFLICT, C04/C08 OPEN, C05/C09/G05/G08 PARTIAL",
   "limitations": [
     "No exhaustive recovery of historical originals or all branches",
     "No approved POT in current allowlist; not evidence no approval ever occurred",
     "No formula, weights, ceiling, new labels or empirical calibration",
     "28 cases specified only"
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A51-01–04 aprovats explícitament sense observacions",
+    "verifiedPins": {
+      "calibration/phase-05-1-inventory.json": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+      "calibration/RATING_CONTRACT.md": "96fadbb257cbbce95a5d0eacd7b1033145805895",
+      "calibration/phase-05-1-cases.json": "8dd02a7eeeb9f3875ed8fe9928283e54c7a7de5c"
+    },
+    "scope": "Inventari, contracte conceptual, temporalitat i disponibilitat, governança; no pesos, fórmula, sostre, ancoratges individuals nous ni validació empírica"
+  }
 }
