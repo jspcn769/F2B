@@ -171,3 +171,16 @@ Font: validació explícita de l'usuari C27-01–04, tots aprovats, observacions
 | DEC-068 | C27-04: Proves i tancament amb deute; entrada F3 | APPROVED | Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació. |
 
 F2.7 CLOSED; F2 CLOSED_WITH_TRACKED_DEBT; F3 READY. Position Assignment v1.0. [Matriu](../calibration/position-matrix.json) · [validació](../calibration/phase-02-7-review.json) · [deutes](../calibration/phase-02-validation-debt.json). 21 pins RC1 verificats (13 originals, 3 addicionals, 5 implementació). Cap canvi de fórmula, codi executable o resultats; només metadades d'aprovació. D26-01–06 oberts i C03 PARTIAL; F8 bloquejada fins contrast F6/F7 i resolució o acceptació explícita de deute residual. DEC-045 vinculant; no fitxes, catàlegs ni main modificats.
+
+## CCS · Fase 3.1 — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari A31-01–04, tots aprovats, observacions cap.
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-069 | A31-01: Inventari i preservació | APPROVED | Preservar 75 noms/codis, perfils i files originals; recuperar o reconstruir explícitament G01/G02 (146 files). |
+| DEC-070 | A31-02: Principis identitaris | APPROVED | Separar posició, arquetip, rol, capacitat i qualitat; precedència posicional F2. |
+| DEC-071 | A31-03: Contracte universal | APPROVED | Vuit blocs, evidència contextual, fronteres operatives, solapaments i contraexemples sintètics. |
+| DEC-072 | A31-04: Governança i continuïtat | APPROVED | DEC-045, doble canal, protecció de camps, abstenció, dependències F4–F8 i pas a F3.2. |
+
+F3.1 CLOSED; F3.2 READY; F3 IN_PROGRESS. [Contracte 1.0](../calibration/ARCHETYPE_IDENTITY_CONTRACT.md) · [Inventari](../calibration/phase-03-1-inventory.json) · [Validació](../calibration/phase-03-1-review.json). Quatre pins de fonts verificats; no ratificació individual, no validació empírica, no reconstrucció de matrius ni canvi de catàlegs o fitxes. D26-01–06 oberts; C03 PARTIAL.
