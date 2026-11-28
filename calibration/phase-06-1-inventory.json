@@ -69,7 +69,17 @@
       },
       "sourceLinkUnresolved": 324,
       "stageStartMissing": 323,
-      "stageEndMissing": 321
+      "stageEndMissing": 321,
+      "sourceLinkDetail": {
+        "conversionSourceAbsent": 296,
+        "conversionSourceIdUnresolved": 28,
+        "unresolvedIds": [
+          "SRC-F2B-ROSTERS-2008-09"
+        ],
+        "membershipSourceIdResolved": 324,
+        "membershipSourceIdUnresolved": 0,
+        "scope": "Source ID registry lookup only; actual source evidence not verified"
+      }
     },
     "supplemental": 3,
     "inter": 17,
@@ -250,6 +260,20 @@
       "id": "no_implicit_field_upgrade",
       "pass": true,
       "actual": 21
+    },
+    {
+      "id": "source_link_subtypes",
+      "pass": true,
+      "actual": {
+        "conversionSourceAbsent": 296,
+        "conversionSourceIdUnresolved": 28,
+        "unresolvedIds": [
+          "SRC-F2B-ROSTERS-2008-09"
+        ],
+        "membershipSourceIdResolved": 324,
+        "membershipSourceIdUnresolved": 0,
+        "scope": "Source ID registry lookup only; actual source evidence not verified"
+      }
     }
   ],
   "initialRun": {

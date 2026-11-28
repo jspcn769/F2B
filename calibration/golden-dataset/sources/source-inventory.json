@@ -4074,5 +4074,15 @@
     "166 distinct URL strings, not 166 independently verified publishers. URLs registered, no live recheck in F6.1; F6.3 reviews source evidence and availability.",
     "Library text windows for H02/H04 covered through end via continuation, H03 and v0.5 read; older v0.5 compressed payload not decoded, no structural import; other historical conversations and branches not exhausted.",
     "Excel original extraction covers roster rows, not independent source of approval."
-  ]
+  ],
+  "pilotSourceLinkDetail": {
+    "conversionSourceAbsent": 296,
+    "conversionSourceIdUnresolved": 28,
+    "unresolvedIds": [
+      "SRC-F2B-ROSTERS-2008-09"
+    ],
+    "membershipSourceIdResolved": 324,
+    "membershipSourceIdUnresolved": 0,
+    "scope": "Source ID registry lookup only; actual source evidence not verified"
+  }
 }

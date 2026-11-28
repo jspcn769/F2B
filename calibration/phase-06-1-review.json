@@ -71,7 +71,17 @@
       },
       "sourceLinkUnresolved": 324,
       "stageStartMissing": 323,
-      "stageEndMissing": 321
+      "stageEndMissing": 321,
+      "sourceLinkDetail": {
+        "conversionSourceAbsent": 296,
+        "conversionSourceIdUnresolved": 28,
+        "unresolvedIds": [
+          "SRC-F2B-ROSTERS-2008-09"
+        ],
+        "membershipSourceIdResolved": 324,
+        "membershipSourceIdUnresolved": 0,
+        "scope": "Source ID registry lookup only; actual source evidence not verified"
+      }
     },
     "supplemental": 3,
     "inter": 17,
@@ -106,24 +116,24 @@
       "FRAMEWORK": 6,
       "H02-REC": 27
     },
-    "staticChecks": 27,
-    "passed": 27,
+    "staticChecks": 28,
+    "passed": 28,
     "approvedPilot": 18,
     "approvedCase": 3,
     "newIndividualApprovals": 0,
     "empiricalValidation": false
   },
   "deliverables": {
-    "calibration/GOLDEN_DATASET_INVENTORY.md": "51f6c39c0b7a10f468e0415796ebe31d2eb401d7",
+    "calibration/GOLDEN_DATASET_INVENTORY.md": "ae8df5edcde9418855a9b7d6a59b07a3159780b5",
     "calibration/golden-dataset/debt-map/f61-inventory.json": "85df648ef0ecd94c89484700567d7ea72fff1abd",
     "calibration/golden-dataset/inventory/field-authority.json": "88dc63512861dbe08548e0667f308390073eebe6",
     "calibration/golden-dataset/inventory/historical-references.json": "8269c71ed26f2f9dab3e3c9e0c74bc124433d14d",
     "calibration/golden-dataset/inventory/pilot-memberships.jsonl": "a08b49d9677e89ea44cb1e24f36be80ae7690d21",
     "calibration/golden-dataset/inventory/prior-dossiers.json": "3edbd916e1c80630068577641f0f89bf7d5b642b",
-    "calibration/golden-dataset/inventory/reconciliation-register.json": "9292c78b955a783482e0a53d9ef4ac8dc36da923",
+    "calibration/golden-dataset/inventory/reconciliation-register.json": "8da1d2e275a7ab04b3b10fec757661927c8c1f92",
     "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037",
-    "calibration/golden-dataset/sources/source-inventory.json": "fcd35f1b80fff9424b20dbe0ed2c39fcfc482102",
-    "calibration/phase-06-1-inventory.json": "b4ac886dff3dc26f23c922125d18fca031db6bae"
+    "calibration/golden-dataset/sources/source-inventory.json": "f9a515171b06336b4f9f09b0c9f8079676e9d6bf",
+    "calibration/phase-06-1-inventory.json": "df5fb4184124af209466763532b8027c04435bac"
   },
   "decisions": [
     {
@@ -153,7 +163,8 @@
     "Inter 3 APPROVED flags need exact scoped decision; 9 partial position records do not imply whole list approval",
     "Older v0.5 compressed payload not decoded; historic files/conversations/branches not exhaustively recovered",
     "Candidate rows overlap and are not unique player count or sample",
-    "No Node CLI or empirical validation; no new labels"
+    "No Node CLI or empirical validation; no new labels",
+    "296 conversion records lack sourceId, 28 have dangling shared sourceId; all 324 membership source IDs resolve; no football evidence verification"
   ],
   "exit": "F6.1 REVIEW_REQUIRED; F6.2 NOT_STARTED; 24 debts retained; no publication"
 }
