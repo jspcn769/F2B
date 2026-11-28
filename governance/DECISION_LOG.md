@@ -272,3 +272,10 @@ Set aprovacions explícites; usuari autoritza F4.4 directament. Quatre blobs RC1
 | DEC-107 | A44-03 M1/M2 | APPROVED | Tres components M1, agregació pendent; M2 projecció, escala i POT/OVR F5. |
 | DEC-108 | A44-04 Continuïtat | APPROVED | 38 casos especificats, cobertura 36/36; autoritza F4.5. |
 Tres blobs RC1 verificats i preservats. F4.4 CLOSED; F4.5 READY. G05/C09 PARTIAL, G08 pendent; D26/D36 i C03 preservats. No publicació.
+
+## CCS · Fase 4.5 — aprovació explícita 2026-11-28
+- DEC-109 — A45-01 Escala universal i extrems: APPROVED.
+- DEC-110 — A45-02 175 ancoratges funcionals: APPROVED.
+- DEC-111 — A45-03 Agregació M1 i separació M2: APPROVED.
+- DEC-112 — A45-04 Incertesa, casos i continuïtat: APPROVED.
+Tres blobs verificats i preservats. F4.5 CLOSED; F4.6 READY. Usuari autoritza execució directa. Ancoratges normatius i M1 igualitari aprovats; contrast empíric pendent. M2 diferit F5; G05/C09 PARTIAL, G08 pendent; no publicació.
