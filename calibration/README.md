@@ -116,3 +116,9 @@ DEC-105–108, 36 definicions funcionals ratificades; F4.4 CLOSED, F4.5 autoritz
 
 ## F4.5 · Escales i ancoratges 1.0-RC1 — REVIEW_REQUIRED
 [Entrada](phase-04-5-entry.md) · [Ancoratges](phase-04-5-anchors.json) · [Contracte](ATTRIBUTE_ANCHORS.md) · [Casos](phase-04-5-cases.json) · [Revisió](phase-04-5-review.json). 10 bandes disjuntes, 175 ancoratges de 35 capacitats, M1 mitjana igualitària candidata, M2 diferit F5. 10/10 controls, 6/6 controls de casos, 105/105 comprovacions aritmètiques, 195 casos nous i 325 acumulats especificats no executats com a motor. A45-01–04 pendents, F4.6 PENDING. No calibratge empíric, notes reals ni OVR/POT; G05/C09 PARTIAL, G08 pendent. Catàlegs, fitxes, HTML i main intactes.
+
+## F4.5 · Tancament aprovat
+DEC-109–112; escala, 175 ancoratges i M1 igualitari ratificats; F4.5 CLOSED; F4.6 autoritzada.
+
+## F4.6 · Motor d'atributs 1.0-RC1 — REVIEW_REQUIRED
+[Entrada](phase-04-6-entry.md) · [Configuració](phase-04-6-config.json) · [Motor](prototype/attribute-assignment.mjs) · [Proves](prototype/test-attribute-assignment.mjs) · [Resultats](phase-04-6-results.json) · [Contracte](ATTRIBUTE_ASSIGNMENT.md) · [Revisió](phase-04-6-review.json). 215/215 proves en V8 (170 ancoratges i 45 funcionament), Node CLI pendent. Consumidor de comparacions humanes estructurades, no traducció semàntica automàtica; 325 casos documentals no completament mapats/executats. Autoritat externa de confiança necessària, cap etiqueta individual real aprovada. M1, intervals F3, doble canal i abstenció. G08 parcial proposat, G05/C09 PARTIAL; D26/D36 i C03 preservats. A46-01–04 pendents; F4.7 PENDING. No canvis de catàlegs, fitxes, HTML o main.
