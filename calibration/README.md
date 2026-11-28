@@ -7,8 +7,8 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 1 | Principis universals | CLOSED | Regles i precedències aprovades |
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
 | 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
-| 4 | 36 atributs | IN_PROGRESS | Definicions, escales i traducció funcional aprovades |
-| 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
+| 4 | 36 atributs | CLOSED_WITH_TRACKED_DEBT | Definicions, escales i traducció funcional aprovades |
+| 5 | OVR/POT | READY | Fórmules, ancoratges i evolució temporal validats |
 | 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
 | 8 | Recalibratge 2008/09 | PENDING | 324 participacions revisades, regressions i artefacte regenerat |
@@ -125,3 +125,6 @@ DEC-109–112; escala, 175 ancoratges i M1 igualitari ratificats; F4.5 CLOSED; F
 
 ## F4.6 · Tancament aprovat 2026-11-28
 DEC-113–116; cinc blobs verificats i preservats, resultats 215/215 verificats sense reexecució. [Revisió aprovada](phase-04-6-review.json) · [Entrada F4.7](phase-04-7-entry.md). F4.6 CLOSED_WITH_TRACKED_DEBT; F4.7 READY; F4 IN_PROGRESS. G08 PARTIAL, G05/C09 PARTIAL; Node CLI, correspondència de 325 casos, regressions i contrast empíric pendents. No publicació.
+
+## F4.7 · Tancament definitiu autoritzat 2026-11-28
+DEC-117–120. [Attribute System 1.0](ATTRIBUTE_SYSTEM.md) · [Revisió](phase-04-7-review.json) · [Deutes](phase-04-validation-debt.json) · [Entrada F5](phase-05-entry.md). F4.7 CLOSED_WITH_TRACKED_DEBT; F4 CLOSED_WITH_TRACKED_DEBT; F5 READY. 1010/1010 regressions, 9/9 sensibilitats, 215/215 patch, 567/567 integració corregida (508/567 inicial). 325 casos inventariats (190 analogies parcials, 135 documentals); 16 deutes (14 OPEN,2 PARTIAL). Node CLI, autenticació i contrast empíric pendents. Motor 1.0.1 preserva original; no publicació.
