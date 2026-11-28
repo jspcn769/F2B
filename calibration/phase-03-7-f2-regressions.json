@@ -1,0 +1,4120 @@
+{
+  "execution": "Exact repository function and runSuite bodies in V8, not Node CLI",
+  "summary": {
+    "scoring": {
+      "total": 28,
+      "passed": 28
+    },
+    "scoringProperties": {
+      "total": 23,
+      "passed": 23
+    },
+    "versatility": {
+      "total": 31,
+      "passed": 31
+    },
+    "versatilityProperties": {
+      "total": 28,
+      "passed": 28
+    }
+  },
+  "results": {
+    "scoring": [
+      {
+        "id": "T01",
+        "expected": "BA",
+        "actual": "BA",
+        "pass": true,
+        "leading": "BA",
+        "margin": 95,
+        "reasons": [],
+        "scores": [
+          [
+            "BA",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T02",
+        "expected": "ES",
+        "actual": "ES",
+        "pass": true,
+        "leading": "ES",
+        "margin": 95,
+        "reasons": [],
+        "scores": [
+          [
+            "ES",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T03",
+        "expected": "AL",
+        "actual": "AL",
+        "pass": true,
+        "leading": "AL",
+        "margin": 100,
+        "reasons": [],
+        "scores": [
+          [
+            "AL",
+            "N",
+            100,
+            100
+          ],
+          [
+            "AP",
+            "V",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "E",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T04",
+        "expected": "AP",
+        "actual": "AP",
+        "pass": true,
+        "leading": "AP",
+        "margin": 83,
+        "reasons": [],
+        "scores": [
+          [
+            "AP",
+            "N",
+            95,
+            95
+          ],
+          [
+            "P",
+            "V",
+            12,
+            12
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T05",
+        "expected": "P",
+        "actual": "P",
+        "pass": true,
+        "leading": "P",
+        "margin": 100,
+        "reasons": [],
+        "scores": [
+          [
+            "P",
+            "N",
+            100,
+            100
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "R",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "E",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T06",
+        "expected": "BA",
+        "actual": "BA",
+        "pass": true,
+        "leading": "BA",
+        "margin": 95,
+        "reasons": [],
+        "scores": [
+          [
+            "BA",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T07",
+        "expected": "ES",
+        "actual": "ES",
+        "pass": true,
+        "leading": "ES",
+        "margin": 80,
+        "reasons": [],
+        "scores": [
+          [
+            "ES",
+            "N",
+            95,
+            95
+          ],
+          [
+            "BA",
+            "N",
+            15,
+            15
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T08",
+        "expected": "AL",
+        "actual": "AL",
+        "pass": true,
+        "leading": "AL",
+        "margin": 95,
+        "reasons": [],
+        "scores": [
+          [
+            "AL",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ],
+          [
+            "P",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T09",
+        "expected": "AP",
+        "actual": "AP",
+        "pass": true,
+        "leading": "AP",
+        "margin": 80,
+        "reasons": [],
+        "scores": [
+          [
+            "AP",
+            "N",
+            95,
+            95
+          ],
+          [
+            "P",
+            "N",
+            15,
+            15
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T10",
+        "expected": "P",
+        "actual": "P",
+        "pass": true,
+        "leading": "P",
+        "margin": 95,
+        "reasons": [],
+        "scores": [
+          [
+            "P",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "R",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "E",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T11",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": null,
+        "margin": 0,
+        "reasons": [
+          "INSUFFICIENT_LOWER_BOUND",
+          "AMBIGUOUS_MARGIN",
+          "EXCLUDED_FUNCTIONAL_CANDIDATE"
+        ],
+        "scores": [
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T12",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "P",
+        "margin": 88,
+        "reasons": [
+          "EXCEPTION_REVIEW"
+        ],
+        "scores": [
+          [
+            "P",
+            "E",
+            88,
+            88
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "V",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T13",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "BA",
+        "margin": 83,
+        "reasons": [
+          "EXCEPTION_REVIEW"
+        ],
+        "scores": [
+          [
+            "BA",
+            "R",
+            83,
+            83
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "E",
+            0,
+            0
+          ],
+          [
+            "P",
+            "N",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T14",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "ES",
+        "margin": -50,
+        "reasons": [
+          "INSUFFICIENT_LOWER_BOUND",
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "ES",
+            "N",
+            50,
+            100
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            100
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            100
+          ],
+          [
+            "AP",
+            "V",
+            0,
+            97
+          ],
+          [
+            "P",
+            "E",
+            0,
+            93
+          ]
+        ]
+      },
+      {
+        "id": "T15",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "ES",
+        "margin": 4,
+        "reasons": [
+          "AMBIGUOUS_MARGIN",
+          "EXCEPTIONAL_COMPETITOR"
+        ],
+        "scores": [
+          [
+            "ES",
+            "V",
+            77,
+            77
+          ],
+          [
+            "BA",
+            "E",
+            73,
+            73
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T16",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "P",
+        "margin": -62.5,
+        "reasons": [
+          "INSUFFICIENT_LOWER_BOUND",
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "P",
+            "N",
+            37.5,
+            100
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            100
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            100
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            97
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            93
+          ]
+        ]
+      },
+      {
+        "id": "T18",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": null,
+        "margin": -100,
+        "reasons": [
+          "INSUFFICIENT_LOWER_BOUND",
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "AL",
+            "N",
+            0,
+            100
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            100
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            100
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            93
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T19",
+        "expected": "ES",
+        "actual": "ES",
+        "pass": true,
+        "leading": "ES",
+        "margin": 92,
+        "reasons": [],
+        "scores": [
+          [
+            "ES",
+            "V",
+            92,
+            92
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "P",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T20",
+        "expected": "P",
+        "actual": "P",
+        "pass": true,
+        "leading": "P",
+        "margin": 82.5,
+        "reasons": [],
+        "scores": [
+          [
+            "P",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "N",
+            12.5,
+            12.5
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T21",
+        "expected": "BA",
+        "actual": "BA",
+        "pass": true,
+        "leading": "BA",
+        "margin": 15,
+        "reasons": [],
+        "scores": [
+          [
+            "BA",
+            "N",
+            95,
+            95
+          ],
+          [
+            "ES",
+            "N",
+            80,
+            80
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T22",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "BA",
+        "margin": 7.5,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "BA",
+            "N",
+            95,
+            95
+          ],
+          [
+            "ES",
+            "N",
+            87.5,
+            87.5
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T23",
+        "expected": "AL",
+        "actual": "AL",
+        "pass": true,
+        "leading": "AL",
+        "margin": 15,
+        "reasons": [],
+        "scores": [
+          [
+            "AL",
+            "N",
+            95,
+            95
+          ],
+          [
+            "ES",
+            "N",
+            80,
+            80
+          ],
+          [
+            "AP",
+            "V",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "E",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T24",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "AP",
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "AP",
+            "N",
+            95,
+            95
+          ],
+          [
+            "P",
+            "N",
+            95,
+            95
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T25",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "BA",
+        "margin": 50,
+        "reasons": [
+          "INSUFFICIENT_LOWER_BOUND"
+        ],
+        "scores": [
+          [
+            "BA",
+            "N",
+            50,
+            50
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "V",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "E",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T26",
+        "expected": "BA",
+        "actual": "BA",
+        "pass": true,
+        "leading": "BA",
+        "margin": 80,
+        "reasons": [],
+        "scores": [
+          [
+            "BA",
+            "N",
+            80,
+            80
+          ],
+          [
+            "AL",
+            "V",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "id": "T27",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "AL",
+        "margin": 0,
+        "reasons": [
+          "AMBIGUOUS_MARGIN"
+        ],
+        "scores": [
+          [
+            "AL",
+            "N",
+            80,
+            80
+          ],
+          [
+            "AP",
+            "N",
+            80,
+            80
+          ],
+          [
+            "BA",
+            "E",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "V",
+            0,
+            0
+          ],
+          [
+            "P",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T28",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "BA",
+        "margin": 8.5,
+        "reasons": [
+          "EXCEPTION_REVIEW"
+        ],
+        "scores": [
+          [
+            "BA",
+            "E",
+            93,
+            93
+          ],
+          [
+            "ES",
+            "V",
+            84.5,
+            84.5
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "AP",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "V",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "T29",
+        "expected": "REVIEW_REQUIRED",
+        "actual": "REVIEW_REQUIRED",
+        "pass": true,
+        "leading": "AP",
+        "margin": 88,
+        "reasons": [
+          "EXCEPTION_REVIEW",
+          "EXCLUDED_FUNCTIONAL_CANDIDATE"
+        ],
+        "scores": [
+          [
+            "AP",
+            "E",
+            88,
+            88
+          ],
+          [
+            "AL",
+            "N",
+            0,
+            0
+          ],
+          [
+            "BA",
+            "N",
+            0,
+            0
+          ],
+          [
+            "ES",
+            "N",
+            0,
+            0
+          ],
+          [
+            "P",
+            "X",
+            null,
+            null
+          ]
+        ]
+      }
+    ],
+    "scoringProperties": [
+      {
+        "id": "duplicate_invariance",
+        "pass": true
+      },
+      {
+        "id": "dependent_group_not_bonus",
+        "pass": true
+      },
+      {
+        "id": "quality_invariance",
+        "pass": true
+      },
+      {
+        "id": "capacity_zero_review",
+        "pass": true
+      },
+      {
+        "id": "monotonic_core_support",
+        "pass": true
+      },
+      {
+        "id": "missing_not_zero",
+        "pass": true
+      },
+      {
+        "id": "conflict_abstains",
+        "pass": true
+      },
+      {
+        "id": "reused_evidence_conflict",
+        "pass": true
+      },
+      {
+        "id": "physical_boundaries",
+        "pass": true
+      },
+      {
+        "id": "height_interval_crosses",
+        "pass": true
+      },
+      {
+        "id": "unknown_height",
+        "pass": true
+      },
+      {
+        "id": "ineligible",
+        "pass": true
+      },
+      {
+        "id": "unknown_eligibility",
+        "pass": true
+      },
+      {
+        "id": "no_evidence",
+        "pass": true
+      },
+      {
+        "id": "medium_interval",
+        "pass": true
+      },
+      {
+        "id": "low_confidence_interval",
+        "pass": true
+      },
+      {
+        "id": "no_transversal_scoring",
+        "pass": true
+      },
+      {
+        "id": "permutation_invariance",
+        "pass": true
+      },
+      {
+        "id": "range_invariants",
+        "pass": true
+      },
+      {
+        "id": "equal_route_ceiling",
+        "pass": true
+      },
+      {
+        "id": "context_not_transfer",
+        "pass": true
+      },
+      {
+        "id": "route_max_not_sum",
+        "pass": true
+      },
+      {
+        "id": "no_automatic_secondary",
+        "pass": true
+      }
+    ],
+    "versatility": [
+      {
+        "id": "V01",
+        "expectedStatus": "SPECIALIST_CANDIDATE",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "SPECIALIST_CANDIDATE",
+        "positions": [
+          "BA"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V02",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V02:I05@EXEC:1",
+                "episode": "V02:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V02:I10@EXEC:2",
+                "episode": "V02:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V03",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": false,
+        "reasons": [
+          "TERTIARY_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V03:I05@EXEC:1",
+                "episode": "V03:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V03:I10@EXEC:2",
+                "episode": "V03:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 65,
+            "upper": 65,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V03:I13@WIDE:1",
+                "episode": "V03:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V03:I13@WIDE:2",
+                "episode": "V03:B",
+                "key": "I13@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 60
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 65,
+            "upper": 65,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V04",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA",
+          "ES",
+          "AL"
+        ],
+        "complete": false,
+        "reasons": [
+          "THIRD_REQUIRES_RATIFICATION"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 80,
+            "upper": 80,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V04:I05@EXEC:1",
+                "episode": "V04:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V04:I10@EXEC:2",
+                "episode": "V04:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 80
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V04:I13@WIDE:1",
+                "episode": "V04:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V04:I16@WIDE:2",
+                "episode": "V04:B",
+                "key": "I16@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "tertiary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V04:I13@WIDE:1",
+                "episode": "V04:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V04:I13@WIDE:2",
+                "episode": "V04:B",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V04:I16@WIDE:1",
+                "episode": "V04:A",
+                "key": "I16@WIDE"
+              }
+            ],
+            "reasons": [
+              "THIRD_REQUIRES_RATIFICATION"
+            ],
+            "state": "TERTIARY_REVIEW",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V05",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "SECONDARY_ORDER_UNRESOLVED"
+        ],
+        "alternatives": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V05:I13@WIDE:1",
+                "episode": "V05:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V05:I16@WIDE:2",
+                "episode": "V05:B",
+                "key": "I16@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V05:I05@EXEC:1",
+                "episode": "V05:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V05:I10@EXEC:2",
+                "episode": "V05:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V06",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "AL",
+          "AP"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "AL",
+          "AP"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "AP-CON",
+            "witness": [
+              {
+                "group": "V06:I18@SUPPORT:1",
+                "episode": "V06:A",
+                "key": "I18@SUPPORT"
+              },
+              {
+                "group": "V06:I20@SUPPORT:2",
+                "episode": "V06:B",
+                "key": "I20@SUPPORT"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V07",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "P",
+          "AP"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "P",
+          "AP"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "AP-CON",
+            "witness": [
+              {
+                "group": "V07:I18@SUPPORT:1",
+                "episode": "V07:A",
+                "key": "I18@SUPPORT"
+              },
+              {
+                "group": "V07:I20@SUPPORT:2",
+                "episode": "V07:B",
+                "key": "I20@SUPPORT"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V08",
+        "expectedStatus": "SPECIALIST_CANDIDATE",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "SPECIALIST_CANDIDATE",
+        "positions": [
+          "BA"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 20,
+            "upper": 20,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "DOCUMENTED_OCCASIONAL_CORE"
+            ],
+            "state": "SITUATIONAL"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V09",
+        "expectedStatus": "SPECIALIST_CANDIDATE",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "SPECIALIST_CANDIDATE",
+        "positions": [
+          "BA"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V10",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 65.5,
+            "upper": 65.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_REVIEW"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V11",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "AL"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "AL"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 73,
+            "upper": 73,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_REVIEW"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V12",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [],
+        "status": "REVIEW_REQUIRED",
+        "positions": [],
+        "complete": false,
+        "reasons": [
+          "PRIMARY_UNRESOLVED"
+        ],
+        "alternatives": [],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V13",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "P",
+          "AL"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "P",
+          "AL"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V13:I13@WIDE:1",
+                "episode": "V13:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V13:I16@WIDE:2",
+                "episode": "V13:B",
+                "key": "I16@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V14",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V15",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V16",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V17",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 60,
+            "upper": 60,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V18",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V18:I05@EXEC:1",
+                "episode": "V18:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V18:I10@EXEC:2",
+                "episode": "V18:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V19",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V19:I05@EXEC:1",
+                "episode": "V19:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V19:I10@EXEC:2",
+                "episode": "V19:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V20",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [],
+        "status": "REVIEW_REQUIRED",
+        "positions": [],
+        "complete": false,
+        "reasons": [
+          "PRIMARY_UNRESOLVED"
+        ],
+        "alternatives": [],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V21",
+        "expectedStatus": "EXCLUDED",
+        "expectedPositions": [],
+        "status": "EXCLUDED",
+        "positions": [],
+        "complete": false,
+        "reasons": [],
+        "alternatives": [],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V22",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [],
+        "status": "REVIEW_REQUIRED",
+        "positions": [],
+        "complete": false,
+        "reasons": [
+          "GROUP_EPISODE_CONFLICT"
+        ],
+        "alternatives": [],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V23",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": false,
+        "reasons": [
+          "TERTIARY_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 80,
+            "upper": 80,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V23:I05@EXEC:1",
+                "episode": "V23:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V23:I10@EXEC:2",
+                "episode": "V23:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 80
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 75,
+            "upper": 75,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V23:I13@WIDE:1",
+                "episode": "V23:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V23:I13@WIDE:2",
+                "episode": "V23:B",
+                "key": "I13@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 75
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 75,
+            "upper": 75,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V24",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "AL",
+          "ES",
+          "AP"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "AL",
+          "ES",
+          "AP"
+        ],
+        "complete": false,
+        "reasons": [
+          "THIRD_REQUIRES_RATIFICATION",
+          "OVERFLOW_ALTERNATIVES"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 84.5,
+            "upper": 84.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V24:I05@EXEC:1",
+                "episode": "V24:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V24:I10@EXEC:2",
+                "episode": "V24:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 84.5
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 80,
+            "upper": 80,
+            "level": "secondary",
+            "route": "AP-CON",
+            "witness": [
+              {
+                "group": "V24:I18@SUPPORT:1",
+                "episode": "V24:A",
+                "key": "I18@SUPPORT"
+              },
+              {
+                "group": "V24:I20@SUPPORT:2",
+                "episode": "V24:B",
+                "key": "I20@SUPPORT"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 80
+          },
+          {
+            "position": "P",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "P-REF",
+            "witness": [
+              {
+                "group": "V24:I21@CENTRAL_REF:1",
+                "episode": "V24:A",
+                "key": "I21@CENTRAL_REF"
+              },
+              {
+                "group": "V24:I23@CENTRAL_REF:2",
+                "episode": "V24:B",
+                "key": "I23@CENTRAL_REF"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 80,
+            "upper": 80,
+            "level": "tertiary",
+            "route": "AP-CON",
+            "witness": [
+              {
+                "group": "V24:I18@SUPPORT:1",
+                "episode": "V24:A",
+                "key": "I18@SUPPORT"
+              },
+              {
+                "group": "V24:I18@SUPPORT:2",
+                "episode": "V24:B",
+                "key": "I18@SUPPORT"
+              },
+              {
+                "group": "V24:I20@SUPPORT:1",
+                "episode": "V24:A",
+                "key": "I20@SUPPORT"
+              }
+            ],
+            "reasons": [
+              "THIRD_REQUIRES_RATIFICATION"
+            ],
+            "state": "TERTIARY_REVIEW",
+            "witnessScore": 80
+          },
+          {
+            "position": "P",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "tertiary",
+            "route": "P-REF",
+            "witness": [
+              {
+                "group": "V24:I21@CENTRAL_REF:1",
+                "episode": "V24:A",
+                "key": "I21@CENTRAL_REF"
+              },
+              {
+                "group": "V24:I21@CENTRAL_REF:2",
+                "episode": "V24:B",
+                "key": "I21@CENTRAL_REF"
+              },
+              {
+                "group": "V24:I23@CENTRAL_REF:1",
+                "episode": "V24:A",
+                "key": "I23@CENTRAL_REF"
+              }
+            ],
+            "reasons": [
+              "THIRD_REQUIRES_RATIFICATION"
+            ],
+            "state": "TERTIARY_REVIEW",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V25",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": false,
+        "reasons": [
+          "TERTIARY_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 80,
+            "upper": 80,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V25:I05@EXEC:1",
+                "episode": "V25:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V25:I10@EXEC:2",
+                "episode": "V25:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 80
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V26",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V27",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": "ES-CRE",
+            "witness": [
+              {
+                "group": "V27:I05@EXEC:1",
+                "episode": "V27:A",
+                "key": "I05@EXEC"
+              },
+              {
+                "group": "V27:I10@EXEC:2",
+                "episode": "V27:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 72.5
+          },
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 60,
+            "upper": 60,
+            "level": "secondary",
+            "route": "AL-PRO",
+            "witness": [
+              {
+                "group": "V27:I13@WIDE:1",
+                "episode": "V27:A",
+                "key": "I13@WIDE"
+              },
+              {
+                "group": "V27:I13@WIDE:2",
+                "episode": "V27:B",
+                "key": "I13@WIDE"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 60
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 60,
+            "upper": 60,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V28",
+        "expectedStatus": "DUAL_CANDIDATE",
+        "expectedPositions": [
+          "BA",
+          "ES"
+        ],
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "complete": true,
+        "reasons": [],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 75,
+            "upper": 75,
+            "level": "secondary",
+            "route": "ES-EXE",
+            "witness": [
+              {
+                "group": "V28:I10@EXEC:1",
+                "episode": "V28:A",
+                "key": "I10@EXEC"
+              },
+              {
+                "group": "V28:I10@EXEC:2",
+                "episode": "V28:B",
+                "key": "I10@EXEC"
+              }
+            ],
+            "reasons": [],
+            "state": "SUSTAINABLE",
+            "witnessScore": 75
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "tertiary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "V29",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 72.5,
+            "upper": 72.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "SUSTAINABILITY_OR_INDEPENDENCE_NOT_ESTABLISHED"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V30",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [],
+        "status": "REVIEW_REQUIRED",
+        "positions": [],
+        "complete": false,
+        "reasons": [
+          "GROUP_EPISODE_CONFLICT"
+        ],
+        "alternatives": [],
+        "tertiary": [],
+        "pass": true
+      },
+      {
+        "id": "V31",
+        "expectedStatus": "REVIEW_REQUIRED",
+        "expectedPositions": [
+          "BA"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ],
+        "complete": false,
+        "reasons": [
+          "ALTERNATIVE_PENDING"
+        ],
+        "alternatives": [
+          {
+            "position": "ES",
+            "grade": "N",
+            "lower": 37.5,
+            "upper": 62.5,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UNCERTAIN_SCORE_OR_GAP"
+            ],
+            "state": "REVIEW_REQUIRED"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "AP",
+            "grade": "E",
+            "lower": 0,
+            "upper": 0,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "UPPER_BOUND_OR_GAP_BELOW_REQUIREMENT"
+            ],
+            "state": "NOT_SUPPORTED"
+          },
+          {
+            "position": "P",
+            "grade": "X",
+            "lower": null,
+            "upper": null,
+            "level": "secondary",
+            "route": null,
+            "witness": [],
+            "reasons": [
+              "PHYSICAL_EXCLUSION"
+            ],
+            "state": "EXCLUDED"
+          }
+        ],
+        "tertiary": [],
+        "pass": true
+      }
+    ],
+    "versatilityProperties": [
+      {
+        "id": "all_ten_pairs",
+        "pass": true
+      },
+      {
+        "id": "all_ten_triples",
+        "pass": true
+      },
+      {
+        "id": "scoring_unchanged",
+        "pass": true
+      },
+      {
+        "id": "unique_and_max_three",
+        "pass": true
+      },
+      {
+        "id": "no_list_if_primary_unresolved",
+        "pass": true
+      },
+      {
+        "id": "physical_exclusion",
+        "pass": true
+      },
+      {
+        "id": "exception_requires_review",
+        "pass": true
+      },
+      {
+        "id": "nonadjacent_possible",
+        "pass": true
+      },
+      {
+        "id": "situational_separate",
+        "pass": true
+      },
+      {
+        "id": "duplicate_invariance",
+        "pass": true
+      },
+      {
+        "id": "permutation_invariance",
+        "pass": true
+      },
+      {
+        "id": "quality_above_minimum_invariance",
+        "pass": true
+      },
+      {
+        "id": "roster_and_old_fields_ignored",
+        "pass": true
+      },
+      {
+        "id": "capacity_floor",
+        "pass": true
+      },
+      {
+        "id": "unknown_execution_not_zero",
+        "pass": true
+      },
+      {
+        "id": "two_episodes_required",
+        "pass": true
+      },
+      {
+        "id": "primary_groups_not_reused",
+        "pass": true
+      },
+      {
+        "id": "missing_group_not_certified",
+        "pass": true
+      },
+      {
+        "id": "metadata_conflict_blocks",
+        "pass": true
+      },
+      {
+        "id": "third_mandatory_ratification",
+        "pass": true
+      },
+      {
+        "id": "third_independence",
+        "pass": true
+      },
+      {
+        "id": "third_single_selector_pending",
+        "pass": true
+      },
+      {
+        "id": "overflow_preserved",
+        "pass": true
+      },
+      {
+        "id": "uncertain_alt_order",
+        "pass": true
+      },
+      {
+        "id": "third_stricter_floor",
+        "pass": true
+      },
+      {
+        "id": "unknown_score_interval",
+        "pass": true
+      },
+      {
+        "id": "support_witness_correct",
+        "pass": true
+      },
+      {
+        "id": "specialist_not_penalized",
+        "pass": true
+      }
+    ]
+  }
+}
