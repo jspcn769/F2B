@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.7",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "scope": "Consolidated position assignment, documentary and technical candidate; not empirical validation",
+  "approvedPrerequisites": [
+    "DEC-040–057",
+    "DEC-058–060",
+    "DEC-061–064"
+  ],
+  "results": {
+    "regressionCases": 59,
+    "regressionPassed": 59,
+    "regressionProperties": 51,
+    "regressionPropertiesPassed": 51,
+    "prioritizerCases": 5,
+    "prioritizerPassed": 5,
+    "cases": 28,
+    "passed": 28,
+    "properties": 8,
+    "propertyPassed": 8,
+    "referenceLookups": 8,
+    "referenceLookupsPassed": 8,
+    "frozenVerified": 13,
+    "openDebts": 6
+  },
+  "decisions": [
+    {
+      "id": "C27-01",
+      "title": "Matriu mestra i precedència",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Adoptar índex versionat de fonts aprovades, jerarquia i connexions posicionals; no crear fonts competidores ni modificar fórmules."
+    },
+    {
+      "id": "C27-02",
+      "title": "Contracte de traducció i evidència dirigida",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes."
+    },
+    {
+      "id": "C27-03",
+      "title": "Doble canal, protecció i publicació",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8."
+    },
+    {
+      "id": "C27-04",
+      "title": "Proves i tancament amb deute; entrada F3",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació."
+    }
+  ],
+  "trackedDebt": "phase-02-validation-debt.json",
+  "conflict": "C03 PARTIAL",
+  "exit": "F2.7 awaits explicit approval; F3 PENDING. Approval would close F2 with tracked debt, not establish empirical accuracy or allow publication.",
+  "limitations": [
+    "Synthetic and read-only identity lookup tests, not empirical validation.",
+    "Exact functions and suite re-read from repository and run in isolated JavaScript; Node CLI not executed in checkout.",
+    "Evidence provenance and adequacy are structurally checked, not independently verified; human review required.",
+    "Expert testimony allocation is conservative by position order; alternate valid allocations may need review.",
+    "No trusted ratification/write integration yet; all output read-only. F6/F7 outstanding."
+  ]
+}
