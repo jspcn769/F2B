@@ -1,0 +1,240 @@
+{
+  "phase": "5.1",
+  "status": "SPECIFICATION_ONLY",
+  "sources": {
+    "inventory": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+    "contract": "96fadbb257cbbce95a5d0eacd7b1033145805895"
+  },
+  "checks": {
+    "inventory": true,
+    "caseCount": true,
+    "unique": true,
+    "noExecuted": true
+  },
+  "cases": [
+    {
+      "id": "R51-01",
+      "field": "OVR",
+      "scenario": "Same abilities, different club",
+      "expected": "No automatic OVR change",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-02",
+      "field": "OVR",
+      "scenario": "One excellent match",
+      "expected": "Do not substitute peak for representative stage",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-03",
+      "field": "OVR",
+      "scenario": "Temporary injury, capacities unchanged",
+      "expected": "Availability separate, no fixed deduction",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-04",
+      "field": "OVR",
+      "scenario": "Sustained documented loss of mobility",
+      "expected": "Reevaluate affected capacities, no duplicate penalty",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-05",
+      "field": "OVR",
+      "scenario": "High market value",
+      "expected": "No automatic quality bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-06",
+      "field": "OVR",
+      "scenario": "Great arquetip fit, modest abilities",
+      "expected": "Fit not OVR",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-07",
+      "field": "OVR",
+      "scenario": "Strong secondary position",
+      "expected": "No automatic reordering or bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-08",
+      "field": "OVR",
+      "scenario": "Missing attributes",
+      "expected": "No zero or midpoint imputation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-09",
+      "field": "OVR",
+      "scenario": "Approved rating contradicts candidate",
+      "expected": "Preserve approved field and record discrepancy",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-10",
+      "field": "POT",
+      "scenario": "Approved OVR, unratified POT",
+      "expected": "No inherited approval",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-11",
+      "field": "POT",
+      "scenario": "Young player without development evidence",
+      "expected": "No automatic high POT",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-12",
+      "field": "POT",
+      "scenario": "Veteran with past higher peak",
+      "expected": "Separate peak and future projection; policy F5.5",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-13",
+      "field": "POT",
+      "scenario": "Prospective evaluation uses later career",
+      "expected": "Reject temporal leakage",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-14",
+      "field": "POT",
+      "scenario": "Retrospective use of future trajectory",
+      "expected": "Explicit mode and provenance; policy F5.5",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-15",
+      "field": "POT",
+      "scenario": "Legacy record lacks knowledge date",
+      "expected": "UNKNOWN_LEGACY, no invented date",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-16",
+      "field": "M2",
+      "scenario": "Legacy M2 equals POT",
+      "expected": "Observation only; no semantic equivalence inferred",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-17",
+      "field": "M2",
+      "scenario": "M2 changes alone",
+      "expected": "No approved OVR formula; test exclusion candidate F5.3",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-18",
+      "field": "OVR",
+      "scenario": "Historical 97 vs reviewed 96",
+      "expected": "C04 remains open; no new ceiling",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-19",
+      "field": "OVR",
+      "scenario": "Overlapping bands at 90",
+      "expected": "No silent boundary choice",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-20",
+      "field": "OVR",
+      "scenario": "Confirmed flag without decision",
+      "expected": "Audit only; preserve field",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-21",
+      "field": "OVR",
+      "scenario": "Same player different membership",
+      "expected": "Exact scope; no inheritance",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-22",
+      "field": "OVR",
+      "scenario": "Same ability different era",
+      "expected": "Same construct; alternative sources",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-23",
+      "field": "OVR",
+      "scenario": "SIM output implies higher rating",
+      "expected": "Research trigger only",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-24",
+      "field": "OVR",
+      "scenario": "Formula fitted to approved examples",
+      "expected": "Do not label those same examples independent holdout",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-25",
+      "field": "POT",
+      "scenario": "Point outside interval",
+      "expected": "Reject invalid record",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-26",
+      "field": "OVR",
+      "scenario": "Unknown dates for reconstructed stage",
+      "expected": "Preserve null; review if necessary",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-27",
+      "field": "OVR",
+      "scenario": "Expert and computer disagree",
+      "expected": "Retain alternatives; no average",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    },
+    {
+      "id": "R51-28",
+      "field": "OVR",
+      "scenario": "Position provisional",
+      "expected": "Candidate only; no publication",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC"
+    }
+  ]
+}
