@@ -27,10 +27,11 @@
     },
     {
       "id": "G04",
-      "status": "PARTIAL",
+      "status": "RESOLVED",
       "description": "Restriccions P i justificació excepcions",
       "targetPhase": 2,
-      "disposition": "DEC-042 aprova restricció P i franges; justificació i procediment d'excepcions F04 pendent."
+      "disposition": "DEC-042 i DEC-044 aproven restricció P, franges i procediment general d'excepció; F2.5 concreta alternatives.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "G05",
