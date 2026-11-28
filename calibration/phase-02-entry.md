@@ -20,8 +20,8 @@ Cinc posicions amb regles consistents, intervals i unitats explícits, criteris 
 |---|---|
 | 2.1 | APPROVED (DEC-040) — [identitats](POSITION_IDENTITIES.md), [JSON](position-identities.json), [casos](phase-02-1-cases.json) |
 | 2.2 | CLOSED — F01–F04 aprovats (DEC-041–044) — [especificació](PHYSICAL_VIABILITY.md), [matriu](physical-matrix.json), [auditoria](phase-02-2-audit.json) |
-| 2.3 | READY — matriu funcional; DEC-045 vinculant |
-| 2.4 | PENDING |
+| 2.3 | REVIEW_REQUIRED — [especificació](FUNCTIONAL_FIT.md), [matriu](functional-matrix.json), [casos](phase-02-3-cases.json) |
+| 2.4 | PENDING — després de validar F2.3 |
 | 2.5 | PENDING |
 | 2.6 | PENDING |
 | 2.7 | PENDING |
@@ -33,3 +33,6 @@ F2.2: 324 participacions, 594 assignacions, 65 E/R, cap X; 31 assignacions de 18
 
 ## Entrada F2.3
 Desenvolupar D01–D10 amb indicadors observables i escales descriptives, separar capacitat/ús/eficiència, evidència favorable/contrària i incertesa; evitar doble recompte; definir correspondència qualitativa per posició amb casos sintètics i només camps explícitament ratificats com a exemples positius. No calibrar pesos sobre conversions 2008/09 provisionals. Ponderacions a F2.4; classificacions noves no publicades.
+
+## F2.3 · RC1
+[Matriu funcional](FUNCTIONAL_FIT.md) · [registre estructurat](functional-matrix.json) · [casos sintètics](phase-02-3-cases.json). 10 dimensions, 40 indicadors, 50 relacions qualitatives, 15 rutes descriptives i 20 casos sintètics. 8 comprovacions estructurals/físiques satisfactòries, no classificació funcional executada. DEC-045 aplicada: cap exemple individual ni ajust sobre conversions provisionals. M01–M04 pendents d'aprovació. F2.4 definirà agregació, pesos, marges i incertesa; F2.5 polivalència. No canvis de fitxes ni governança aprovada.
