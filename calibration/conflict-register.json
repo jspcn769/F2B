@@ -57,9 +57,9 @@
         "DEC-057"
       ],
       "status": "PARTIAL",
-      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes; DEC-050–053 aproven puntuació, ajust físic i revisió; DEC-054–057 aproven criteris de sostenibilitat i alternatives. Contrast independent de BA alts pendent F2.6.",
+      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes; DEC-050–053 aproven puntuació, ajust físic i revisió; DEC-054–057 aproven criteris de sostenibilitat i alternatives. Contrast independent de BA alts pendent F2.6. F2.6 execució parcial: els casos d'alçada excepcional i discrepàncies romanen REVIEW_REQUIRED; no hi ha certificació de BA alts ni polivalència. [Informe] calibration/PHASE_02_6_CONTRAST.md.",
       "owner": "F2",
-      "exit": "Contrast independent F2.6 de BA alts, incloent alternatives i incertesa; no usar conversions no validades. Si manquen evidències, conservar deute explícit a F2.7."
+      "exit": "Completar contrast dirigit F2.6-B amb evidència suficient i independent de funció/sostenibilitat; si no, acord explícit de deute a F2.7. No usar etiquetes no validades."
     },
     {
       "id": "C04",
