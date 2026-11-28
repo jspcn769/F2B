@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.2/4.3",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-2-3-cases.json": "85cb51fec5b23788de72e07828810f0204be8c60",
+    "calibration/ATTRIBUTE_FUNCTIONS_42_43.md": "4ce1b53b95f948c8a5c5416a8d738f9da7c003de"
+  },
+  "checks": {
+    "definitions": true,
+    "cases": true,
+    "casePins": true,
+    "scope": true,
+    "fitRelations": true,
+    "priorApproval": true
+  },
+  "summary": {
+    "definitions": 26,
+    "f42": 13,
+    "f43": 13,
+    "fitRelations": 490,
+    "definitionChecks": "10/10",
+    "caseChecks": "5/5",
+    "consolidationChecks": "6/6",
+    "casesSpecified": 68,
+    "casesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A42-01",
+      "title": "Sis atributs de tir",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A42-02",
+      "title": "Set atributs de finalització",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A42-03",
+      "title": "Traducció, fronteres i límits de F4.2",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A43-01",
+      "title": "Sis atributs de creació",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A43-02",
+      "title": "Set atributs de defensa",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A43-03",
+      "title": "Traducció, fronteres i límits de F4.3",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A423-01",
+      "title": "Casos, governança i pas a F4.4",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "No individual numeric anchors or player ratings",
+    "68 cases specified, not executed",
+    "No empirical research or validation; weak transfer for basketball-specific techniques",
+    "G08 pending complete translation; M2/POT implementation and C09 pending"
+  ],
+  "exit": "F4.2 REVIEW_REQUIRED; F4.3 REVIEW_REQUIRED; F4.4 PENDING until explicit joint approval"
+}
