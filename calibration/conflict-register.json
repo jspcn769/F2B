@@ -10,12 +10,14 @@
         "DEC-004",
         "H01",
         "H02",
-        "H06"
+        "H06",
+        "DEC-037"
       ],
-      "status": "PARTIAL",
-      "disposition": "Alçada real primer; funció després. No automatitzar exclusions no aprovades.",
-      "owner": "F2",
-      "exit": "Matriu amb filtres, preferències i excepcions diferenciats"
+      "status": "RESOLVED",
+      "disposition": "DEC-037 aprova alçada real primer, restriccions absolutes només aprovades, preferències físiques i encaix funcional entre viables; excepcions explícites. F2 concreta llindars i pesos.",
+      "owner": "F1",
+      "exit": "Precedència general aprovada; C02/C03/C10 continuen oberts.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "C02",
