@@ -40,13 +40,15 @@
       "status": "PARTIAL",
       "description": "M2 potencial dins atributs actuals",
       "targetPhase": 4,
-      "disposition": "DEC-096: separació semàntica M2 aprovada; camp de projecció preservat, no capacitat actual ni encaix. Implementació i relació M2/POT pendents F4.4/F5; exclusió OVR no ratificada."
+      "disposition": "DEC-096/130: M2 separat, exclòs de l'encaix i OVR; preservat al catàleg. Relació POT i migració F5.5 pendents."
     },
     {
       "id": "G06",
-      "status": "MISSING",
+      "status": "RESOLVED",
       "description": "Ponderacions OVR per posició",
-      "targetPhase": 5
+      "targetPhase": 5,
+      "disposition": "DEC-129: reconstrucció normativa de 175 pesos aprovada, originals no recuperats; contrast empíric F6 pendent.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "G07",
