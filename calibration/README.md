@@ -22,14 +22,17 @@ APPROVED: decisió explícita; REVIEWED: referència revisada; DRAFT: proposta; 
 [Principis universals](UNIVERSAL_PRINCIPLES.md) · [27 regles](universal-rules.json) · [27 casos d'acceptació](phase-01-acceptance-cases.json) · [6 grups aprovats](phase-01-review.json). 7 regles heretades i 20 aprovades explícitament (DEC-034–039), P01–P06 sense observacions. C01/G03 resolts en precedència general; C02/C03/C10 pendents F2. F1 tancada documentalment i F2 preparada. No s'han executat proves esportives ni compilació.
 
 ## Fase 2 · IN_PROGRESS
-[Contracte d'entrada F2](phase-02-entry.md). Bloc 2.1 aprovat (DEC-040); bloc 2.2 aprovat i tancat; bloc 2.3 desenvolupat RC1; la matriu completa encara no està aprovada.
+[Contracte d'entrada F2](phase-02-entry.md). Bloc 2.1 aprovat (DEC-040); bloc 2.2 aprovat i tancat; bloc 2.3 aprovat i tancat; la matriu completa encara no està aprovada.
 
 [Identitats posicionals](POSITION_IDENTITIES.md) · [5 posicions, 10 fronteres, 75 codis referenciats](position-identities.json) · [18 referències confirmades i 12 casos sintètics](phase-02-1-cases.json). F2.1 APPROVED (DEC-040), F2.2 CLOSED; cap canvi de fitxes. Validació final de la matriu a F2.7.
 
-[Viabilitat física](PHYSICAL_VIABILITY.md) · [matriu aprovada](physical-matrix.json) · [auditoria de 594 assignacions](phase-02-2-audit.json). Restricció P aprovada DEC-042, franges DEC-041, pes contextual DEC-043. Auditoria RC1: 65 E/R, cap X. C02/C10/G04 resolts; C03 parcial. [Validació final](phase-02-2-review.json): F01–F04 aprovats (DEC-041–044). F2.3 REVIEW_REQUIRED.
+[Viabilitat física](PHYSICAL_VIABILITY.md) · [matriu aprovada](physical-matrix.json) · [auditoria de 594 assignacions](phase-02-2-audit.json). Restricció P aprovada DEC-042, franges DEC-041, pes contextual DEC-043. Auditoria RC1: 65 E/R, cap X. C02/C10/G04 resolts; C03 parcial. [Validació final](phase-02-2-review.json): F01–F04 aprovats (DEC-041–044). F2.3 CLOSED; F2.4 READY.
 
 ## Política transversal de referències (DEC-045)
 [reference-policy.json](reference-policy.json): només camps de conversions explícitament validades com a exemples positius. Proves antigues i conversions provisionals són exclusivament material d'auditoria/recalibratge. La llista inicial conservadora conté 18 camps amb decisió documentada, no és exhaustiva. Els 39 flags de confirmació no equivalen a 39 aprovacions documentades. Aplica també a les referències il·lustratives de documents anteriors: no reutilitzar si no compleixen la política. No s'alteren fitxes ni catàlegs.
 
-## F2.3 · RC1
-[Matriu funcional](FUNCTIONAL_FIT.md) · [registre estructurat](functional-matrix.json) · [casos sintètics](phase-02-3-cases.json). 10 dimensions, 40 indicadors, 50 relacions qualitatives, 15 rutes descriptives i 20 casos sintètics. 8 comprovacions estructurals/físiques satisfactòries, no classificació funcional executada. DEC-045 aplicada: cap exemple individual ni ajust sobre conversions provisionals. M01–M04 pendents d'aprovació. F2.4 definirà agregació, pesos, marges i incertesa; F2.5 polivalència. No canvis de fitxes ni governança aprovada.
+## F2.3 · v1.0 aprovada
+[Matriu funcional](FUNCTIONAL_FIT.md) · [registre estructurat](functional-matrix.json) · [casos sintètics](phase-02-3-cases.json). 10 dimensions, 40 indicadors, 50 relacions qualitatives, 15 rutes descriptives i 20 casos sintètics. 8 comprovacions estructurals/físiques satisfactòries, no classificació funcional executada. DEC-045 aplicada: cap exemple individual ni ajust sobre conversions provisionals. M01–M04 aprovats (DEC-046–049), sense observacions. [Validació](phase-02-3-review.json). F2.4 definirà agregació, pesos, marges i incertesa; F2.5 polivalència. No canvis de fitxes; governança actualitzada.
+
+## F2.4 · READY
+[Contracte d'entrada de puntuació](phase-02-4-entry.md). DEC-045 vinculant; C03 parcial. Sense fórmula ni pesos aprovats. F2.5 pendent.
