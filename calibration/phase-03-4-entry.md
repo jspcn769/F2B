@@ -1,0 +1,13 @@
+# CCS Fase 3.4 — Matriu comparativa dels 75 arquetips
+2026-11-28 · READY. Pla d'entrada, no aprovació anticipada.
+## Fonts vinculants
+DEC-014, DEC-045, DEC-069–080 i F2. Contracte identitari 1.0 blob 98595641e52ae7bdaef6a7969720f1c67cd52713; revisió F3.2 e733b2da67f4a6f87ae5dd72e89c7be994de9893; revisió F3.3 55ed07d4ed8acc91cbed8c2a2db537e3d54d7732; catàleg 6371d18257a4732ec99492abc1faa283f015a789; identitats BA/ES fd148855ce991fcfc526887862b534ce56b1015a; identitats AL/AP/P 15417c7df5fc11be018ddc161c1cb96e32498c1f. Els fitxers RC1 originals es preserven; les revisions aprovades acrediten la ratificació metodològica.
+## Abast i metodologia proposada
+75 files × 5 dimensions = 375 cel·les. Dimensions canòniques: Creació i conducció; Anotació i finalització; Física i atletisme; Joc interior; Defensa i recuperació. Graus originals: ● principal, ◐ secundària, ○ complementària, — no determinant. No són notes de qualitat, percentatges ni absència de capacitat. Preservar exactament BA-01 ● ◐ ○ — ◐ i ES-01 ◐ ● ◐ — ○ (10 cel·les). G01: recuperar les 73 files mancants si existeix font verificable; altrament reconstruir 365 cel·les explícitament com a candidates amb justificació individual i procedència, sense declarar recuperació fictícia. G02 (encaix) queda per F3.5.
+1. Verificar fonts, cercar originals accessibles i registrar abast i resultat de recuperació.
+2. Definir semàntica operacional dels quatre graus per dimensió, separant centralitat identitària de capacitat, execució, qualitat i desconegut; no imposar un únic grau principal ni quota per fila.
+3. Completar files per famílies BA/ES/AL/AP/P basant-se en identitats aprovades; documentar justificació de cada cel·la, origen i incertesa. Si manca justificació, marcar revisió pendent, no confondre desconegut amb —.
+4. Contrastar les 52 parelles prioritzades i revisar connexions no prioritzades quan siguin pertinents; perfils amb vectors iguals poden tenir mecanismes diferents. Registrar col·lisions i discriminants, no forçar unicitat. Respectar DEC-042 i precedència F2; no deduir posicions de la comparativa.
+5. Entregar matriu candidata separada del catàleg, registre de procedència i justificacions, auditoria de fronteres, controls de cobertura (75×5), preservació de les 10 cel·les, validesa de graus i traçabilitat; revisió explícita abans de tancar.
+## Límits i sortida
+No modificar catàlegs originals, fitxes, HTML ni main; no fixar pesos o atributs F3.5/F4 ni OVR/POT F5; no construir classificador F3.6. DEC-045 vinculant; 129 referències audit-only per defecte. 164 casos sintètics especificats no executats. D26-01–06 oberts, C03 PARTIAL, contrast empíric F6/F7 abans F8. F3.5 només READY després d'aprovació F3.4.
