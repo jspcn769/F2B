@@ -1,0 +1,42 @@
+# CCS Fase 2.4 — Sistema de puntuació posicional v1.0-RC1
+2026-11-28 · REVIEW_REQUIRED. Base F1, F2.1–2.3 aprovades. DEC-045 vinculant; no s'han consultat conversions de jugadors. Font estructurada [position-scoring.json](position-scoring.json).
+## Escala i interpretació
+Puntuació d'encaix 0–100 no probabilitat, percentil, OVR ni atribut. Centralitat 0/1/2/3/4 es transforma a 0/20/50/80/100: diferència més gran de situacional a recurrent i estructural, extrems saturats. Hipòtesi cardinal de disseny pendent de validació. Capacitat i execució no donen punts per qualitat; capacitat 0 documentada al nucli guanyador requereix revisió. Preferència i D09/D10 s'empren per interpretar evidència, no com a bonus. Encara no hi ha criteris complets de sostenibilitat F2.5.
+## Context i agregació
+- INIT: Construcció, reinici i gestió de possessions des de funcions de sortida i conducció, no connexió central de referència.
+- FIRST_LINE: Contenció del portador/iniciador en primera línia.
+- EXEC: Desequilibri o execució en recepció exterior, sense responsabilitat estructural de direcció o ala.
+- RECEIVER: Contenció de receptors i execució defensiva exterior, no primera línia principal.
+- WIDE: Amplitud, profunditat, cobertura d'ala i incursions interiors auxiliars.
+- SUPPORT: Connexió, contacte, arribada o cobertura central compartida, no referència central primària.
+- CENTRAL_REF: Fixació, ocupació o protecció central com a referència sostinguda.
+Selector indicador@context. Valorar centralitat en el conjunt del perfil, no en el context aïllat. Context procedeix de la funció observada; no es dedueix de la posició esperada. Mateix indicador en contextos diferents requereix evidència primària separada.
+- BA-ORG: nucli I01@INIT, I03@INIT; suport I02@INIT, I04@INIT
+- BA-DEF: nucli I25@FIRST_LINE; suport I27@FIRST_LINE, I01@INIT, I02@INIT
+- BA-RUP: nucli I02@INIT, I03@INIT; suport I06@INIT, I08@INIT
+- ES-CRE: nucli I05@EXEC, I07@EXEC; suport I08@EXEC, I10@EXEC
+- ES-EXE: nucli I09@EXEC, I10@EXEC; suport I11@EXEC, I12@EXEC
+- ES-DEF: nucli I26@RECEIVER, I27@RECEIVER; suport I28@RECEIVER
+- AL-PRO: nucli I13@WIDE, I14@WIDE; suport I15@WIDE, I16@WIDE
+- AL-CRE: nucli I13@WIDE, I16@WIDE; suport I05@WIDE, I08@WIDE
+- AL-DEF: nucli I16@WIDE, I28@WIDE; suport I30@WIDE, I31@WIDE
+- AP-CON: nucli I17@SUPPORT, I18@SUPPORT; suport I19@SUPPORT, I20@SUPPORT
+- AP-DEF: nucli I19@SUPPORT, I20@SUPPORT; suport I29@SUPPORT, I30@SUPPORT
+- AP-ANO: nucli I17@SUPPORT, I19@SUPPORT; suport I09@SUPPORT, I10@SUPPORT
+- P-REF: nucli I21@CENTRAL_REF, I22@CENTRAL_REF; suport I23@CENTRAL_REF
+- P-ASS: nucli I21@CENTRAL_REF, I23@CENTRAL_REF; suport I18@CENTRAL_REF
+- P-DEF: nucli I24@CENTRAL_REF; suport I29@CENTRAL_REF, I30@CENTRAL_REF, I32@CENTRAL_REF
+Per ruta, max sobre parells nucli i suport: 0.75*A + 0.25*B, amb B=0 com a opció sense suport independent. No exigeix tots els indicadors. No sumar rutes: màxim de les tres. Un grup d'evidència compartit no pot reforçar els dos membres d'un parell; criteri conservador, descarta parell complet si comparteix grup. Observació repetida idèntica no canvia resultat; ID contradictori genera error; valor contradictori genera revisió. El prototip consumeix avaluacions ja codificades, no extreu evidència del futbol. L'enllaç al registre complet F2.3 i auditoria de fonts serà F7.
+## Incertesa
+HIGH: punt mapat; MEDIUM: nivells ordinals adjacents; LOW/UNKNOWN/null: [0,100]. Són intervals de possibilitat de disseny, no confiança estadística. Aplicar màxim als límits inferior/superior per separat. Si difereixen, score=null; mostrar interval, no mitjana ni zero imputat. Ordenar per límit inferior i després superior; ordre alfabètic només presentació. La cobertura és descriptiva, no premi. Identificar ruta que determina cada límit. Si manca alçada o interval travessa graus, U.
+## Física
+F2.2 preval. P X sense puntuació ajustada, conservar diagnòstic funcional per detectar incompatibilitat; no autoritza override. N/V/E/R resten 0/3/7/12 punts i trunquen a [0,100]. U interval ampliat de -12 a 0 i revisió obligatòria. Pes no dona punts; D09 no duplica talla. E/R guanyador o competidor excepcional fort requereix revisió.
+## Decisió candidata
+Recomanar PRIMARY_CANDIDATE només si elegible, alçada sense incertesa de grau, sense errors/contradiccions, límit inferior líder >=65, marge robust >=8 (límit inferior líder menys màxim límit superior rival), grau N/V, sense capacitat 0 al nucli guanyador i sense conflicte funcional material amb X o competidor E/R. X fort si límit funcional inferior >=65 i no més de 8 punts sota líder ajustat; competidor E/R fort si límit funcional inferior >=65 i no més de 8 sota líder funcional. Qualsevol altre cas REVIEW_REQUIRED. EXCLUDED si no elegible. No publicar fitxes ni assignar secundàries.
+## Prototip i proves
+[prototype/position-scoring.mjs](prototype/position-scoring.mjs) exporta scorePosition(profile,config,physical); [prototype/test-position-scoring.mjs](prototype/test-position-scoring.mjs) executa fixtures amb Node. Mateixa funció executada durant F2.4 en JavaScript; runner Node registrat però no executat en un checkout local. [phase-02-4-cases.json](phase-02-4-cases.json) conté 19 casos codificats a partir de les hipòtesis sintètiques F2.3 i 9 fixtures de propietats. S17 es comprova com a invariant de grup/duplicat, no classificació. Els casos complets introdueixen absències explícites hipotètiques, no imputacions a perfils reals. Casos parcials preserven null. [phase-02-4-results.json](phase-02-4-results.json): 19/19 hipòtesis, 14/15 invariants, sensibilitat 9 combinacions. Aquests resultats no són precisió empírica. C03 continua parcial, contrast F2.6. 
+## Validació
+- Q01: Escala i centralitat — 0–100, mapping ordinal i separació de qualitat/confiança.
+- Q02: Agregació de rutes i context — 75/25, max de parells independents, max de rutes i contextos.
+- Q03: Viabilitat i incertesa — Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció.
+- Q04: Prototip i proves — Contracte de sortida, proves sintètiques, sensibilitat i límits.
