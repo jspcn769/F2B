@@ -71,3 +71,9 @@ Font: validació de l'usuari P01–P06, tots aprovats, observacions: cap. Àmbit
 | DEC-037 | Precedència física/funcional (P04) | APPROVED | CCS-U13, CCS-U14. Alçada primer, restriccions aprovades, encaix funcional; llindars a F2. |
 | DEC-038 | Temporalitat i èpoques (P05) | APPROVED | CCS-U16, CCS-U20. Temporada/etapa i equivalència d'evidència; POT a F5. |
 | DEC-039 | Independència, excepcions i governança (P06) | APPROVED | CCS-U22, CCS-U23, CCS-U24, CCS-U25, CCS-U27. No forçar plantilla ni sobreescriure cànon; procedència. |
+
+## CCS · Fase 2.1 — aprovació explícita 2026-11-28
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-040 | Identitats funcionals de BA, ES, AL, AP i P; fronteres, dimensions descriptives i nivells de classificació de F2.1. | APPROVED | Validació explícita de l'usuari «Valido la Fase 2.1». [Especificació](../calibration/POSITION_IDENTITIES.md), [registre estructurat](../calibration/position-identities.json). Famílies descriptives sense canviar catàleg; no aprova llindars, ponderacions, classificacions noves ni F2.2. |
