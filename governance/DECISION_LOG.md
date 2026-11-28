@@ -279,3 +279,10 @@ Tres blobs RC1 verificats i preservats. F4.4 CLOSED; F4.5 READY. G05/C09 PARTIAL
 - DEC-111 — A45-03 Agregació M1 i separació M2: APPROVED.
 - DEC-112 — A45-04 Incertesa, casos i continuïtat: APPROVED.
 Tres blobs verificats i preservats. F4.5 CLOSED; F4.6 READY. Usuari autoritza execució directa. Ancoratges normatius i M1 igualitari aprovats; contrast empíric pendent. M2 diferit F5; G05/C09 PARTIAL, G08 pendent; no publicació.
+
+## CCS · Fase 4.6 — aprovació explícita 2026-11-28
+- DEC-113 — A46-01 Motor de traducció estructurada i evidència: APPROVED.
+- DEC-114 — A46-02 Doble canal, incertesa i protecció de camps: APPROVED.
+- DEC-115 — A46-03 Agregació M1 i encaix amb intervals: APPROVED.
+- DEC-116 — A46-04 Proves, limitacions i continuïtat: APPROVED.
+Cinc blobs verificats i preservats; 215/215 proves registrades verificades (no reexecució). F4.6 CLOSED_WITH_TRACKED_DEBT; F4.7 READY. G08 PARTIAL: contracte i consumidor executable ratificats; traducció empírica i integració F7 pendents. G05/C09 PARTIAL, M2 F5. Node CLI, correspondència dels 325 casos, regressions, autenticació d'autoritat i contrast empíric pendents. No publicació.
