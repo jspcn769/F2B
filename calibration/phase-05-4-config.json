@@ -1,0 +1,87 @@
+{
+  "phase": "5.4",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "calibration/phase-05-2-scale.json": "9a36f0b8963de80c4e00b2b24058fce5b90153f0",
+    "calibration/phase-05-3-diagnostics.json": "4d3afe9b44c096a887725626b64ef15661d0274b",
+    "calibration/phase-05-4-entry.md": "7be748f6a28d860dedcdd0ab9bfd0c75db22b5c1",
+    "calibration/phase-05-3-review.json": "2069a31c808198811f2a55ff8f7f22ce6efe0782"
+  },
+  "models": {
+    "linear": {
+      "knots": [
+        [
+          0,
+          0
+        ],
+        [
+          99,
+          96
+        ]
+      ]
+    },
+    "piecewise": {
+      "knots": [
+        [
+          0,
+          0
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          70,
+          72
+        ],
+        [
+          80,
+          85
+        ],
+        [
+          90,
+          93
+        ],
+        [
+          99,
+          96
+        ]
+      ]
+    },
+    "specialist": {
+      "base": "piecewise",
+      "mix": 0.25,
+      "definition": "Blend weighted mean with weighted root mean square; monotone, no archetype bonuses; exploratory only"
+    }
+  },
+  "selected": "piecewise",
+  "selection": "Normative candidate, preserves ordering within position, transparent and monotone, no fitting on audit-only; specialist RMS may reward dispersion even when unrelated to function. Knots are explicit design choices, not empirical anchors. Linear baseline remains comparator.",
+  "policy": {
+    "pointRequiresAll35": true,
+    "missingBounds": [
+      0,
+      99
+    ],
+    "rounding": "half-up once, floor lower and ceil upper",
+    "ordinaryMaximum": 96,
+    "reserved": 97,
+    "extremeValues": [
+      0,
+      95,
+      96
+    ],
+    "extremeGate": "No computational point at 0/95/96 without scoped trusted contrast authorization; 97 only explicit approved field with extraordinary ratification; no 98/99; no silent cap",
+    "authority": "Trusted caller only; exact identity and field; real authority never inferred from input; authentication deferred F7",
+    "primary": "F2 handoff accepted states only; position not changed by score",
+    "conflict": "Material conflicts block point; retain approved value and report discrepancy",
+    "expert": "F5.6 integration pending; F5.4 compares structured proposal only, no automatic averaging",
+    "confidence": "Separate from score; weakest admissible point confidence, UNKNOWN if any unknown",
+    "publication": false
+  }
+}
