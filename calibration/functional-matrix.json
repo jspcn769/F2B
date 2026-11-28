@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.3",
+  "status": "REVIEW_REQUIRED",
+  "sources": [
+    "DEC-034",
+    "DEC-036",
+    "DEC-037",
+    "DEC-038",
+    "DEC-039",
+    "DEC-040",
+    "DEC-041–044",
+    "DEC-045",
+    "position-identities.json",
+    "physical-matrix.json",
+    "reference-policy.json"
+  ],
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Direcció i iniciació",
+      "definition": "Responsabilitat de construir, sostenir o reiniciar el joc; no quantitat de passades.",
+      "indicators": [
+        {
+          "id": "I01",
+          "name": "Iniciació i recepció de sortida",
+          "observable": "Oferir-se a la sortida, rebre i orientar la primera progressió; distingir recepció obligada de control real."
+        },
+        {
+          "id": "I02",
+          "name": "Gestió sota pressió",
+          "observable": "Conservar, orientar i distribuir quan és pressionat; no simple driblatge."
+        },
+        {
+          "id": "I03",
+          "name": "Ritme i reorganització",
+          "observable": "Alternar acceleració i pausa, reiniciar, reorientar atacs i donar continuïtat."
+        },
+        {
+          "id": "I04",
+          "name": "Creació distributiva",
+          "observable": "Obrir línies, connectar companys i generar avantatges amb passada; separar iniciació exterior i hub central."
+        }
+      ],
+      "sources": "Mostres de possessions completes, informes de rol, mapes de recepcions i passades contextualitzades; cròniques o vídeo sense tracking.",
+      "invalidProxy": "Passades totals, assistències, xA o etiqueta migcentre no basten.",
+      "overlapControl": "D10 valora selecció; D02 ruptura individual; D05 connexió sota contacte."
+    },
+    {
+      "id": "D02",
+      "name": "Desequilibri i creació individual",
+      "definition": "Generar una ruptura pròpia contra un o diversos defensors.",
+      "indicators": [
+        {
+          "id": "I05",
+          "name": "Superació en duel",
+          "observable": "Regats, canvis de direcció i manipulació del defensor."
+        },
+        {
+          "id": "I06",
+          "name": "Ruptura amb pilota",
+          "observable": "Acceleració efectiva, conducció curta o llarga orientada a superar oposició."
+        },
+        {
+          "id": "I07",
+          "name": "Creació d'oportunitat pròpia",
+          "observable": "Generar espai o angle per finalitzar sense avantatge previ garantit."
+        },
+        {
+          "id": "I08",
+          "name": "Ruptura i descàrrega",
+          "observable": "Atraure ajudes i alliberar companys després de desequilibrar."
+        }
+      ],
+      "sources": "Vídeo de duels, conduccions, accions que precedeixen ocasions i informes tècnics.",
+      "invalidProxy": "Regats totals sense context, gols o velocitat punta no acrediten creació pròpia.",
+      "overlapControl": "D04 avalua profunditat/espai ampli, D01 govern de possessió, D09 capacitat física independent."
+    },
+    {
+      "id": "D03",
+      "name": "Execució i joc sense pilota",
+      "definition": "Explotar avantatges existents i generar-ne sense necessitat de conducció.",
+      "indicators": [
+        {
+          "id": "I09",
+          "name": "Timing de desmarcatge",
+          "observable": "Detectar moment i trajecte de recepció, atacar espai disponible."
+        },
+        {
+          "id": "I10",
+          "name": "Recepció i execució",
+          "observable": "Control orientat i finalització ràpida segons pressió i angle."
+        },
+        {
+          "id": "I11",
+          "name": "Continuïtat i reocupació",
+          "observable": "Moure's després de passada, mantenir línies útils i atacar segona acció."
+        },
+        {
+          "id": "I12",
+          "name": "Selecció de finalització",
+          "observable": "Triar execució de recepció, moviment, contacte o espai lliure; no inferir rang de tir."
+        }
+      ],
+      "sources": "Seqüències sense pilota, tipus d'ocasió, rematades contextualitzades i cròniques.",
+      "invalidProxy": "Gols, xG o percentatge de remat no equivalen a tir exterior ni a identitat ES.",
+      "overlapControl": "D06 referència central sostinguda, D04 profunditat, D10 qualitat de decisió."
+    },
+    {
+      "id": "D04",
+      "name": "Profunditat i amplitud d'ala",
+      "definition": "Funció d'ala, capacitat d'atacar i connectar espais amplis o intermedis.",
+      "indicators": [
+        {
+          "id": "I13",
+          "name": "Amplitud funcional",
+          "observable": "Ocupar, obrir i connectar zones laterals i intermedis, no només posició de partida."
+        },
+        {
+          "id": "I14",
+          "name": "Atac de profunditat",
+          "observable": "Atacar espais llargs amb o sense pilota i explotar desajustos."
+        },
+        {
+          "id": "I15",
+          "name": "Transició d'ala",
+          "observable": "Progressar i finalitzar o connectar a camp obert des de carrils amplis."
+        },
+        {
+          "id": "I16",
+          "name": "Connexió exterior-interior auxiliar",
+          "observable": "Entrar a zones centrals i tornar a l'ala de manera sostenible; distingir funció auxiliar d'interior estructural."
+        }
+      ],
+      "sources": "Vídeo de transicions i ocupació de zones, mapes d'acció contextualitzats, informes de rol.",
+      "invalidProxy": "Ser extrem, córrer molt o tenir alçada d'aler no és suficient.",
+      "overlapControl": "D02 ruptura contra defensor; D03 timing; D05 responsabilitat interior."
+    },
+    {
+      "id": "D05",
+      "name": "Contacte i connexió interior",
+      "definition": "Suport central, contacte funcional i enllaç entre línies amb responsabilitat interior híbrida.",
+      "indicators": [
+        {
+          "id": "I17",
+          "name": "Protecció i estabilitat sota contacte",
+          "observable": "Conservar avantatge en duels, sostenir posició i donar suport."
+        },
+        {
+          "id": "I18",
+          "name": "Connexió central i descàrrega",
+          "observable": "Oferir suport, rebre entre línies i connectar accions des de zona central."
+        },
+        {
+          "id": "I19",
+          "name": "Arribada i suport de segona línia",
+          "observable": "Incorporar-se amb oportunitat, disputar espais i mantenir equilibri."
+        },
+        {
+          "id": "I20",
+          "name": "Treball interior sense pilota",
+          "observable": "Crear espai per companys, sostenir cobertures de suport i reocupar zones; inferència F2B de bloqueig no literal."
+        }
+      ],
+      "sources": "Duels amb context, seqüències de suport i descàrrega, informes de treball central.",
+      "invalidProxy": "Pes, etiqueta de pivot futbolístic o passades llargues no acrediten AP.",
+      "overlapControl": "D08 defensa interior/disputa; D06 ancoratge primari; D09 força com a capacitat."
+    },
+    {
+      "id": "D06",
+      "name": "Referència interior",
+      "definition": "Identitat de referència central sostinguda ofensiva o defensiva; no simple presència.",
+      "indicators": [
+        {
+          "id": "I21",
+          "name": "Ocupació i fixació central",
+          "observable": "Condicionar rivals des de zona central, mantenir referència i crear espai."
+        },
+        {
+          "id": "I22",
+          "name": "Finalització de referència",
+          "observable": "Rebre o atacar zona central per resoldre en contacte, de cara, d'esquena o en moviment."
+        },
+        {
+          "id": "I23",
+          "name": "Associació com a referència",
+          "observable": "Protegir i descarregar com a node central, no només arribar des de fora."
+        },
+        {
+          "id": "I24",
+          "name": "Responsabilitat central defensiva",
+          "observable": "Sostenir contenció i ocupació central com a referència defensiva, distingir cobertura auxiliar."
+        }
+      ],
+      "sources": "Seqüències de joc d'esquena, fixació, ocupació central, desmarcatges centrals i responsabilitats defensives.",
+      "invalidProxy": "Davanter centre, gols, talla o joc aeri sols no fan P; D06 alt no anul·la exclusió P.",
+      "overlapControl": "D05 suport/connexió híbrida; D08 mecanismes defensius concrets; D03 execució."
+    },
+    {
+      "id": "D07",
+      "name": "Defensa exterior",
+      "definition": "Neutralitzar, contenir o interrompre avantatges de primera línia o d'ala.",
+      "indicators": [
+        {
+          "id": "I25",
+          "name": "Contenció de primera línia",
+          "observable": "Orientar el portador, defensar espai immediat i impedir progressió."
+        },
+        {
+          "id": "I26",
+          "name": "Persecució i recuperació exterior",
+          "observable": "Seguir oponents, recuperar posició i pressionar en moviment."
+        },
+        {
+          "id": "I27",
+          "name": "Intercepció i lectura exterior",
+          "observable": "Anticipar línies i accions de recuperació sense confondre volum amb efectivitat."
+        },
+        {
+          "id": "I28",
+          "name": "Cobertura exterior i d'ala",
+          "observable": "Tancar espais, ajudes laterals i retorn segons responsabilitat."
+        }
+      ],
+      "sources": "Vídeo defensiu, pressions i intercepcions contextualitzades, informes de marca i rol.",
+      "invalidProxy": "Entrades totals o pressions no indiquen automàticament defensa exterior; distingir iniciador rival, receptor i ala.",
+      "overlapControl": "D08 cobertura central; D09 mobilitat; D10 decisió."
+    },
+    {
+      "id": "D08",
+      "name": "Defensa interior i rebot",
+      "definition": "Disputa, cobertura i control defensiu de zones centrals; rebot F2B com a inferència.",
+      "indicators": [
+        {
+          "id": "I29",
+          "name": "Contenció de contacte",
+          "observable": "Resistir, disputar i recuperar posició en zones de contacte."
+        },
+        {
+          "id": "I30",
+          "name": "Cobertura central i ajudes",
+          "observable": "Tancar espais interiors, compensar companys i anticipar arribades."
+        },
+        {
+          "id": "I31",
+          "name": "Disputa aèria i segona pilota",
+          "observable": "Timing, lectura, posició i coordinació en duels aeris o recuperació de segones accions."
+        },
+        {
+          "id": "I32",
+          "name": "Protecció d'espai central",
+          "observable": "Interrompre progressions i protegir zona de referència; no traduir directament a taps."
+        }
+      ],
+      "sources": "Duels aeris i terrestres contextualitzats, vídeo de cobertura i informes de rol.",
+      "invalidProxy": "Alçada, salt estimat, entrades o recuperacions totals no acrediten rebot o tap.",
+      "overlapControl": "D06 responsabilitat de referència; D05 suport interior; D09 capacitat física."
+    },
+    {
+      "id": "D09",
+      "name": "Mobilitat i físic contextual",
+      "definition": "Capacitats físiques observades al servei de funcions; vector, no puntuació global.",
+      "indicators": [
+        {
+          "id": "I33",
+          "name": "Mobilitat exterior",
+          "observable": "Acceleració, agilitat, canvi de ritme i coordinació en espai ampli o reduït."
+        },
+        {
+          "id": "I34",
+          "name": "Contacte i estabilitat",
+          "observable": "Força funcional, equilibri i control corporal sota oposició."
+        },
+        {
+          "id": "I35",
+          "name": "Mobilitat interior i capacitat aèria",
+          "observable": "Desplaçament en contacte, coordinació i timing aeri; no inventar envergadura."
+        },
+        {
+          "id": "I36",
+          "name": "Sostenibilitat física",
+          "observable": "Resistència i repetibilitat de l'esforç en les tasques estudiades, no minuts sols."
+        }
+      ],
+      "sources": "Observació repetida, proves físiques si documentades, informes tècnics, seqüències de contacte i mobilitat.",
+      "invalidProxy": "Pes, alçada, BMI o una velocitat punta no són un perfil físic.",
+      "overlapControl": "No repetir alçada/pes del filtre F2.2; separar capacitat física de l'acció que ja acredita D02/D05/D07/D08."
+    },
+    {
+      "id": "D10",
+      "name": "Decisió i adaptació",
+      "definition": "Selecció d'accions i adaptació al context; transversal, no identifica posició per si sola.",
+      "indicators": [
+        {
+          "id": "I37",
+          "name": "Lectura i selecció",
+          "observable": "Reconèixer avantatges, risc i alternativa adequada."
+        },
+        {
+          "id": "I38",
+          "name": "Adaptació sota pressió",
+          "observable": "Ajustar decisions quan desapareix l'opció inicial o canvia l'oposició."
+        },
+        {
+          "id": "I39",
+          "name": "Regularitat de responsabilitat",
+          "observable": "Mantenir funcions en diferents contextos i moments; no confondre minuts i capacitat."
+        },
+        {
+          "id": "I40",
+          "name": "Adaptació funcional documentada",
+          "observable": "Assumir altres responsabilitats amb evidència repetida, no només etiqueta tàctica puntual."
+        }
+      ],
+      "sources": "Seqüències completes amb alternatives, informes i mostres de contextos diferents.",
+      "invalidProxy": "Fama, edat, lideratge, OVR o una acció brillant no demostren lectura ni polivalència.",
+      "overlapControl": "No tornar a sumar la mateixa passada/recuperació com a qualitat i responsabilitat; regularitat del rol diferent de qualitat d'execució."
+    }
+  ],
+  "scales": {
+    "role": {
+      "0": "Absent documentat en mostra adequada, no equival a incapacitat",
+      "1": "Ocasional o situacional",
+      "2": "Complementari recurrent",
+      "3": "Responsabilitat estructural sostinguda",
+      "4": "Eix definitori de la identitat",
+      "unknown": null
+    },
+    "capacity": {
+      "0": "Limitació demostrada en context adequat",
+      "1": "Limitada",
+      "2": "Funcional",
+      "3": "Sòlida",
+      "4": "Molt desenvolupada",
+      "unknown": null
+    },
+    "execution": {
+      "0": "Execució deficient documentada",
+      "1": "Irregular",
+      "2": "Funcional",
+      "3": "Consistent",
+      "4": "Molt efectiva",
+      "unknown": null
+    },
+    "preference": [
+      "PROACTIVE",
+      "REACTIVE",
+      "MIXED",
+      "UNKNOWN"
+    ],
+    "confidence": [
+      "HIGH",
+      "MEDIUM",
+      "LOW",
+      "UNKNOWN"
+    ],
+    "context": [
+      "phase",
+      "zone",
+      "opposition",
+      "role",
+      "opportunity",
+      "sampleScope",
+      "season",
+      "teamStage"
+    ],
+    "note": "Escales ordinals independents, no OVR, no agregació ni llindars. D09 capacitat per indicador, D10 lectura/adaptació per indicador; no imposar freqüència/eix a capacitats. Null si no avaluable, no zero ni mitjana. Preferència només si oportunitats comparables."
+  },
+  "evidenceContract": {
+    "required": [
+      "evidenceId",
+      "sourceId",
+      "sourceLocator",
+      "season",
+      "teamStage",
+      "observation",
+      "zone",
+      "roleContext",
+      "sampleScope",
+      "indicatorIds",
+      "primaryIndicatorId",
+      "polarity",
+      "inference",
+      "confidence"
+    ],
+    "polarity": [
+      "SUPPORTS",
+      "CONTRADICTS",
+      "NEUTRAL"
+    ],
+    "rules": [
+      "Fet REAL separat de la inferència F2B; inferència no és dada real.",
+      "Una observació té un indicador primari; altres enllaços contextuals no són noves observacions independents. Accions separables d'una seqüència poden tenir IDs diferents amb groupId compartit.",
+      "Registre per indicador amb role/capacity/execution/preference/confidence i evidenceIds; no extrapolar d'absència d'oportunitat.",
+      "Dimensió conserva vector d'indicadors i síntesi argumentada, no mitjana. D09/D10 transversals, no sumar com a eix de posició autònom.",
+      "Evidència negativa requereix oportunitat representativa; absència de dada és UNKNOWN.",
+      "Si evidències contradictòries materials, conservar rangs/candidats i REVIEW_REQUIRED. No degradar per absència de dades modernes.",
+      "Prohibició DEC-045: no utilitzar posicions F2B antigues ni atributs/OVR/POT previs com a inputs. Etiquetes aprovades només contrast separat."
+    ]
+  },
+  "matrixLegend": {
+    "D": "Discriminant depending on route; not mandatory for all profiles",
+    "S": "Support",
+    "C": "Compatible, not diagnostic alone",
+    "T": "Transversal contextual evidence, no standalone position signal"
+  },
+  "matrix": [
+    {
+      "dimensionId": "D01",
+      "positions": {
+        "BA": "D",
+        "ES": "S",
+        "AL": "S",
+        "AP": "C",
+        "P": "C"
+      }
+    },
+    {
+      "dimensionId": "D02",
+      "positions": {
+        "BA": "S",
+        "ES": "D",
+        "AL": "S",
+        "AP": "C",
+        "P": "C"
+      }
+    },
+    {
+      "dimensionId": "D03",
+      "positions": {
+        "BA": "S",
+        "ES": "D",
+        "AL": "S",
+        "AP": "S",
+        "P": "S"
+      }
+    },
+    {
+      "dimensionId": "D04",
+      "positions": {
+        "BA": "C",
+        "ES": "S",
+        "AL": "D",
+        "AP": "S",
+        "P": "C"
+      }
+    },
+    {
+      "dimensionId": "D05",
+      "positions": {
+        "BA": "C",
+        "ES": "C",
+        "AL": "S",
+        "AP": "D",
+        "P": "S"
+      }
+    },
+    {
+      "dimensionId": "D06",
+      "positions": {
+        "BA": "C",
+        "ES": "C",
+        "AL": "C",
+        "AP": "S",
+        "P": "D"
+      }
+    },
+    {
+      "dimensionId": "D07",
+      "positions": {
+        "BA": "D",
+        "ES": "D",
+        "AL": "S",
+        "AP": "S",
+        "P": "C"
+      }
+    },
+    {
+      "dimensionId": "D08",
+      "positions": {
+        "BA": "C",
+        "ES": "C",
+        "AL": "S",
+        "AP": "D",
+        "P": "D"
+      }
+    },
+    {
+      "dimensionId": "D09",
+      "positions": {
+        "BA": "T",
+        "ES": "T",
+        "AL": "T",
+        "AP": "T",
+        "P": "T"
+      }
+    },
+    {
+      "dimensionId": "D10",
+      "positions": {
+        "BA": "T",
+        "ES": "T",
+        "AL": "T",
+        "AP": "T",
+        "P": "T"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "BA-ORG",
+      "position": "BA",
+      "dimensions": [
+        "D01"
+      ],
+      "indicators": [
+        "I01",
+        "I02",
+        "I03",
+        "I04"
+      ],
+      "description": "Direcció/gestió exterior estructural; no només últim passe.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "BA-DEF",
+      "position": "BA",
+      "dimensions": [
+        "D07",
+        "D01"
+      ],
+      "indicators": [
+        "I25",
+        "I27",
+        "I01",
+        "I02"
+      ],
+      "description": "Contenció de primera línia amb funció exterior sostenible; no exigir creació d'elit.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "BA-RUP",
+      "position": "BA",
+      "dimensions": [
+        "D01",
+        "D02"
+      ],
+      "indicators": [
+        "I02",
+        "I03",
+        "I06",
+        "I08"
+      ],
+      "description": "Ruptura amb gestió o reinici de possessions; no només execució.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "ES-CRE",
+      "position": "ES",
+      "dimensions": [
+        "D02",
+        "D03"
+      ],
+      "indicators": [
+        "I05",
+        "I07",
+        "I08",
+        "I10"
+      ],
+      "description": "Desequilibri/creació exterior sense direcció com a eix.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "ES-EXE",
+      "position": "ES",
+      "dimensions": [
+        "D03"
+      ],
+      "indicators": [
+        "I09",
+        "I10",
+        "I11",
+        "I12"
+      ],
+      "description": "Execució i recepció exterior; no exigir tir d'elit.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "ES-DEF",
+      "position": "ES",
+      "dimensions": [
+        "D07"
+      ],
+      "indicators": [
+        "I26",
+        "I27",
+        "I28"
+      ],
+      "description": "Defensa exterior de receptors, persecució, intercepció; contrast BA primera línia i AL cobertura d'ala.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AL-PRO",
+      "position": "AL",
+      "dimensions": [
+        "D04"
+      ],
+      "indicators": [
+        "I13",
+        "I14",
+        "I15",
+        "I16"
+      ],
+      "description": "Amplitud i profunditat estructural d'ala.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AL-CRE",
+      "position": "AL",
+      "dimensions": [
+        "D04",
+        "D02"
+      ],
+      "indicators": [
+        "I13",
+        "I16",
+        "I05",
+        "I08"
+      ],
+      "description": "Creació des de funció d'ala, no direcció necessàriament.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AL-DEF",
+      "position": "AL",
+      "dimensions": [
+        "D04",
+        "D07",
+        "D08"
+      ],
+      "indicators": [
+        "I16",
+        "I28",
+        "I30",
+        "I31"
+      ],
+      "description": "Cobertura d'ala i interior auxiliar, no AP estructural.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AP-CON",
+      "position": "AP",
+      "dimensions": [
+        "D05"
+      ],
+      "indicators": [
+        "I17",
+        "I18",
+        "I19",
+        "I20"
+      ],
+      "description": "Connexió central i suport interior sostingut.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AP-DEF",
+      "position": "AP",
+      "dimensions": [
+        "D05",
+        "D08"
+      ],
+      "indicators": [
+        "I19",
+        "I20",
+        "I29",
+        "I30"
+      ],
+      "description": "Contenció i cobertura interior compartida; no ancoratge primari.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "AP-ANO",
+      "position": "AP",
+      "dimensions": [
+        "D05",
+        "D03"
+      ],
+      "indicators": [
+        "I17",
+        "I19",
+        "I09",
+        "I10"
+      ],
+      "description": "Arribada/anotació interior híbrida i contacte sostenible.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "P-REF",
+      "position": "P",
+      "dimensions": [
+        "D06"
+      ],
+      "indicators": [
+        "I21",
+        "I22",
+        "I23"
+      ],
+      "description": "Referència interior ofensiva per fixació, ocupació o execució.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "P-ASS",
+      "position": "P",
+      "dimensions": [
+        "D06",
+        "D05"
+      ],
+      "indicators": [
+        "I21",
+        "I23",
+        "I18"
+      ],
+      "description": "Hub interior de referència, no mera connexió auxiliar.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    },
+    {
+      "id": "P-DEF",
+      "position": "P",
+      "dimensions": [
+        "D06",
+        "D08"
+      ],
+      "indicators": [
+        "I24",
+        "I29",
+        "I30",
+        "I32"
+      ],
+      "description": "Responsabilitat central primària defensiva; no exigir anotació.",
+      "note": "Ruta descriptiva alternativa; els indicadors orienten i no són conjunció obligatòria ni llindar. No arquetip nou."
+    }
+  ],
+  "protocol": [
+    "Check eligibility and approved physical matrix before assigning positions.",
+    "Capture evidence from season/context, without legacy labels. Rate per indicator only when supported.",
+    "Summarize each dimension preserving role, capacity, execution and confidence separately.",
+    "For each viable position examine alternative routes, supporting and contradicting evidence, and nearby positional boundaries; no automatic score.",
+    "If X, reject candidate absent explicit exception; E/R require review; if incomplete or close retain candidates and REVIEW_REQUIRED.",
+    "F2.4 defines scoring, margin and handling uncertainty; F2.5 secondary/tertiary sustainability; F2.6 independent contrast."
+  ],
+  "checks": {
+    "approvedDimensionIds": true,
+    "uniqueIndicators": true,
+    "completeMatrix": true,
+    "routesCoverAll": true,
+    "routeReferences": true,
+    "allSynthetic": true,
+    "physicalGuards": true,
+    "nullDistinct": true
+  },
+  "decisions": [
+    {
+      "id": "M01",
+      "title": "10 dimensions i 40 indicadors",
+      "scope": "Definicions, indicadors, fonts i controls de solapament.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "M02",
+      "title": "Escales separades i evidència",
+      "scope": "Centralitat, capacitat, execució, preferència, confiança i null; registre i doble recompte.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "M03",
+      "title": "Matriu qualitativa i rutes",
+      "scope": "50 relacions i 15 rutes alternatives, sense pesos ni requisits absoluts.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "M04",
+      "title": "Protocol i incertesa",
+      "scope": "Integració F2.2, candidats, revisió i casos sintètics, DEC-045.",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "No individual player examples used; no legacy conversions read to fit this matrix.",
+    "No numeric weights or aggregate scoring.",
+    "Synthetic expected hypotheses are designed illustrations, not validated predictions.",
+    "No external source audit or real conversion performed."
+  ]
+}
