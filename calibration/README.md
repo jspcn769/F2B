@@ -146,3 +146,6 @@ DEC-125–128; tres blobs verificats i preservats. [Revisió aprovada](phase-05-
 
 ## F5.3 · Tancament aprovat 2026-11-28
 DEC-129–132; quatre blobs verificats. F5.3 CLOSED_WITH_TRACKED_DEBT; F5.4 READY. G06 RESOLVED normativament, G05/C09 PARTIAL fins POT. [Revisió](phase-05-3-review.json) · [Entrada F5.4](phase-05-4-entry.md). 16 deutes preservats; no publicació.
+
+## F5.4 · Motor matemàtic OVR 1.0-RC1 — REVIEW_REQUIRED
+[Configuració](phase-05-4-config.json) · [Motor](prototype/ovr-assignment.mjs) · [Proves](phase-05-4-results.json) · [Contracte](OVR_ENGINE.md) · [Revisió](phase-05-4-review.json). Tres models, B per trams candidat, 1054/1054 proves V8, 8 comparadors sintètics. 35 punts admissibles, intervals sense imputació, extrems 0/95/96 amb contrast, 97 exclusivament ratificat. No calibratge empíric, Node CLI, autenticació ni integració directa completa. A54-01–04 pendents; F5.5 PENDING. 16 deutes preservats. No canvis fitxes, catàlegs, HTML o main.
