@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.2",
+  "status": "REVIEW_REQUIRED",
+  "identityBlob": "fd148855ce991fcfc526887862b534ce56b1015a",
+  "execution": "SPECIFICATION_ONLY_NO_CLASSIFIER",
+  "checks": {
+    "uniqueCases": true,
+    "coverage": true,
+    "synthetic": true,
+    "validTargets": true
+  },
+  "cases": [
+    {
+      "id": "BA-01-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra orientar costat i reiniciar davant bloqueig; context: sortides i reinicis davant plans rivals diferents.",
+      "expected": {
+        "candidate": "BA-01",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-01-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Un base rep al final i filtra una passada decisiva, però mai selecciona ni reorganitza l'atac.",
+      "expected": {
+        "doNotCertify": "BA-01",
+        "rivalToInvestigate": "BA-02",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-02-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra anticipar receptor i variar angle i moment; context: receptors mòbils i defenses que tanquen línies.",
+      "expected": {
+        "candidate": "BA-02",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-02-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep després de la ruptura d'un company i fa una passada extra a un tirador lliure.",
+      "expected": {
+        "doNotCertify": "BA-02",
+        "rivalToInvestigate": "BA-15",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-03-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra accelerar o frenar segons context i gestionar reinici; context: marcadors i ritmes rivals contrastats.",
+      "expected": {
+        "candidate": "BA-03",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-03-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Accelera totes les recuperacions però no governa el tempo en atac establert.",
+      "expected": {
+        "doNotCertify": "BA-03",
+        "rivalToInvestigate": "BA-09",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-04-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra identificar resposta rival i escollir portador o continuador; context: accions coordinades davant cobertures diferents; evidència específica de transferència.",
+      "expected": {
+        "candidate": "BA-04",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-04-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Sempre surt del blocatge per tirar, sense llegir continuador o ajuda.",
+      "expected": {
+        "doNotCertify": "BA-04",
+        "rivalToInvestigate": "BA-10",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-05-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra superar primera línia i fixar ajuda i descarregar; context: ajudes presents i companys disponibles.",
+      "expected": {
+        "candidate": "BA-05",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-05-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Penetra repetidament i resol al cèrcol fins i tot quan apareix ajuda.",
+      "expected": {
+        "doNotCertify": "BA-05",
+        "rivalToInvestigate": "BA-08",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-06-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra assumir finalització i variar recursos anotadors; context: possessions amb direcció i oportunitats de finalitzar diverses.",
+      "expected": {
+        "candidate": "BA-06",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-06-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Alterna trams com a director i com a receptor exterior sense liderar l'anotació.",
+      "expected": {
+        "doNotCertify": "BA-06",
+        "rivalToInvestigate": "BA-07",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-07-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra dirigir trams i jugar de receptor i finalitzador en altres; context: trams amb i sense director principal; viabilitat F2.",
+      "expected": {
+        "candidate": "BA-07",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-07-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Base que inicia totes les possessions i anota molt però no juga com a escorta.",
+      "expected": {
+        "doNotCertify": "BA-07",
+        "rivalToInvestigate": "BA-06",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-08-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra superar marcador i acabar a prop; context: defensa organitzada i vies d'entrada disponibles.",
+      "expected": {
+        "candidate": "BA-08",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-08-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Supera el primer defensor per atraure la cobertura i passar al company lliure.",
+      "expected": {
+        "doNotCertify": "BA-08",
+        "rivalToInvestigate": "BA-05",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-09-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra detectar sortida i avançar o distribuir ràpid; context: recuperacions amb espai, receptors i defenses en replegament.",
+      "expected": {
+        "candidate": "BA-09",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-09-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Corre el carril i rep una passada avançada sense haver iniciat l'acció.",
+      "expected": {
+        "doNotCertify": "BA-09",
+        "rivalToInvestigate": "ES-07",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-10-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra crear distància i frenar i tirar; context: duels i cobertures que permeten variar la separació.",
+      "expected": {
+        "candidate": "BA-10",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-10-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Amenaça des de molt lluny i obre passades sense necessitar fabricar tir amb bot.",
+      "expected": {
+        "doNotCertify": "BA-10",
+        "rivalToInvestigate": "BA-11",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-11-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra amenaçar lluny i explotar tancaments amb creació; context: defenses que modifiquen distància de marca.",
+      "expected": {
+        "candidate": "BA-11",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-11-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Crea suspensions de mitja distància amb frenada però no estira la defensa.",
+      "expected": {
+        "doNotCertify": "BA-11",
+        "rivalToInvestigate": "BA-10",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-12-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra orientar portador i recuperar posició; context: marques exigents i possessions defensives completes.",
+      "expected": {
+        "candidate": "BA-12",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-12-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Abandona sovint el carril per atacar una pilota exposada, amb risc de superació.",
+      "expected": {
+        "doNotCertify": "BA-12",
+        "rivalToInvestigate": "BA-13",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-13-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra anticipar passada o exposició i tancar trampa; context: pilotes exposades, línies accessibles i risc de fallada.",
+      "expected": {
+        "candidate": "BA-13",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-13-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Orienta el portador durant tota la possessió i evita el centre sense intentar robatori.",
+      "expected": {
+        "doNotCertify": "BA-13",
+        "rivalToInvestigate": "BA-12",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-14-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra protegir pilota i trobar sortida malgrat contacte; context: pressió física real, suport i alternatives de sortida.",
+      "expected": {
+        "candidate": "BA-14",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-14-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Absorbeix contacte per completar la penetració però no resol la sortida col·lectiva.",
+      "expected": {
+        "doNotCertify": "BA-14",
+        "rivalToInvestigate": "BA-08",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "BA-15-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal BA establerta. En episodis representatius mostra rebre després de ruptura i passada extra o reinici curt; context: avantatge preexistent i múltiples receptors.",
+      "expected": {
+        "candidate": "BA-15",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "BA-15-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Tria el sistema i reorganitza quan encara no hi ha cap avantatge.",
+      "expected": {
+        "doNotCertify": "BA-15",
+        "rivalToInvestigate": "BA-01",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-01-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra trencar primera línia i decidir tir o passada; context: duels i ajudes diverses amb opcions de passada i tir.",
+      "expected": {
+        "candidate": "ES-01",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-01-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Supera marcadors amb fintes però no mostra decisions diferenciades quan arriba ajuda.",
+      "expected": {
+        "doNotCertify": "ES-01",
+        "rivalToInvestigate": "ES-04",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-02-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra rebre preparat i amenaçar tir exterior; context: finestres de recepció i resposta del marcador.",
+      "expected": {
+        "candidate": "ES-02",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-02-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Busca repetidament intents perseguits amb rutes diverses i alta demanda de llançaments.",
+      "expected": {
+        "doNotCertify": "ES-02",
+        "rivalToInvestigate": "ES-08",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-03-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra assumir bot quan cedeix director i seleccionar segona acció; context: director present o absent, primera acció tancada.",
+      "expected": {
+        "candidate": "ES-03",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-03-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Passa i talla per retornar immediatament sense dirigir el nou atac.",
+      "expected": {
+        "doNotCertify": "ES-03",
+        "rivalToInvestigate": "ES-10",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-04-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra finta i canvi de direcció i superar emparellament; context: duels inicialment equilibrats i espai per conduir.",
+      "expected": {
+        "candidate": "ES-04",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-04-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Trenca i alterna tir i passada segons segona línia en múltiples contextos.",
+      "expected": {
+        "doNotCertify": "ES-04",
+        "rivalToInvestigate": "ES-01",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-05-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra preparar cos i acabar abans del tancament; context: passades finals i finestres curtes de diferents zones.",
+      "expected": {
+        "candidate": "ES-05",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-05-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "El tall previ obre la línia encara que el jugador no acabi l'acció.",
+      "expected": {
+        "doNotCertify": "ES-05",
+        "rivalToInvestigate": "ES-06",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-06-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra llegir buit i sincronitzar tall; context: defensa orientada a pilota i passadors disponibles.",
+      "expected": {
+        "candidate": "ES-06",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-06-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Es manté estàtic en espai lliure creat per companys i finalitza de primer toc.",
+      "expected": {
+        "doNotCertify": "ES-06",
+        "rivalToInvestigate": "ES-05",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-07-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra ocupar carril i rebre i acabar; context: recuperacions amb carrils i passador disponible.",
+      "expected": {
+        "candidate": "ES-07",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-07-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Recull la pilota i selecciona el carril dels companys amb passada avançada.",
+      "expected": {
+        "doNotCertify": "ES-07",
+        "rivalToInvestigate": "BA-09",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-08-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra buscar finestres repetides i llançar davant seguiment; context: seguiment específic, oportunitats i context de volum.",
+      "expected": {
+        "candidate": "ES-08",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-08-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Manté la marca oberta amb pocs tirs de recepció seleccionats.",
+      "expected": {
+        "doNotCertify": "ES-08",
+        "rivalToInvestigate": "ES-02",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-09-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra atacar trajectòria i provocar resposta sancionable; context: duels amb recuperació defensiva i registre de faltes pròpies.",
+      "expected": {
+        "candidate": "ES-09",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-09-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Supera amb fintes i acaba evitant contacte sistemàticament.",
+      "expected": {
+        "doNotCertify": "ES-09",
+        "rivalToInvestigate": "ES-04",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-10-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra passar i moure's i retornar o trobar tercer; context: companys disponibles i seqüències amb retorn.",
+      "expected": {
+        "candidate": "ES-10",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-10-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Rep quan el director queda tancat i organitza tota la possessió següent.",
+      "expected": {
+        "doNotCertify": "ES-10",
+        "rivalToInvestigate": "ES-03",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-11-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra tallar o entrar per fons i acabar angle curt; context: atac posicional, carril baix disponible i passadors diversos.",
+      "expected": {
+        "candidate": "ES-11",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-11-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Alterna talls centrals i laterals segons espai sense patró de carril baix.",
+      "expected": {
+        "doNotCertify": "ES-11",
+        "rivalToInvestigate": "ES-06",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-12-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra perseguir recepció i contenir entrada preferida; context: assignacions exigents i seguiment de possessions completes.",
+      "expected": {
+        "candidate": "ES-12",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-12-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Abandona marca del costat feble per tallar una línia amb risc de tir obert.",
+      "expected": {
+        "doNotCertify": "ES-12",
+        "rivalToInvestigate": "ES-13",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-13-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra llegir ruta i saltar a passada; context: línies interceptables, cobertura i conseqüències de fallada.",
+      "expected": {
+        "candidate": "ES-13",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-13-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Segueix receptor i li nega passada sense abandonar assignació.",
+      "expected": {
+        "doNotCertify": "ES-13",
+        "rivalToInvestigate": "ES-12",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-14-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra activar ruta després de primera acció i acabar en rotació; context: primera acció identificable i defensa en reacció.",
+      "expected": {
+        "candidate": "ES-14",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-14-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Talla abans de qualsevol acció i obre una línia nova per si mateix.",
+      "expected": {
+        "doNotCertify": "ES-14",
+        "rivalToInvestigate": "ES-06",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "ES-15-POS",
+      "type": "SYNTHETIC",
+      "scenario": "Jugador amb posició principal ES establerta. En episodis representatius mostra creació secundària i anotació i defensa acreditades; context: diversos quintets, rols i marques amb execució sostinguda.",
+      "expected": {
+        "candidate": "ES-15",
+        "condition": "Si el mecanisme és recurrent i les alternatives estan contrastades; no certificació automàtica."
+      }
+    },
+    {
+      "id": "ES-15-NEG",
+      "type": "SYNTHETIC",
+      "scenario": "Reinicia l'atac amb eficàcia però no hi ha responsabilitat defensiva recurrent.",
+      "expected": {
+        "doNotCertify": "ES-15",
+        "rivalToInvestigate": "ES-03",
+        "condition": "Comprovar posició i evidència; rival no assignat automàticament."
+      }
+    },
+    {
+      "id": "F32-ABSTAIN-01",
+      "type": "SYNTHETIC",
+      "scenario": "Només es coneix OVR alt i posició ES; no hi ha evidència de funcions.",
+      "expected": {
+        "outcome": "ABSTAIN"
+      }
+    },
+    {
+      "id": "F32-ABSTAIN-02",
+      "type": "SYNTHETIC",
+      "scenario": "BA-05 i BA-08 comparteixen penetració, però no hi ha evidència de sortida davant ajuda.",
+      "expected": {
+        "outcome": "ABSTAIN"
+      }
+    },
+    {
+      "id": "F32-GATE-01",
+      "type": "SYNTHETIC",
+      "scenario": "Posició principal en conflicte; mecanisme de passada aparentment compatible amb BA-02.",
+      "expected": {
+        "outcome": "NO_OPERATIONAL_ENTRY"
+      }
+    },
+    {
+      "id": "F32-GATE-02",
+      "type": "SYNTHETIC",
+      "scenario": "Posició provisional ES i evidència compatible amb ES-03.",
+      "expected": {
+        "outcome": "PROVISIONAL_ONLY"
+      }
+    }
+  ]
+}
