@@ -1,0 +1,1105 @@
+{
+  "phase": "5.2",
+  "source": "9a36f0b8963de80c4e00b2b24058fce5b90153f0",
+  "checks": {
+    "count": true,
+    "unique": true,
+    "domain": true,
+    "allSpecified": true
+  },
+  "cases": [
+    {
+      "id": "R52-BA-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté control i decisió elemental",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Direcció elemental intermitent, errors importants",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Organitza seqüències senzilles amb suport i limitacions",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Dirigeix possessions ordinàries i conserva control",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Crea avantatges i gestiona ritme amb solidesa",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Dirigeix i crea contra pressió diversa, limita errors",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Genera avantatges diferencials i resol defenses exigents",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Controla ritme, creació i decisions de gran impacte contra màxima oposició",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Direcció i creació extraordinàries, transforma capacitat col·lectiva sense requerir gran anotació",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-BA-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini històric extrem de creació i govern del joc en contextos comparables",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté control o finalització elemental",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació i continuïtat parcials en oportunitats favorables",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aporta anotació delimitada amb suport",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Amenaça anotadora funcional i continuïtat ordinària",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Crea o aprofita avantatges amb fiabilitat",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació i desequilibri sòlids davant oposició diversa",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Anotació o desequilibri diferencial sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona defenses amb amenaça i resolució extraordinàries",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini anotador o creador des de l'exterior excepcional històric",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-ES-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència extrema de qualitat exterior, contrast global i històric",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté funcions exteriors elementals",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Execució exterior parcial i molt dependent de suport",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Contribució delimitada en transició, tir o defensa",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funcions exteriors ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació sòlida en responsabilitats exteriors pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte rellevant exterior en contextos exigents",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme diferencial exterior, ofensiu o defensiu, sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc exterior i respostes rivals en màxima exigència",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Qualitat exterior històrica en mecanismes determinants",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AL-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema en impacte funcional exterior",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté responsabilitats interiors/híbrides elementals",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació híbrida parcial i molt limitada",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funció interior o híbrida delimitada amb suport",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Responsabilitats híbrides ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini consolidat de funcions interiors o híbrides pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte sòlid en espais i responsabilitats híbrides exigents",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme híbrid diferencial sostingut",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc interior o híbrid en màxima exigència",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini híbrid excepcional amb contrast històric",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-AP-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema de qualitat híbrida",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-20",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "No sosté responsabilitats interiors elementals viables",
+      "expected": "Qualitative normative reference 20; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-50",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Execució interior parcial i molt dependent de suport",
+      "expected": "Qualitative normative reference 50; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-65",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Aportació interior delimitada en tasques favorables",
+      "expected": "Qualitative normative reference 65; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-72",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Funcions interiors ordinàries sostenibles",
+      "expected": "Qualitative normative reference 72; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-77",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini interior consolidat dins responsabilitats pròpies",
+      "expected": "Qualitative normative reference 77; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-82",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Impacte interior rellevant davant oposició exigent",
+      "expected": "Qualitative normative reference 82; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-87",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Mecanisme interior diferencial sostingut, ofensiu o defensiu",
+      "expected": "Qualitative normative reference 87; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-92",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Condiciona joc interior davant màxima oposició",
+      "expected": "Qualitative normative reference 92; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-95",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Domini interior excepcional històric, sense exigir tir exterior",
+      "expected": "Qualitative normative reference 95; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-P-96",
+      "type": "SYNTHETIC_ANCHOR",
+      "scenario": "Referència històrica extrema de qualitat interior",
+      "expected": "Qualitative normative reference 96; not automatic numeric assignment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Zero",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Unknown evidence",
+      "expected": "Null, not zero",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Reserved",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Formula produces 97",
+      "expected": "No automatic assignment, review",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Outside",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "98 or 99 in OVR",
+      "expected": "Reject, no silent clamp",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Extreme",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "95 from fame only",
+      "expected": "Insufficient historical contrast",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Specialist",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Interior expert with poor exterior shot",
+      "expected": "No universal requirement of outside shot",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Position",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Same quality across viable positions",
+      "expected": "Same OVR meaning, no position bonus",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Era",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Older player lacks tracking",
+      "expected": "Alternative evidence or abstention, no era penalty",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Role",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Reserve in elite team",
+      "expected": "No automatic OVR deduction",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Team",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Transfer without capacity change",
+      "expected": "No automatic rating change",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Authority",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Confirmed flag only",
+      "expected": "No approval inherited",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Scope",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Approved 2008/09 OVR used in 2009/10",
+      "expected": "Reject cross-season transfer",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-POT",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Approved OVR implies POT",
+      "expected": "Reject inheritance",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Holdout",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Known approved anchors reused as test",
+      "expected": "Not blind holdout",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Historical",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "H03 Messi 97 conflicts with H07 96",
+      "expected": "Preserve both as audit only",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Intervals",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Range spans reserved 97",
+      "expected": "Do not publish 97 automatically",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Identity",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Position and OVR not both ratified",
+      "expected": "No joint positional calibration label",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Archetype",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "High fit with low capacity",
+      "expected": "Not OVR proxy",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Precision",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Qualitative anchor matches broadly",
+      "expected": "No forced exact point",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Distribution",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Many players in same band",
+      "expected": "No quotas",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R52-G-Temporal",
+      "type": "SYNTHETIC_GATE",
+      "scenario": "Short peak vs representative season",
+      "expected": "Use representative scope",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ],
+  "executedStructural": [
+    {
+      "value": 0,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 1,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 2,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 3,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 4,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 5,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 6,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 7,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 8,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 9,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 10,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 11,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 12,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 13,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 14,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 15,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 16,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 17,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 18,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 19,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 20,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 21,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 22,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 23,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 24,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 25,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 26,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 27,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 28,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 29,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 30,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 31,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 32,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 33,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 34,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 35,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 36,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 37,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 38,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 39,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 40,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 41,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 42,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 43,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 44,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 45,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 46,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 47,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 48,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 49,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 50,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 51,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 52,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 53,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 54,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 55,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 56,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 57,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 58,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 59,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 60,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 61,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 62,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 63,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 64,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 65,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 66,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 67,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 68,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 69,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 70,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 71,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 72,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 73,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 74,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 75,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 76,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 77,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 78,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 79,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 80,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 81,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 82,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 83,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 84,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 85,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 86,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 87,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 88,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 89,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 90,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 91,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 92,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 93,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 94,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 95,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 96,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 97,
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "value": 98,
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "value": 99,
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "limitations": "100 domain membership checks only; 70 semantic scenarios not executed"
+}
