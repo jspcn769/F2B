@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "3.1",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": [
     "phase-03-1-inventory.json",
@@ -12,22 +12,30 @@
     {
       "id": "A31-01",
       "title": "Inventari i preservació",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-069",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A31-02",
       "title": "Identitat, rol, capacitat i qualitat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-070",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A31-03",
       "title": "Esquema universal i fronteres",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-071",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A31-04",
       "title": "Governança i dependències",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-072",
+      "approvedAt": "2026-11-28"
     }
   ],
   "checks": {
@@ -41,5 +49,29 @@
     "References audit-only by default",
     "No empirical tests; F6/F7 outstanding"
   ],
-  "exit": "F3.1 requires explicit approval; F3.2 follows approval."
+  "exit": "F3.1 CLOSED; F3.2 READY; F3 IN_PROGRESS. No empirical approval.",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Validació explícita de l'usuari A31-01–04: Aprovar; observacions: Cap",
+    "decisionIds": [
+      "DEC-069",
+      "DEC-070",
+      "DEC-071",
+      "DEC-072"
+    ],
+    "observations": null,
+    "previousVersion": "1.0-RC1",
+    "scope": "Inventari i contracte metodològic; no ratificació individual ni validació empírica",
+    "verifiedSourcePins": {
+      "data/catalog/archetypes.json": "6371d18257a4732ec99492abc1faa283f015a789",
+      "data/catalog/archetype-profiles.json": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+      "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+      "calibration/phase-03-entry.md": "6e7ab075ebbae473cc8b6f53191073325b8d0222"
+    },
+    "rc1Blobs": {
+      "inventory": "0ee9117977919a30df0227d0f7c30ed503d5eb66",
+      "contract": "3958b8a3925cc211e9dd1627eff3e7c6273f2829",
+      "review": "4469dd98adc3783699105b7f54886b2ee813bb99"
+    }
+  }
 }
