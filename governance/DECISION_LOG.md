@@ -242,3 +242,12 @@ A37-01–04 aprovats sense observacions.
 | DEC-093 | A37-04 Tancament F3 i entrada F4 | APPROVED | F3.7 CLOSED; F3 CLOSED_WITH_TRACKED_DEBT; F4 READY. No validació empírica ni autorització de publicació. |
 
 Onze blobs RC1 verificats i preservats. [Revisió aprovada](../calibration/phase-03-7-review.json) · [Deutes](../calibration/phase-03-validation-debt.json). Catàlegs, fitxes, HTML i main intactes.
+
+## CCS · Fase 4.1 — aprovació explícita 2026-11-28
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-094 | A41-01 Inventari | APPROVED | 36 codis, 718 dependències. |
+| DEC-095 | A41-02 Contracte | APPROVED | Definició, valoració, escala i incertesa. |
+| DEC-096 | A41-03 M2 | APPROVED | Camp de projecció diferenciat, preservat; exclusió OVR pendent F5. |
+| DEC-097 | A41-04 Evidència i continuïtat | APPROVED | Doble canal; 24 casos especificats; autoritza entrega conjunta F4.2/F4.3, no aprovació anticipada. |
+F4.1 CLOSED; tres blobs verificats i preservats. G05 separació semàntica resolta, implementació i relació M2/POT pendents; C09 PARTIAL, G08 MISSING. No publicació.
