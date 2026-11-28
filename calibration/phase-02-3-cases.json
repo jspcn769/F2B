@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.3",
+  "status": "PHYSICAL_FILTER_EXECUTED_FUNCTIONAL_HYPOTHESES_ONLY",
+  "cases": [
+    {
+      "id": "S01",
+      "type": "SYNTHETIC",
+      "heightRealCm": 175,
+      "heightF2bCm": 190,
+      "name": "Organitzador baix",
+      "observations": "I01/I02/I03 estructurals, I04 recurrent; I05 ocasional",
+      "expectedHypothesis": "BA",
+      "reason": "ES possible only if independent role evidence; direction distinguishes",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "V",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S02",
+      "type": "SYNTHETIC",
+      "heightRealCm": 175,
+      "heightF2bCm": 190,
+      "name": "Executor exterior amb creació",
+      "observations": "I05/I07/I10 definitoris, I03 ocasional",
+      "expectedHypothesis": "ES",
+      "reason": "BA not inferred from last pass",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "V",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S03",
+      "type": "SYNTHETIC",
+      "heightRealCm": 181,
+      "heightF2bCm": 196,
+      "name": "Ala de profunditat",
+      "observations": "I13/I14/I15 definitoris, I16 recurrent; I07 recurrent",
+      "expectedHypothesis": "AL",
+      "reason": "ES comparison; no height-only assignment",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "N",
+        "AP": "V",
+        "P": "E"
+      }
+    },
+    {
+      "id": "S04",
+      "type": "SYNTHETIC",
+      "heightRealCm": 184,
+      "heightF2bCm": 199,
+      "name": "Interior connector",
+      "observations": "I17/I18/I19/I20 estructurals; I21 auxiliar",
+      "expectedHypothesis": "AP",
+      "reason": "P viable physically but not natural function by height alone",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "V"
+      }
+    },
+    {
+      "id": "S05",
+      "type": "SYNTHETIC",
+      "heightRealCm": 188,
+      "heightF2bCm": 203,
+      "name": "Referència central associativa",
+      "observations": "I21/I23 definitoris, I18 estructural",
+      "expectedHypothesis": "P",
+      "reason": "AP compare; passing not BA",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "R",
+        "ES": "E",
+        "AL": "N",
+        "AP": "N",
+        "P": "N"
+      }
+    },
+    {
+      "id": "S06",
+      "type": "SYNTHETIC",
+      "heightRealCm": 176,
+      "heightF2bCm": 191,
+      "name": "Defensor de primera línia",
+      "observations": "I25/I27 estructurals; I01/I02 funcionals; poca anotació",
+      "expectedHypothesis": "BA",
+      "reason": "ES compare via defensive role; no shooting requirement",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "V",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S07",
+      "type": "SYNTHETIC",
+      "heightRealCm": 176,
+      "heightF2bCm": 191,
+      "name": "Defensor de receptors exteriors",
+      "observations": "I26/I27 estructurals; I25 ocasional; I03 absent documentat",
+      "expectedHypothesis": "ES",
+      "reason": "BA not automatic; limited shooting irrelevant",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "V",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S08",
+      "type": "SYNTHETIC",
+      "heightRealCm": 184,
+      "heightF2bCm": 199,
+      "name": "Ala de cobertura",
+      "observations": "I16/I28 estructurals, I30 auxiliar, I13 recurrent",
+      "expectedHypothesis": "AL",
+      "reason": "AP contrast; interior aid not interior identity",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "V"
+      }
+    },
+    {
+      "id": "S09",
+      "type": "SYNTHETIC",
+      "heightRealCm": 185,
+      "heightF2bCm": 200,
+      "name": "Interior defensiu de suport",
+      "observations": "I20/I29/I30 estructurals, I24 auxiliar",
+      "expectedHypothesis": "AP",
+      "reason": "P contrast",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "N"
+      }
+    },
+    {
+      "id": "S10",
+      "type": "SYNTHETIC",
+      "heightRealCm": 190,
+      "heightF2bCm": 205,
+      "name": "Referència defensiva central",
+      "observations": "I24/I29/I32 estructurals, I22 limitat",
+      "expectedHypothesis": "P",
+      "reason": "No scoring requirement",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "R",
+        "ES": "E",
+        "AL": "V",
+        "AP": "N",
+        "P": "N"
+      }
+    },
+    {
+      "id": "S11",
+      "type": "SYNTHETIC",
+      "heightRealCm": 179.9,
+      "heightF2bCm": 194.9,
+      "name": "Referència central baixa",
+      "observations": "I21/I22 definitoris",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "P physically X; don't auto-assign AP; other evidence needed",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "N",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S12",
+      "type": "SYNTHETIC",
+      "heightRealCm": 182,
+      "heightF2bCm": 197,
+      "name": "Referència central excepcional",
+      "observations": "I21/I22 definitoris, I17 recurrent",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "P E at inclusive boundary; explicit review required",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "V",
+        "P": "E"
+      }
+    },
+    {
+      "id": "S13",
+      "type": "SYNTHETIC",
+      "heightRealCm": 189,
+      "heightF2bCm": 204,
+      "name": "Director exterior alt",
+      "observations": "I01/I02/I03 definitoris, I18 auxiliar",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "BA R; require exceptional evidence and review",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "R",
+        "ES": "E",
+        "AL": "V",
+        "AP": "N",
+        "P": "N"
+      }
+    },
+    {
+      "id": "S14",
+      "type": "SYNTHETIC",
+      "heightRealCm": 180,
+      "heightF2bCm": 195,
+      "name": "Ala o exterior incert",
+      "observations": "I05 recurrent, I13/I14 unknown, I10 recurrent",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "ES/AL unresolved; missing is not zero",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "N",
+        "AP": "V",
+        "P": "E"
+      }
+    },
+    {
+      "id": "S15",
+      "type": "SYNTHETIC",
+      "heightRealCm": 183,
+      "heightF2bCm": 198,
+      "name": "Creador dual",
+      "observations": "I01/I03 and I05/I07 structurals, comparable evidence",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "BA E vs ES V; retain candidates pending F2.4/2.5",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "V"
+      }
+    },
+    {
+      "id": "S16",
+      "type": "SYNTHETIC",
+      "heightRealCm": 185,
+      "heightF2bCm": 200,
+      "name": "Dades antigues parcials",
+      "observations": "I21 recurrent from reports, I22 uncertain, other unknown",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "No penalty for absent xA; collect evidence",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "N"
+      }
+    },
+    {
+      "id": "S17",
+      "type": "SYNTHETIC",
+      "heightRealCm": 181,
+      "heightF2bCm": 196,
+      "name": "Mateixa acció en diverses dimensions",
+      "observations": "Una conducció llarga que supera defensor, evidència única primària I06, secundària I14",
+      "expectedHypothesis": "NO_DOUBLE_COUNT",
+      "reason": "Do not count duplicated observation independently",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "N",
+        "AP": "V",
+        "P": "E"
+      }
+    },
+    {
+      "id": "S18",
+      "type": "SYNTHETIC",
+      "heightRealCm": 178,
+      "heightF2bCm": 193,
+      "name": "Gran qualitat sense identitat documentada",
+      "observations": "Execució molt efectiva; role contexts unknown",
+      "expectedHypothesis": "REVIEW_REQUIRED",
+      "reason": "Quality not position; no OVR shortcut",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "N",
+        "ES": "N",
+        "AL": "N",
+        "AP": "E",
+        "P": "X"
+      }
+    },
+    {
+      "id": "S19",
+      "type": "SYNTHETIC",
+      "heightRealCm": 184,
+      "heightF2bCm": 199,
+      "name": "Massa corporal elevada amb mobilitat exterior",
+      "observations": "I05/I07 estructurals; I33 sòlida; cap referència interior documentada",
+      "expectedHypothesis": "ES",
+      "reason": "Weight cannot impose AP/P; AL compare",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "V"
+      }
+    },
+    {
+      "id": "S20",
+      "type": "SYNTHETIC",
+      "heightRealCm": 186,
+      "heightF2bCm": 201,
+      "name": "Pivot mòbil",
+      "observations": "I21/I22 estructurals en moviment, I15 complementari",
+      "expectedHypothesis": "P",
+      "reason": "Mobility not automatic AP",
+      "status": "SPECIFIED_NOT_CLASSIFIED",
+      "heightGrades": {
+        "BA": "E",
+        "ES": "V",
+        "AL": "N",
+        "AP": "N",
+        "P": "N"
+      }
+    }
+  ],
+  "checks": {
+    "approvedDimensionIds": true,
+    "uniqueIndicators": true,
+    "completeMatrix": true,
+    "routesCoverAll": true,
+    "routeReferences": true,
+    "allSynthetic": true,
+    "physicalGuards": true,
+    "nullDistinct": true
+  }
+}
