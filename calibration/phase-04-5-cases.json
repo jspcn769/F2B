@@ -1,0 +1,2887 @@
+{
+  "phase": "4.5",
+  "status": "SPECIFICATION_AND_ARITHMETIC_CHECKS",
+  "source": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+  "checks": {
+    "count": true,
+    "unique": true,
+    "coverage": true,
+    "noExecuted": true,
+    "arithmetic": true,
+    "bandCoverage": true
+  },
+  "cases": [
+    {
+      "id": "S1-A30",
+      "attribute": "S1",
+      "scenario": "Tocs curts imprecisos fins i tot en situacions netes",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S1-A70",
+      "attribute": "S1",
+      "scenario": "Converteix tirs curts equilibrats amb espai",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S1-A80",
+      "attribute": "S1",
+      "scenario": "Ajusta tacte i angle davant pressió ordinària",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S1-A92",
+      "attribute": "S1",
+      "scenario": "Resol tirs curts difícils amb contacte i angles diversos",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S1-A97",
+      "attribute": "S1",
+      "scenario": "Domini extraordinari del tacte i trajectòria en finestres mínimes",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S2-A30",
+      "attribute": "S2",
+      "scenario": "No controla trajectòria intermèdia en situació neta",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S2-A70",
+      "attribute": "S2",
+      "scenario": "Converteix tirs intermedis preparats i equilibrats",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S2-A80",
+      "attribute": "S2",
+      "scenario": "Manté precisió amb preparació curta i oposició moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S2-A92",
+      "attribute": "S2",
+      "scenario": "Genera i converteix separació intermèdia sota pressió diversa",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S2-A97",
+      "attribute": "S2",
+      "scenario": "Control extraordinari de distància i equilibri en tirs intermedis difícils",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S3-A30",
+      "attribute": "S3",
+      "scenario": "Control exterior molt deficient amb espai",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S3-A70",
+      "attribute": "S3",
+      "scenario": "Tir exterior funcional en recepció franca",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S3-A80",
+      "attribute": "S3",
+      "scenario": "Rang i precisió sostinguts en recepció i alguna creació",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S3-A92",
+      "attribute": "S3",
+      "scenario": "Rang exterior excepcional amb preparació curta i oposició",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S3-A97",
+      "attribute": "S3",
+      "scenario": "Domini extraordinari de trajectòria exterior en contextos variats i exigents",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S4-A30",
+      "attribute": "S4",
+      "scenario": "Rutina i trajectòria molt inestables sense oposició",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S4-A70",
+      "attribute": "S4",
+      "scenario": "Rutina funcional repetible en condicions estàndard",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S4-A80",
+      "attribute": "S4",
+      "scenario": "Precisió estable amb pressió situacional diversa",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S4-A92",
+      "attribute": "S4",
+      "scenario": "Control excepcional de rutina i precisió sota pressió",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S4-A97",
+      "attribute": "S4",
+      "scenario": "Referència extraordinària de precisió i repetibilitat en execució reglada",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S5-A30",
+      "attribute": "S5",
+      "scenario": "Escull reiteradament tirs clarament desfavorables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S5-A70",
+      "attribute": "S5",
+      "scenario": "Reconeix opcions netes i evita tirs evidentment forçats",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S5-A80",
+      "attribute": "S5",
+      "scenario": "Pondera oposició, temps i alternatives en situacions complexes",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S5-A92",
+      "attribute": "S5",
+      "scenario": "Identifica finestres breus i renuncia amb criteri a tirs atractius però pobres",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S5-A97",
+      "attribute": "S5",
+      "scenario": "Judici extraordinari davant alternatives subtils i pressió extrema",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S6-A30",
+      "attribute": "S6",
+      "scenario": "Variabilitat extrema no explicada en oportunitats comparables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S6-A70",
+      "attribute": "S6",
+      "scenario": "Manté un nivell propi bàsicament estable en finestres similars",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S6-A80",
+      "attribute": "S6",
+      "scenario": "Estabilitat del nivell propi amb diversitat contextual moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S6-A92",
+      "attribute": "S6",
+      "scenario": "Variabilitat residual excepcionalment baixa sota contextos exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "S6-A97",
+      "attribute": "S6",
+      "scenario": "Repetibilitat extraordinària del nivell propi en mostres àmplies i diverses",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F1-A30",
+      "attribute": "F1",
+      "scenario": "Perd control o angle fins i tot en penetració neta",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F1-A70",
+      "attribute": "F1",
+      "scenario": "Finalitza penetracions clares amb control",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F1-A80",
+      "attribute": "F1",
+      "scenario": "Ajusta trajectòria i protecció sota ajuda ordinària",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F1-A92",
+      "attribute": "F1",
+      "scenario": "Resol penetracions difícils amb contacte i angles canviants",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F1-A97",
+      "attribute": "F1",
+      "scenario": "Domini extraordinari del tacte i control en penetracions molt exigents",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F2-A30",
+      "attribute": "F2",
+      "scenario": "Impuls i recepció dinàmics descoordinats en tasca viable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F2-A70",
+      "attribute": "F2",
+      "scenario": "Coordina esmaixada amb carrera en situació franca viable",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F2-A80",
+      "attribute": "F2",
+      "scenario": "Coordina impuls i pilota amb trajectòries variables i oposició moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F2-A92",
+      "attribute": "F2",
+      "scenario": "Culmina amb elevació dinàmica sota contacte i finestres exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F2-A97",
+      "attribute": "F2",
+      "scenario": "Coordinació extraordinària d'impuls, recepció i culminació dinàmica",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F3-A30",
+      "attribute": "F3",
+      "scenario": "Impuls curt i control descoordinats en tasca viable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F3-A70",
+      "attribute": "F3",
+      "scenario": "Culmina elevació estàtica en espai franc viable",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F3-A80",
+      "attribute": "F3",
+      "scenario": "Coordina impuls curt i control amb contacte moderat",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F3-A92",
+      "attribute": "F3",
+      "scenario": "Culmina elevació estàtica amb espai mínim i oposició exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F3-A97",
+      "attribute": "F3",
+      "scenario": "Domini extraordinari de culminació elevada amb impuls curt i pressió",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F4-A30",
+      "attribute": "F4",
+      "scenario": "Perd control o base amb pressió mínima d'esquena",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F4-A70",
+      "attribute": "F4",
+      "scenario": "Conserva posició i prepara sortida amb contacte ordinari",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F4-A80",
+      "attribute": "F4",
+      "scenario": "Protegeix, gira i conserva avantatge sota pressió diversa",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F4-A92",
+      "attribute": "F4",
+      "scenario": "Domina control i preparació de sortides davant oposició exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F4-A97",
+      "attribute": "F4",
+      "scenario": "Control extraordinari d'espai, base i pilota al pal baix",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F5-A30",
+      "attribute": "F5",
+      "scenario": "No coordina extensió lateral protegida en tasca viable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F5-A70",
+      "attribute": "F5",
+      "scenario": "Executa ganxo protegit en situació favorable",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F5-A80",
+      "attribute": "F5",
+      "scenario": "Ajusta tacte i extensió lateral davant oposició moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F5-A92",
+      "attribute": "F5",
+      "scenario": "Converteix ganxos amb angles i contacte exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F5-A97",
+      "attribute": "F5",
+      "scenario": "Domini extraordinari del ganxo protegit en contextos difícils",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F6-A30",
+      "attribute": "F6",
+      "scenario": "No controla gir i separació enrere en tasca viable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F6-A70",
+      "attribute": "F6",
+      "scenario": "Executa suspensió enrere al pal baix amb espai favorable",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F6-A80",
+      "attribute": "F6",
+      "scenario": "Manté equilibri i trajectòria davant oposició moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F6-A92",
+      "attribute": "F6",
+      "scenario": "Crea separació i converteix sota contacte exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F6-A97",
+      "attribute": "F6",
+      "scenario": "Domini extraordinari de gir, separació i precisió en retrocés",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F7-A30",
+      "attribute": "F7",
+      "scenario": "No crea avantatge amb contacte legítim en ocasions clares",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F7-A70",
+      "attribute": "F7",
+      "scenario": "Genera contacte sancionable mitjançant avantatge ofensiu clar",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F7-A80",
+      "attribute": "F7",
+      "scenario": "Atrau contacte amb protecció i canvis de ritme diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F7-A92",
+      "attribute": "F7",
+      "scenario": "Força respostes tardanes legítimament sota oposició exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F7-A97",
+      "attribute": "F7",
+      "scenario": "Domini extraordinari de trajectòria i ritme per generar faltes legítimes",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C1-A30",
+      "attribute": "C1",
+      "scenario": "Lliuraments imprecisos fins i tot amb destinació clara",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C1-A70",
+      "attribute": "C1",
+      "scenario": "Passades precises en distàncies i pressió ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C1-A80",
+      "attribute": "C1",
+      "scenario": "Ajusta força, trajectòria i moment a receptors mòbils",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C1-A92",
+      "attribute": "C1",
+      "scenario": "Executa passades complexes amb precisió sota pressió alta",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C1-A97",
+      "attribute": "C1",
+      "scenario": "Precisió extraordinària en finestres estretes i trajectòries diverses",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C2-A30",
+      "attribute": "C2",
+      "scenario": "Perd control actiu amb pressió mínima",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C2-A70",
+      "attribute": "C2",
+      "scenario": "Manté control i protecció en situacions ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C2-A80",
+      "attribute": "C2",
+      "scenario": "Manipula pilota amb seguretat sota pressió i espais reduïts",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C2-A92",
+      "attribute": "C2",
+      "scenario": "Domina control actiu i adaptació davant oposició exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C2-A97",
+      "attribute": "C2",
+      "scenario": "Control extraordinari de pilota en espais i pressions extremes",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C3-A30",
+      "attribute": "C3",
+      "scenario": "Progressió amb control molt lenta o inestable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C3-A70",
+      "attribute": "C3",
+      "scenario": "Progressa a ritme funcional mantenint control",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C3-A80",
+      "attribute": "C3",
+      "scenario": "Manté ritme elevat amb control i oposició moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C3-A92",
+      "attribute": "C3",
+      "scenario": "Progressió molt ràpida i estable sota pressió exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C3-A97",
+      "attribute": "C3",
+      "scenario": "Velocitat funcional extraordinària amb control en contextos diversos",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C4-A30",
+      "attribute": "C4",
+      "scenario": "Tria reiteradament passades pobres entre opcions detectades",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C4-A70",
+      "attribute": "C4",
+      "scenario": "Escull receptor i moment adequats en situacions ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C4-A80",
+      "attribute": "C4",
+      "scenario": "Gestiona risc i prioritats entre alternatives complexes",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C4-A92",
+      "attribute": "C4",
+      "scenario": "Escull opcions d'alt valor amb pressió temporal i tàctica",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C4-A97",
+      "attribute": "C4",
+      "scenario": "Judici extraordinari de passada entre alternatives subtils i exigents",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C5-A30",
+      "attribute": "C5",
+      "scenario": "Omet opcions de passada evidents amb oportunitat",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C5-A70",
+      "attribute": "C5",
+      "scenario": "Detecta opcions accessibles i anticipa moviments simples",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C5-A80",
+      "attribute": "C5",
+      "scenario": "Detecta receptors no trivials i finestres anticipades",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C5-A92",
+      "attribute": "C5",
+      "scenario": "Identifica finestres ocultes i anticipa moviments complexos",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C5-A97",
+      "attribute": "C5",
+      "scenario": "Percepció extraordinària d'opcions subtils abans que es materialitzin",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C6-A30",
+      "attribute": "C6",
+      "scenario": "Falla controls inicials manejables amb poca pressió",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C6-A70",
+      "attribute": "C6",
+      "scenario": "Assegura recepcions ordinàries i prepara continuïtat",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C6-A80",
+      "attribute": "C6",
+      "scenario": "Controla serveis difícils en moviment i pressió moderada",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C6-A92",
+      "attribute": "C6",
+      "scenario": "Assegura recepcions molt exigents amb orientació funcional",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "C6-A97",
+      "attribute": "C6",
+      "scenario": "Control inicial extraordinari davant trajectòries i contactes diversos",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D1-A30",
+      "attribute": "D1",
+      "scenario": "Cedeix espai interior fins i tot en contenció favorable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D1-A70",
+      "attribute": "D1",
+      "scenario": "Manté posició i dificulta accés interior ordinari",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D1-A80",
+      "attribute": "D1",
+      "scenario": "Controla espai i contacte davant amenaces diverses",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D1-A92",
+      "attribute": "D1",
+      "scenario": "Nega accés interior sota oposició exigent sense dependre del tap",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D1-A97",
+      "attribute": "D1",
+      "scenario": "Contenció interior extraordinària davant amenaces complexes",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D2-A30",
+      "attribute": "D2",
+      "scenario": "Perd orientació i distància en duels favorables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D2-A70",
+      "attribute": "D2",
+      "scenario": "Conté i orienta adversaris en situacions ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D2-A80",
+      "attribute": "D2",
+      "scenario": "Ajusta distància i recupera lateralment davant amenaces diverses",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D2-A92",
+      "attribute": "D2",
+      "scenario": "Nega progressió exterior sota canvis de ritme exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D2-A97",
+      "attribute": "D2",
+      "scenario": "Contenció perimetral extraordinària davant amenaces diverses i difícils",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D3-A30",
+      "attribute": "D3",
+      "scenario": "Intervencions directes mal sincronitzades amb ocasions clares",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D3-A70",
+      "attribute": "D3",
+      "scenario": "Recupera pilota amb intervencions legítimes en ocasions favorables",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D3-A80",
+      "attribute": "D3",
+      "scenario": "Executa recuperacions precises amb risc controlat sota pressió",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D3-A92",
+      "attribute": "D3",
+      "scenario": "Recupera directament en finestres breus davant control rival exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D3-A97",
+      "attribute": "D3",
+      "scenario": "Timing i execució extraordinaris de recuperació directa legítima",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D4-A30",
+      "attribute": "D4",
+      "scenario": "Intervencions sobre tir descoordinades en tasca viable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D4-A70",
+      "attribute": "D4",
+      "scenario": "Sincronitza desviació legal en oportunitats favorables",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D4-A80",
+      "attribute": "D4",
+      "scenario": "Ajusta abast i timing davant llançaments diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D4-A92",
+      "attribute": "D4",
+      "scenario": "Intervé legalment sobre tirs difícils sota pressió temporal",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D4-A97",
+      "attribute": "D4",
+      "scenario": "Domini extraordinari de sincronització i control de taps viables",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D5-A30",
+      "attribute": "D5",
+      "scenario": "Omet línies de passada detectables amb oportunitat",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D5-A70",
+      "attribute": "D5",
+      "scenario": "Anticipa línies accessibles i nega receptors clars",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D5-A80",
+      "attribute": "D5",
+      "scenario": "Llegeix trajectòries i moviments rivals no trivials",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D5-A92",
+      "attribute": "D5",
+      "scenario": "Nega finestres subtils abans de l'execució rival",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D5-A97",
+      "attribute": "D5",
+      "scenario": "Anticipació extraordinària de canals de passada complexos",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D6-A30",
+      "attribute": "D6",
+      "scenario": "Ajudes tardanes o inadequades en situacions clares",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D6-A70",
+      "attribute": "D6",
+      "scenario": "Reconeix ajuda necessària i retorna en situacions ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D6-A80",
+      "attribute": "D6",
+      "scenario": "Prioritza amenaces i ajusta rotacions complexes",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D6-A92",
+      "attribute": "D6",
+      "scenario": "Llegeix i selecciona cobertures exigents sota pressió temporal",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D6-A97",
+      "attribute": "D6",
+      "scenario": "Lectura extraordinària de desajustos i responsabilitats col·lectives",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D7-A30",
+      "attribute": "D7",
+      "scenario": "Variabilitat defensiva extrema no explicada en context comparable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D7-A70",
+      "attribute": "D7",
+      "scenario": "Manté el nivell propi en responsabilitats ordinàries repetides",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D7-A80",
+      "attribute": "D7",
+      "scenario": "Estabilitat defensiva en contextos diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D7-A92",
+      "attribute": "D7",
+      "scenario": "Repetibilitat excepcional del nivell propi en tasques exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "D7-A97",
+      "attribute": "D7",
+      "scenario": "Estabilitat extraordinària de decisions i execució defensives contextualitzades",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R1-A30",
+      "attribute": "R1",
+      "scenario": "Perd captures ofensives manejables i posició favorable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R1-A70",
+      "attribute": "R1",
+      "scenario": "Anticipa i assegura rebots ofensius accessibles",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R1-A80",
+      "attribute": "R1",
+      "scenario": "Guanya posició i captura sota disputa diversa",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R1-A92",
+      "attribute": "R1",
+      "scenario": "Genera segones possessions en trajectòries i oposició exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R1-A97",
+      "attribute": "R1",
+      "scenario": "Domini extraordinari de lectura, disputa i assegurament ofensiu",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R2-A30",
+      "attribute": "R2",
+      "scenario": "Perd tancaments i captures defensives favorables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R2-A70",
+      "attribute": "R2",
+      "scenario": "Tanca rival i assegura rebots accessibles",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R2-A80",
+      "attribute": "R2",
+      "scenario": "Controla tancament i captura amb trajectòries diverses",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R2-A92",
+      "attribute": "R2",
+      "scenario": "Finalitza possessions rivals sota disputa exigent",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "R2-A97",
+      "attribute": "R2",
+      "scenario": "Domini extraordinari de tancament, lectura i assegurament defensiu",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A1-A30",
+      "attribute": "A1",
+      "scenario": "Desplaçament lineal molt limitat en tasca comparable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A1-A70",
+      "attribute": "A1",
+      "scenario": "Acceleració i velocitat funcionals en recorreguts pertinents",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A1-A80",
+      "attribute": "A1",
+      "scenario": "Genera separació lineal elevada en recorreguts diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A1-A92",
+      "attribute": "A1",
+      "scenario": "Acceleració i velocitat excepcionals en protocols comparables",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A1-A97",
+      "attribute": "A1",
+      "scenario": "Referència extraordinària de desplaçament lineal, amb subcomponents documentats",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A2-A30",
+      "attribute": "A2",
+      "scenario": "Frenada i reorientació molt limitades en tasques comparables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A2-A70",
+      "attribute": "A2",
+      "scenario": "Canvia direcció mantenint control en tasques ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A2-A80",
+      "attribute": "A2",
+      "scenario": "Frena i reaccelera amb equilibri sota angles diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A2-A92",
+      "attribute": "A2",
+      "scenario": "Reorientació excepcional amb velocitat inicial i estímuls exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A2-A97",
+      "attribute": "A2",
+      "scenario": "Domini locomotor extraordinari de frenada, ajust i reacceleració",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A3-A30",
+      "attribute": "A3",
+      "scenario": "Producció o resistència de força molt limitada en tasca comparable",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A3-A70",
+      "attribute": "A3",
+      "scenario": "Força funcional en càrregues esportives ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A3-A80",
+      "attribute": "A3",
+      "scenario": "Genera i resisteix força elevada en càrregues diverses",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A3-A92",
+      "attribute": "A3",
+      "scenario": "Força excepcional amb estabilitat davant càrregues exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A3-A97",
+      "attribute": "A3",
+      "scenario": "Producció i resistència de força extraordinàries contextualitzades",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A4-A30",
+      "attribute": "A4",
+      "scenario": "Elevació vertical molt limitada en protocol pertinent",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A4-A70",
+      "attribute": "A4",
+      "scenario": "Elevació funcional en protocol documentat",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A4-A80",
+      "attribute": "A4",
+      "scenario": "Elevació elevada i repetible amb impuls pertinent",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A4-A92",
+      "attribute": "A4",
+      "scenario": "Elevació excepcional en protocols comparables",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A4-A97",
+      "attribute": "A4",
+      "scenario": "Referència extraordinària d'elevació vertical documentada",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A5-A30",
+      "attribute": "A5",
+      "scenario": "Caiguda física marcada sota càrrega intermitent moderada",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A5-A70",
+      "attribute": "A5",
+      "scenario": "Sosté càrrega ordinària i recupera funcionalment",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A5-A80",
+      "attribute": "A5",
+      "scenario": "Manté rendiment físic sota sèries i càrregues diverses",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A5-A92",
+      "attribute": "A5",
+      "scenario": "Tolerància i recuperació excepcionals sota càrregues exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A5-A97",
+      "attribute": "A5",
+      "scenario": "Sosteniment extraordinari de rendiment intermitent contextualitzat",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A6-A30",
+      "attribute": "A6",
+      "scenario": "Omet reiteradament esforços útils exigibles amb capacitat i oportunitat",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A6-A70",
+      "attribute": "A6",
+      "scenario": "Executa esforços útils exigibles en responsabilitats ordinàries",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A6-A80",
+      "attribute": "A6",
+      "scenario": "Reitera suports, retorns i esforços útils en contextos diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A6-A92",
+      "attribute": "A6",
+      "scenario": "Esforç funcional excepcionalment recurrent sota responsabilitats exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "A6-A97",
+      "attribute": "A6",
+      "scenario": "Referència extraordinària de continuïtat d'esforç útil contextualitzat",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "M1-A30",
+      "attribute": "M1",
+      "scenario": "Dificultat recurrent d'adaptació, resposta i coordinació observables",
+      "stipulatedAnchor": 30,
+      "expected": {
+        "band": "B1",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "M1-A70",
+      "attribute": "M1",
+      "scenario": "Ajust funcional ordinari dels tres components quan hi ha oportunitat",
+      "stipulatedAnchor": 70,
+      "expected": {
+        "band": "B4",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "M1-A80",
+      "attribute": "M1",
+      "scenario": "Adaptació, resposta i coordinació sòlides en contextos diversos",
+      "stipulatedAnchor": 80,
+      "expected": {
+        "band": "B5",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "M1-A92",
+      "attribute": "M1",
+      "scenario": "Domini conjunt excepcional dels tres components en situacions exigents",
+      "stipulatedAnchor": 92,
+      "expected": {
+        "band": "B7",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "M1-A97",
+      "attribute": "M1",
+      "scenario": "Domini conjunt extraordinari amb evidència específica dels tres components",
+      "stipulatedAnchor": 97,
+      "expected": {
+        "band": "B8",
+        "automaticRealRating": false
+      },
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_ANCHOR"
+    },
+    {
+      "id": "F45-G01",
+      "attribute": "M1",
+      "scenario": "[60,90,90] defensible points",
+      "expected": "80; equal weights",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G02",
+      "attribute": "M1",
+      "scenario": "[60,null,90] without interval for missing component",
+      "expected": "point null; interval [50,83]; coverage 2/3",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G03",
+      "attribute": "M1",
+      "scenario": "All components unknown",
+      "expected": "point null; interval [0,99]; coverage 0",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G04",
+      "attribute": "M1",
+      "scenario": "[70,70,71]",
+      "expected": "70 after rounding once",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G05",
+      "attribute": "M1",
+      "scenario": "[99,99,99]",
+      "expected": "99 only if each component independently meets extreme standard",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G06",
+      "attribute": "M2",
+      "scenario": "Projection value changed with current abilities unchanged",
+      "expected": "No current capability anchor; F3 fit invariant",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G07",
+      "attribute": "S6",
+      "scenario": "Stable modest execution across comparable contexts",
+      "expected": "High regularity possible despite modest underlying skill",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G08",
+      "attribute": "D7",
+      "scenario": "One exceptional game",
+      "expected": "Insufficient to establish regularity",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G09",
+      "attribute": "A4",
+      "scenario": "Missing jump measurement",
+      "expected": "Null or justified proxy interval; never zero",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G10",
+      "attribute": "S3",
+      "scenario": "Raw scoring totals",
+      "expected": "No direct numerical translation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G11",
+      "attribute": "C5",
+      "scenario": "Same construct at different positions and comparable task",
+      "expected": "Same standard; no position bonus",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G12",
+      "attribute": "C1",
+      "scenario": "Older era without tracking",
+      "expected": "Alternative evidence or abstention; no era penalty",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G13",
+      "attribute": "F5",
+      "scenario": "No discriminant for specific basketball technique",
+      "expected": "No unsupported numeric anchor",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G14",
+      "attribute": "A1",
+      "scenario": "One maximum sprint observation",
+      "expected": "No automatic precise rating; protocol and representativeness",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G15",
+      "attribute": "C4",
+      "scenario": "Adjacent anchors 80 and 92 with insufficient discrimination",
+      "expected": "Bracket, not arithmetic interpolation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G16",
+      "attribute": "D2",
+      "scenario": "Expert and computation disagree",
+      "expected": "Preserve alternatives; review required",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G17",
+      "attribute": "S4",
+      "scenario": "No opportunities",
+      "expected": "Unknown, not residual",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G18",
+      "attribute": "A6",
+      "scenario": "Repeated effort constrained by injury/instruction",
+      "expected": "No automatic low effort",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G19",
+      "attribute": "M1",
+      "scenario": "Captaincy without observable components",
+      "expected": "No rating from reputation",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    },
+    {
+      "id": "F45-G20",
+      "attribute": "C2",
+      "scenario": "Claims 99 solely from fame",
+      "expected": "Reject extreme certification",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "type": "SYNTHETIC_GATE"
+    }
+  ],
+  "executedArithmetic": {
+    "environment": "V8 standalone proposed arithmetic, not F4.6 motor",
+    "bandTests": [
+      {
+        "id": "BAND-0",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-1",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-2",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-3",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-4",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-5",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-6",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-7",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-8",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-9",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-10",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-11",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-12",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-13",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-14",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-15",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-16",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-17",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-18",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-19",
+        "pass": true,
+        "band": "B0"
+      },
+      {
+        "id": "BAND-20",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-21",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-22",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-23",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-24",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-25",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-26",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-27",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-28",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-29",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-30",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-31",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-32",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-33",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-34",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-35",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-36",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-37",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-38",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-39",
+        "pass": true,
+        "band": "B1"
+      },
+      {
+        "id": "BAND-40",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-41",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-42",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-43",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-44",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-45",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-46",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-47",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-48",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-49",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-50",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-51",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-52",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-53",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-54",
+        "pass": true,
+        "band": "B2"
+      },
+      {
+        "id": "BAND-55",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-56",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-57",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-58",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-59",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-60",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-61",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-62",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-63",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-64",
+        "pass": true,
+        "band": "B3"
+      },
+      {
+        "id": "BAND-65",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-66",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-67",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-68",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-69",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-70",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-71",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-72",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-73",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-74",
+        "pass": true,
+        "band": "B4"
+      },
+      {
+        "id": "BAND-75",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-76",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-77",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-78",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-79",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-80",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-81",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-82",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-83",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-84",
+        "pass": true,
+        "band": "B5"
+      },
+      {
+        "id": "BAND-85",
+        "pass": true,
+        "band": "B6"
+      },
+      {
+        "id": "BAND-86",
+        "pass": true,
+        "band": "B6"
+      },
+      {
+        "id": "BAND-87",
+        "pass": true,
+        "band": "B6"
+      },
+      {
+        "id": "BAND-88",
+        "pass": true,
+        "band": "B6"
+      },
+      {
+        "id": "BAND-89",
+        "pass": true,
+        "band": "B6"
+      },
+      {
+        "id": "BAND-90",
+        "pass": true,
+        "band": "B7"
+      },
+      {
+        "id": "BAND-91",
+        "pass": true,
+        "band": "B7"
+      },
+      {
+        "id": "BAND-92",
+        "pass": true,
+        "band": "B7"
+      },
+      {
+        "id": "BAND-93",
+        "pass": true,
+        "band": "B7"
+      },
+      {
+        "id": "BAND-94",
+        "pass": true,
+        "band": "B7"
+      },
+      {
+        "id": "BAND-95",
+        "pass": true,
+        "band": "B8"
+      },
+      {
+        "id": "BAND-96",
+        "pass": true,
+        "band": "B8"
+      },
+      {
+        "id": "BAND-97",
+        "pass": true,
+        "band": "B8"
+      },
+      {
+        "id": "BAND-98",
+        "pass": true,
+        "band": "B8"
+      },
+      {
+        "id": "BAND-99",
+        "pass": true,
+        "band": "B9"
+      }
+    ],
+    "m1Tests": [
+      {
+        "id": "M1-MATH-1",
+        "input": [
+          60,
+          90,
+          90
+        ],
+        "expected": {
+          "point": 80,
+          "lower": 80,
+          "upper": 80,
+          "coverage": 1
+        },
+        "actual": {
+          "point": 80,
+          "lower": 80,
+          "upper": 80,
+          "coverage": 1
+        },
+        "pass": true
+      },
+      {
+        "id": "M1-MATH-2",
+        "input": [
+          60,
+          null,
+          90
+        ],
+        "expected": {
+          "point": null,
+          "lower": 50,
+          "upper": 83,
+          "coverage": 0.6666666666666666
+        },
+        "actual": {
+          "point": null,
+          "lower": 50,
+          "upper": 83,
+          "coverage": 0.6666666666666666
+        },
+        "pass": true
+      },
+      {
+        "id": "M1-MATH-3",
+        "input": [
+          null,
+          null,
+          null
+        ],
+        "expected": {
+          "point": null,
+          "lower": 0,
+          "upper": 99,
+          "coverage": 0
+        },
+        "actual": {
+          "point": null,
+          "lower": 0,
+          "upper": 99,
+          "coverage": 0
+        },
+        "pass": true
+      },
+      {
+        "id": "M1-MATH-4",
+        "input": [
+          70,
+          70,
+          71
+        ],
+        "expected": {
+          "point": 70,
+          "lower": 70,
+          "upper": 71,
+          "coverage": 1
+        },
+        "actual": {
+          "point": 70,
+          "lower": 70,
+          "upper": 71,
+          "coverage": 1
+        },
+        "pass": true
+      },
+      {
+        "id": "M1-MATH-5",
+        "input": [
+          99,
+          99,
+          99
+        ],
+        "expected": {
+          "point": 99,
+          "lower": 99,
+          "upper": 99,
+          "coverage": 1
+        },
+        "actual": {
+          "point": 99,
+          "lower": 99,
+          "upper": 99,
+          "coverage": 1
+        },
+        "pass": true
+      }
+    ]
+  }
+}
