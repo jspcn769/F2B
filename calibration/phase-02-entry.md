@@ -1,5 +1,5 @@
 # CCS Fase 2 — Matriu posicional definitiva: contracte d'entrada
-Estat READY · 2026-11-28. No és encara una matriu aprovada.
+Estat IN_PROGRESS · 2026-11-28. No és encara una matriu aprovada.
 ## Entrades vinculants
 UNIVERSAL_PRINCIPLES.md v1.0 i universal-rules.json (27 aprovades); DEC-004, DEC-037 (U13/U14), DEC-015, DEC-007; MASTER_BASELINE.md; historical-cases.json, confirmed-field-baseline.json, phase-00-correction-audit.json; docs/POSITION_MATRIX.md (guia històrica, no regla executable). 
 ## Treball proposat
@@ -14,3 +14,15 @@ UNIVERSAL_PRINCIPLES.md v1.0 i universal-rules.json (27 aprovades); DEC-004, DEC
 POSITION_ASSIGNMENT.md, position-matrix.json, position-acceptance-cases.json, registre de revisió i dependències. Reutilitzar codis de posició vigents; documentar substitució de la guia històrica sense eliminar-la.
 ## Criteris de sortida
 Cinc posicions amb regles consistents, intervals i unitats explícits, criteris d'excepció i puntuació aprovats, comparació amb camps confirmats sense sobreescriptura, proves estructurals i casos documentats, validació de l'usuari; execució completa del protocol a F7. F3 només READY després del tancament F2.
+
+## Seguiment 2.1–2.7
+| Bloc | Estat |
+|---|---|
+| 2.1 | DRAFT_DOCUMENTED — [identitats](POSITION_IDENTITIES.md), [JSON](position-identities.json), [casos](phase-02-1-cases.json) |
+| 2.2 | READY — matriu física |
+| 2.3 | PENDING |
+| 2.4 | PENDING |
+| 2.5 | PENDING |
+| 2.6 | PENDING |
+| 2.7 | PENDING |
+No s'han fixat llindars ni ponderacions. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
