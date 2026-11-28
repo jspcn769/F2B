@@ -71,3 +71,6 @@ A32-01–04 aprovats DEC-073–076; tres blobs RC1 verificats i preservats. [Rev
 
 ## F3.3 · Identitats AL/AP/P 1.0-RC1 — REVIEW_REQUIRED
 [Identitats](phase-03-3-identities.json) · [Fronteres](PHASE_03_3_BOUNDARIES.md) · [Casos](phase-03-3-cases.json) · [Revisió](phase-03-3-review.json). 45/45 identitats, 130 connexions originals (48 no recíproques), 45 prioritats dirigides (32 parelles), 85 referències audit-only, 100 casos especificats no executats, 12/12 i 7/7 comprovacions estructurals. Total F3.2/F3.3: 75/75 identitats, 221 connexions, 129 referències, 52 parelles prioritzades, 164 casos especificats. A33-01–04 pendents; F3.4 PENDING. DEC-042 vinculant, D26-01–06 oberts i C03 PARTIAL. No canvis de catàlegs, fitxes, HTML ni main.
+
+## F3.3 · Tancament aprovat 2026-11-28
+A33-01–04 aprovats sense observacions (DEC-077–080). [Revisió aprovada](phase-03-3-review.json) · [Entrada F3.4](phase-03-4-entry.md). F3.3 CLOSED; F3.4 READY; F3 IN_PROGRESS. Sis blobs F3.2/F3.3 verificats i preservats; 75/75 identitats metodològiques aprovades, 164 casos especificats no executats, 33/33 controls estructurals originals. G01: 365 cel·les comparatives mancants; G02: 73 files d'encaix mancants. D26-01–06 oberts, C03 PARTIAL. No validació empírica, ni canvi de catàlegs, fitxes, HTML o main.
