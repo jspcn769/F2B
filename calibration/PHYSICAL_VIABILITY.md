@@ -1,5 +1,5 @@
 # CCS Fase 2.2 — Matriu de viabilitat física v1.0-RC1
-2026-11-28 · DRAFT. F2.1 aprovada per l'usuari, DEC-040. Aquest bloc no aprova encara cap llindar. Font de veritat: [physical-matrix.json](physical-matrix.json).
+2026-11-28 · PARTIALLY_APPROVED. F2.1 aprovada (DEC-040). F01–F03 aprovats (DEC-041–043): franges i restricció P, pes contextual. F04 pendent de revisió; procediments detallats d'excepció i incertesa són candidats, sense perjudici de les regles F1 aprovades. Font de veritat: [physical-matrix.json](physical-matrix.json).
 ## Principis
 Alçada REAL primer (DEC-004/037); +15 cm/+7 kg (DEC-002/003). La talla classifica viabilitat/preferència, no identitat. Les restriccions absolutes només entren en vigor amb aprovació. Pes no genera portes d'exclusió. No aplicar puntuacions, no modificar conversions.
 ## Graus
@@ -49,11 +49,11 @@ Intervals amb inclusivitat explícita. ∞ indica absència de límit; només al
 | (182, 185) | (197, 200) | V |
 | [185, ∞) | [200, ∞) | N |
 ## Justificació
-BA: guia H04 natural fins abans de 182, excepcional 182–<188, rar des de 188; 194 no és tall absolut. ES: natural sota 182, viable 182–<188, excepcional 188–<194, rar superior; resol absència antiga ES alt. AL: natural 178–<189, plausible 174–<178 i 189–<194; rar als extrems, inclou Pablo Hernández secundari 173 com a cas a revisar. AP: natural 183–<194, plausible 180–<183 i >=194, excepcional 174–<180, rar sota 174; no imposar P als alts. P: preservar criteri històric <195 F2B exclòs, 195–197 excepcional inclusiu; >197–<200 plausible, >=200 natural. Restricció proposta única; cap exclusió nova BA/ES/AL/AP. Límits no originals (ES/AL/AP i transicions P) són decisions candidates dissenyades a partir de guia històrica, identitats F2.1 i contrast descriptiu del pilot; no representen llindars validats estadísticament.
+BA: guia H04 natural fins abans de 182, excepcional 182–<188, rar des de 188; 194 no és tall absolut. ES: natural sota 182, viable 182–<188, excepcional 188–<194, rar superior; resol absència antiga ES alt. AL: natural 178–<189, plausible 174–<178 i 189–<194; rar als extrems, inclou Pablo Hernández secundari 173 com a cas a revisar. AP: natural 183–<194, plausible 180–<183 i >=194, excepcional 174–<180, rar sota 174; no imposar P als alts. P: preservar criteri històric <195 F2B exclòs, 195–197 excepcional inclusiu; >197–<200 plausible, >=200 natural. Restricció aprovada única; cap exclusió nova BA/ES/AL/AP. Límits no originals (ES/AL/AP i transicions P) són decisions candidates dissenyades a partir de guia històrica, identitats F2.1 i contrast descriptiu del pilot; no representen llindars validats estadísticament.
 ## Pes i constitució
 Pes real i derivat separats. No inventar amplitud d'envergadura, massa muscular, força, salt o velocitat. Distingir contacte, estabilitat, coordinació, mobilitat, resistència i capacitat de sostenir funció. Pes alt no garanteix AP/P ni pes baix exclou P. No índex BMI ni franges de pes normatives. Evidència específica, no inferència mecànica. No comptar una mateixa evidència dues vegades en F2.4.
 ## Incertesa i excepcions
-Alçada desconeguda U; rang que travessa graus: conservar graus i REVIEW_REQUIRED. Sense arrodonir. E exigeix evidència funcional/física addicional i revisió abans de publicació; R cas rar amb corroboració independent quan disponible, si no revisió; X només P sota 180 real quan s'aprovi, tant principal com secundària, no override automàtic. Posició confirmada divergent: conservar i elevar revisió. No modificar per necessitat plantilla. F2.5 definirà sostenibilitat alternativa.
+Alçada desconeguda U; rang que travessa graus: conservar graus i REVIEW_REQUIRED. Sense arrodonir. E exigeix evidència funcional/física addicional i revisió abans de publicació; R cas rar amb corroboració independent quan disponible, si no revisió; X només P sota 180 real segons DEC-042, tant principal com secundària, no override automàtic. Posició confirmada divergent: conservar i elevar revisió. No modificar per necessitat plantilla. F2.5 definirà sostenibilitat alternativa.
 ## Contrast pilot
 {
   "profiles": 324,
@@ -225,4 +225,7 @@ Alçada desconeguda U; rang que travessa graus: conservar graus i REVIEW_REQUIRE
 }
 Els 594 registres són assignacions posicionals (principal i alternatives), no persones úniques. F2.2 no prediu posicions ni valida la qualitat de les mesures. No usar la coincidència com a prova d'encert esportiu. Audit complet a phase-02-2-audit.json.
 ## Conflictes
-C02/G04: proposta P llindar inclusiu exacta. C03: BA alts no exclosos, evidència i revisió; F2.5 concretarà polivalència. C10: intervals exhaustius i ES alt explícit. Tots continuen pendents de ratificació. F2.3 següent després de validació del bloc.
+C02/G04: proposta P llindar inclusiu exacta. C03: BA alts no exclosos, evidència i revisió; F2.5 concretarà polivalència. C10: intervals exhaustius i ES alt explícit. C02 i C10 resolts en llindars i intervals; C03 parcial (franges BA aprovades, criteris funcionals i polivalència pendents), G04 parcial (procediment d'excepció pendent). F2.3 pendent de F04.
+
+## Validació parcial
+F01, F02 i F03 aprovats sense modificació de les franges. F04 REVIEW_REQUIRED. Observació literal: «No vs»; no interpretada. [Registre de validació](phase-02-2-review.json). Les descripcions RC1 de procediment E/R/U continuen com a proposta; no es modifiquen les regles F1 aprovades. L'auditoria anterior es conserva com a fotografia RC1. No es recalibren jugadors.
