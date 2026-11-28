@@ -158,3 +158,16 @@ Font: validació de l'usuari P26B-01–03 aprovats; P26B-04 tancar amb deute de 
 | DEC-064 | P26B-04: Tancament amb deute explícit | APPROVED | F2.6 i F2.6-B tancades documentalment amb deutes D26-01–06 oberts; F2.7 READY. Traslladar contrast independent a F6/F7, resoldre o decidir explícitament deutes abans del recalibratge F8. No validació empírica inferida. |
 
 [Registre de validació](../calibration/phase-02-6b-review.json) · [Deutes oberts](../calibration/phase-02-validation-debt.json). F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY. 13/13 fitxers originals verificats i intactes. L'acceptació de limitacions no és validació empírica. DEC-045 i DEC-058–060 vinculants dins el seu abast. No canvi de fitxes ni del classificador.
+
+## CCS · Fase 2.7 — aprovació final 2026-11-28
+
+Font: validació explícita de l'usuari C27-01–04, tots aprovats, observacions cap.
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-065 | C27-01: Matriu mestra i precedència | APPROVED | Adoptar índex versionat de fonts aprovades, jerarquia i connexions posicionals; no crear fonts competidores ni modificar fórmules. |
+| DEC-066 | C27-02: Contracte de traducció i evidència dirigida | APPROVED | Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes. |
+| DEC-067 | C27-03: Doble canal, protecció i publicació | APPROVED | Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8. |
+| DEC-068 | C27-04: Proves i tancament amb deute; entrada F3 | APPROVED | Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació. |
+
+F2.7 CLOSED; F2 CLOSED_WITH_TRACKED_DEBT; F3 READY. Position Assignment v1.0. [Matriu](../calibration/position-matrix.json) · [validació](../calibration/phase-02-7-review.json) · [deutes](../calibration/phase-02-validation-debt.json). 21 pins RC1 verificats (13 originals, 3 addicionals, 5 implementació). Cap canvi de fórmula, codi executable o resultats; només metadades d'aprovació. D26-01–06 oberts i C03 PARTIAL; F8 bloquejada fins contrast F6/F7 i resolució o acceptació explícita de deute residual. DEC-045 vinculant; no fitxes, catàlegs ni main modificats.
