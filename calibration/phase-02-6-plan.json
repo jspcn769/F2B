@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6",
+  "status": "EXECUTION_PLAN",
+  "date": "2026-11-28",
+  "baseline": "phase-02-6-freeze.json",
+  "selection": {
+    "A": "Five documented position labels; previously known to author, not blind",
+    "B": "20 new dossiers target, 4 per football role family; no target basketball positions or legacy labels",
+    "families": [
+      "deep/tempo orchestration",
+      "individual creation/execution",
+      "wide depth/coverage",
+      "central support/duels",
+      "central attacking reference"
+    ],
+    "C": "Frozen regressions and diagnostic stress tests"
+  },
+  "coding": [
+    "Only directly supported season-specific role assessments; unknown other selectors omitted, never assumed zero",
+    "Confidence medium for single tactical analysis; high only corroborated evidence with clear scope",
+    "Capacity/execution null unless supported independently; no invented episodes or source group independence",
+    "No use of prior F2B conversion fields as inputs",
+    "Freeze outputs before comparing A; B has no truth labels"
+  ],
+  "metrics": [
+    "coverage, abstention, principal agreement conditional on recommendation and label, complete ordered list agreement conditional on complete list and label",
+    "Report denominators; no population inference"
+  ],
+  "regressions": {
+    "frozenVerified": 13,
+    "scoring": {
+      "cases": 28,
+      "passed": 28,
+      "properties": 23,
+      "propertyPassed": 23
+    },
+    "versatility": {
+      "cases": 31,
+      "passed": 31,
+      "properties": 28,
+      "propertyPassed": 28
+    }
+  }
+}
