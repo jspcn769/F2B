@@ -1,0 +1,1607 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "data/catalog/archetypes.json": "6371d18257a4732ec99492abc1faa283f015a789",
+    "data/catalog/archetype-profiles.json": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-03-entry.md": "6e7ab075ebbae473cc8b6f53191073325b8d0222"
+  },
+  "summary": {
+    "entries": 75,
+    "profiles": 75,
+    "nearEdges": 221,
+    "pilotReferences": 28,
+    "contrastReferences": 101,
+    "comparisonMissing": 73,
+    "fitMissing": 73,
+    "comparisonCellsMissing": 365,
+    "proposalProfiles": 73
+  },
+  "checks": {
+    "uniqueIds": true,
+    "uniqueNames": true,
+    "exactProfileCoverage": true,
+    "fiveFamilies": true,
+    "validNear": true,
+    "validAttributeCodes": true,
+    "comparisonShape": true,
+    "fitNoDuplicate": true,
+    "canonicalPins": true
+  },
+  "rows": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "name": "Director de joc total",
+      "descriptiveGroup": "Direcció i organització",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "EXISTING_PRESERVE",
+      "fitStatus": "EXISTING_PRESERVE",
+      "near": [
+        "BA-02",
+        "BA-03",
+        "BA-04",
+        "BA-15"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": false
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "name": "Creador de passada",
+      "descriptiveGroup": "Direcció i organització",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-01",
+        "BA-04",
+        "BA-15"
+      ],
+      "referenceCounts": {
+        "pilot": 2,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "name": "Gestor de ritme",
+      "descriptiveGroup": "Direcció i organització",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-01",
+        "BA-09",
+        "BA-15"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "name": "Mestre del blocatge i continuació",
+      "descriptiveGroup": "Creació en mitja pista",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-02",
+        "BA-10",
+        "BA-05"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "name": "Rupturista i descarregador",
+      "descriptiveGroup": "Creació en mitja pista",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-08",
+        "BA-02",
+        "BA-10"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "name": "Base golejador",
+      "descriptiveGroup": "Anotació i amenaça exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-07",
+        "BA-10",
+        "BA-08"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "name": "Base-escorta híbrid",
+      "descriptiveGroup": "Anotació i amenaça exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-06",
+        "BA-15",
+        "BA-01"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "name": "Rupturista de cistella",
+      "descriptiveGroup": "Pressió sobre la cistella",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-05",
+        "BA-06",
+        "BA-09"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "name": "Motor de transició",
+      "descriptiveGroup": "Ritme i camp obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-03",
+        "BA-08",
+        "BA-13"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "name": "Creador de tir en conducció",
+      "descriptiveGroup": "Anotació i amenaça exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-06",
+        "BA-11",
+        "BA-04"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "name": "Creador de llarg abast",
+      "descriptiveGroup": "Anotació i amenaça exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-10",
+        "BA-02",
+        "BA-06"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "name": "Base de contenció",
+      "descriptiveGroup": "Defensa exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-13",
+        "BA-14",
+        "BA-01"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "name": "Caçapilotes",
+      "descriptiveGroup": "Defensa exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-12",
+        "BA-09",
+        "BA-15"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "name": "Director de contacte",
+      "descriptiveGroup": "Direcció sota pressió",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-01",
+        "BA-08",
+        "BA-12"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "name": "Connector de joc",
+      "descriptiveGroup": "Direcció i organització",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-01",
+        "BA-02",
+        "BA-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "name": "Anotador de desequilibri",
+      "descriptiveGroup": "Creació i desequilibri",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "EXISTING_PRESERVE",
+      "fitStatus": "EXISTING_PRESERVE",
+      "near": [
+        "ES-04",
+        "ES-03",
+        "BA-06"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": false
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "name": "Especialista de tir",
+      "descriptiveGroup": "Tir exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-08",
+        "ES-05",
+        "BA-11"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "name": "Segon creador",
+      "descriptiveGroup": "Creació i desequilibri",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-07",
+        "ES-10",
+        "ES-01"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "name": "Duelista de conducció",
+      "descriptiveGroup": "Creació i desequilibri",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-01",
+        "BA-10",
+        "ES-09"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "name": "Finalitzador de recepció",
+      "descriptiveGroup": "Finalització sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-02",
+        "ES-06",
+        "ES-14"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "name": "Caçador d’espais",
+      "descriptiveGroup": "Finalització sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-05",
+        "ES-11",
+        "ES-14"
+      ],
+      "referenceCounts": {
+        "pilot": 2,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "name": "Executor de contraatac",
+      "descriptiveGroup": "Ritme i camp obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "BA-09",
+        "ES-08",
+        "ES-11"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "name": "Tirador de volum",
+      "descriptiveGroup": "Tir exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-02",
+        "ES-04",
+        "BA-11"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "name": "Creador de falta",
+      "descriptiveGroup": "Pressió sobre la cistella",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-04",
+        "ES-01",
+        "BA-08"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "name": "Combinador ofensiu",
+      "descriptiveGroup": "Creació i desequilibri",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-03",
+        "BA-15",
+        "ES-05"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "name": "Atacant de línia de fons",
+      "descriptiveGroup": "Finalització sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-06",
+        "ES-05",
+        "ES-14"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "name": "Escorta defensiu",
+      "descriptiveGroup": "Defensa exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-13",
+        "BA-12",
+        "ES-15"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "name": "Especialista d’intercepció",
+      "descriptiveGroup": "Defensa exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-12",
+        "BA-13",
+        "ES-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "name": "Anotador de continuació",
+      "descriptiveGroup": "Finalització sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-05",
+        "ES-06",
+        "ES-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "name": "Escorta tot terreny",
+      "descriptiveGroup": "Versatilitat exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-12",
+        "ES-03",
+        "BA-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-01",
+      "position": "AL",
+      "name": "Atacant de profunditat",
+      "descriptiveGroup": "Moviment sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-06",
+        "AL-09",
+        "ES-06"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-02",
+      "position": "AL",
+      "name": "Potència de conducció",
+      "descriptiveGroup": "Conducció i contacte",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-05",
+        "AL-13",
+        "AL-14"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-03",
+      "position": "AL",
+      "name": "Finalitzador aeri",
+      "descriptiveGroup": "Finalització",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-01",
+        "AL-12",
+        "ES-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-04",
+      "position": "AL",
+      "name": "Aler anotador total",
+      "descriptiveGroup": "Anotació",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-01",
+        "AL-14",
+        "AL-15"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-05",
+      "position": "AL",
+      "name": "Duelista físic",
+      "descriptiveGroup": "Conducció i contacte",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-02",
+        "AL-13",
+        "ES-04"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-06",
+      "position": "AL",
+      "name": "Aler de transició",
+      "descriptiveGroup": "Ritme i camp obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-07",
+        "AL-01",
+        "BA-09"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-07",
+      "position": "AL",
+      "name": "Atacant de segona línia",
+      "descriptiveGroup": "Moviment sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-01",
+        "ES-14",
+        "AL-08"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-08",
+      "position": "AL",
+      "name": "Creador exterior",
+      "descriptiveGroup": "Creació exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-14",
+        "ES-03",
+        "BA-02"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-09",
+      "position": "AL",
+      "name": "Aler de ruptura",
+      "descriptiveGroup": "Conducció i contacte",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-02",
+        "AL-14",
+        "ES-04"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-10",
+      "position": "AL",
+      "name": "Especialista de banda",
+      "descriptiveGroup": "Espaiat i joc lateral",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-02",
+        "AL-06",
+        "AL-08"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-11",
+      "position": "AL",
+      "name": "Aler de dos sentits",
+      "descriptiveGroup": "Defensa i versatilitat",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "ES-12",
+        "AL-15",
+        "AL-13"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-12",
+      "position": "AL",
+      "name": "Caçador de rebot",
+      "descriptiveGroup": "Rebot i segona oportunitat",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-03",
+        "AL-13",
+        "AL-06"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-13",
+      "position": "AL",
+      "name": "Aler de contacte",
+      "descriptiveGroup": "Conducció i contacte",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-05",
+        "AL-02",
+        "AL-12"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-14",
+      "position": "AL",
+      "name": "Desbordador creatiu",
+      "descriptiveGroup": "Creació exterior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-08",
+        "AL-09",
+        "ES-01"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AL-15",
+      "position": "AL",
+      "name": "Aler universal",
+      "descriptiveGroup": "Defensa i versatilitat",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-11",
+        "AL-08",
+        "ES-15"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-01",
+      "position": "AP",
+      "name": "Dominador de contacte",
+      "descriptiveGroup": "Presència física",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-04",
+        "AP-11"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-02",
+      "position": "AP",
+      "name": "Motor de segona línia",
+      "descriptiveGroup": "Moviment i esforç",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-05",
+        "AP-13"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-03",
+      "position": "AP",
+      "name": "Recuperador interior",
+      "descriptiveGroup": "Defensa i possessió",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-07",
+        "AP-09",
+        "P-11"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-04",
+      "position": "AP",
+      "name": "Organitzador interior",
+      "descriptiveGroup": "Creació interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-05",
+        "AP-11"
+      ],
+      "referenceCounts": {
+        "pilot": 2,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-05",
+      "position": "AP",
+      "name": "Arribador de segona onada",
+      "descriptiveGroup": "Moviment sense pilota",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-02",
+        "AP-12",
+        "AL-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-06",
+      "position": "AP",
+      "name": "Bloquejador i continuador",
+      "descriptiveGroup": "Blocatge i continuació",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-07",
+        "AP-11"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-07",
+      "position": "AP",
+      "name": "Protector de zona",
+      "descriptiveGroup": "Defensa interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-11",
+        "AP-13",
+        "AP-03"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-08",
+      "position": "AP",
+      "name": "Aler-pivot anotador",
+      "descriptiveGroup": "Anotació híbrida",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-04",
+        "AP-14",
+        "P-08"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-09",
+      "position": "AP",
+      "name": "Especialista de rebot",
+      "descriptiveGroup": "Rebot",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-12",
+        "P-10",
+        "AP-03"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-10",
+      "position": "AP",
+      "name": "Pivot mòbil",
+      "descriptiveGroup": "Mobilitat interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-09",
+        "AP-13"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-11",
+      "position": "AP",
+      "name": "Connector de contacte",
+      "descriptiveGroup": "Creació interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-04",
+        "P-06",
+        "AP-01"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-12",
+      "position": "AP",
+      "name": "Arribador de potència",
+      "descriptiveGroup": "Finalització física",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-05",
+        "P-02",
+        "AP-01"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-13",
+      "position": "AP",
+      "name": "Especialista de cobertura",
+      "descriptiveGroup": "Defensa i ajustos",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-07",
+        "AP-10",
+        "P-14"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-14",
+      "position": "AP",
+      "name": "Interior de llarg abast",
+      "descriptiveGroup": "Tir interior obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-13",
+        "AP-08",
+        "ES-02"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "AP-15",
+      "position": "AP",
+      "name": "Interior total",
+      "descriptiveGroup": "Versatilitat interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-15",
+        "AP-04",
+        "AP-10"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-01",
+      "position": "P",
+      "name": "Referència de zona",
+      "descriptiveGroup": "Ocupació interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-04",
+        "P-08",
+        "AP-01"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-02",
+      "position": "P",
+      "name": "Finalitzador de contacte",
+      "descriptiveGroup": "Finalització física",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-04",
+        "P-03",
+        "AP-12"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-03",
+      "position": "P",
+      "name": "Dominador aeri",
+      "descriptiveGroup": "Verticalitat",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AL-03",
+        "P-11",
+        "P-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-04",
+      "position": "P",
+      "name": "Pivot de potència",
+      "descriptiveGroup": "Presència física",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-02",
+        "AP-01",
+        "P-08"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-05",
+      "position": "P",
+      "name": "Pivot associatiu",
+      "descriptiveGroup": "Creació interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-04",
+        "P-06",
+        "P-08"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-06",
+      "position": "P",
+      "name": "Mestre de la descàrrega",
+      "descriptiveGroup": "Creació interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-05",
+        "P-07",
+        "AP-11"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-07",
+      "position": "P",
+      "name": "Finalitzador de continuació",
+      "descriptiveGroup": "Blocatge i continuació",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-06",
+        "P-06",
+        "P-03"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-08",
+      "position": "P",
+      "name": "Especialista de joc d’esquena",
+      "descriptiveGroup": "Joc d’esquena",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-04",
+        "P-01",
+        "AP-08"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 0
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-09",
+      "position": "P",
+      "name": "Pivot de mobilitat",
+      "descriptiveGroup": "Mobilitat interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-10",
+        "P-12",
+        "P-15"
+      ],
+      "referenceCounts": {
+        "pilot": 1,
+        "contrast": 1
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-10",
+      "position": "P",
+      "name": "Caçador de rebot ofensiu",
+      "descriptiveGroup": "Rebot ofensiu",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-09",
+        "P-03",
+        "P-14"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-11",
+      "position": "P",
+      "name": "Protector de cistella",
+      "descriptiveGroup": "Defensa del cèrcol",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-07",
+        "P-03",
+        "P-14"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-12",
+      "position": "P",
+      "name": "Pivot de transició",
+      "descriptiveGroup": "Ritme i camp obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-09",
+        "AL-06",
+        "P-07"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-13",
+      "position": "P",
+      "name": "Pivot de llarg abast",
+      "descriptiveGroup": "Tir interior obert",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-14",
+        "P-05",
+        "P-09"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-14",
+      "position": "P",
+      "name": "Pivot de sacrifici",
+      "descriptiveGroup": "Defensa i suport",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "P-11",
+        "P-10",
+        "AP-13"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 2
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    },
+    {
+      "id": "P-15",
+      "position": "P",
+      "name": "Pivot total",
+      "descriptiveGroup": "Versatilitat interior",
+      "identityStatus": "DESCRIPTIVE_UNRATIFIED",
+      "nameStatus": "APPROVED",
+      "comparisonStatus": "MISSING",
+      "fitStatus": "MISSING",
+      "near": [
+        "AP-15",
+        "P-01",
+        "P-09"
+      ],
+      "referenceCounts": {
+        "pilot": 0,
+        "contrast": 3
+      },
+      "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
+      "proposalPresent": true
+    }
+  ]
+}
