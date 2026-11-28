@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.5",
-  "status": "REVIEW_REQUIRED",
+  "status": "APPROVED",
   "referencePolicy": "DEC-045",
   "scoringVersion": "1.0",
   "maxPositions": 3,
@@ -370,25 +370,33 @@
       "id": "V01",
       "title": "Identitat i sostenibilitat",
       "scope": "Posició principal, alternativa sostenible, ús situacional, mínims de capacitat i execució, evidència contextual.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-054",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "V02",
       "title": "Llindars i independència",
       "scope": "Secundària 60/40, terciària 65/35, grups i episodis, ordre robust, ratificació de tercera.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-055",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "V03",
       "title": "Combinacions i excepcions",
       "scope": "10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-056",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "V04",
       "title": "Prototip i proves",
       "scope": "Contracte de sortida, proves sintètiques, sensibilitat i limitacions.",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-057",
+      "approvedAt": "2026-11-28"
     }
   ],
   "checks": {
@@ -412,5 +420,17 @@
     "sensitivityTotal": 279,
     "readbackVerified": true,
     "unchangedScoringBlob": "4ebe3687d291e3369a02f241c2517097ea3beb41"
+  },
+  "approval": {
+    "date": "2026-11-28",
+    "decisionIds": [
+      "DEC-054",
+      "DEC-055",
+      "DEC-056",
+      "DEC-057"
+    ],
+    "reviewFile": "phase-02-5-review.json",
+    "previousVersion": "1.0-RC1",
+    "scope": "F2.5 versatility methodology and prototype; empirical contrast F2.6"
   }
 }
