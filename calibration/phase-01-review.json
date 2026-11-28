@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "groups": [
+    {
+      "id": "P01",
+      "title": "Identitat funcional i qualitat separada",
+      "ruleIds": [
+        "CCS-U01",
+        "CCS-U02",
+        "CCS-U10",
+        "CCS-U11",
+        "CCS-U17",
+        "CCS-U19"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "Fixa el mètode general, no l'OVR ni traduccions individuals."
+    },
+    {
+      "id": "P02",
+      "title": "Elegibilitat híbrida",
+      "ruleIds": [
+        "CCS-U04"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "Resol ambigüitat sense percentatges arbitraris; REVIEW_REQUIRED."
+    },
+    {
+      "id": "P03",
+      "title": "Evidència, desconeguts i físic",
+      "ruleIds": [
+        "CCS-U05",
+        "CCS-U06",
+        "CCS-U07",
+        "CCS-U09"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "Preparació separada de publicació; confiança no és nota."
+    },
+    {
+      "id": "P04",
+      "title": "Precedència física/funcional",
+      "ruleIds": [
+        "CCS-U13",
+        "CCS-U14"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "Alçada primer, restriccions aprovades, encaix funcional; llindars a F2."
+    },
+    {
+      "id": "P05",
+      "title": "Temporalitat i èpoques",
+      "ruleIds": [
+        "CCS-U16",
+        "CCS-U20"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "Temporada/etapa i equivalència d'evidència; POT a F5."
+    },
+    {
+      "id": "P06",
+      "title": "Independència, excepcions i governança",
+      "ruleIds": [
+        "CCS-U22",
+        "CCS-U23",
+        "CCS-U24",
+        "CCS-U25",
+        "CCS-U27"
+      ],
+      "status": "PENDING_USER_APPROVAL",
+      "note": "No forçar plantilla ni sobreescriure cànon; procedència."
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "C01",
+      "phase": 1,
+      "status": "PROPOSED_RESOLUTION",
+      "rules": [
+        "CCS-U12",
+        "CCS-U13",
+        "CCS-U14"
+      ]
+    },
+    {
+      "id": "G03",
+      "phase": 1,
+      "status": "PROPOSED_RESOLUTION"
+    },
+    {
+      "id": "C02",
+      "phase": 2,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C03",
+      "phase": 2,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C10",
+      "phase": 2,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C04",
+      "phase": 5,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C05",
+      "phase": 5,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C08",
+      "phase": 5,
+      "status": "DEFERRED"
+    },
+    {
+      "id": "C09",
+      "phase": 4,
+      "status": "DEFERRED"
+    }
+  ],
+  "exit": "Explicit approval of candidate groups or revisions; update DEC_LOG and phase tracker; F2 ready only after F1 closed."
+}
