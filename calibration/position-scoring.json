@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.4",
+  "status": "REVIEW_REQUIRED",
+  "referencePolicy": "DEC-045",
+  "roleMap": [
+    0,
+    20,
+    50,
+    80,
+    100
+  ],
+  "coreWeight": 0.75,
+  "supportWeight": 0.25,
+  "physicalPenalty": {
+    "N": 0,
+    "V": 3,
+    "E": 7,
+    "R": 12
+  },
+  "minimumLower": 65,
+  "minimumMargin": 8,
+  "contexts": {
+    "INIT": "Construcció, reinici i gestió de possessions des de funcions de sortida i conducció, no connexió central de referència.",
+    "FIRST_LINE": "Contenció del portador/iniciador en primera línia.",
+    "EXEC": "Desequilibri o execució en recepció exterior, sense responsabilitat estructural de direcció o ala.",
+    "RECEIVER": "Contenció de receptors i execució defensiva exterior, no primera línia principal.",
+    "WIDE": "Amplitud, profunditat, cobertura d'ala i incursions interiors auxiliars.",
+    "SUPPORT": "Connexió, contacte, arribada o cobertura central compartida, no referència central primària.",
+    "CENTRAL_REF": "Fixació, ocupació o protecció central com a referència sostinguda."
+  },
+  "routes": [
+    {
+      "id": "BA-ORG",
+      "position": "BA",
+      "core": [
+        "I01@INIT",
+        "I03@INIT"
+      ],
+      "support": [
+        "I02@INIT",
+        "I04@INIT"
+      ]
+    },
+    {
+      "id": "BA-DEF",
+      "position": "BA",
+      "core": [
+        "I25@FIRST_LINE"
+      ],
+      "support": [
+        "I27@FIRST_LINE",
+        "I01@INIT",
+        "I02@INIT"
+      ]
+    },
+    {
+      "id": "BA-RUP",
+      "position": "BA",
+      "core": [
+        "I02@INIT",
+        "I03@INIT"
+      ],
+      "support": [
+        "I06@INIT",
+        "I08@INIT"
+      ]
+    },
+    {
+      "id": "ES-CRE",
+      "position": "ES",
+      "core": [
+        "I05@EXEC",
+        "I07@EXEC"
+      ],
+      "support": [
+        "I08@EXEC",
+        "I10@EXEC"
+      ]
+    },
+    {
+      "id": "ES-EXE",
+      "position": "ES",
+      "core": [
+        "I09@EXEC",
+        "I10@EXEC"
+      ],
+      "support": [
+        "I11@EXEC",
+        "I12@EXEC"
+      ]
+    },
+    {
+      "id": "ES-DEF",
+      "position": "ES",
+      "core": [
+        "I26@RECEIVER",
+        "I27@RECEIVER"
+      ],
+      "support": [
+        "I28@RECEIVER"
+      ]
+    },
+    {
+      "id": "AL-PRO",
+      "position": "AL",
+      "core": [
+        "I13@WIDE",
+        "I14@WIDE"
+      ],
+      "support": [
+        "I15@WIDE",
+        "I16@WIDE"
+      ]
+    },
+    {
+      "id": "AL-CRE",
+      "position": "AL",
+      "core": [
+        "I13@WIDE",
+        "I16@WIDE"
+      ],
+      "support": [
+        "I05@WIDE",
+        "I08@WIDE"
+      ]
+    },
+    {
+      "id": "AL-DEF",
+      "position": "AL",
+      "core": [
+        "I16@WIDE",
+        "I28@WIDE"
+      ],
+      "support": [
+        "I30@WIDE",
+        "I31@WIDE"
+      ]
+    },
+    {
+      "id": "AP-CON",
+      "position": "AP",
+      "core": [
+        "I17@SUPPORT",
+        "I18@SUPPORT"
+      ],
+      "support": [
+        "I19@SUPPORT",
+        "I20@SUPPORT"
+      ]
+    },
+    {
+      "id": "AP-DEF",
+      "position": "AP",
+      "core": [
+        "I19@SUPPORT",
+        "I20@SUPPORT"
+      ],
+      "support": [
+        "I29@SUPPORT",
+        "I30@SUPPORT"
+      ]
+    },
+    {
+      "id": "AP-ANO",
+      "position": "AP",
+      "core": [
+        "I17@SUPPORT",
+        "I19@SUPPORT"
+      ],
+      "support": [
+        "I09@SUPPORT",
+        "I10@SUPPORT"
+      ]
+    },
+    {
+      "id": "P-REF",
+      "position": "P",
+      "core": [
+        "I21@CENTRAL_REF",
+        "I22@CENTRAL_REF"
+      ],
+      "support": [
+        "I23@CENTRAL_REF"
+      ]
+    },
+    {
+      "id": "P-ASS",
+      "position": "P",
+      "core": [
+        "I21@CENTRAL_REF",
+        "I23@CENTRAL_REF"
+      ],
+      "support": [
+        "I18@CENTRAL_REF"
+      ]
+    },
+    {
+      "id": "P-DEF",
+      "position": "P",
+      "core": [
+        "I24@CENTRAL_REF"
+      ],
+      "support": [
+        "I29@CENTRAL_REF",
+        "I30@CENTRAL_REF",
+        "I32@CENTRAL_REF"
+      ]
+    }
+  ],
+  "confidencePolicy": {
+    "HIGH": "exact mapped value",
+    "MEDIUM": "adjacent ordinal levels",
+    "LOW": "0–100",
+    "UNKNOWN": "0–100"
+  },
+  "notes": [
+    "Weights and mapping are candidate design choices, not statistical fit or probability.",
+    "Role centrality evaluated relative to the player's entire season/stage, not relative to the selected context.",
+    "Contexts derived from observed football responsibilities and separate F2B inference; not position labels.",
+    "Same indicator may appear in multiple contexts only with separate primary evidence. D09/D10 contextual, no scoring bonus. Capacity/execution retained, known capacity zero on material winning core triggers review, not automatic exclusion.",
+    "Max of core/support pairs with independent evidence groups, max of routes, not sum; fixed 75/25 mass. A core may stand alone with support 0 only when known absent or non-independent; unknown support stays as interval. No bonus for number of indicators.",
+    "Score is exact only when bounds coincide; otherwise null. Rank by lower bound then upper; ties are review, alphabetical only display order.",
+    "No automatic publication or secondary/tertiary assignment; explicit eligibility and known height required for principal recommendation."
+  ],
+  "checks": {
+    "routeRefs": true
+  },
+  "decisions": [
+    {
+      "id": "Q01",
+      "title": "Escala i centralitat",
+      "scope": "0–100, mapping ordinal i separació de qualitat/confiança.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "Q02",
+      "title": "Agregació de rutes i context",
+      "scope": "75/25, max de parells independents, max de rutes i contextos.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "Q03",
+      "title": "Viabilitat i incertesa",
+      "scope": "Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "Q04",
+      "title": "Prototip i proves",
+      "scope": "Contracte de sortida, proves sintètiques, sensibilitat i límits.",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ]
+}
