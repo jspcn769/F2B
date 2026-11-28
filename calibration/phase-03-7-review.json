@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "3.7",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-03-7-f2-regressions.json": "7b136495a6fac7de42c072062c6d2ad0d9c2104f",
@@ -37,23 +37,58 @@
     {
       "id": "A37-01",
       "title": "Consolidació i fonts mestres",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-090",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A37-02",
       "title": "Regressions i integració F2 F3",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-091",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A37-03",
       "title": "Deutes residuals i governança",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-092",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A37-04",
       "title": "Tancament F3 amb deute i entrada F4",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-093",
+      "approvedAt": "2026-11-28"
     }
   ],
-  "exit": "F3.7 REVIEW_REQUIRED; F3 IN_PROGRESS; F4 PENDING until explicit approval"
+  "exit": "F3.7 CLOSED; F3 CLOSED_WITH_TRACKED_DEBT; F4 READY",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Validació explícita A37-01–04: Aprovar; observacions: Cap",
+    "verifiedPins": {
+      "calibration/phase-03-7-f2-regressions.json": "7b136495a6fac7de42c072062c6d2ad0d9c2104f",
+      "calibration/phase-03-7-position-regressions.json": "1975a23db618c7bfc1144367730d25c00a14c8e1",
+      "calibration/phase-03-7-archetype-regressions.json": "054c9c4bcf06603a75a9f69dcb893357cf0e55df",
+      "calibration/phase-03-7-f2-frozen-pins.json": "30918446bfbaaa1d44b03ac6ec9912c7f1c13f61",
+      "calibration/phase-03-7-f2-additional-pins.json": "0b17a926ab388d4ae8351b1554ae5ddc959c7b66",
+      "calibration/phase-03-7-f3-source-pins.json": "e715e47540bd862037cd7dea207a0a9ed209c98a",
+      "calibration/phase-03-7-integration.json": "10b14d03d88bc9815632f991035af0d8f5996b91",
+      "calibration/prototype/test-f2-f3-integration.mjs": "e541bf4d07c5ab93114e4f7c236c19596dcb9ed0",
+      "calibration/phase-03-7-consolidation.json": "00260b812e72344c222dc1b2fa3ffb3c01404414",
+      "calibration/phase-03-validation-debt.json": "d46035274b992ba8149580c43cbdf9151956b836",
+      "calibration/ARCHETYPE_SYSTEM.md": "f151fd266f5af60a3a8a661b539a4f002a05060b"
+    },
+    "scope": "Tancament tècnic i metodològic amb deutes registrats; no validació empírica ni autorització de publicació"
+  },
+  "closure": {
+    "F3_7": "CLOSED",
+    "F3": "CLOSED_WITH_TRACKED_DEBT",
+    "F4": "READY",
+    "openDebts": 9,
+    "partialDebts": 1,
+    "conflict": "C03 PARTIAL",
+    "empiricalValidation": "NOT_ESTABLISHED"
+  }
 }
