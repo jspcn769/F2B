@@ -1,0 +1,6402 @@
+{
+  "execution": "Exact engine and suite executed in V8; Node CLI not executed",
+  "sources": {
+    "engine": "1bf95fb1079a70bd3a48065f11550f774f4b7c26",
+    "config": "d26cb9d333bdc98111852ca2dea795d04aa2dc39"
+  },
+  "results": [
+    {
+      "id": "floor-1-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 1,
+        "lower": 1,
+        "upper": 3,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-1-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 2,
+        "lower": 1,
+        "upper": 4,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-1-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 4,
+        "lower": 1,
+        "upper": 6,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-1-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 7,
+        "lower": 1,
+        "upper": 9,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-1-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 13,
+        "lower": 1,
+        "upper": 15,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-2-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 2,
+        "lower": 2,
+        "upper": 4,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-2-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 3,
+        "lower": 2,
+        "upper": 5,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-2-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 5,
+        "lower": 2,
+        "upper": 7,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-2-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 8,
+        "lower": 2,
+        "upper": 10,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-2-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 14,
+        "lower": 2,
+        "upper": 16,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-3-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 3,
+        "lower": 3,
+        "upper": 5,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-3-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 4,
+        "lower": 3,
+        "upper": 6,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-3-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 6,
+        "lower": 3,
+        "upper": 8,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-3-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 9,
+        "lower": 3,
+        "upper": 11,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-3-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 15,
+        "lower": 3,
+        "upper": 17,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-4-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 4,
+        "lower": 4,
+        "upper": 6,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-4-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 5,
+        "lower": 4,
+        "upper": 7,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-4-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 7,
+        "lower": 4,
+        "upper": 9,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-4-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 10,
+        "lower": 4,
+        "upper": 12,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-4-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 16,
+        "lower": 4,
+        "upper": 18,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-5-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 5,
+        "lower": 5,
+        "upper": 7,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-5-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 6,
+        "lower": 5,
+        "upper": 8,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-5-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 8,
+        "lower": 5,
+        "upper": 10,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-5-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 11,
+        "lower": 5,
+        "upper": 13,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-5-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 17,
+        "lower": 5,
+        "upper": 19,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-6-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 6,
+        "lower": 6,
+        "upper": 8,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-6-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 7,
+        "lower": 6,
+        "upper": 9,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-6-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 9,
+        "lower": 6,
+        "upper": 11,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-6-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 12,
+        "lower": 6,
+        "upper": 14,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-6-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 18,
+        "lower": 6,
+        "upper": 20,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-7-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 7,
+        "lower": 7,
+        "upper": 9,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-7-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 8,
+        "lower": 7,
+        "upper": 10,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-7-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 10,
+        "lower": 7,
+        "upper": 12,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-7-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 13,
+        "lower": 7,
+        "upper": 15,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-7-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 19,
+        "lower": 7,
+        "upper": 21,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-8-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 8,
+        "lower": 8,
+        "upper": 10,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-8-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 9,
+        "lower": 8,
+        "upper": 11,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-8-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 11,
+        "lower": 8,
+        "upper": 13,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-8-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 14,
+        "lower": 8,
+        "upper": 16,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-8-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 20,
+        "lower": 8,
+        "upper": 22,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-9-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 9,
+        "lower": 9,
+        "upper": 11,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-9-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 10,
+        "lower": 9,
+        "upper": 12,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-9-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 12,
+        "lower": 9,
+        "upper": 14,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-9-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 15,
+        "lower": 9,
+        "upper": 17,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-9-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 21,
+        "lower": 9,
+        "upper": 23,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-10-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 10,
+        "lower": 10,
+        "upper": 12,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-10-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 11,
+        "lower": 10,
+        "upper": 13,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-10-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 13,
+        "lower": 10,
+        "upper": 15,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-10-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 16,
+        "lower": 10,
+        "upper": 18,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-10-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 22,
+        "lower": 10,
+        "upper": 24,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-11-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 11,
+        "lower": 11,
+        "upper": 13,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-11-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 12,
+        "lower": 11,
+        "upper": 14,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-11-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 14,
+        "lower": 11,
+        "upper": 16,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-11-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 17,
+        "lower": 11,
+        "upper": 19,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-11-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 23,
+        "lower": 11,
+        "upper": 25,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-12-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 12,
+        "lower": 12,
+        "upper": 14,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-12-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 13,
+        "lower": 12,
+        "upper": 15,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-12-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 15,
+        "lower": 12,
+        "upper": 17,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-12-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 18,
+        "lower": 12,
+        "upper": 20,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-12-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 24,
+        "lower": 12,
+        "upper": 26,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-13-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 13,
+        "lower": 13,
+        "upper": 15,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-13-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 14,
+        "lower": 13,
+        "upper": 16,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-13-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 16,
+        "lower": 13,
+        "upper": 18,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-13-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 19,
+        "lower": 13,
+        "upper": 21,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-13-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 25,
+        "lower": 13,
+        "upper": 27,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-14-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 14,
+        "lower": 14,
+        "upper": 16,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-14-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 15,
+        "lower": 14,
+        "upper": 17,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-14-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 17,
+        "lower": 14,
+        "upper": 19,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-14-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 20,
+        "lower": 14,
+        "upper": 22,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-14-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 26,
+        "lower": 14,
+        "upper": 28,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-15-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 15,
+        "lower": 15,
+        "upper": 17,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-15-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 16,
+        "lower": 15,
+        "upper": 18,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-15-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 18,
+        "lower": 15,
+        "upper": 20,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-15-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 21,
+        "lower": 15,
+        "upper": 23,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-15-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 27,
+        "lower": 15,
+        "upper": 29,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-16-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 16,
+        "lower": 16,
+        "upper": 18,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-16-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 17,
+        "lower": 16,
+        "upper": 19,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-16-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 19,
+        "lower": 16,
+        "upper": 21,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-16-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 22,
+        "lower": 16,
+        "upper": 24,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-16-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 28,
+        "lower": 16,
+        "upper": 30,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-17-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 17,
+        "lower": 17,
+        "upper": 19,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-17-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 18,
+        "lower": 17,
+        "upper": 20,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-17-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 20,
+        "lower": 17,
+        "upper": 22,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-17-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 23,
+        "lower": 17,
+        "upper": 25,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-17-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 29,
+        "lower": 17,
+        "upper": 31,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-18-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 18,
+        "lower": 18,
+        "upper": 20,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-18-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 19,
+        "lower": 18,
+        "upper": 21,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-18-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 21,
+        "lower": 18,
+        "upper": 23,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-18-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 24,
+        "lower": 18,
+        "upper": 26,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-18-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 30,
+        "lower": 18,
+        "upper": 32,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-19-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 19,
+        "lower": 19,
+        "upper": 21,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-19-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 20,
+        "lower": 19,
+        "upper": 22,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-19-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 22,
+        "lower": 19,
+        "upper": 24,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-19-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 25,
+        "lower": 19,
+        "upper": 27,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-19-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 31,
+        "lower": 19,
+        "upper": 33,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-20-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 20,
+        "lower": 20,
+        "upper": 22,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-20-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 21,
+        "lower": 20,
+        "upper": 23,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-20-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 23,
+        "lower": 20,
+        "upper": 25,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-20-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 26,
+        "lower": 20,
+        "upper": 28,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-20-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 32,
+        "lower": 20,
+        "upper": 34,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-21-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 21,
+        "lower": 21,
+        "upper": 23,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-21-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 22,
+        "lower": 21,
+        "upper": 24,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-21-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 24,
+        "lower": 21,
+        "upper": 26,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-21-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 27,
+        "lower": 21,
+        "upper": 29,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-21-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 33,
+        "lower": 21,
+        "upper": 35,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-22-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 22,
+        "lower": 22,
+        "upper": 24,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-22-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 23,
+        "lower": 22,
+        "upper": 25,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-22-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 25,
+        "lower": 22,
+        "upper": 27,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-22-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 28,
+        "lower": 22,
+        "upper": 30,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-22-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 34,
+        "lower": 22,
+        "upper": 36,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-23-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 23,
+        "lower": 23,
+        "upper": 25,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-23-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 24,
+        "lower": 23,
+        "upper": 26,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-23-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 26,
+        "lower": 23,
+        "upper": 28,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-23-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 29,
+        "lower": 23,
+        "upper": 31,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-23-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 35,
+        "lower": 23,
+        "upper": 37,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-24-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 24,
+        "lower": 24,
+        "upper": 26,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-24-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 25,
+        "lower": 24,
+        "upper": 27,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-24-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 27,
+        "lower": 24,
+        "upper": 29,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-24-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 30,
+        "lower": 24,
+        "upper": 32,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-24-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 36,
+        "lower": 24,
+        "upper": 38,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-25-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 25,
+        "lower": 25,
+        "upper": 27,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-25-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 26,
+        "lower": 25,
+        "upper": 28,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-25-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 28,
+        "lower": 25,
+        "upper": 30,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-25-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 31,
+        "lower": 25,
+        "upper": 33,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-25-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 37,
+        "lower": 25,
+        "upper": 39,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-26-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 26,
+        "lower": 26,
+        "upper": 28,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-26-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 27,
+        "lower": 26,
+        "upper": 29,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-26-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 29,
+        "lower": 26,
+        "upper": 31,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-26-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 32,
+        "lower": 26,
+        "upper": 34,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-26-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 38,
+        "lower": 26,
+        "upper": 40,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-27-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 27,
+        "lower": 27,
+        "upper": 29,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-27-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 28,
+        "lower": 27,
+        "upper": 30,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-27-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 30,
+        "lower": 27,
+        "upper": 32,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-27-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 33,
+        "lower": 27,
+        "upper": 35,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-27-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 39,
+        "lower": 27,
+        "upper": 41,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-28-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 28,
+        "lower": 28,
+        "upper": 30,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-28-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 29,
+        "lower": 28,
+        "upper": 31,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-28-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 31,
+        "lower": 28,
+        "upper": 33,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-28-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 34,
+        "lower": 28,
+        "upper": 36,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-28-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 40,
+        "lower": 28,
+        "upper": 42,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-29-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 29,
+        "lower": 29,
+        "upper": 31,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-29-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 30,
+        "lower": 29,
+        "upper": 32,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-29-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 32,
+        "lower": 29,
+        "upper": 34,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-29-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 35,
+        "lower": 29,
+        "upper": 37,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-29-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 41,
+        "lower": 29,
+        "upper": 43,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-30-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 30,
+        "lower": 30,
+        "upper": 32,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-30-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 31,
+        "lower": 30,
+        "upper": 33,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-30-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 33,
+        "lower": 30,
+        "upper": 35,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-30-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 36,
+        "lower": 30,
+        "upper": 38,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-30-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 42,
+        "lower": 30,
+        "upper": 44,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-31-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 31,
+        "lower": 31,
+        "upper": 33,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-31-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 32,
+        "lower": 31,
+        "upper": 34,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-31-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 34,
+        "lower": 31,
+        "upper": 36,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-31-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 37,
+        "lower": 31,
+        "upper": 39,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-31-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 43,
+        "lower": 31,
+        "upper": 45,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-32-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 32,
+        "lower": 32,
+        "upper": 34,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-32-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 33,
+        "lower": 32,
+        "upper": 35,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-32-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 35,
+        "lower": 32,
+        "upper": 37,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-32-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 38,
+        "lower": 32,
+        "upper": 40,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-32-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 44,
+        "lower": 32,
+        "upper": 46,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-33-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 33,
+        "lower": 33,
+        "upper": 35,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-33-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 34,
+        "lower": 33,
+        "upper": 36,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-33-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 36,
+        "lower": 33,
+        "upper": 38,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-33-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 39,
+        "lower": 33,
+        "upper": 41,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-33-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 45,
+        "lower": 33,
+        "upper": 47,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-34-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 34,
+        "lower": 34,
+        "upper": 36,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-34-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 35,
+        "lower": 34,
+        "upper": 37,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-34-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 37,
+        "lower": 34,
+        "upper": 39,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-34-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 40,
+        "lower": 34,
+        "upper": 42,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-34-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 46,
+        "lower": 34,
+        "upper": 48,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-35-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 35,
+        "lower": 35,
+        "upper": 37,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-35-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 36,
+        "lower": 35,
+        "upper": 38,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-35-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 38,
+        "lower": 35,
+        "upper": 40,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-35-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 41,
+        "lower": 35,
+        "upper": 43,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-35-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 47,
+        "lower": 35,
+        "upper": 49,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-36-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 36,
+        "lower": 36,
+        "upper": 38,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-36-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 37,
+        "lower": 36,
+        "upper": 39,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-36-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 39,
+        "lower": 36,
+        "upper": 41,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-36-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 42,
+        "lower": 36,
+        "upper": 44,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-36-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 48,
+        "lower": 36,
+        "upper": 50,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-37-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 37,
+        "lower": 37,
+        "upper": 39,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-37-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 38,
+        "lower": 37,
+        "upper": 40,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-37-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 40,
+        "lower": 37,
+        "upper": 42,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-37-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 43,
+        "lower": 37,
+        "upper": 45,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-37-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 49,
+        "lower": 37,
+        "upper": 51,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-38-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 38,
+        "lower": 38,
+        "upper": 40,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-38-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 39,
+        "lower": 38,
+        "upper": 41,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-38-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 41,
+        "lower": 38,
+        "upper": 43,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-38-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 44,
+        "lower": 38,
+        "upper": 46,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-38-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 50,
+        "lower": 38,
+        "upper": 52,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-39-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 39,
+        "lower": 39,
+        "upper": 41,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-39-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 40,
+        "lower": 39,
+        "upper": 42,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-39-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 42,
+        "lower": 39,
+        "upper": 44,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-39-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 45,
+        "lower": 39,
+        "upper": 47,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-39-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 51,
+        "lower": 39,
+        "upper": 53,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-40-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 40,
+        "lower": 40,
+        "upper": 42,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-40-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 41,
+        "lower": 40,
+        "upper": 43,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-40-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 43,
+        "lower": 40,
+        "upper": 45,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-40-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 46,
+        "lower": 40,
+        "upper": 48,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-40-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 52,
+        "lower": 40,
+        "upper": 54,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-41-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 41,
+        "lower": 41,
+        "upper": 43,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-41-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 42,
+        "lower": 41,
+        "upper": 44,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-41-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 44,
+        "lower": 41,
+        "upper": 46,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-41-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 47,
+        "lower": 41,
+        "upper": 49,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-41-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 53,
+        "lower": 41,
+        "upper": 55,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-42-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 42,
+        "lower": 42,
+        "upper": 44,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-42-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 43,
+        "lower": 42,
+        "upper": 45,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-42-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 45,
+        "lower": 42,
+        "upper": 47,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-42-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 48,
+        "lower": 42,
+        "upper": 50,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-42-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 54,
+        "lower": 42,
+        "upper": 56,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-43-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 43,
+        "lower": 43,
+        "upper": 45,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-43-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 44,
+        "lower": 43,
+        "upper": 46,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-43-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 46,
+        "lower": 43,
+        "upper": 48,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-43-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 49,
+        "lower": 43,
+        "upper": 51,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-43-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 55,
+        "lower": 43,
+        "upper": 57,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-44-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 44,
+        "lower": 44,
+        "upper": 46,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-44-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 45,
+        "lower": 44,
+        "upper": 47,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-44-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 47,
+        "lower": 44,
+        "upper": 49,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-44-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 50,
+        "lower": 44,
+        "upper": 52,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-44-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 56,
+        "lower": 44,
+        "upper": 58,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-45-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 45,
+        "lower": 45,
+        "upper": 47,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-45-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 46,
+        "lower": 45,
+        "upper": 48,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-45-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 48,
+        "lower": 45,
+        "upper": 50,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-45-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 51,
+        "lower": 45,
+        "upper": 53,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-45-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 57,
+        "lower": 45,
+        "upper": 59,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-46-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 46,
+        "lower": 46,
+        "upper": 48,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-46-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 47,
+        "lower": 46,
+        "upper": 49,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-46-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 49,
+        "lower": 46,
+        "upper": 51,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-46-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 52,
+        "lower": 46,
+        "upper": 54,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-46-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 58,
+        "lower": 46,
+        "upper": 60,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-47-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 47,
+        "lower": 47,
+        "upper": 49,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-47-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 48,
+        "lower": 47,
+        "upper": 50,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-47-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 50,
+        "lower": 47,
+        "upper": 52,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-47-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 53,
+        "lower": 47,
+        "upper": 55,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-47-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 59,
+        "lower": 47,
+        "upper": 61,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-48-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 48,
+        "lower": 48,
+        "upper": 50,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-48-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 49,
+        "lower": 48,
+        "upper": 51,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-48-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 51,
+        "lower": 48,
+        "upper": 53,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-48-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 54,
+        "lower": 48,
+        "upper": 56,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-48-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 60,
+        "lower": 48,
+        "upper": 62,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-49-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 49,
+        "lower": 49,
+        "upper": 51,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-49-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 50,
+        "lower": 49,
+        "upper": 52,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-49-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 52,
+        "lower": 49,
+        "upper": 54,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-49-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 55,
+        "lower": 49,
+        "upper": 57,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-49-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 61,
+        "lower": 49,
+        "upper": 63,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-50-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 50,
+        "lower": 50,
+        "upper": 52,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-50-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 51,
+        "lower": 50,
+        "upper": 53,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-50-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 53,
+        "lower": 50,
+        "upper": 55,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-50-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 56,
+        "lower": 50,
+        "upper": 58,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-50-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 62,
+        "lower": 50,
+        "upper": 64,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-51-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 51,
+        "lower": 51,
+        "upper": 53,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-51-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 52,
+        "lower": 51,
+        "upper": 54,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-51-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 54,
+        "lower": 51,
+        "upper": 56,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-51-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 57,
+        "lower": 51,
+        "upper": 59,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-51-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 63,
+        "lower": 51,
+        "upper": 65,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-52-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 52,
+        "lower": 52,
+        "upper": 54,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-52-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 53,
+        "lower": 52,
+        "upper": 55,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-52-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 55,
+        "lower": 52,
+        "upper": 57,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-52-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 58,
+        "lower": 52,
+        "upper": 60,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-52-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 64,
+        "lower": 52,
+        "upper": 66,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-53-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 53,
+        "lower": 53,
+        "upper": 55,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-53-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 54,
+        "lower": 53,
+        "upper": 56,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-53-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 56,
+        "lower": 53,
+        "upper": 58,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-53-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 59,
+        "lower": 53,
+        "upper": 61,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-53-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 65,
+        "lower": 53,
+        "upper": 67,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-54-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 54,
+        "lower": 54,
+        "upper": 56,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-54-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 55,
+        "lower": 54,
+        "upper": 57,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-54-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 57,
+        "lower": 54,
+        "upper": 59,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-54-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 60,
+        "lower": 54,
+        "upper": 62,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-54-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 66,
+        "lower": 54,
+        "upper": 68,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-55-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 55,
+        "lower": 55,
+        "upper": 57,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-55-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 56,
+        "lower": 55,
+        "upper": 58,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-55-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 58,
+        "lower": 55,
+        "upper": 60,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-55-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 61,
+        "lower": 55,
+        "upper": 63,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-55-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 67,
+        "lower": 55,
+        "upper": 69,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-56-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 56,
+        "lower": 56,
+        "upper": 58,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-56-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 57,
+        "lower": 56,
+        "upper": 59,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-56-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 59,
+        "lower": 56,
+        "upper": 61,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-56-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 62,
+        "lower": 56,
+        "upper": 64,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-56-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 68,
+        "lower": 56,
+        "upper": 70,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-57-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 57,
+        "lower": 57,
+        "upper": 59,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-57-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 58,
+        "lower": 57,
+        "upper": 60,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-57-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 60,
+        "lower": 57,
+        "upper": 62,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-57-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 63,
+        "lower": 57,
+        "upper": 65,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-57-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 69,
+        "lower": 57,
+        "upper": 71,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-58-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 58,
+        "lower": 58,
+        "upper": 60,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-58-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 59,
+        "lower": 58,
+        "upper": 61,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-58-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 61,
+        "lower": 58,
+        "upper": 63,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-58-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 64,
+        "lower": 58,
+        "upper": 66,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-58-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 70,
+        "lower": 58,
+        "upper": 72,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-59-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 59,
+        "lower": 59,
+        "upper": 61,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-59-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 60,
+        "lower": 59,
+        "upper": 62,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-59-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 62,
+        "lower": 59,
+        "upper": 64,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-59-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 65,
+        "lower": 59,
+        "upper": 67,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-59-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 71,
+        "lower": 59,
+        "upper": 73,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-60-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 60,
+        "lower": 60,
+        "upper": 62,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-60-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 61,
+        "lower": 60,
+        "upper": 63,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-60-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 63,
+        "lower": 60,
+        "upper": 65,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-60-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 66,
+        "lower": 60,
+        "upper": 68,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-60-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 72,
+        "lower": 60,
+        "upper": 74,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-61-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 61,
+        "lower": 61,
+        "upper": 63,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-61-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 62,
+        "lower": 61,
+        "upper": 64,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-61-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 64,
+        "lower": 61,
+        "upper": 66,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-61-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 67,
+        "lower": 61,
+        "upper": 69,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-61-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 73,
+        "lower": 61,
+        "upper": 75,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-62-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 62,
+        "lower": 62,
+        "upper": 64,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-62-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 63,
+        "lower": 62,
+        "upper": 65,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-62-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 65,
+        "lower": 62,
+        "upper": 67,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-62-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 68,
+        "lower": 62,
+        "upper": 70,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-62-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 74,
+        "lower": 62,
+        "upper": 76,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-63-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 63,
+        "lower": 63,
+        "upper": 65,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-63-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 64,
+        "lower": 63,
+        "upper": 66,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-63-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 66,
+        "lower": 63,
+        "upper": 68,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-63-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 69,
+        "lower": 63,
+        "upper": 71,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-63-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 75,
+        "lower": 63,
+        "upper": 77,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-64-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 64,
+        "lower": 64,
+        "upper": 66,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-64-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 65,
+        "lower": 64,
+        "upper": 67,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-64-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 67,
+        "lower": 64,
+        "upper": 69,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-64-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 70,
+        "lower": 64,
+        "upper": 72,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-64-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 76,
+        "lower": 64,
+        "upper": 78,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-65-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 65,
+        "lower": 65,
+        "upper": 67,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-65-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 66,
+        "lower": 65,
+        "upper": 68,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-65-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 68,
+        "lower": 65,
+        "upper": 70,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-65-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 71,
+        "lower": 65,
+        "upper": 73,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-65-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 77,
+        "lower": 65,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-66-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 66,
+        "lower": 66,
+        "upper": 68,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-66-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 67,
+        "lower": 66,
+        "upper": 69,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-66-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 69,
+        "lower": 66,
+        "upper": 71,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-66-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 72,
+        "lower": 66,
+        "upper": 74,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-66-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 78,
+        "lower": 66,
+        "upper": 80,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-67-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 67,
+        "lower": 67,
+        "upper": 69,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-67-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 68,
+        "lower": 67,
+        "upper": 70,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-67-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 70,
+        "lower": 67,
+        "upper": 72,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-67-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 73,
+        "lower": 67,
+        "upper": 75,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-67-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 79,
+        "lower": 67,
+        "upper": 81,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-68-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 68,
+        "lower": 68,
+        "upper": 70,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-68-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 69,
+        "lower": 68,
+        "upper": 71,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-68-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 71,
+        "lower": 68,
+        "upper": 73,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-68-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 74,
+        "lower": 68,
+        "upper": 76,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-68-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 80,
+        "lower": 68,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-69-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 69,
+        "lower": 69,
+        "upper": 71,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-69-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 70,
+        "lower": 69,
+        "upper": 72,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-69-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 72,
+        "lower": 69,
+        "upper": 74,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-69-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 75,
+        "lower": 69,
+        "upper": 77,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-69-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 81,
+        "lower": 69,
+        "upper": 83,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-70-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 70,
+        "lower": 70,
+        "upper": 72,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-70-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 71,
+        "lower": 70,
+        "upper": 73,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-70-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 73,
+        "lower": 70,
+        "upper": 75,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-70-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 76,
+        "lower": 70,
+        "upper": 78,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-70-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 82,
+        "lower": 70,
+        "upper": 84,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-71-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 71,
+        "lower": 71,
+        "upper": 73,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-71-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 72,
+        "lower": 71,
+        "upper": 74,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-71-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 74,
+        "lower": 71,
+        "upper": 76,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-71-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 77,
+        "lower": 71,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-71-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 83,
+        "lower": 71,
+        "upper": 85,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-72-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 72,
+        "lower": 72,
+        "upper": 74,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-72-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 73,
+        "lower": 72,
+        "upper": 75,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-72-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 75,
+        "lower": 72,
+        "upper": 77,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-72-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 78,
+        "lower": 72,
+        "upper": 80,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-72-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 84,
+        "lower": 72,
+        "upper": 86,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-73-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 73,
+        "lower": 73,
+        "upper": 75,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-73-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 74,
+        "lower": 73,
+        "upper": 76,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-73-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 76,
+        "lower": 73,
+        "upper": 78,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-73-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 79,
+        "lower": 73,
+        "upper": 81,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-73-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 85,
+        "lower": 73,
+        "upper": 87,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-74-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 74,
+        "lower": 74,
+        "upper": 76,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-74-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 75,
+        "lower": 74,
+        "upper": 77,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-74-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 77,
+        "lower": 74,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-74-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 80,
+        "lower": 74,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-74-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 74,
+        "upper": 88,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-75-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 75,
+        "lower": 75,
+        "upper": 77,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-75-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 76,
+        "lower": 75,
+        "upper": 78,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-75-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 78,
+        "lower": 75,
+        "upper": 80,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-75-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 81,
+        "lower": 75,
+        "upper": 83,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-75-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 87,
+        "lower": 75,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-76-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 76,
+        "lower": 76,
+        "upper": 78,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-76-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 77,
+        "lower": 76,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-76-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 79,
+        "lower": 76,
+        "upper": 81,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-76-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 82,
+        "lower": 76,
+        "upper": 84,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-76-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 88,
+        "lower": 76,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-77-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 77,
+        "lower": 77,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-77-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 78,
+        "lower": 77,
+        "upper": 80,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-77-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 80,
+        "lower": 77,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-77-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 83,
+        "lower": 77,
+        "upper": 85,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-77-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 89,
+        "lower": 77,
+        "upper": 91,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-78-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 78,
+        "lower": 78,
+        "upper": 80,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-78-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 79,
+        "lower": 78,
+        "upper": 81,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-78-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 81,
+        "lower": 78,
+        "upper": 83,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-78-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 84,
+        "lower": 78,
+        "upper": 86,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-78-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 90,
+        "lower": 78,
+        "upper": 92,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-79-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 79,
+        "lower": 79,
+        "upper": 81,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-79-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 80,
+        "lower": 79,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-79-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 82,
+        "lower": 79,
+        "upper": 84,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-79-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 85,
+        "lower": 79,
+        "upper": 87,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-79-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 91,
+        "lower": 79,
+        "upper": 93,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-80-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 80,
+        "lower": 80,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-80-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 81,
+        "lower": 80,
+        "upper": 83,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-80-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 83,
+        "lower": 80,
+        "upper": 85,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-80-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 80,
+        "upper": 88,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-80-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 92,
+        "lower": 80,
+        "upper": 94,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-81-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 81,
+        "lower": 81,
+        "upper": 83,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-81-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 82,
+        "lower": 81,
+        "upper": 84,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-81-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 84,
+        "lower": 81,
+        "upper": 86,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-81-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 87,
+        "lower": 81,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-81-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 93,
+        "lower": 81,
+        "upper": 95,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-82-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 82,
+        "lower": 82,
+        "upper": 84,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-82-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 83,
+        "lower": 82,
+        "upper": 85,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-82-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 85,
+        "lower": 82,
+        "upper": 87,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-82-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 88,
+        "lower": 82,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-82-12",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 94,
+        "lower": 82,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-83-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 83,
+        "lower": 83,
+        "upper": 85,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-83-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 84,
+        "lower": 83,
+        "upper": 86,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-83-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 83,
+        "upper": 88,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-83-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 89,
+        "lower": 83,
+        "upper": 91,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-83-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 83,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-84-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 84,
+        "lower": 84,
+        "upper": 86,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-84-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 85,
+        "lower": 84,
+        "upper": 87,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-84-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 87,
+        "lower": 84,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-84-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 90,
+        "lower": 84,
+        "upper": 92,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-84-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 84,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-85-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 85,
+        "lower": 85,
+        "upper": 87,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-85-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 85,
+        "upper": 88,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-85-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 88,
+        "lower": 85,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-85-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 91,
+        "lower": 85,
+        "upper": 93,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-85-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 85,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-86-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 86,
+        "upper": 88,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-86-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 87,
+        "lower": 86,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-86-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 89,
+        "lower": 86,
+        "upper": 91,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-86-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 92,
+        "lower": 86,
+        "upper": 94,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-86-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 86,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-87-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 87,
+        "lower": 87,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-87-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 88,
+        "lower": 87,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-87-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 90,
+        "lower": 87,
+        "upper": 92,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-87-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 93,
+        "lower": 87,
+        "upper": 95,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-87-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 87,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-88-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 88,
+        "lower": 88,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-88-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 89,
+        "lower": 88,
+        "upper": 91,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-88-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 91,
+        "lower": 88,
+        "upper": 93,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-88-6",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 94,
+        "lower": 88,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-88-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 88,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-89-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 89,
+        "lower": 89,
+        "upper": 91,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-89-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 90,
+        "lower": 89,
+        "upper": 92,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-89-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 92,
+        "lower": 89,
+        "upper": 94,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-89-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 89,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-89-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 89,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-90-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 90,
+        "lower": 90,
+        "upper": 92,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-90-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 91,
+        "lower": 90,
+        "upper": 93,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-90-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 93,
+        "lower": 90,
+        "upper": 95,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-90-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 90,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-90-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 90,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-91-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 91,
+        "lower": 91,
+        "upper": 93,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-91-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 92,
+        "lower": 91,
+        "upper": 94,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-91-3",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 94,
+        "lower": 91,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-91-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 91,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-91-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 91,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-92-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 92,
+        "lower": 92,
+        "upper": 94,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-92-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 93,
+        "lower": 92,
+        "upper": 95,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-92-3",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 92,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-92-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 92,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-92-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 92,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-93-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 93,
+        "lower": 93,
+        "upper": 95,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-93-1",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 94,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-93-3",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-93-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-93-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-94-0",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 94,
+        "lower": 94,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "floor-94-1",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 94,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-94-3",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 94,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-94-6",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 94,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "floor-94-12",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 94,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "decline",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 80,
+          "lower": 80,
+          "upper": 80,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "no-evidence",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "no-scenarios",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "age-invariance",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "past-peak-invariance",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "legacy-preserve",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "legacy-only",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "LEGACY_ONLY"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "future-source",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "EVIDENCE_CONTRACT:E1",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "prospective-leak",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": [
+          "KNOWLEDGE_MODE"
+        ]
+      }
+    },
+    {
+      "id": "posterior-prospective",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "EVIDENCE_CONTRACT:E1",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "retrospective",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "posterior-after-milestone",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "EVIDENCE_CONTRACT:E1",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "relabel",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "INDEPENDENCE_CONFLICT:E2",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "same-group",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "INCOMPLETE_HORIZON:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "INCOMPLETE_HORIZON:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "MILESTONE_CONTRACT:FAVORABLE",
+          "INCOMPLETE_HORIZON:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "duplicate",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "INDEPENDENCE_CONFLICT:E1"
+        ]
+      }
+    },
+    {
+      "id": "order",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "SCENARIO_CONFLICT"
+          ]
+        },
+        "errors": [
+          "SCENARIO_ORDER"
+        ]
+      }
+    },
+    {
+      "id": "incomplete",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "INCOMPLETE_HORIZON:CONSERVATIVE"
+        ]
+      }
+    },
+    {
+      "id": "unjustified-shortening",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "CAREER_END_EVIDENCE",
+          "MILESTONE_CONTRACT:CONSERVATIVE",
+          "MILESTONE_CONTRACT:REFERENCE",
+          "MILESTONE_CONTRACT:FAVORABLE"
+        ]
+      }
+    },
+    {
+      "id": "career-end",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "non-sustainable",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "MILESTONE_CONTRACT:REFERENCE"
+        ]
+      }
+    },
+    {
+      "id": "invalid97",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 80,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "TRAJECTORY_UNRESOLVED"
+          ]
+        },
+        "errors": [
+          "MILESTONE_CONTRACT:REFERENCE"
+        ]
+      }
+    },
+    {
+      "id": "unknown-ovr",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 70,
+          "upper": 96,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "CURRENT_OVR_UNRESOLVED"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "ovr-interval",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 79,
+          "upper": 92,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "ovr97",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 97,
+          "upper": 97,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "RESERVED_CURRENT_OVR"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "expert-disagreement",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "CHANNEL_DISAGREEMENT"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "expert-agreement",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "PROVISIONAL_ESTIMATE",
+          "value": 86,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": []
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "expert-incomplete",
+      "pass": true,
+      "actual": {
+        "selected": {
+          "status": "REVIEW_REQUIRED",
+          "value": null,
+          "lower": 82,
+          "upper": 90,
+          "confidence": "UNKNOWN",
+          "reasons": [
+            "EXPERT_INCOMPLETE"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "protect",
+      "pass": true,
+      "actual": {
+        "status": "APPROVED_FIELD",
+        "value": 89,
+        "lower": 89,
+        "upper": 89,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "PROTECTED_FIELD_COMPARISON_REQUIRED"
+        ],
+        "decisionIds": [
+          "SYNTHETIC"
+        ]
+      }
+    },
+    {
+      "id": "protect-below-floor",
+      "pass": true,
+      "actual": {
+        "status": "APPROVED_FIELD",
+        "value": 79,
+        "lower": 79,
+        "upper": 79,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "PROTECTED_FIELD_COMPARISON_REQUIRED",
+          "PROTECTED_POT_BELOW_OVR"
+        ],
+        "decisionIds": [
+          "SYNTHETIC"
+        ]
+      }
+    },
+    {
+      "id": "protect97",
+      "pass": true,
+      "actual": {
+        "status": "APPROVED_FIELD",
+        "value": 97,
+        "lower": 97,
+        "upper": 97,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "PROTECTED_FIELD_COMPARISON_REQUIRED"
+        ],
+        "decisionIds": [
+          "SYNTHETIC"
+        ]
+      }
+    },
+    {
+      "id": "reject97",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 82,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "reject98",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 82,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "wrong-field",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 82,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "wrong-mode",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 86,
+        "lower": 82,
+        "upper": 90,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "authority-conflict",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "APPROVAL_CONFLICT"
+        ]
+      }
+    },
+    {
+      "id": "extreme",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 96,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "extreme-block",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 93,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "zero-block",
+      "pass": true,
+      "actual": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 0,
+        "upper": 0,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "zero-authorized",
+      "pass": true,
+      "actual": {
+        "status": "PROVISIONAL_ESTIMATE",
+        "value": 0,
+        "lower": 0,
+        "upper": 0,
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    }
+  ]
+}
