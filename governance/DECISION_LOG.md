@@ -145,3 +145,16 @@ F2.5 tancada documentalment i tècnicament com a prototip; F2.6 READY. Secundàr
 | DEC-060 | Jérémy Doku 2023/24: ES | APPROVED | Només camp posicional ordenat; expedient B12. |
 
 Font: correcció explícita de l'usuari després de l'execució inicial F2.6. [Registre suplementari](../calibration/phase-02-6b-user-labels.json). No modificar la política DEC-045 congelada, ni les prediccions prèvies, ni fitxes individuals; identitats canòniques pendents de vincular. Conformitat general amb els altres senyals exploratoris no equival a validació completa. L'usuari autoritza F2.6-B; no implica aprovació empírica de F2.6. Les noves etiquetes són conegudes abans del recontrast, per tant no holdout.
+
+## CCS · Fase 2.6-B — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari P26B-01–03 aprovats; P26B-04 tancar amb deute de validació i preparar F2.7; observacions cap.
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-061 | P26B-01: Contracte de traducció funcional | APPROVED | Separar zona futbolística, mecanisme observable, responsabilitat sostinguda, transferència física/funcional F2B i evidència contrària o alternativa. Cap equivalència literal de posicions. |
+| DEC-062 | P26B-02: Investigació dirigida | APPROVED | Prioritzar rutes i selectors que bloquegen el diagnòstic, documentar oportunitat representativa i independència; no imputar absències ni zeros per manca d'informació. |
+| DEC-063 | P26B-03: Doble canal de conversió | APPROVED | Proposta experta argumentada subjecta a ratificació, separada de candidatura que supera F2.4/F2.5. Mateix cànon, restriccions i excepcions; cap publicació automàtica de senyals. Acreditar nucli per presentar un senyal significatiu; concreció operativa F2.7. |
+| DEC-064 | P26B-04: Tancament amb deute explícit | APPROVED | F2.6 i F2.6-B tancades documentalment amb deutes D26-01–06 oberts; F2.7 READY. Traslladar contrast independent a F6/F7, resoldre o decidir explícitament deutes abans del recalibratge F8. No validació empírica inferida. |
+
+[Registre de validació](../calibration/phase-02-6b-review.json) · [Deutes oberts](../calibration/phase-02-validation-debt.json). F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY. 13/13 fitxers originals verificats i intactes. L'acceptació de limitacions no és validació empírica. DEC-045 i DEC-058–060 vinculants dins el seu abast. No canvi de fitxes ni del classificador.
