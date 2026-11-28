@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.6",
+  "version": "1.0",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
+  "date": "2026-11-28",
+  "authorization": "User explicitly requested completion, execution of tests, sensitivity audit, results registration and formal closure; no separate approval of empirical thresholds inferred.",
+  "deliverables": {
+    "phase-03-6-config.json": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+    "prototype/archetype-assignment.mjs": "189983e6ecf4006800f69d245e3a983a99715ea2",
+    "prototype/test-archetype-assignment.mjs": "233806275b4b312daee74c365494e64bd9d105cb",
+    "phase-03-6-results.json": "4843af237444e68aa206e7b58b26bd896f891e80",
+    "ARCHETYPE_ASSIGNMENT.md": "b40ccb57fa5ba2705312957702a8746e1153e1a2"
+  },
+  "checks": {
+    "sources": "14/14",
+    "synthetic": "192/192",
+    "sensitivity": "9/9",
+    "sensitivityExecutions": 675,
+    "empiricalValidation": false,
+    "nodeRunnerExecuted": false,
+    "endToEndF2": false
+  },
+  "debts": [
+    {
+      "id": "D36-01",
+      "status": "OPEN"
+    },
+    {
+      "id": "D36-02",
+      "status": "OPEN"
+    },
+    {
+      "id": "D36-03",
+      "status": "OPEN"
+    },
+    {
+      "id": "D36-04",
+      "status": "OPEN"
+    }
+  ],
+  "exit": "F3.6 CLOSED_WITH_TRACKED_DEBT; F3.7 READY; F3 IN_PROGRESS"
+}
