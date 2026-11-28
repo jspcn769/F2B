@@ -109,3 +109,16 @@ Font: validació de l'usuari M01–M04, tots aprovats, observacions: cap. [Espec
 | DEC-049 | M04: Protocol i incertesa | APPROVED | Integració F2.2, candidats, revisió i casos sintètics, DEC-045. |
 
 F2.3 tancada documentalment. F2.4 READY. No s'aproven pesos, llindars de puntuació, conversions individuals ni encerts empírics. DEC-045 continua vinculant.
+
+## CCS · Fase 2.4 — aprovació explícita 2026-11-28
+
+Font: validació de l'usuari Q01–Q04, tots aprovats, observacions: cap. [Especificació](../calibration/POSITION_SCORING.md) · [Configuració](../calibration/position-scoring.json) · [Validació](../calibration/phase-02-4-review.json).
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-050 | Q01: Escala i centralitat | APPROVED | 0–100, mapping ordinal i separació de qualitat/confiança. |
+| DEC-051 | Q02: Agregació de rutes i context | APPROVED | 75/25, max de parells independents, max de rutes i contextos. |
+| DEC-052 | Q03: Viabilitat i incertesa | APPROVED | Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció. |
+| DEC-053 | Q04: Prototip i proves | APPROVED | Contracte de sortida, proves sintètiques, sensibilitat i límits. |
+
+F2.4 tancada documentalment i tècnicament com a prototip; F2.5 READY. Escala 0–100, correspondència 0/20/50/80/100, nucli/suport 75/25, ajust N/V/E/R 0/−3/−7/−12, mínim inferior 65 i marge robust 8. X exclòs i E/R/U subjectes a revisió segons F2.2. No es valida encara precisió empírica, ni posicions secundàries/terciàries, ni conversions individuals. DEC-045 vinculant.
