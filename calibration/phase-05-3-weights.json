@@ -1,0 +1,1103 @@
+{
+  "phase": "5.3",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-05-3-entry.md": "f5a18f364009e74ef9982f57c8726b9b691c8419",
+    "calibration/phase-05-2-review.json": "9a6720a29a09505ae6cac7ba5019c8a672279003",
+    "calibration/phase-05-2-scale.json": "9a36f0b8963de80c4e00b2b24058fce5b90153f0",
+    "calibration/ATTRIBUTE_SYSTEM.md": "61499375dbd1537c3e5f2221447e2dd713362551",
+    "calibration/position-identities.json": "af4d2070e5e95fcac5f2f4484ae3fe2a8c97f03d",
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/RATING_CONTRACT.md": "96fadbb257cbbce95a5d0eacd7b1033145805895",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/phase-04-validation-debt.json": "25e63058d61736811d9649267e94b4ae41df5979"
+  },
+  "positions": [
+    "BA",
+    "ES",
+    "AL",
+    "AP",
+    "P"
+  ],
+  "groups": [
+    "S",
+    "F",
+    "C",
+    "D",
+    "R",
+    "A",
+    "M"
+  ],
+  "rows": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 250,
+        "ES": 350,
+        "AL": 400,
+        "AP": 500,
+        "P": 700
+      },
+      "weightBP": {
+        "BA": 243,
+        "ES": 340,
+        "AL": 375,
+        "AP": 424,
+        "P": 571
+      },
+      "rationale": "Tacte curt; més central a prop de cistella",
+      "positionRationale": {
+        "BA": "Base: Tacte curt; més central a prop de cistella; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Tacte curt; més central a prop de cistella; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Tacte curt; més central a prop de cistella; rellevància relativa 400 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Tacte curt; més central a prop de cistella; rellevància relativa 500 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Tacte curt; més central a prop de cistella; rellevància relativa 700 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 350,
+        "ES": 450,
+        "AL": 350,
+        "AP": 250,
+        "P": 150
+      },
+      "weightBP": {
+        "BA": 340,
+        "ES": 437,
+        "AL": 328,
+        "AP": 212,
+        "P": 123
+      },
+      "rationale": "Execució intermèdia; espai exterior/intermedi versus interior",
+      "positionRationale": {
+        "BA": "Base: Execució intermèdia; espai exterior/intermedi versus interior; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Execució intermèdia; espai exterior/intermedi versus interior; rellevància relativa 450 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Execució intermèdia; espai exterior/intermedi versus interior; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Execució intermèdia; espai exterior/intermedi versus interior; rellevància relativa 250 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Execució intermèdia; espai exterior/intermedi versus interior; rellevància relativa 150 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 500,
+        "ES": 650,
+        "AL": 500,
+        "AP": 350,
+        "P": 150
+      },
+      "weightBP": {
+        "BA": 485,
+        "ES": 631,
+        "AL": 468,
+        "AP": 297,
+        "P": 122
+      },
+      "rationale": "Amplitud exterior; útil però no requisit per interiors",
+      "positionRationale": {
+        "BA": "Base: Amplitud exterior; útil però no requisit per interiors; rellevància relativa 500 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Amplitud exterior; útil però no requisit per interiors; rellevància relativa 650 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Amplitud exterior; útil però no requisit per interiors; rellevància relativa 500 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Amplitud exterior; útil però no requisit per interiors; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Amplitud exterior; útil però no requisit per interiors; rellevància relativa 150 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 200,
+        "ES": 250,
+        "AL": 200,
+        "AP": 200,
+        "P": 200
+      },
+      "weightBP": {
+        "BA": 194,
+        "ES": 243,
+        "AL": 187,
+        "AP": 170,
+        "P": 163
+      },
+      "rationale": "Conversió d'oportunitats reglades, independent del volum",
+      "positionRationale": {
+        "BA": "Base: Conversió d'oportunitats reglades, independent del volum; rellevància relativa 200 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Conversió d'oportunitats reglades, independent del volum; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Conversió d'oportunitats reglades, independent del volum; rellevància relativa 200 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Conversió d'oportunitats reglades, independent del volum; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Conversió d'oportunitats reglades, independent del volum; rellevància relativa 200 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 400,
+        "ES": 450,
+        "AL": 350,
+        "AP": 300,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 388,
+        "ES": 437,
+        "AL": 328,
+        "AP": 254,
+        "P": 245
+      },
+      "rationale": "Elecció del llançament; no premiar volum",
+      "positionRationale": {
+        "BA": "Base: Elecció del llançament; no premiar volum; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Elecció del llançament; no premiar volum; rellevància relativa 450 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Elecció del llançament; no premiar volum; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Elecció del llançament; no premiar volum; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Elecció del llançament; no premiar volum; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "group": "S",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 300,
+        "ES": 350,
+        "AL": 300,
+        "AP": 300,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 291,
+        "ES": 340,
+        "AL": 281,
+        "AP": 254,
+        "P": 245
+      },
+      "rationale": "Estabilitat relativa; no duplicar nivell anotador",
+      "positionRationale": {
+        "BA": "Base: Estabilitat relativa; no duplicar nivell anotador; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Estabilitat relativa; no duplicar nivell anotador; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Estabilitat relativa; no duplicar nivell anotador; rellevància relativa 300 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Estabilitat relativa; no duplicar nivell anotador; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Estabilitat relativa; no duplicar nivell anotador; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 600,
+        "ES": 650,
+        "AL": 550,
+        "AP": 350,
+        "P": 200
+      },
+      "weightBP": {
+        "BA": 583,
+        "ES": 631,
+        "AL": 515,
+        "AP": 297,
+        "P": 163
+      },
+      "rationale": "Finalització de progressió; prioritat exteriors i ales",
+      "positionRationale": {
+        "BA": "Base: Finalització de progressió; prioritat exteriors i ales; rellevància relativa 600 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Finalització de progressió; prioritat exteriors i ales; rellevància relativa 650 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Finalització de progressió; prioritat exteriors i ales; rellevància relativa 550 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Finalització de progressió; prioritat exteriors i ales; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Finalització de progressió; prioritat exteriors i ales; rellevància relativa 200 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 100,
+        "ES": 200,
+        "AL": 350,
+        "AP": 350,
+        "P": 350
+      },
+      "weightBP": {
+        "BA": 97,
+        "ES": 194,
+        "AL": 328,
+        "AP": 297,
+        "P": 286
+      },
+      "rationale": "Impuls en moviment; profunditat i continuació",
+      "positionRationale": {
+        "BA": "Base: Impuls en moviment; profunditat i continuació; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Impuls en moviment; profunditat i continuació; rellevància relativa 200 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Impuls en moviment; profunditat i continuació; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Impuls en moviment; profunditat i continuació; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Impuls en moviment; profunditat i continuació; rellevància relativa 350 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 50,
+        "ES": 75,
+        "AL": 150,
+        "AP": 350,
+        "P": 500
+      },
+      "weightBP": {
+        "BA": 49,
+        "ES": 73,
+        "AL": 141,
+        "AP": 297,
+        "P": 408
+      },
+      "rationale": "Finalització vertical establerta; interior més rellevant",
+      "positionRationale": {
+        "BA": "Base: Finalització vertical establerta; interior més rellevant; rellevància relativa 50 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Finalització vertical establerta; interior més rellevant; rellevància relativa 75 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Finalització vertical establerta; interior més rellevant; rellevància relativa 150 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Finalització vertical establerta; interior més rellevant; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Finalització vertical establerta; interior més rellevant; rellevància relativa 500 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 100,
+        "ES": 100,
+        "AL": 200,
+        "AP": 500,
+        "P": 650
+      },
+      "weightBP": {
+        "BA": 97,
+        "ES": 97,
+        "AL": 187,
+        "AP": 424,
+        "P": 531
+      },
+      "rationale": "Control en contacte i posició; responsabilitat interior",
+      "positionRationale": {
+        "BA": "Base: Control en contacte i posició; responsabilitat interior; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Control en contacte i posició; responsabilitat interior; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Control en contacte i posició; responsabilitat interior; rellevància relativa 200 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Control en contacte i posició; responsabilitat interior; rellevància relativa 500 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Control en contacte i posició; responsabilitat interior; rellevància relativa 650 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 25,
+        "ES": 25,
+        "AL": 75,
+        "AP": 200,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 24,
+        "ES": 24,
+        "AL": 70,
+        "AP": 170,
+        "P": 245
+      },
+      "rationale": "Gest específic de ganxo; pes limitat per especialització i transferència",
+      "positionRationale": {
+        "BA": "Base: Gest específic de ganxo; pes limitat per especialització i transferència; rellevància relativa 25 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Gest específic de ganxo; pes limitat per especialització i transferència; rellevància relativa 25 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Gest específic de ganxo; pes limitat per especialització i transferència; rellevància relativa 75 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Gest específic de ganxo; pes limitat per especialització i transferència; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Gest específic de ganxo; pes limitat per especialització i transferència; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 25,
+        "ES": 50,
+        "AL": 100,
+        "AP": 200,
+        "P": 250
+      },
+      "weightBP": {
+        "BA": 24,
+        "ES": 49,
+        "AL": 94,
+        "AP": 170,
+        "P": 204
+      },
+      "rationale": "Separació específica al pal baix; no duplicar tir convencional",
+      "positionRationale": {
+        "BA": "Base: Separació específica al pal baix; no duplicar tir convencional; rellevància relativa 25 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Separació específica al pal baix; no duplicar tir convencional; rellevància relativa 50 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Separació específica al pal baix; no duplicar tir convencional; rellevància relativa 100 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Separació específica al pal baix; no duplicar tir convencional; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Separació específica al pal baix; no duplicar tir convencional; rellevància relativa 250 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "group": "F",
+      "definitionSource": "calibration/phase-04-2-attributes.json",
+      "relativeUnits": {
+        "BA": 300,
+        "ES": 400,
+        "AL": 350,
+        "AP": 400,
+        "P": 400
+      },
+      "weightBP": {
+        "BA": 291,
+        "ES": 388,
+        "AL": 328,
+        "AP": 339,
+        "P": 327
+      },
+      "rationale": "Generació legítima de faltes; no duplicar tir lliure",
+      "positionRationale": {
+        "BA": "Base: Generació legítima de faltes; no duplicar tir lliure; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Generació legítima de faltes; no duplicar tir lliure; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Generació legítima de faltes; no duplicar tir lliure; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Generació legítima de faltes; no duplicar tir lliure; rellevància relativa 400 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Generació legítima de faltes; no duplicar tir lliure; rellevància relativa 400 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 650,
+        "ES": 400,
+        "AL": 350,
+        "AP": 350,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 631,
+        "ES": 388,
+        "AL": 328,
+        "AP": 297,
+        "P": 245
+      },
+      "rationale": "Execució de passada; prioritat organització",
+      "positionRationale": {
+        "BA": "Base: Execució de passada; prioritat organització; rellevància relativa 650 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Execució de passada; prioritat organització; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Execució de passada; prioritat organització; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Execució de passada; prioritat organització; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Execució de passada; prioritat organització; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 700,
+        "ES": 550,
+        "AL": 400,
+        "AP": 250,
+        "P": 200
+      },
+      "weightBP": {
+        "BA": 680,
+        "ES": 534,
+        "AL": 375,
+        "AP": 212,
+        "P": 163
+      },
+      "rationale": "Control actiu; major exposició exterior",
+      "positionRationale": {
+        "BA": "Base: Control actiu; major exposició exterior; rellevància relativa 700 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Control actiu; major exposició exterior; rellevància relativa 550 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Control actiu; major exposició exterior; rellevància relativa 400 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Control actiu; major exposició exterior; rellevància relativa 250 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Control actiu; major exposició exterior; rellevància relativa 200 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 350,
+        "ES": 400,
+        "AL": 400,
+        "AP": 200,
+        "P": 100
+      },
+      "weightBP": {
+        "BA": 340,
+        "ES": 388,
+        "AL": 375,
+        "AP": 169,
+        "P": 82
+      },
+      "rationale": "Progressió controlada; transició i penetració",
+      "positionRationale": {
+        "BA": "Base: Progressió controlada; transició i penetració; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Progressió controlada; transició i penetració; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Progressió controlada; transició i penetració; rellevància relativa 400 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Progressió controlada; transició i penetració; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Progressió controlada; transició i penetració; rellevància relativa 100 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 700,
+        "ES": 450,
+        "AL": 350,
+        "AP": 400,
+        "P": 350
+      },
+      "weightBP": {
+        "BA": 680,
+        "ES": 437,
+        "AL": 328,
+        "AP": 339,
+        "P": 286
+      },
+      "rationale": "Elecció de passada; direcció i connexió interior",
+      "positionRationale": {
+        "BA": "Base: Elecció de passada; direcció i connexió interior; rellevància relativa 700 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Elecció de passada; direcció i connexió interior; rellevància relativa 450 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Elecció de passada; direcció i connexió interior; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Elecció de passada; direcció i connexió interior; rellevància relativa 400 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Elecció de passada; direcció i connexió interior; rellevància relativa 350 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 650,
+        "ES": 350,
+        "AL": 300,
+        "AP": 350,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 631,
+        "ES": 340,
+        "AL": 281,
+        "AP": 297,
+        "P": 245
+      },
+      "rationale": "Detecció anticipada; no confondre amb execució",
+      "positionRationale": {
+        "BA": "Base: Detecció anticipada; no confondre amb execució; rellevància relativa 650 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Detecció anticipada; no confondre amb execució; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Detecció anticipada; no confondre amb execució; rellevància relativa 300 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Detecció anticipada; no confondre amb execució; rellevància relativa 350 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Detecció anticipada; no confondre amb execució; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "group": "C",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 350,
+        "ES": 300,
+        "AL": 350,
+        "AP": 450,
+        "P": 500
+      },
+      "weightBP": {
+        "BA": 340,
+        "ES": 291,
+        "AL": 328,
+        "AP": 381,
+        "P": 408
+      },
+      "rationale": "Recepció i assegurament; rellevant en contacte interior",
+      "positionRationale": {
+        "BA": "Base: Recepció i assegurament; rellevant en contacte interior; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Recepció i assegurament; rellevant en contacte interior; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Recepció i assegurament; rellevant en contacte interior; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Recepció i assegurament; rellevant en contacte interior; rellevància relativa 450 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Recepció i assegurament; rellevant en contacte interior; rellevància relativa 500 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 100,
+        "ES": 125,
+        "AL": 250,
+        "AP": 550,
+        "P": 750
+      },
+      "weightBP": {
+        "BA": 97,
+        "ES": 121,
+        "AL": 234,
+        "AP": 466,
+        "P": 612
+      },
+      "rationale": "Contenció interior; prioritat de referència central",
+      "positionRationale": {
+        "BA": "Base: Contenció interior; prioritat de referència central; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Contenció interior; prioritat de referència central; rellevància relativa 125 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Contenció interior; prioritat de referència central; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Contenció interior; prioritat de referència central; rellevància relativa 550 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Contenció interior; prioritat de referència central; rellevància relativa 750 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 550,
+        "ES": 550,
+        "AL": 500,
+        "AP": 300,
+        "P": 150
+      },
+      "weightBP": {
+        "BA": 534,
+        "ES": 534,
+        "AL": 468,
+        "AP": 254,
+        "P": 122
+      },
+      "rationale": "Contenció exterior; major exposició BA/ES/AL",
+      "positionRationale": {
+        "BA": "Base: Contenció exterior; major exposició BA/ES/AL; rellevància relativa 550 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Contenció exterior; major exposició BA/ES/AL; rellevància relativa 550 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Contenció exterior; major exposició BA/ES/AL; rellevància relativa 500 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Contenció exterior; major exposició BA/ES/AL; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Contenció exterior; major exposició BA/ES/AL; rellevància relativa 150 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 300,
+        "ES": 300,
+        "AL": 250,
+        "AP": 200,
+        "P": 150
+      },
+      "weightBP": {
+        "BA": 291,
+        "ES": 291,
+        "AL": 234,
+        "AP": 169,
+        "P": 122
+      },
+      "rationale": "Recuperació directa; primera línia i pressió",
+      "positionRationale": {
+        "BA": "Base: Recuperació directa; primera línia i pressió; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Recuperació directa; primera línia i pressió; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Recuperació directa; primera línia i pressió; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Recuperació directa; primera línia i pressió; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Recuperació directa; primera línia i pressió; rellevància relativa 150 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 50,
+        "ES": 75,
+        "AL": 200,
+        "AP": 400,
+        "P": 550
+      },
+      "weightBP": {
+        "BA": 49,
+        "ES": 73,
+        "AL": 187,
+        "AP": 339,
+        "P": 449
+      },
+      "rationale": "Intervenció sobre tir; interior però no obligació d'elit",
+      "positionRationale": {
+        "BA": "Base: Intervenció sobre tir; interior però no obligació d'elit; rellevància relativa 50 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Intervenció sobre tir; interior però no obligació d'elit; rellevància relativa 75 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Intervenció sobre tir; interior però no obligació d'elit; rellevància relativa 200 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Intervenció sobre tir; interior però no obligació d'elit; rellevància relativa 400 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Intervenció sobre tir; interior però no obligació d'elit; rellevància relativa 550 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 300,
+        "ES": 300,
+        "AL": 300,
+        "AP": 300,
+        "P": 250
+      },
+      "weightBP": {
+        "BA": 291,
+        "ES": 291,
+        "AL": 281,
+        "AP": 254,
+        "P": 204
+      },
+      "rationale": "Anticipació de línies; no duplicar robatori",
+      "positionRationale": {
+        "BA": "Base: Anticipació de línies; no duplicar robatori; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Anticipació de línies; no duplicar robatori; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Anticipació de línies; no duplicar robatori; rellevància relativa 300 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Anticipació de línies; no duplicar robatori; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Anticipació de línies; no duplicar robatori; rellevància relativa 250 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 350,
+        "ES": 300,
+        "AL": 400,
+        "AP": 500,
+        "P": 550
+      },
+      "weightBP": {
+        "BA": 340,
+        "ES": 291,
+        "AL": 375,
+        "AP": 424,
+        "P": 449
+      },
+      "rationale": "Lectura de cobertures; pes central als interiors",
+      "positionRationale": {
+        "BA": "Base: Lectura de cobertures; pes central als interiors; rellevància relativa 350 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Lectura de cobertures; pes central als interiors; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Lectura de cobertures; pes central als interiors; rellevància relativa 400 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Lectura de cobertures; pes central als interiors; rellevància relativa 500 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Lectura de cobertures; pes central als interiors; rellevància relativa 550 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "group": "D",
+      "definitionSource": "calibration/phase-04-3-attributes.json",
+      "relativeUnits": {
+        "BA": 250,
+        "ES": 250,
+        "AL": 250,
+        "AP": 300,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 243,
+        "ES": 243,
+        "AL": 234,
+        "AP": 254,
+        "P": 245
+      },
+      "rationale": "Estabilitat defensiva relativa; no nivell absolut",
+      "positionRationale": {
+        "BA": "Base: Estabilitat defensiva relativa; no nivell absolut; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Estabilitat defensiva relativa; no nivell absolut; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Estabilitat defensiva relativa; no nivell absolut; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Estabilitat defensiva relativa; no nivell absolut; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Estabilitat defensiva relativa; no nivell absolut; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "group": "R",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 75,
+        "ES": 100,
+        "AL": 250,
+        "AP": 450,
+        "P": 650
+      },
+      "weightBP": {
+        "BA": 73,
+        "ES": 97,
+        "AL": 234,
+        "AP": 381,
+        "P": 531
+      },
+      "rationale": "Prolongar possessió pròpia; major responsabilitat interior",
+      "positionRationale": {
+        "BA": "Base: Prolongar possessió pròpia; major responsabilitat interior; rellevància relativa 75 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Prolongar possessió pròpia; major responsabilitat interior; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Prolongar possessió pròpia; major responsabilitat interior; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Prolongar possessió pròpia; major responsabilitat interior; rellevància relativa 450 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Prolongar possessió pròpia; major responsabilitat interior; rellevància relativa 650 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "group": "R",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 125,
+        "ES": 150,
+        "AL": 350,
+        "AP": 650,
+        "P": 850
+      },
+      "weightBP": {
+        "BA": 121,
+        "ES": 146,
+        "AL": 328,
+        "AP": 551,
+        "P": 694
+      },
+      "rationale": "Tancar possessió rival; major responsabilitat interior",
+      "positionRationale": {
+        "BA": "Base: Tancar possessió rival; major responsabilitat interior; rellevància relativa 125 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Tancar possessió rival; major responsabilitat interior; rellevància relativa 150 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Tancar possessió rival; major responsabilitat interior; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Tancar possessió rival; major responsabilitat interior; rellevància relativa 650 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Tancar possessió rival; major responsabilitat interior; rellevància relativa 850 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 250,
+        "ES": 300,
+        "AL": 350,
+        "AP": 200,
+        "P": 125
+      },
+      "weightBP": {
+        "BA": 243,
+        "ES": 291,
+        "AL": 328,
+        "AP": 169,
+        "P": 102
+      },
+      "rationale": "Velocitat lliure; transició exterior i d'ala",
+      "positionRationale": {
+        "BA": "Base: Velocitat lliure; transició exterior i d'ala; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Velocitat lliure; transició exterior i d'ala; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Velocitat lliure; transició exterior i d'ala; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Velocitat lliure; transició exterior i d'ala; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Velocitat lliure; transició exterior i d'ala; rellevància relativa 125 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 400,
+        "ES": 400,
+        "AL": 350,
+        "AP": 300,
+        "P": 175
+      },
+      "weightBP": {
+        "BA": 388,
+        "ES": 388,
+        "AL": 328,
+        "AP": 254,
+        "P": 143
+      },
+      "rationale": "Reorientació; exterior i mobilitat híbrida",
+      "positionRationale": {
+        "BA": "Base: Reorientació; exterior i mobilitat híbrida; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Reorientació; exterior i mobilitat híbrida; rellevància relativa 400 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Reorientació; exterior i mobilitat híbrida; rellevància relativa 350 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Reorientació; exterior i mobilitat híbrida; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Reorientació; exterior i mobilitat híbrida; rellevància relativa 175 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 125,
+        "ES": 150,
+        "AL": 250,
+        "AP": 400,
+        "P": 500
+      },
+      "weightBP": {
+        "BA": 121,
+        "ES": 146,
+        "AL": 234,
+        "AP": 339,
+        "P": 408
+      },
+      "rationale": "Força; facilitador de contacte, no pes corporal",
+      "positionRationale": {
+        "BA": "Base: Força; facilitador de contacte, no pes corporal; rellevància relativa 125 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Força; facilitador de contacte, no pes corporal; rellevància relativa 150 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Força; facilitador de contacte, no pes corporal; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Força; facilitador de contacte, no pes corporal; rellevància relativa 400 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Força; facilitador de contacte, no pes corporal; rellevància relativa 500 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 100,
+        "ES": 150,
+        "AL": 250,
+        "AP": 300,
+        "P": 350
+      },
+      "weightBP": {
+        "BA": 97,
+        "ES": 146,
+        "AL": 234,
+        "AP": 254,
+        "P": 286
+      },
+      "rationale": "Elevació física; no duplicar esmaixades o tap",
+      "positionRationale": {
+        "BA": "Base: Elevació física; no duplicar esmaixades o tap; rellevància relativa 100 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Elevació física; no duplicar esmaixades o tap; rellevància relativa 150 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Elevació física; no duplicar esmaixades o tap; rellevància relativa 250 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Elevació física; no duplicar esmaixades o tap; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Elevació física; no duplicar esmaixades o tap; rellevància relativa 350 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 250,
+        "ES": 225,
+        "AL": 225,
+        "AP": 200,
+        "P": 200
+      },
+      "weightBP": {
+        "BA": 243,
+        "ES": 219,
+        "AL": 211,
+        "AP": 169,
+        "P": 163
+      },
+      "rationale": "Sostenibilitat física, no regularitat tècnica",
+      "positionRationale": {
+        "BA": "Base: Sostenibilitat física, no regularitat tècnica; rellevància relativa 250 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Sostenibilitat física, no regularitat tècnica; rellevància relativa 225 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Sostenibilitat física, no regularitat tècnica; rellevància relativa 225 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Sostenibilitat física, no regularitat tècnica; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Sostenibilitat física, no regularitat tècnica; rellevància relativa 200 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "group": "A",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 175,
+        "ES": 175,
+        "AL": 175,
+        "AP": 200,
+        "P": 200
+      },
+      "weightBP": {
+        "BA": 170,
+        "ES": 170,
+        "AL": 164,
+        "AP": 169,
+        "P": 163
+      },
+      "rationale": "Esforç observable, no moralitat o minuts",
+      "positionRationale": {
+        "BA": "Base: Esforç observable, no moralitat o minuts; rellevància relativa 175 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Esforç observable, no moralitat o minuts; rellevància relativa 175 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Esforç observable, no moralitat o minuts; rellevància relativa 175 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Esforç observable, no moralitat o minuts; rellevància relativa 200 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Esforç observable, no moralitat o minuts; rellevància relativa 200 dins vector 12250; no llindar identitari."
+      }
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "group": "M",
+      "definitionSource": "calibration/phase-04-4-attributes.json",
+      "relativeUnits": {
+        "BA": 300,
+        "ES": 300,
+        "AL": 300,
+        "AP": 300,
+        "P": 300
+      },
+      "weightBP": {
+        "BA": 291,
+        "ES": 291,
+        "AL": 281,
+        "AP": 254,
+        "P": 245
+      },
+      "rationale": "Adaptabilitat, resposta a adversitat i coordinació; pes acotat",
+      "positionRationale": {
+        "BA": "Base: Adaptabilitat, resposta a adversitat i coordinació; pes acotat; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "ES": "Escolta: Adaptabilitat, resposta a adversitat i coordinació; pes acotat; rellevància relativa 300 dins vector 10300; no llindar identitari.",
+        "AL": "Aler: Adaptabilitat, resposta a adversitat i coordinació; pes acotat; rellevància relativa 300 dins vector 10675; no llindar identitari.",
+        "AP": "Ala-pivot: Adaptabilitat, resposta a adversitat i coordinació; pes acotat; rellevància relativa 300 dins vector 11800; no llindar identitari.",
+        "P": "Pivot: Adaptabilitat, resposta a adversitat i coordinació; pes acotat; rellevància relativa 300 dins vector 12250; no llindar identitari."
+      }
+    }
+  ],
+  "groupBP": {
+    "S": {
+      "BA": 1941,
+      "ES": 2428,
+      "AL": 1967,
+      "AP": 1611,
+      "P": 1469
+    },
+    "F": {
+      "BA": 1165,
+      "ES": 1456,
+      "AL": 1663,
+      "AP": 1994,
+      "P": 2164
+    },
+    "C": {
+      "BA": 3302,
+      "ES": 2378,
+      "AL": 2015,
+      "AP": 1695,
+      "P": 1429
+    },
+    "D": {
+      "BA": 1845,
+      "ES": 1844,
+      "AL": 2013,
+      "AP": 2160,
+      "P": 2203
+    },
+    "R": {
+      "BA": 194,
+      "ES": 243,
+      "AL": 562,
+      "AP": 932,
+      "P": 1225
+    },
+    "A": {
+      "BA": 1262,
+      "ES": 1360,
+      "AL": 1499,
+      "AP": 1354,
+      "P": 1265
+    },
+    "M": {
+      "BA": 291,
+      "ES": 291,
+      "AL": 281,
+      "AP": 254,
+      "P": 245
+    }
+  },
+  "normalization": {
+    "denominator": 10000,
+    "rawTotals": {
+      "BA": 10300,
+      "ES": 10300,
+      "AL": 10675,
+      "AP": 11800,
+      "P": 12250
+    },
+    "method": "Largest remainder; integer relative units; floor then descending exact remainder; catalog order tie-break"
+  },
+  "policy": {
+    "m2": "EXCLUDE_OVR_CANDIDATE",
+    "primary": "F2 primary position only; secondary diagnostic scores only if viable and supported; never maximize by changing primary",
+    "unknown": "Use [0,99] for missing capacity in diagnostic bounds, not point; no renormalization; no imputation",
+    "qualityIndex": "Diagnostic weighted mean only, not OVR; F5.4 calibration pending",
+    "specialists": "No attribute-specific mandatory elite threshold; evaluate structural limitations and alternative model in F5.4; no automatic role bonuses",
+    "authority": "DEC-045; no fitting on audit-only; approved ratings preserved"
+  },
+  "checks": {
+    "prior": true,
+    "identities": true,
+    "catalog": true,
+    "unique": true,
+    "weights": true,
+    "normalized": true,
+    "positive": true,
+    "m2": true,
+    "groups": true,
+    "distinct": true,
+    "justification": true,
+    "anchors": true,
+    "reference": true
+  },
+  "limitations": "Normative reconstructed weights; no empirical fit, no proof cross-position equality; one joint approved OVR/position; candidate M2 exclusion; all 35 weights positive, may penalize specialists, test F5.4."
+}
