@@ -1,0 +1,667 @@
+{
+  "phase": "4.2/4.3",
+  "status": "SPECIFICATION_ONLY",
+  "sources": {
+    "f42": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "f43": "c91ff6de06e2c4783b224fac043099d826bf3efb"
+  },
+  "checks": {
+    "cases": true,
+    "unique": true,
+    "coverage": true,
+    "gateRefs": true,
+    "noExecuted": true
+  },
+  "cases": [
+    {
+      "id": "S1-POS",
+      "phase": "4.2",
+      "attribute": "S1",
+      "scenario": "Resolució curta després de recepció amb defensor proper",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S1-NEG",
+      "phase": "4.2",
+      "attribute": "S1",
+      "scenario": "Molts gols de contraatac a porteria buida",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S2-POS",
+      "phase": "4.2",
+      "attribute": "S2",
+      "scenario": "Llançament intermedi equilibrat després de canvi de direcció",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S2-NEG",
+      "phase": "4.2",
+      "attribute": "S2",
+      "scenario": "Gran nombre de tirs llunyans sense informació de precisió",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S3-POS",
+      "phase": "4.2",
+      "attribute": "S3",
+      "scenario": "Tir exterior precís en diversos contextos comparables",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S3-NEG",
+      "phase": "4.2",
+      "attribute": "S3",
+      "scenario": "Golejador de remat curt sense evidència llunyana",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S4-POS",
+      "phase": "4.2",
+      "attribute": "S4",
+      "scenario": "Executa acció reglada amb rutina estable",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S4-NEG",
+      "phase": "4.2",
+      "attribute": "S4",
+      "scenario": "Rep moltes faltes però mai executa pilota aturada",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S5-POS",
+      "phase": "4.2",
+      "attribute": "S5",
+      "scenario": "Rebutja tir tancat i conserva una oportunitat millor",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S5-NEG",
+      "phase": "4.2",
+      "attribute": "S5",
+      "scenario": "Encerta un tir de mala selecció",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S6-POS",
+      "phase": "4.2",
+      "attribute": "S6",
+      "scenario": "Manté execució similar en partits i oposicions comparables",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "S6-NEG",
+      "phase": "4.2",
+      "attribute": "S6",
+      "scenario": "Mostra d'un partit brillant o molts minuts sense estabilitat",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F1-POS",
+      "phase": "4.2",
+      "attribute": "F1",
+      "scenario": "Penetra i ajusta la finalització lluny de l'ajuda",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F1-NEG",
+      "phase": "4.2",
+      "attribute": "F1",
+      "scenario": "Remat estàtic sense progressió prèvia",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F2-POS",
+      "phase": "4.2",
+      "attribute": "F2",
+      "scenario": "Recep en carrera i coordina impuls i finalització elevada",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F2-NEG",
+      "phase": "4.2",
+      "attribute": "F2",
+      "scenario": "Salt vertical alt mesurat sense execució dinàmica",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F3-POS",
+      "phase": "4.2",
+      "attribute": "F3",
+      "scenario": "Rep amb peus establerts i culmina elevant-se en espai reduït",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F3-NEG",
+      "phase": "4.2",
+      "attribute": "F3",
+      "scenario": "Destaca només en salts amb llarga carrera",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F4-POS",
+      "phase": "4.2",
+      "attribute": "F4",
+      "scenario": "Rep d'esquena, conserva posició i prepara una sortida",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F4-NEG",
+      "phase": "4.2",
+      "attribute": "F4",
+      "scenario": "Jugador fort que perd sistemàticament control en contacte",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F5-POS",
+      "phase": "4.2",
+      "attribute": "F5",
+      "scenario": "Finalització sintètica lateral protegida amb gir curt",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F5-NEG",
+      "phase": "4.2",
+      "attribute": "F5",
+      "scenario": "Gran joc d'esquena sense informació sobre finalització lateral",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F6-POS",
+      "phase": "4.2",
+      "attribute": "F6",
+      "scenario": "Gira, crea separació enrere i controla la trajectòria",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F6-NEG",
+      "phase": "4.2",
+      "attribute": "F6",
+      "scenario": "Tirador exterior sense joc de gir i contacte",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F7-POS",
+      "phase": "4.2",
+      "attribute": "F7",
+      "scenario": "Canvia trajectòria i el defensor arriba tard a una acció legítima",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F7-NEG",
+      "phase": "4.2",
+      "attribute": "F7",
+      "scenario": "Moltes faltes rebudes per context sense mecanisme individual documentat",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C1-POS",
+      "phase": "4.3",
+      "attribute": "C1",
+      "scenario": "Detecta i tria malament però executa exactament la passada escollida",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C1-NEG",
+      "phase": "4.3",
+      "attribute": "C1",
+      "scenario": "Percentatge alt per passades curtes sense pressió",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C2-POS",
+      "phase": "4.3",
+      "attribute": "C2",
+      "scenario": "Manté control en espai reduït sense avançar ràpidament",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C2-NEG",
+      "phase": "4.3",
+      "attribute": "C2",
+      "scenario": "Corre molt de pressa sense pilota",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C3-POS",
+      "phase": "4.3",
+      "attribute": "C3",
+      "scenario": "Progressa a ritme alt mantenint control sota persecució",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C3-NEG",
+      "phase": "4.3",
+      "attribute": "C3",
+      "scenario": "Velocista sense evidència de conducció ràpida",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C4-POS",
+      "phase": "4.3",
+      "attribute": "C4",
+      "scenario": "Identifica diverses opcions i escull la que conserva avantatge",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C4-NEG",
+      "phase": "4.3",
+      "attribute": "C4",
+      "scenario": "Passada tècnicament perfecta cap a opció de baix valor",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C5-POS",
+      "phase": "4.3",
+      "attribute": "C5",
+      "scenario": "Detecta receptor anticipadament encara que la passada posterior falli",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C5-NEG",
+      "phase": "4.3",
+      "attribute": "C5",
+      "scenario": "Acumula assistències en una única jugada automatitzada",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C6-POS",
+      "phase": "4.3",
+      "attribute": "C6",
+      "scenario": "Rep servei difícil i orienta control a la següent acció",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "C6-NEG",
+      "phase": "4.3",
+      "attribute": "C6",
+      "scenario": "Bon regat un cop controlada la pilota sense evidència de recepció",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D1-POS",
+      "phase": "4.3",
+      "attribute": "D1",
+      "scenario": "Conserva posició interior i dificulta recepció sense tap",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D1-NEG",
+      "phase": "4.3",
+      "attribute": "D1",
+      "scenario": "Jugador alt sense oportunitats de defensa interior",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D2-POS",
+      "phase": "4.3",
+      "attribute": "D2",
+      "scenario": "Orienta el rival cap a zona de menor avantatge sense robar",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D2-NEG",
+      "phase": "4.3",
+      "attribute": "D2",
+      "scenario": "Molts robatoris després de riscos que deixen via oberta",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D3-POS",
+      "phase": "4.3",
+      "attribute": "D3",
+      "scenario": "Intervé sobre pilota controlada i recupera possessió",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D3-NEG",
+      "phase": "4.3",
+      "attribute": "D3",
+      "scenario": "Recull pilota abandonada sense intervenció individual",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D4-POS",
+      "phase": "4.3",
+      "attribute": "D4",
+      "scenario": "Sincronitza intervenció vertical sense falta sobre intent de tir",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D4-NEG",
+      "phase": "4.3",
+      "attribute": "D4",
+      "scenario": "Altura elevada sense evidència d'intervenció defensiva",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D5-POS",
+      "phase": "4.3",
+      "attribute": "D5",
+      "scenario": "Nega línia abans de la passada i obliga rival a canviar opció",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D5-NEG",
+      "phase": "4.3",
+      "attribute": "D5",
+      "scenario": "Recupera rebot accidental sense anticipació",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D6-POS",
+      "phase": "4.3",
+      "attribute": "D6",
+      "scenario": "Identifica amenaça prioritària i rota amb retorn coherent",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D6-NEG",
+      "phase": "4.3",
+      "attribute": "D6",
+      "scenario": "Segueix una instrucció fixa sense evidència de lectura adaptable",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D7-POS",
+      "phase": "4.3",
+      "attribute": "D7",
+      "scenario": "Manté qualitat defensiva semblant en diversos partits comparables",
+      "expected": "Relevant functional evidence; investigate quality and transfer limits, no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "D7-NEG",
+      "phase": "4.3",
+      "attribute": "D7",
+      "scenario": "Treballa molt però alterna accions eficaces i errors freqüents",
+      "expected": "Insufficient as positive proof of this attribute; no automatic zero or alternative rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G01",
+      "attributes": [
+        "S1",
+        "F1",
+        "F3"
+      ],
+      "scenario": "Short stationary shot, running layup and stationary dunk are separate tasks",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G02",
+      "attributes": [
+        "S2",
+        "F6"
+      ],
+      "scenario": "Same range, different backward post technique",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G03",
+      "attributes": [
+        "S3",
+        "S5"
+      ],
+      "scenario": "Successful but poorly selected shot",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G04",
+      "attributes": [
+        "S4",
+        "F7"
+      ],
+      "scenario": "Generates many fouls, no set-shot evidence",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G05",
+      "attributes": [
+        "S6",
+        "D7"
+      ],
+      "scenario": "One excellent match cannot establish regularity",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G06",
+      "attributes": [
+        "F2",
+        "F3",
+        "A4"
+      ],
+      "scenario": "Running leap does not establish static finishing or measured vertical",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G07",
+      "attributes": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "scenario": "Post control alone cannot establish hook or fadeaway",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G08",
+      "attributes": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "scenario": "Accurate execution of a poor choice after detecting multiple options",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G09",
+      "attributes": [
+        "C2",
+        "C3",
+        "C6",
+        "A1"
+      ],
+      "scenario": "Fast unladen runner without reception or controlled progression evidence",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G10",
+      "attributes": [
+        "D1",
+        "D4",
+        "D6"
+      ],
+      "scenario": "Good interior containment without blocks or documented help decisions",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G11",
+      "attributes": [
+        "D2",
+        "D3",
+        "D5"
+      ],
+      "scenario": "Successful containment without steal; anticipation distinct from recovery",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G12",
+      "attributes": [
+        "D6",
+        "D7",
+        "A6"
+      ],
+      "scenario": "One correct rotation does not prove regularity or effort",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G13",
+      "attributes": [
+        "F5",
+        "F6"
+      ],
+      "scenario": "Football proxy cannot certify basketball-specific mechanics",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G14",
+      "attributes": [
+        "S3"
+      ],
+      "scenario": "Historic era without shot tracking: use alternative evidence or abstain",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G15",
+      "attributes": [
+        "C5"
+      ],
+      "scenario": "Approved position/OVR does not approve attribute",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F423-G16",
+      "attributes": [
+        "D3"
+      ],
+      "scenario": "Repeated syndicated sources do not establish independence",
+      "expected": "Preserve construct boundaries; no unsupported numeric inference, review or abstain if evidence inadequate",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ]
+}
