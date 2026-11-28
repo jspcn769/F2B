@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "status": "SPECIFIED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "T01",
+      "input": "Dos jugadors amb mateixa posició futbolística i funcions diferents",
+      "expected": "No obligar mateixa posició F2B ni comparar amb NBA.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U01"
+    },
+    {
+      "id": "T02",
+      "input": "Futbolista sense experiència professional de bàsquet",
+      "expected": "No donar automàticament atributs baixos ni afirmar habilitat real de bàsquet.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U02"
+    },
+    {
+      "id": "T03",
+      "input": "Porter o central habitual",
+      "expected": "EXCLUDED; no fitxa jugable.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U03"
+    },
+    {
+      "id": "T04",
+      "input": "Híbrid lateral/migcampista amb evidència contradictòria",
+      "expected": "REVIEW_REQUIRED; no incloure pel nom o plantilla.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U04"
+    },
+    {
+      "id": "T05",
+      "input": "Dues fonts donen pes diferent i una és actual",
+      "expected": "Registrar dates i discrepància; preferir evidència pertinent a temporada, no resoldre a cegues.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U05"
+    },
+    {
+      "id": "T06",
+      "input": "Pes històric absent",
+      "expected": "null preparatori o estimació etiquetada; no zero; publicació bloquejada si falta camp obligatori.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U06"
+    },
+    {
+      "id": "T07",
+      "input": "Jugador antic amb documentació escassa",
+      "expected": "Confiança baixa o desconeguda; no reduir OVR automàticament.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U07"
+    },
+    {
+      "id": "T08",
+      "input": "179 cm, 68 kg verificats",
+      "expected": "194 cm, 75 kg; originals intactes.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U08"
+    },
+    {
+      "id": "T09",
+      "input": "179,5 cm mesurats",
+      "expected": "194,5 cm; no arrodonir a 195 per passar llindar; no deduir atletisme.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U09"
+    },
+    {
+      "id": "T10",
+      "input": "Davanter centre mòbil vs referència de joc d'esquena",
+      "expected": "Perfils funcionals diferents; no assignació P automàtica.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U10"
+    },
+    {
+      "id": "T11",
+      "input": "Davanter amb molts gols",
+      "expected": "No inferir 3PT alt sense evidència de mecanisme transferible.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U11"
+    },
+    {
+      "id": "T12",
+      "input": "Perfil amb alçada coneguda",
+      "expected": "Alçada real és primer pas documentat; després funció.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U12"
+    },
+    {
+      "id": "T13",
+      "input": "Preferència física baixa però funció forta",
+      "expected": "Considerar si viable; si restricció aprovada impedeix, elevar revisió; no fixar llindar nou.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U13"
+    },
+    {
+      "id": "T14",
+      "input": "Higuaín 2008/09",
+      "expected": "Preservar P/AL/AP; no reordenar per nom o OVR.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U14"
+    },
+    {
+      "id": "T15",
+      "input": "Jugador transferit al gener",
+      "expected": "Preservar equips i dates, no alterar disponibilitat històrica.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U15"
+    },
+    {
+      "id": "T16",
+      "input": "Messi 2008/09 vs 2011/12; mateix jugador",
+      "expected": "No copiar pic de carrera; preservar 92/96 confirmats 2008/09; 2011/12 96 és referència revisada.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U16"
+    },
+    {
+      "id": "T17",
+      "input": "Dos bases organitzadors amb nivell desigual",
+      "expected": "Poden compartir arquetip amb OVR diferent; rol en pista no canvia posició.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U17"
+    },
+    {
+      "id": "T18",
+      "input": "Arquetip nou suggerit",
+      "expected": "No crear codi oficial nou; remetre a governança.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U18"
+    },
+    {
+      "id": "T19",
+      "input": "Prospecte amb POT alt i veterà lesionat",
+      "expected": "No elevar OVR pel POT ni restar automàticament per lesió; F5 defineix política.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U19"
+    },
+    {
+      "id": "T20",
+      "input": "Maradona 1986 sense xA comparable",
+      "expected": "Admetre vídeo/cròniques/estadístiques; no penalitzar falta de tracking.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U20"
+    },
+    {
+      "id": "T21",
+      "input": "Equip amb tres BA i cap P",
+      "expected": "Plantilla vàlida si elegibilitat i altres regles es compleixen.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U21"
+    },
+    {
+      "id": "T22",
+      "input": "Equip sense P i escolta disponible",
+      "expected": "No reclassificar escolta per cobrir buit.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U22"
+    },
+    {
+      "id": "T23",
+      "input": "Model futur rebutja P/AP de Guðjohnsen",
+      "expected": "Preservar camp i obrir revisió amb evidència; no override.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U23"
+    },
+    {
+      "id": "T24",
+      "input": "Dos encaixos plausibles sense evidència decisiva",
+      "expected": "REVIEW_REQUIRED i candidats; no publicació definitiva.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U24"
+    },
+    {
+      "id": "T25",
+      "input": "SIM produeix molts punts per un jugador modest",
+      "expected": "Obrir hipòtesi de revisió, no substituir OVR ni dades REAL.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U25"
+    },
+    {
+      "id": "T26",
+      "input": "Guðjohnsen OVR 81 i P/AP aprovats, POT derivat",
+      "expected": "Preservar OVR/POS; POT/arquetip no confirmats per herència.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U26"
+    },
+    {
+      "id": "T27",
+      "input": "Guia antiga diu Xavi BA draft; DEC-013 aprova",
+      "expected": "DEC-013 preval en pilot, conservar DEC-010 com a historial.",
+      "status": "SPECIFIED_NOT_EXECUTED",
+      "ruleId": "CCS-U27"
+    }
+  ],
+  "structuralChecks": {
+    "uniqueRules": true,
+    "allTests": true,
+    "allDraftGrouped": true,
+    "allGroupRulesDraft": true
+  }
+}
