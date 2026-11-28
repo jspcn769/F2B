@@ -1,0 +1,984 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "status": "EXECUTED_IN_JS_ISOLATE",
+  "caseResults": [
+    {
+      "id": "T01",
+      "expected": "BA",
+      "actual": "BA",
+      "pass": true,
+      "leading": "BA",
+      "margin": 95,
+      "reasons": [],
+      "scores": [
+        [
+          "BA",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T02",
+      "expected": "ES",
+      "actual": "ES",
+      "pass": true,
+      "leading": "ES",
+      "margin": 95,
+      "reasons": [],
+      "scores": [
+        [
+          "ES",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T03",
+      "expected": "AL",
+      "actual": "AL",
+      "pass": true,
+      "leading": "AL",
+      "margin": 100,
+      "reasons": [],
+      "scores": [
+        [
+          "AL",
+          "N",
+          100,
+          100
+        ],
+        [
+          "AP",
+          "V",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "E",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T04",
+      "expected": "AP",
+      "actual": "AP",
+      "pass": true,
+      "leading": "AP",
+      "margin": 83,
+      "reasons": [],
+      "scores": [
+        [
+          "AP",
+          "N",
+          95,
+          95
+        ],
+        [
+          "P",
+          "V",
+          12,
+          12
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T05",
+      "expected": "P",
+      "actual": "P",
+      "pass": true,
+      "leading": "P",
+      "margin": 100,
+      "reasons": [],
+      "scores": [
+        [
+          "P",
+          "N",
+          100,
+          100
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "R",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "E",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T06",
+      "expected": "BA",
+      "actual": "BA",
+      "pass": true,
+      "leading": "BA",
+      "margin": 95,
+      "reasons": [],
+      "scores": [
+        [
+          "BA",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T07",
+      "expected": "ES",
+      "actual": "ES",
+      "pass": true,
+      "leading": "ES",
+      "margin": 80,
+      "reasons": [],
+      "scores": [
+        [
+          "ES",
+          "N",
+          95,
+          95
+        ],
+        [
+          "BA",
+          "N",
+          15,
+          15
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T08",
+      "expected": "AL",
+      "actual": "AL",
+      "pass": true,
+      "leading": "AL",
+      "margin": 95,
+      "reasons": [],
+      "scores": [
+        [
+          "AL",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ],
+        [
+          "P",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T09",
+      "expected": "AP",
+      "actual": "AP",
+      "pass": true,
+      "leading": "AP",
+      "margin": 80,
+      "reasons": [],
+      "scores": [
+        [
+          "AP",
+          "N",
+          95,
+          95
+        ],
+        [
+          "P",
+          "N",
+          15,
+          15
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T10",
+      "expected": "P",
+      "actual": "P",
+      "pass": true,
+      "leading": "P",
+      "margin": 95,
+      "reasons": [],
+      "scores": [
+        [
+          "P",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "R",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "E",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T11",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "AL",
+      "margin": 0,
+      "reasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN",
+        "EXCLUDED_FUNCTIONAL_CANDIDATE"
+      ],
+      "scores": [
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T12",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "P",
+      "margin": 88,
+      "reasons": [
+        "EXCEPTION_REVIEW"
+      ],
+      "scores": [
+        [
+          "P",
+          "E",
+          88,
+          88
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "V",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T13",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "BA",
+      "margin": 83,
+      "reasons": [
+        "EXCEPTION_REVIEW"
+      ],
+      "scores": [
+        [
+          "BA",
+          "R",
+          83,
+          83
+        ],
+        [
+          "AL",
+          "V",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "E",
+          0,
+          0
+        ],
+        [
+          "P",
+          "N",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T14",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "ES",
+      "margin": -50,
+      "reasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "ES",
+          "N",
+          50,
+          100
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          100
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          100
+        ],
+        [
+          "AP",
+          "V",
+          0,
+          97
+        ],
+        [
+          "P",
+          "E",
+          0,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "T15",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "ES",
+      "margin": 4,
+      "reasons": [
+        "AMBIGUOUS_MARGIN",
+        "EXCEPTIONAL_COMPETITOR"
+      ],
+      "scores": [
+        [
+          "ES",
+          "V",
+          77,
+          77
+        ],
+        [
+          "BA",
+          "E",
+          73,
+          73
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "P",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T16",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "P",
+      "margin": -62.5,
+      "reasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "P",
+          "N",
+          37.5,
+          100
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          100
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          100
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          97
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "T18",
+      "expected": "REVIEW_REQUIRED",
+      "actual": "REVIEW_REQUIRED",
+      "pass": true,
+      "leading": "AL",
+      "margin": -100,
+      "reasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "scores": [
+        [
+          "AL",
+          "N",
+          0,
+          100
+        ],
+        [
+          "BA",
+          "N",
+          0,
+          100
+        ],
+        [
+          "ES",
+          "N",
+          0,
+          100
+        ],
+        [
+          "AP",
+          "E",
+          0,
+          93
+        ],
+        [
+          "P",
+          "X",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "T19",
+      "expected": "ES",
+      "actual": "ES",
+      "pass": true,
+      "leading": "ES",
+      "margin": 92,
+      "reasons": [],
+      "scores": [
+        [
+          "ES",
+          "V",
+          92,
+          92
+        ],
+        [
+          "AL",
+          "N",
+          0,
+          0
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "P",
+          "V",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T20",
+      "expected": "P",
+      "actual": "P",
+      "pass": true,
+      "leading": "P",
+      "margin": 82.5,
+      "reasons": [],
+      "scores": [
+        [
+          "P",
+          "N",
+          95,
+          95
+        ],
+        [
+          "AL",
+          "N",
+          12.5,
+          12.5
+        ],
+        [
+          "AP",
+          "N",
+          0,
+          0
+        ],
+        [
+          "BA",
+          "E",
+          0,
+          0
+        ],
+        [
+          "ES",
+          "V",
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "propertyTests": [
+    {
+      "id": "duplicate_invariance",
+      "pass": true
+    },
+    {
+      "id": "dependent_group_not_bonus",
+      "pass": true
+    },
+    {
+      "id": "quality_invariance",
+      "pass": false
+    },
+    {
+      "id": "monotonic_core_support",
+      "pass": true
+    },
+    {
+      "id": "missing_not_zero",
+      "pass": true
+    },
+    {
+      "id": "conflict_abstains",
+      "pass": true
+    },
+    {
+      "id": "physical_boundaries",
+      "pass": true
+    },
+    {
+      "id": "height_interval_crosses",
+      "pass": true
+    },
+    {
+      "id": "unknown_height",
+      "pass": true
+    },
+    {
+      "id": "ineligible",
+      "pass": true
+    },
+    {
+      "id": "no_evidence",
+      "pass": true
+    },
+    {
+      "id": "all_route_indicator_refs",
+      "pass": true
+    },
+    {
+      "id": "no_transversal_scoring",
+      "pass": true
+    },
+    {
+      "id": "permutation_invariance",
+      "pass": true
+    },
+    {
+      "id": "range_invariants",
+      "pass": true
+    }
+  ],
+  "sensitivity": [
+    {
+      "coreWeight": 0.7,
+      "penalties": {
+        "N": 0,
+        "V": 2,
+        "E": 6,
+        "R": 11
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.7,
+      "penalties": {
+        "N": 0,
+        "V": 3,
+        "E": 7,
+        "R": 12
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.7,
+      "penalties": {
+        "N": 0,
+        "V": 4,
+        "E": 8,
+        "R": 13
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.75,
+      "penalties": {
+        "N": 0,
+        "V": 2,
+        "E": 6,
+        "R": 11
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.75,
+      "penalties": {
+        "N": 0,
+        "V": 3,
+        "E": 7,
+        "R": 12
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.75,
+      "penalties": {
+        "N": 0,
+        "V": 4,
+        "E": 8,
+        "R": 13
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.8,
+      "penalties": {
+        "N": 0,
+        "V": 2,
+        "E": 6,
+        "R": 11
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.8,
+      "penalties": {
+        "N": 0,
+        "V": 3,
+        "E": 7,
+        "R": 12
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    },
+    {
+      "coreWeight": 0.8,
+      "penalties": {
+        "N": 0,
+        "V": 4,
+        "E": 8,
+        "R": 13
+      },
+      "sameAsBaseline": 19,
+      "total": 19,
+      "changed": []
+    }
+  ],
+  "limitations": [
+    "No real player evaluated",
+    "Hypotheses encoded by designer, not independent holdout",
+    "Node runner not executed in repository checkout",
+    "Full ingestion/evidence verification and alternative sustainability deferred"
+  ]
+}
