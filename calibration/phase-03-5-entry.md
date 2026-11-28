@@ -1,0 +1,2 @@
+# F3.5 — Matriu d'encaix
+2026-11-28 · READY. DEC-069–084 i F2 vinculants; revisió F3.4 9dfbbe273ce81f6fda768aca5c49763bb841bab6. Preservar BA-01/ES-01 originals; recuperar G02 si verificable, si no reconstruir 73 files candidates. 36 atributs catalogats, M2 exclòs. Tres grups disjunts; justificar per identitat, no confondre capacitat amb centralitat. Revisar 60/30/10 i mitjana per grup com a fórmula candidata, sense calibrar F4 ni OVR/POT F5. Dades desconegudes no zero; F3.6 classificador i abstenció. No alterar catàlegs, fitxes, HTML ni main.
