@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "phase": "3.1",
-  "status": "REVIEW_REQUIRED",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "sources": {
     "data/catalog/archetypes.json": "6371d18257a4732ec99492abc1faa283f015a789",
@@ -1603,5 +1603,18 @@
       "referencePolicy": "AUDIT_ONLY_UNLESS_FIELD_SPECIFIC_APPROVAL",
       "proposalPresent": true
     }
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Validació explícita de l'usuari A31-01–04: Aprovar; observacions: Cap",
+    "decisionIds": [
+      "DEC-069",
+      "DEC-070",
+      "DEC-071",
+      "DEC-072"
+    ],
+    "observations": null,
+    "previousVersion": "1.0-RC1",
+    "scope": "Inventari i contracte metodològic; no ratificació individual ni validació empírica"
+  }
 }
