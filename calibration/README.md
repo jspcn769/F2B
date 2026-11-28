@@ -5,7 +5,7 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 |---|---|---|---|
 | 0 | Recuperació del coneixement original | CLOSED_WITH_TRACKED_DEBT | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
 | 1 | Principis universals | CLOSED | Regles i precedències aprovades |
-| 2 | Matriu posicional | READY | Restriccions, puntuacions i casos frontera validats |
+| 2 | Matriu posicional | IN_PROGRESS | Restriccions, puntuacions i casos frontera validats |
 | 3 | 75 arquetips | PENDING | Matrius completes i aprovades |
 | 4 | 36 atributs | PENDING | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
@@ -21,5 +21,7 @@ APPROVED: decisió explícita; REVIEWED: referència revisada; DRAFT: proposta; 
 ## Fase 1 · v1.0 aprovada
 [Principis universals](UNIVERSAL_PRINCIPLES.md) · [27 regles](universal-rules.json) · [27 casos d'acceptació](phase-01-acceptance-cases.json) · [6 grups aprovats](phase-01-review.json). 7 regles heretades i 20 aprovades explícitament (DEC-034–039), P01–P06 sense observacions. C01/G03 resolts en precedència general; C02/C03/C10 pendents F2. F1 tancada documentalment i F2 preparada. No s'han executat proves esportives ni compilació.
 
-## Fase 2 · READY
-[Contracte d'entrada F2](phase-02-entry.md). La matriu encara no està desenvolupada ni aprovada.
+## Fase 2 · IN_PROGRESS
+[Contracte d'entrada F2](phase-02-entry.md). Bloc 2.1 desenvolupat com a candidat RC1; la matriu completa encara no està aprovada.
+
+[Identitats posicionals](POSITION_IDENTITIES.md) · [5 posicions, 10 fronteres, 75 codis referenciats](position-identities.json) · [18 referències confirmades i 12 casos sintètics](phase-02-1-cases.json). F2.1 DRAFT_DOCUMENTED, F2.2 READY; cap canvi de cànon ni de fitxes. Validació final a F2.7.
