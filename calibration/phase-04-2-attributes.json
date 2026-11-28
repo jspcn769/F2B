@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "calibration/phase-04-2-3-entry.md": "4c835f6d3fe6b650f49e6741b2f914e4ab6bd93e",
+    "calibration/phase-04-1-review.json": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+    "calibration/ATTRIBUTE_CONTRACT.md": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+    "calibration/phase-04-1-inventory.json": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/phase-00-historical-recovery.md": "f947f1f7fd0aba64bd56eae0d3e2bc7d7c7321fb",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef"
+  },
+  "rows": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[0]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S1]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Control de la trajectòria i tacte del llançament curt en proximitat, sense exigir penetració o esmaixada",
+      "inclusions": "Tirs curts des de recepció, parada o gir, amb espai reduït",
+      "exclusions": "Safata en carrera F1; esmaixada F3; ganxo F5",
+      "manifestationF2B": "Tirs curts des de recepció, parada o gir, amb espai reduït",
+      "footballEvidence": "Definició curta amb tocs ajustats, remat de proximitat orientat lluny del defensor o porter",
+      "causalTransfer": "Transferir calibratge de distància i orientació sota pressió; no assumir tècnica manual",
+      "opportunities": "Separar recepció franca de finalització amb oposició i angle difícil",
+      "counterEvidence": "Repetides resolucions curtes mal orientades amb oportunitat comparable",
+      "boundary": "S1/F1: el primer valora tir curt sense requerir progressió; S1/F5: el ganxo té gest específic",
+      "neighbors": [
+        "F1",
+        "F3"
+      ],
+      "synthetic": {
+        "positive": "Resolució curta després de recepció amb defensor proper",
+        "negative": "Molts gols de contraatac a porteria buida"
+      },
+      "qualityCriteria": "Precisió, tacte, adaptació angular i control del contacte",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 10,
+        "support": 7,
+        "complementary": 17
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[1]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S2]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de convertir llançaments de mitja distància des de parada, recepció o elevació convencional",
+      "inclusions": "Tir intermedi frontal o lateral, amb separació creada o rebuda",
+      "exclusions": "Tir exterior S3; suspensió enrere al pal baix F6; criteri S5",
+      "manifestationF2B": "Tir intermedi frontal o lateral, amb separació creada o rebuda",
+      "footballEvidence": "Resolució des de distància intermèdia amb preparació curta, canvi d'angle i precisió repetible",
+      "causalTransfer": "Transferir control de trajectòria i resolució a distància intermèdia, no metres futbolístics a zones F2B",
+      "opportunities": "Comparar preparació, pressió, angle i qualitat d'opció; no volum de xuts",
+      "counterEvidence": "Pèrdua recurrent de precisió davant tancament comparable",
+      "boundary": "S2/F6: distància versus tècnica específica d'esquena; S2/S3: entorn de distància F2B diferent",
+      "neighbors": [
+        "F6",
+        "S3",
+        "S5"
+      ],
+      "synthetic": {
+        "positive": "Llançament intermedi equilibrat després de canvi de direcció",
+        "negative": "Gran nombre de tirs llunyans sense informació de precisió"
+      },
+      "qualityCriteria": "Control de distància, estabilitat i precisió sota pressió",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 10,
+        "support": 8,
+        "complementary": 4
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[2]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S3]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de convertir llançaments més enllà de la línia exterior F2B",
+      "inclusions": "Tirs exteriors de recepció o generats amb bot, amb rang i equilibri",
+      "exclusions": "Decisió de tirar S5; regularitat global S6; mitja distància S2",
+      "manifestationF2B": "Tirs exteriors de recepció o generats amb bot, amb rang i equilibri",
+      "footballEvidence": "Xuts llunyans precisos, trajectòries controlades, resolucions repetides amb espai i sota pressió",
+      "causalTransfer": "Transferir calibratge de força, precisió i estabilitat a distància; la tècnica de tres és contrafactual",
+      "opportunities": "Mostra de xuts pertinents, distingir pilota aturada, joc obert i pressió",
+      "counterEvidence": "Manca recurrent de control a distància amb oportunitat suficient",
+      "boundary": "S3/S5: encert potencial no elecció de tir; S3/S2: domini a distàncies diferents",
+      "neighbors": [
+        "S2",
+        "S5"
+      ],
+      "synthetic": {
+        "positive": "Tir exterior precís en diversos contextos comparables",
+        "negative": "Golejador de remat curt sense evidència llunyana"
+      },
+      "qualityCriteria": "Rang funcional, precisió i manteniment de tècnica amb oposició",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 9,
+        "support": 9,
+        "complementary": 8
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[3]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S4]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Execució d'un llançament estàndard sense oposició activa amb rutina repetible",
+      "inclusions": "Tir lliure i control de ritme, trajectòria i precisió",
+      "exclusions": "Forçar faltes F7; xuts oberts sota joc dinàmic S2/S3",
+      "manifestationF2B": "Tir lliure i control de ritme, trajectòria i precisió",
+      "footballEvidence": "Pilota aturada repetible, precisió en execucions reglades i manteniment de rutina sota pressió",
+      "causalTransfer": "Transferir control i consistència d'una acció tancada; penal i falta no equivalen a tir lliure",
+      "opportunities": "Separar tipus de pilota aturada, dificultat, pressió i mostra",
+      "counterEvidence": "Variabilitat persistent de rutina i direcció en accions tancades comparables",
+      "boundary": "S4/F7: convertir oportunitat reglada versus generar-la; S4/S6: consistència específica versus general",
+      "neighbors": [
+        "F7"
+      ],
+      "synthetic": {
+        "positive": "Executa acció reglada amb rutina estable",
+        "negative": "Rep moltes faltes però mai executa pilota aturada"
+      },
+      "qualityCriteria": "Repetibilitat i precisió de gest en condicions estandarditzades",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 0,
+        "support": 1,
+        "complementary": 4
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[4]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S5]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Qualitat de l'elecció de llançament segons espai, oposició, temps i alternatives",
+      "inclusions": "Acceptar, rebutjar o diferir un tir segons valor de l'oportunitat",
+      "exclusions": "Precisió S1–S4; execució de passada C1; selecció específica de passada C4",
+      "manifestationF2B": "Acceptar, rebutjar o diferir un tir segons valor de l'oportunitat",
+      "footballEvidence": "Selecció de xut, renúncia a xut forçat i aprofitament de finestres clares",
+      "causalTransfer": "Transferir decisió relativa a alternatives; no equiparar xG brut amb criteri",
+      "opportunities": "Observar alternatives realment accessibles i instrucció tàctica",
+      "counterEvidence": "Repetides decisions forçades amb opcions millors disponibles",
+      "boundary": "S5/S3: decisió versus execució; S5/C4: elecció de tir versus elecció de passada",
+      "neighbors": [
+        "S3",
+        "S2",
+        "S6"
+      ],
+      "synthetic": {
+        "positive": "Rebutja tir tancat i conserva una oportunitat millor",
+        "negative": "Encerta un tir de mala selecció"
+      },
+      "qualityCriteria": "Valoració de risc, temps, oposició i alternatives",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 7,
+        "support": 15,
+        "complementary": 8
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "category": "Tir",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[5]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=S6]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Estabilitat de l'execució ofensiva pròpia en situacions representatives repetides",
+      "inclusions": "Mantenir nivell funcional i evitar oscil·lacions no explicades pel context",
+      "exclusions": "Nivell absolut de tir; volum de minuts; resistència A5; esforç A6",
+      "manifestationF2B": "Mantenir nivell funcional i evitar oscil·lacions no explicades pel context",
+      "footballEvidence": "Variabilitat de control, resolució i decisions ofensives en diversos partits i contextos",
+      "causalTransfer": "Transferir repetibilitat ajustada per rol, dificultat i mostra; no punts per partit",
+      "opportunities": "Necessita múltiples finestres temporals comparables; separar canvis de rol i lesió",
+      "counterEvidence": "Oscil·lacions recurrents no explicades per oposició, oportunitat o forma documentada",
+      "boundary": "S6/S5: estabilitat versus qualitat de decisió; S6/A5: consistència versus fatiga física",
+      "neighbors": [
+        "S5",
+        "A5",
+        "A6",
+        "D7"
+      ],
+      "synthetic": {
+        "positive": "Manté execució similar en partits i oposicions comparables",
+        "negative": "Mostra d'un partit brillant o molts minuts sense estabilitat"
+      },
+      "qualityCriteria": "Dispersió contextualitzada, estabilitat i recuperació d'errors",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 1,
+        "support": 7,
+        "complementary": 1
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[6]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F1]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Finalització de penetració amb control de pilota, angle i protecció en moviment",
+      "inclusions": "Safata després de superar línia, amb canvi de mà o trajectòria",
+      "exclusions": "Tir curt estàtic S1; esmaixada en cursa F2; maneig previ C2",
+      "manifestationF2B": "Safata després de superar línia, amb canvi de mà o trajectòria",
+      "footballEvidence": "Arribada en cursa, definició amb contacte i ajust de toc després de desbordament",
+      "causalTransfer": "Transferir coordinació en moviment, protecció i resolució angular; no inferir mà dominant",
+      "opportunities": "Comparar velocitat, contacte, angle, oposició i control de recepció",
+      "counterEvidence": "Pèrdua recurrent de control o resolució en penetracions representativament similars",
+      "boundary": "F1/S1: finalització lligada a progressió; F1/F2: tacte versus elevació per sobre del cèrcol",
+      "neighbors": [
+        "S1",
+        "F3"
+      ],
+      "synthetic": {
+        "positive": "Penetra i ajusta la finalització lluny de l'ajuda",
+        "negative": "Remat estàtic sense progressió prèvia"
+      },
+      "qualityCriteria": "Control en carrera, protecció, adaptació d'angle i precisió",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 15,
+        "support": 16,
+        "complementary": 6
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[7]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F2]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de culminar elevant-se en moviment i coordinant impuls, recepció i finalització",
+      "inclusions": "Esmaixada en transició, tall o penetració amb carrera",
+      "exclusions": "Esmaixada estàtica F3; salt físic A4; safata F1",
+      "manifestationF2B": "Esmaixada en transició, tall o penetració amb carrera",
+      "footballEvidence": "Salt amb carrera, sincronització amb trajectòria, remat aeri dinàmic i control corporal",
+      "causalTransfer": "Transferir impuls dinàmic i coordinació vertical; no assumir que l'alçada permet esmaixar",
+      "opportunities": "Observar carrera, impuls, contacte, recepció i viabilitat física; separar falta d'ocasió",
+      "counterEvidence": "Dificultat repetida de sincronitzar impuls i acció en cursa amb oportunitat",
+      "boundary": "F2/F3: impuls amb carrera versus des de posició establerta; F2/A4: tècnica aplicada versus capacitat vertical",
+      "neighbors": [
+        "F3",
+        "A4"
+      ],
+      "synthetic": {
+        "positive": "Recep en carrera i coordina impuls i finalització elevada",
+        "negative": "Salt vertical alt mesurat sense execució dinàmica"
+      },
+      "qualityCriteria": "Coordinació en cursa, control de recepció i impuls aplicat",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 4,
+        "support": 6,
+        "complementary": 4
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[8]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F3]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de culminar amb elevació des d'una posició establerta i poc recorregut d'impuls",
+      "inclusions": "Esmaixada després de recepció interior, rebot o gir curt",
+      "exclusions": "Esmaixada en cursa F2; salt A4; tir curt S1",
+      "manifestationF2B": "Esmaixada després de recepció interior, rebot o gir curt",
+      "footballEvidence": "Remat aeri des de disputa estàtica, reacció vertical curta i control en contacte",
+      "causalTransfer": "Transferir producció d'impuls curt i estabilitat en espai reduït; no inferir tècnica manual",
+      "opportunities": "Separar impuls estàtic de carrera, contacte i alçada efectiva d'accés",
+      "counterEvidence": "Dificultat recurrent d'elevar-se o coordinar-se amb poc espai disponible",
+      "boundary": "F3/F2: impuls curt versus carrera; F3/A4: acció aplicada versus salt",
+      "neighbors": [
+        "S1",
+        "F1",
+        "F2",
+        "A4"
+      ],
+      "synthetic": {
+        "positive": "Rep amb peus establerts i culmina elevant-se en espai reduït",
+        "negative": "Destaca només en salts amb llarga carrera"
+      },
+      "qualityCriteria": "Impuls curt, estabilitat i coordinació en recepció interior",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 4,
+        "support": 3,
+        "complementary": 6
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[9]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F4]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Control de pilota i posició d'avantatge al pal baix sota pressió de contacte",
+      "inclusions": "Segellar, protegir, pivotar, aguantar i preparar una sortida des d'esquena",
+      "exclusions": "Qualitat de ganxo F5 o suspensió F6; força pura A3; precisió de passada C1",
+      "manifestationF2B": "Segellar, protegir, pivotar, aguantar i preparar una sortida des d'esquena",
+      "footballEvidence": "Joc d'esquena, protecció amb cos, gir i retenció en zona congestionada",
+      "causalTransfer": "Transferir ús del cos, base de suport i control sota contacte; el peu de pivot reglamentari és inferència",
+      "opportunities": "Oportunitats reals d'esquena i pressió, no només mida o rol interior",
+      "counterEvidence": "Pèrdues repetides de posició o pilota davant contacte comparable",
+      "boundary": "F4/F5/F6: control preparatori versus tècniques de tir; F4/A3: ús funcional versus força",
+      "neighbors": [
+        "F5",
+        "F6"
+      ],
+      "synthetic": {
+        "positive": "Rep d'esquena, conserva posició i prepara una sortida",
+        "negative": "Jugador fort que perd sistemàticament control en contacte"
+      },
+      "qualityCriteria": "Protecció, equilibri, gir i conservació de l'avantatge",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 5,
+        "support": 7,
+        "complementary": 0
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[10]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F5]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat contrafactual de finalitzar amb ganxo protegit lateralment des del pal baix",
+      "inclusions": "Ganxo amb extensió lateral i protecció del defensor",
+      "exclusions": "Control previ F4; tir curt convencional S1; suspensió enrere F6",
+      "manifestationF2B": "Ganxo amb extensió lateral i protecció del defensor",
+      "footballEvidence": "Resolució orientada lateralment amb cos entre rival i trajectòria, tacte en gir curt",
+      "causalTransfer": "Transferència feble: coordinació lateral i protecció només sustenten hipòtesi de gest",
+      "opportunities": "Requereix evidència funcional específica i ancoratge F4.5; sense proxy discriminant, abstenció",
+      "counterEvidence": "Dificultat documentada de coordinar gir lateral, tacte i protecció amb oportunitat",
+      "boundary": "F5/F4: acabar versus preparar; F5/F6: extensió lateral versus separació cap enrere",
+      "neighbors": [
+        "F4",
+        "F6"
+      ],
+      "synthetic": {
+        "positive": "Finalització sintètica lateral protegida amb gir curt",
+        "negative": "Gran joc d'esquena sense informació sobre finalització lateral"
+      },
+      "qualityCriteria": "Tacte, orientació lateral i protecció; incertesa tècnica alta",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 1,
+        "support": 1,
+        "complementary": 1
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[11]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F6]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat contrafactual de convertir una suspensió amb separació cap enrere des del pal baix",
+      "inclusions": "Gir i llançament en retrocés davant oposició de contacte",
+      "exclusions": "Tir intermedi convencional S2; control F4; ganxo F5",
+      "manifestationF2B": "Gir i llançament en retrocés davant oposició de contacte",
+      "footballEvidence": "Resolucions després de gir i desequilibri controlat, creació d'espai contra marca propera",
+      "causalTransfer": "Transferència feble: equilibri i precisió en separació enrere no demostren gest de bàsquet",
+      "opportunities": "Cal observar mecànica funcional discriminant; no deduir de mida, gols o tir genèric",
+      "counterEvidence": "Pèrdua repetida de precisió en gir i separació sota pressió comparable",
+      "boundary": "F6/S2: gest específic després de gir versus distància; F6/F5: separació enrere versus extensió lateral",
+      "neighbors": [
+        "S2",
+        "F4",
+        "F5"
+      ],
+      "synthetic": {
+        "positive": "Gira, crea separació enrere i controla la trajectòria",
+        "negative": "Tirador exterior sense joc de gir i contacte"
+      },
+      "qualityCriteria": "Equilibri en retrocés, separació i precisió; incertesa tècnica alta",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 1,
+        "support": 0,
+        "complementary": 1
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "category": "Finalització",
+      "phase": "4.2",
+      "status": "CANDIDATE",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/attributes.json",
+          "blob": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+          "field": "catalog[12]",
+          "status": "PRESERVED"
+        },
+        {
+          "path": "calibration/phase-04-1-inventory.json",
+          "blob": "9a3f6ced284bccf97f4bdfb45d6c0f6a79d5b83f",
+          "field": "rows[id=F7]",
+          "status": "APPROVED_INVENTORY"
+        },
+        {
+          "path": "calibration/ATTRIBUTE_CONTRACT.md",
+          "blob": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+          "field": "Esquema universal",
+          "status": "APPROVED_METHOD"
+        }
+      ],
+      "construct": "Capacitat de generar contactes reglamentàriament sancionables en accions ofensives legítimes",
+      "inclusions": "Provocar desequilibri defensiu amb trajectòria, protecció i canvi de ritme",
+      "exclusions": "Conversió de tir lliure S4; contacte físic A3; simulació o engany antiesportiu",
+      "manifestationF2B": "Provocar desequilibri defensiu amb trajectòria, protecció i canvi de ritme",
+      "footballEvidence": "Faltes rebudes amb mecanisme observable de desbordament, protecció i atracció de contacte",
+      "causalTransfer": "Transferir generació d'avantatge que obliga el rival a defensar tard; arbitratge diferent",
+      "opportunities": "Separar faltes rebudes per rol, volum, criteri arbitral i oportunitats",
+      "counterEvidence": "Contacte recurrent que no crea avantatge o acaba en falta ofensiva",
+      "boundary": "F7/S4: generar oportunitat versus convertir-la; F7/A3: ús de contacte versus força",
+      "neighbors": [
+        "S4"
+      ],
+      "synthetic": {
+        "positive": "Canvia trajectòria i el defensor arriba tard a una acció legítima",
+        "negative": "Moltes faltes rebudes per context sense mecanisme individual documentat"
+      },
+      "qualityCriteria": "Control del contacte, ritme i capacitat de forçar resposta defensiva",
+      "confidenceRule": "HIGH/MEDIUM/LOW/UNKNOWN segons representativitat, pertinència, independència i límits de transferència; cap llindar inventat",
+      "physicalContext": "No deduir capacitat d'alçada/pes; considerar mesures i oposició quan afectin el constructe, sense alterar F2",
+      "eraContext": "Mateix constructe en totes les èpoques; adaptar fonts i oportunitats, no penalitzar absència de tracking",
+      "fitUsage": {
+        "defining": 2,
+        "support": 8,
+        "complementary": 7
+      },
+      "anchorStatus": "PENDING_F4_5",
+      "translationStatus": "CANDIDATE_METHOD_NOT_EMPIRICALLY_VALIDATED",
+      "individualRatings": "NONE",
+      "links": {
+        "position": "F2 context only",
+        "archetype": "F3 fit diagnostic only",
+        "rating": "F5 pending",
+        "engine": "F7 pending"
+      }
+    }
+  ],
+  "checks": {
+    "coverage": true,
+    "unique": true,
+    "phaseCounts": true,
+    "catalog": true,
+    "complete": true,
+    "synthetic": true,
+    "neighbors": true,
+    "noRatings": true,
+    "fitPreserved": true,
+    "noM2": true
+  },
+  "limitations": "Authored functional hypotheses; no empirical basketball technique or individual rating validation; historical summary only, no new independent sports research; numerical anchors F4.5"
+}
