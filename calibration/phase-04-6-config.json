@@ -1,0 +1,641 @@
+{
+  "phase": "4.6",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-04-6-entry.md": "f4fa7412d00317656fe370f6f2ea6d1ee52002ee",
+    "calibration/phase-04-5-review.json": "27e79ed8e6414c63844acddf23e03f04a6979620",
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "calibration/phase-04-1-review.json": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+    "calibration/phase-04-2-3-review.json": "6bc6487b0c4302d741769dc44704dca0a4d28c11",
+    "calibration/phase-04-4-review.json": "b3e05d2c91477f28dea61db818a13eb8ad696350",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/ATTRIBUTE_CONTRACT.md": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c"
+  },
+  "bands": [
+    {
+      "id": "B0",
+      "min": 0,
+      "max": 19,
+      "label": "Residual"
+    },
+    {
+      "id": "B1",
+      "min": 20,
+      "max": 39,
+      "label": "Molt limitat"
+    },
+    {
+      "id": "B2",
+      "min": 40,
+      "max": 54,
+      "label": "Limitat"
+    },
+    {
+      "id": "B3",
+      "min": 55,
+      "max": 64,
+      "label": "Bàsic"
+    },
+    {
+      "id": "B4",
+      "min": 65,
+      "max": 74,
+      "label": "Funcional"
+    },
+    {
+      "id": "B5",
+      "min": 75,
+      "max": 84,
+      "label": "Avançat"
+    },
+    {
+      "id": "B6",
+      "min": 85,
+      "max": 89,
+      "label": "Elit"
+    },
+    {
+      "id": "B7",
+      "min": 90,
+      "max": 94,
+      "label": "Excepcional"
+    },
+    {
+      "id": "B8",
+      "min": 95,
+      "max": 98,
+      "label": "Extraordinari"
+    },
+    {
+      "id": "B9",
+      "min": 99,
+      "max": 99,
+      "label": "Referència extrema"
+    }
+  ],
+  "attributes": [
+    {
+      "id": "S1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S1]"
+      }
+    },
+    {
+      "id": "S2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S2]"
+      }
+    },
+    {
+      "id": "S3",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S3]"
+      }
+    },
+    {
+      "id": "S4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S4]"
+      }
+    },
+    {
+      "id": "S5",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S5]"
+      }
+    },
+    {
+      "id": "S6",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S6]"
+      }
+    },
+    {
+      "id": "F1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F1]"
+      }
+    },
+    {
+      "id": "F2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F2]"
+      }
+    },
+    {
+      "id": "F3",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F3]"
+      }
+    },
+    {
+      "id": "F4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F4]"
+      }
+    },
+    {
+      "id": "F5",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F5]"
+      }
+    },
+    {
+      "id": "F6",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F6]"
+      }
+    },
+    {
+      "id": "F7",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F7]"
+      }
+    },
+    {
+      "id": "C1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C1]"
+      }
+    },
+    {
+      "id": "C2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C2]"
+      }
+    },
+    {
+      "id": "C3",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C3]"
+      }
+    },
+    {
+      "id": "C4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C4]"
+      }
+    },
+    {
+      "id": "C5",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C5]"
+      }
+    },
+    {
+      "id": "C6",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C6]"
+      }
+    },
+    {
+      "id": "D1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D1]"
+      }
+    },
+    {
+      "id": "D2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D2]"
+      }
+    },
+    {
+      "id": "D3",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D3]"
+      }
+    },
+    {
+      "id": "D4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D4]"
+      }
+    },
+    {
+      "id": "D5",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D5]"
+      }
+    },
+    {
+      "id": "D6",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D6]"
+      }
+    },
+    {
+      "id": "D7",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D7]"
+      }
+    },
+    {
+      "id": "R1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=R1]"
+      }
+    },
+    {
+      "id": "R2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=R2]"
+      }
+    },
+    {
+      "id": "A1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A1]"
+      }
+    },
+    {
+      "id": "A2",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A2]"
+      }
+    },
+    {
+      "id": "A3",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A3]"
+      }
+    },
+    {
+      "id": "A4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A4]"
+      }
+    },
+    {
+      "id": "A5",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A5]"
+      }
+    },
+    {
+      "id": "A6",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A6]"
+      }
+    },
+    {
+      "id": "M1",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ],
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=M1]"
+      }
+    }
+  ],
+  "m1": {
+    "components": [
+      "adaptability",
+      "adversityResponse",
+      "observableCoordination"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "status": "CANDIDATE",
+    "method": "Arithmetic mean of three equally weighted construct-specific scores; equal weights are neutral design choice, not empirical; require all three defensible point values for point output, round once half-up; intervals propagated by equal-weight bounds, unknown component [0,99], coverage fraction of documented components, no midpoint imputation; component ratings require same anchors and independent evidence, do not double count other attributes"
+  },
+  "m2": {
+    "id": "M2",
+    "name": "Potencial",
+    "status": "DEFERRED_F5",
+    "anchors": [],
+    "scale": "Legacy storage preserved; projection semantics/horizon/rating mapping F5",
+    "fitEligible": false
+  },
+  "policy": {
+    "minimumIndependentEpisodes": 2,
+    "minimumConfidence": "MEDIUM",
+    "opportunity": "ADEQUATE",
+    "thresholdStatus": "CANDIDATE_NOT_CALIBRATED",
+    "extremeRequiresTrustedExternalAuthorization": true,
+    "approvedFields": [],
+    "publication": false,
+    "interpretation": "Human structured anchor comparisons, not automatic interpretation of football observations"
+  }
+}
