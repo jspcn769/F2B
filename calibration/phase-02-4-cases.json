@@ -9921,6 +9921,5541 @@
       "expected": "P",
       "sourceHypothesis": "S20",
       "assumptions": "Controlled extension: unlisted selectors are explicitly absent in a fictional adequate observation sample; not an inference from F2.3 text"
+    },
+    {
+      "profile": {
+        "id": "T21",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 177,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I01@INIT",
+                "groupId": "T21:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I03@INIT",
+                "groupId": "T21:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I02@INIT",
+                "groupId": "T21:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I04@INIT",
+                "groupId": "T21:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I25@FIRST_LINE",
+                "groupId": "T21:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I27@FIRST_LINE",
+                "groupId": "T21:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I06@INIT",
+                "groupId": "T21:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I08@INIT",
+                "groupId": "T21:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I05@EXEC",
+                "groupId": "T21:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I07@EXEC",
+                "groupId": "T21:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I08@EXEC",
+                "groupId": "T21:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T21:I10@EXEC",
+                "groupId": "T21:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I09@EXEC",
+                "groupId": "T21:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I11@EXEC",
+                "groupId": "T21:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I12@EXEC",
+                "groupId": "T21:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I26@RECEIVER",
+                "groupId": "T21:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I27@RECEIVER",
+                "groupId": "T21:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I28@RECEIVER",
+                "groupId": "T21:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I13@WIDE",
+                "groupId": "T21:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I14@WIDE",
+                "groupId": "T21:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I15@WIDE",
+                "groupId": "T21:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I16@WIDE",
+                "groupId": "T21:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I05@WIDE",
+                "groupId": "T21:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I08@WIDE",
+                "groupId": "T21:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I28@WIDE",
+                "groupId": "T21:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I30@WIDE",
+                "groupId": "T21:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I31@WIDE",
+                "groupId": "T21:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I17@SUPPORT",
+                "groupId": "T21:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I18@SUPPORT",
+                "groupId": "T21:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I19@SUPPORT",
+                "groupId": "T21:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I20@SUPPORT",
+                "groupId": "T21:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I29@SUPPORT",
+                "groupId": "T21:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I30@SUPPORT",
+                "groupId": "T21:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I09@SUPPORT",
+                "groupId": "T21:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I10@SUPPORT",
+                "groupId": "T21:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I21@CENTRAL_REF",
+                "groupId": "T21:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I22@CENTRAL_REF",
+                "groupId": "T21:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I23@CENTRAL_REF",
+                "groupId": "T21:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I18@CENTRAL_REF",
+                "groupId": "T21:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I24@CENTRAL_REF",
+                "groupId": "T21:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I29@CENTRAL_REF",
+                "groupId": "T21:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I30@CENTRAL_REF",
+                "groupId": "T21:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T21:I32@CENTRAL_REF",
+                "groupId": "T21:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "BA",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Hybrid BA/ES, clear margin."
+    },
+    {
+      "profile": {
+        "id": "T22",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 177,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T22:I01@INIT",
+                "groupId": "T22:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I03@INIT",
+                "groupId": "T22:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T22:I02@INIT",
+                "groupId": "T22:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I04@INIT",
+                "groupId": "T22:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I25@FIRST_LINE",
+                "groupId": "T22:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I27@FIRST_LINE",
+                "groupId": "T22:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I06@INIT",
+                "groupId": "T22:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I08@INIT",
+                "groupId": "T22:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T22:I05@EXEC",
+                "groupId": "T22:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I07@EXEC",
+                "groupId": "T22:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I08@EXEC",
+                "groupId": "T22:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T22:I10@EXEC",
+                "groupId": "T22:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I09@EXEC",
+                "groupId": "T22:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I11@EXEC",
+                "groupId": "T22:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I12@EXEC",
+                "groupId": "T22:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I26@RECEIVER",
+                "groupId": "T22:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I27@RECEIVER",
+                "groupId": "T22:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I28@RECEIVER",
+                "groupId": "T22:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I13@WIDE",
+                "groupId": "T22:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I14@WIDE",
+                "groupId": "T22:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I15@WIDE",
+                "groupId": "T22:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I16@WIDE",
+                "groupId": "T22:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I05@WIDE",
+                "groupId": "T22:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I08@WIDE",
+                "groupId": "T22:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I28@WIDE",
+                "groupId": "T22:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I30@WIDE",
+                "groupId": "T22:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I31@WIDE",
+                "groupId": "T22:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I17@SUPPORT",
+                "groupId": "T22:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I18@SUPPORT",
+                "groupId": "T22:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I19@SUPPORT",
+                "groupId": "T22:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I20@SUPPORT",
+                "groupId": "T22:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I29@SUPPORT",
+                "groupId": "T22:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I30@SUPPORT",
+                "groupId": "T22:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I09@SUPPORT",
+                "groupId": "T22:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I10@SUPPORT",
+                "groupId": "T22:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I21@CENTRAL_REF",
+                "groupId": "T22:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I22@CENTRAL_REF",
+                "groupId": "T22:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I23@CENTRAL_REF",
+                "groupId": "T22:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I18@CENTRAL_REF",
+                "groupId": "T22:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I24@CENTRAL_REF",
+                "groupId": "T22:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I29@CENTRAL_REF",
+                "groupId": "T22:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I30@CENTRAL_REF",
+                "groupId": "T22:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T22:I32@CENTRAL_REF",
+                "groupId": "T22:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Margin 7.5: 95 vs 87.5."
+    },
+    {
+      "profile": {
+        "id": "T23",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 181,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I01@INIT",
+                "groupId": "T23:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I03@INIT",
+                "groupId": "T23:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I02@INIT",
+                "groupId": "T23:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I04@INIT",
+                "groupId": "T23:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I25@FIRST_LINE",
+                "groupId": "T23:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I27@FIRST_LINE",
+                "groupId": "T23:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I06@INIT",
+                "groupId": "T23:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I08@INIT",
+                "groupId": "T23:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T23:I05@EXEC",
+                "groupId": "T23:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I07@EXEC",
+                "groupId": "T23:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I08@EXEC",
+                "groupId": "T23:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T23:I10@EXEC",
+                "groupId": "T23:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I09@EXEC",
+                "groupId": "T23:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I11@EXEC",
+                "groupId": "T23:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I12@EXEC",
+                "groupId": "T23:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I26@RECEIVER",
+                "groupId": "T23:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I27@RECEIVER",
+                "groupId": "T23:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I28@RECEIVER",
+                "groupId": "T23:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T23:I13@WIDE",
+                "groupId": "T23:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I14@WIDE",
+                "groupId": "T23:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I15@WIDE",
+                "groupId": "T23:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T23:I16@WIDE",
+                "groupId": "T23:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T23:I05@WIDE",
+                "groupId": "T23:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I08@WIDE",
+                "groupId": "T23:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I28@WIDE",
+                "groupId": "T23:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I30@WIDE",
+                "groupId": "T23:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I31@WIDE",
+                "groupId": "T23:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I17@SUPPORT",
+                "groupId": "T23:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I18@SUPPORT",
+                "groupId": "T23:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I19@SUPPORT",
+                "groupId": "T23:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I20@SUPPORT",
+                "groupId": "T23:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I29@SUPPORT",
+                "groupId": "T23:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I30@SUPPORT",
+                "groupId": "T23:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I09@SUPPORT",
+                "groupId": "T23:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I10@SUPPORT",
+                "groupId": "T23:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I21@CENTRAL_REF",
+                "groupId": "T23:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I22@CENTRAL_REF",
+                "groupId": "T23:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I23@CENTRAL_REF",
+                "groupId": "T23:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I18@CENTRAL_REF",
+                "groupId": "T23:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I24@CENTRAL_REF",
+                "groupId": "T23:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I29@CENTRAL_REF",
+                "groupId": "T23:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I30@CENTRAL_REF",
+                "groupId": "T23:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T23:I32@CENTRAL_REF",
+                "groupId": "T23:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "AL",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Creative wing vs external execution, shared abilities distinct contexts."
+    },
+    {
+      "profile": {
+        "id": "T24",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 186,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I01@INIT",
+                "groupId": "T24:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I03@INIT",
+                "groupId": "T24:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I02@INIT",
+                "groupId": "T24:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I04@INIT",
+                "groupId": "T24:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I25@FIRST_LINE",
+                "groupId": "T24:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I27@FIRST_LINE",
+                "groupId": "T24:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I06@INIT",
+                "groupId": "T24:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I08@INIT",
+                "groupId": "T24:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I05@EXEC",
+                "groupId": "T24:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I07@EXEC",
+                "groupId": "T24:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I08@EXEC",
+                "groupId": "T24:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I10@EXEC",
+                "groupId": "T24:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I09@EXEC",
+                "groupId": "T24:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I11@EXEC",
+                "groupId": "T24:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I12@EXEC",
+                "groupId": "T24:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I26@RECEIVER",
+                "groupId": "T24:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I27@RECEIVER",
+                "groupId": "T24:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I28@RECEIVER",
+                "groupId": "T24:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I13@WIDE",
+                "groupId": "T24:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I14@WIDE",
+                "groupId": "T24:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I15@WIDE",
+                "groupId": "T24:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I16@WIDE",
+                "groupId": "T24:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I05@WIDE",
+                "groupId": "T24:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I08@WIDE",
+                "groupId": "T24:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I28@WIDE",
+                "groupId": "T24:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I30@WIDE",
+                "groupId": "T24:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I31@WIDE",
+                "groupId": "T24:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I17@SUPPORT",
+                "groupId": "T24:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T24:I18@SUPPORT",
+                "groupId": "T24:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I19@SUPPORT",
+                "groupId": "T24:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T24:I20@SUPPORT",
+                "groupId": "T24:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I29@SUPPORT",
+                "groupId": "T24:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I30@SUPPORT",
+                "groupId": "T24:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I09@SUPPORT",
+                "groupId": "T24:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I10@SUPPORT",
+                "groupId": "T24:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T24:I21@CENTRAL_REF",
+                "groupId": "T24:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I22@CENTRAL_REF",
+                "groupId": "T24:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T24:I23@CENTRAL_REF",
+                "groupId": "T24:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I18@CENTRAL_REF",
+                "groupId": "T24:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I24@CENTRAL_REF",
+                "groupId": "T24:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I29@CENTRAL_REF",
+                "groupId": "T24:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I30@CENTRAL_REF",
+                "groupId": "T24:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T24:I32@CENTRAL_REF",
+                "groupId": "T24:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Equal AP/P identity."
+    },
+    {
+      "profile": {
+        "id": "T25",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 181,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T25:I01@INIT",
+                "groupId": "T25:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T25:I03@INIT",
+                "groupId": "T25:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T25:I02@INIT",
+                "groupId": "T25:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I04@INIT",
+                "groupId": "T25:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I25@FIRST_LINE",
+                "groupId": "T25:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I27@FIRST_LINE",
+                "groupId": "T25:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I06@INIT",
+                "groupId": "T25:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I08@INIT",
+                "groupId": "T25:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I05@EXEC",
+                "groupId": "T25:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I07@EXEC",
+                "groupId": "T25:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I08@EXEC",
+                "groupId": "T25:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I10@EXEC",
+                "groupId": "T25:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I09@EXEC",
+                "groupId": "T25:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I11@EXEC",
+                "groupId": "T25:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I12@EXEC",
+                "groupId": "T25:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I26@RECEIVER",
+                "groupId": "T25:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I27@RECEIVER",
+                "groupId": "T25:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I28@RECEIVER",
+                "groupId": "T25:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I13@WIDE",
+                "groupId": "T25:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I14@WIDE",
+                "groupId": "T25:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I15@WIDE",
+                "groupId": "T25:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I16@WIDE",
+                "groupId": "T25:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I05@WIDE",
+                "groupId": "T25:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I08@WIDE",
+                "groupId": "T25:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I28@WIDE",
+                "groupId": "T25:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I30@WIDE",
+                "groupId": "T25:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I31@WIDE",
+                "groupId": "T25:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I17@SUPPORT",
+                "groupId": "T25:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I18@SUPPORT",
+                "groupId": "T25:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I19@SUPPORT",
+                "groupId": "T25:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I20@SUPPORT",
+                "groupId": "T25:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I29@SUPPORT",
+                "groupId": "T25:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I30@SUPPORT",
+                "groupId": "T25:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I09@SUPPORT",
+                "groupId": "T25:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I10@SUPPORT",
+                "groupId": "T25:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I21@CENTRAL_REF",
+                "groupId": "T25:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I22@CENTRAL_REF",
+                "groupId": "T25:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I23@CENTRAL_REF",
+                "groupId": "T25:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I18@CENTRAL_REF",
+                "groupId": "T25:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I24@CENTRAL_REF",
+                "groupId": "T25:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I29@CENTRAL_REF",
+                "groupId": "T25:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I30@CENTRAL_REF",
+                "groupId": "T25:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T25:I32@CENTRAL_REF",
+                "groupId": "T25:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "No sufficiently structural function."
+    },
+    {
+      "profile": {
+        "id": "T26",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 175,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T26:I01@INIT",
+                "groupId": "T26:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T26:I03@INIT",
+                "groupId": "T26:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T26:I02@INIT",
+                "groupId": "T26:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I04@INIT",
+                "groupId": "T26:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I25@FIRST_LINE",
+                "groupId": "T26:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I27@FIRST_LINE",
+                "groupId": "T26:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I06@INIT",
+                "groupId": "T26:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I08@INIT",
+                "groupId": "T26:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I05@EXEC",
+                "groupId": "T26:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I07@EXEC",
+                "groupId": "T26:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I08@EXEC",
+                "groupId": "T26:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I10@EXEC",
+                "groupId": "T26:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I09@EXEC",
+                "groupId": "T26:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I11@EXEC",
+                "groupId": "T26:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I12@EXEC",
+                "groupId": "T26:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I26@RECEIVER",
+                "groupId": "T26:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I27@RECEIVER",
+                "groupId": "T26:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I28@RECEIVER",
+                "groupId": "T26:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I13@WIDE",
+                "groupId": "T26:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I14@WIDE",
+                "groupId": "T26:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I15@WIDE",
+                "groupId": "T26:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I16@WIDE",
+                "groupId": "T26:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I05@WIDE",
+                "groupId": "T26:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I08@WIDE",
+                "groupId": "T26:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I28@WIDE",
+                "groupId": "T26:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I30@WIDE",
+                "groupId": "T26:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I31@WIDE",
+                "groupId": "T26:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I17@SUPPORT",
+                "groupId": "T26:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I18@SUPPORT",
+                "groupId": "T26:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I19@SUPPORT",
+                "groupId": "T26:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I20@SUPPORT",
+                "groupId": "T26:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I29@SUPPORT",
+                "groupId": "T26:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I30@SUPPORT",
+                "groupId": "T26:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I09@SUPPORT",
+                "groupId": "T26:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I10@SUPPORT",
+                "groupId": "T26:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I21@CENTRAL_REF",
+                "groupId": "T26:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I22@CENTRAL_REF",
+                "groupId": "T26:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I23@CENTRAL_REF",
+                "groupId": "T26:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I18@CENTRAL_REF",
+                "groupId": "T26:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I24@CENTRAL_REF",
+                "groupId": "T26:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I29@CENTRAL_REF",
+                "groupId": "T26:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I30@CENTRAL_REF",
+                "groupId": "T26:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T26:I32@CENTRAL_REF",
+                "groupId": "T26:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "BA",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Structural but not necessarily elite."
+    },
+    {
+      "profile": {
+        "id": "T27",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 184,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I01@INIT",
+                "groupId": "T27:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I03@INIT",
+                "groupId": "T27:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I02@INIT",
+                "groupId": "T27:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I04@INIT",
+                "groupId": "T27:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I25@FIRST_LINE",
+                "groupId": "T27:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I27@FIRST_LINE",
+                "groupId": "T27:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I06@INIT",
+                "groupId": "T27:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I08@INIT",
+                "groupId": "T27:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I05@EXEC",
+                "groupId": "T27:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I07@EXEC",
+                "groupId": "T27:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I08@EXEC",
+                "groupId": "T27:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I10@EXEC",
+                "groupId": "T27:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I09@EXEC",
+                "groupId": "T27:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I11@EXEC",
+                "groupId": "T27:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I12@EXEC",
+                "groupId": "T27:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I26@RECEIVER",
+                "groupId": "T27:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I27@RECEIVER",
+                "groupId": "T27:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I28@RECEIVER",
+                "groupId": "T27:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I13@WIDE",
+                "groupId": "T27:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I14@WIDE",
+                "groupId": "T27:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I15@WIDE",
+                "groupId": "T27:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I16@WIDE",
+                "groupId": "T27:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I05@WIDE",
+                "groupId": "T27:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I08@WIDE",
+                "groupId": "T27:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I28@WIDE",
+                "groupId": "T27:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I30@WIDE",
+                "groupId": "T27:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I31@WIDE",
+                "groupId": "T27:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I17@SUPPORT",
+                "groupId": "T27:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I18@SUPPORT",
+                "groupId": "T27:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I19@SUPPORT",
+                "groupId": "T27:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I20@SUPPORT",
+                "groupId": "T27:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I29@SUPPORT",
+                "groupId": "T27:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T27:I30@SUPPORT",
+                "groupId": "T27:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I09@SUPPORT",
+                "groupId": "T27:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I10@SUPPORT",
+                "groupId": "T27:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I21@CENTRAL_REF",
+                "groupId": "T27:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I22@CENTRAL_REF",
+                "groupId": "T27:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I23@CENTRAL_REF",
+                "groupId": "T27:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I18@CENTRAL_REF",
+                "groupId": "T27:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I24@CENTRAL_REF",
+                "groupId": "T27:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I29@CENTRAL_REF",
+                "groupId": "T27:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I30@CENTRAL_REF",
+                "groupId": "T27:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T27:I32@CENTRAL_REF",
+                "groupId": "T27:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Equal AL/AP functional support."
+    },
+    {
+      "profile": {
+        "id": "T28",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 183,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T28:I01@INIT",
+                "groupId": "T28:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I03@INIT",
+                "groupId": "T28:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T28:I02@INIT",
+                "groupId": "T28:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I04@INIT",
+                "groupId": "T28:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I25@FIRST_LINE",
+                "groupId": "T28:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I27@FIRST_LINE",
+                "groupId": "T28:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I06@INIT",
+                "groupId": "T28:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I08@INIT",
+                "groupId": "T28:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T28:I05@EXEC",
+                "groupId": "T28:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I07@EXEC",
+                "groupId": "T28:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I08@EXEC",
+                "groupId": "T28:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T28:I10@EXEC",
+                "groupId": "T28:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I09@EXEC",
+                "groupId": "T28:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I11@EXEC",
+                "groupId": "T28:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I12@EXEC",
+                "groupId": "T28:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I26@RECEIVER",
+                "groupId": "T28:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I27@RECEIVER",
+                "groupId": "T28:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I28@RECEIVER",
+                "groupId": "T28:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I13@WIDE",
+                "groupId": "T28:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I14@WIDE",
+                "groupId": "T28:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I15@WIDE",
+                "groupId": "T28:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I16@WIDE",
+                "groupId": "T28:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I05@WIDE",
+                "groupId": "T28:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I08@WIDE",
+                "groupId": "T28:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I28@WIDE",
+                "groupId": "T28:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I30@WIDE",
+                "groupId": "T28:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I31@WIDE",
+                "groupId": "T28:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I17@SUPPORT",
+                "groupId": "T28:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I18@SUPPORT",
+                "groupId": "T28:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I19@SUPPORT",
+                "groupId": "T28:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I20@SUPPORT",
+                "groupId": "T28:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I29@SUPPORT",
+                "groupId": "T28:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I30@SUPPORT",
+                "groupId": "T28:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I09@SUPPORT",
+                "groupId": "T28:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I10@SUPPORT",
+                "groupId": "T28:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I21@CENTRAL_REF",
+                "groupId": "T28:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I22@CENTRAL_REF",
+                "groupId": "T28:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I23@CENTRAL_REF",
+                "groupId": "T28:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I18@CENTRAL_REF",
+                "groupId": "T28:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I24@CENTRAL_REF",
+                "groupId": "T28:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I29@CENTRAL_REF",
+                "groupId": "T28:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I30@CENTRAL_REF",
+                "groupId": "T28:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T28:I32@CENTRAL_REF",
+                "groupId": "T28:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Exceptional BA rival remains material."
+    },
+    {
+      "profile": {
+        "id": "T29",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 179,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I01@INIT",
+                "groupId": "T29:I01@INIT",
+                "primaryKey": "I01@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I03@INIT",
+                "groupId": "T29:I03@INIT",
+                "primaryKey": "I03@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I02@INIT",
+                "groupId": "T29:I02@INIT",
+                "primaryKey": "I02@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I04@INIT",
+                "groupId": "T29:I04@INIT",
+                "primaryKey": "I04@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I25@FIRST_LINE",
+                "groupId": "T29:I25@FIRST_LINE",
+                "primaryKey": "I25@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I27@FIRST_LINE",
+                "groupId": "T29:I27@FIRST_LINE",
+                "primaryKey": "I27@FIRST_LINE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I06@INIT",
+                "groupId": "T29:I06@INIT",
+                "primaryKey": "I06@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I08@INIT",
+                "groupId": "T29:I08@INIT",
+                "primaryKey": "I08@INIT"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I05@EXEC",
+                "groupId": "T29:I05@EXEC",
+                "primaryKey": "I05@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I07@EXEC",
+                "groupId": "T29:I07@EXEC",
+                "primaryKey": "I07@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I08@EXEC",
+                "groupId": "T29:I08@EXEC",
+                "primaryKey": "I08@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I10@EXEC",
+                "groupId": "T29:I10@EXEC",
+                "primaryKey": "I10@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I09@EXEC",
+                "groupId": "T29:I09@EXEC",
+                "primaryKey": "I09@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I11@EXEC",
+                "groupId": "T29:I11@EXEC",
+                "primaryKey": "I11@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I12@EXEC",
+                "groupId": "T29:I12@EXEC",
+                "primaryKey": "I12@EXEC"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I26@RECEIVER",
+                "groupId": "T29:I26@RECEIVER",
+                "primaryKey": "I26@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I27@RECEIVER",
+                "groupId": "T29:I27@RECEIVER",
+                "primaryKey": "I27@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I28@RECEIVER",
+                "groupId": "T29:I28@RECEIVER",
+                "primaryKey": "I28@RECEIVER"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I13@WIDE",
+                "groupId": "T29:I13@WIDE",
+                "primaryKey": "I13@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I14@WIDE",
+                "groupId": "T29:I14@WIDE",
+                "primaryKey": "I14@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I15@WIDE",
+                "groupId": "T29:I15@WIDE",
+                "primaryKey": "I15@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I16@WIDE",
+                "groupId": "T29:I16@WIDE",
+                "primaryKey": "I16@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I05@WIDE",
+                "groupId": "T29:I05@WIDE",
+                "primaryKey": "I05@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I08@WIDE",
+                "groupId": "T29:I08@WIDE",
+                "primaryKey": "I08@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I28@WIDE",
+                "groupId": "T29:I28@WIDE",
+                "primaryKey": "I28@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I30@WIDE",
+                "groupId": "T29:I30@WIDE",
+                "primaryKey": "I30@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I31@WIDE",
+                "groupId": "T29:I31@WIDE",
+                "primaryKey": "I31@WIDE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I17@SUPPORT",
+                "groupId": "T29:I17@SUPPORT",
+                "primaryKey": "I17@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T29:I18@SUPPORT",
+                "groupId": "T29:I18@SUPPORT",
+                "primaryKey": "I18@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I19@SUPPORT",
+                "groupId": "T29:I19@SUPPORT",
+                "primaryKey": "I19@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T29:I20@SUPPORT",
+                "groupId": "T29:I20@SUPPORT",
+                "primaryKey": "I20@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I29@SUPPORT",
+                "groupId": "T29:I29@SUPPORT",
+                "primaryKey": "I29@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I30@SUPPORT",
+                "groupId": "T29:I30@SUPPORT",
+                "primaryKey": "I30@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I09@SUPPORT",
+                "groupId": "T29:I09@SUPPORT",
+                "primaryKey": "I09@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I10@SUPPORT",
+                "groupId": "T29:I10@SUPPORT",
+                "primaryKey": "I10@SUPPORT"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T29:I21@CENTRAL_REF",
+                "groupId": "T29:I21@CENTRAL_REF",
+                "primaryKey": "I21@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T29:I22@CENTRAL_REF",
+                "groupId": "T29:I22@CENTRAL_REF",
+                "primaryKey": "I22@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "T29:I23@CENTRAL_REF",
+                "groupId": "T29:I23@CENTRAL_REF",
+                "primaryKey": "I23@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I18@CENTRAL_REF",
+                "groupId": "T29:I18@CENTRAL_REF",
+                "primaryKey": "I18@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I24@CENTRAL_REF",
+                "groupId": "T29:I24@CENTRAL_REF",
+                "primaryKey": "I24@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I29@CENTRAL_REF",
+                "groupId": "T29:I29@CENTRAL_REF",
+                "primaryKey": "I29@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I30@CENTRAL_REF",
+                "groupId": "T29:I30@CENTRAL_REF",
+                "primaryKey": "I30@CENTRAL_REF"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "T29:I32@CENTRAL_REF",
+                "groupId": "T29:I32@CENTRAL_REF",
+                "primaryKey": "I32@CENTRAL_REF"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "REVIEW_REQUIRED",
+      "assumptions": "Controlled synthetic: all unlisted roles documented absent in fictional adequate sample.",
+      "note": "Excluded P has strong independent evidence despite viable AP; not forced replacement."
     }
   ],
   "properties": [
