@@ -76,9 +76,9 @@ export function assignPosition(profile,expert,deps){
    if(e.state!=="BLOCKED_PROPOSAL"&&!e.reasons.length)e.state="PENDING_RATIFICATION";
   }
  }
- const proposed=out.expert.positions,comp=v.proposedPositions;
+ const proposed=Array.isArray(out.expert.positions)?out.expert.positions:[],comp=v.proposedPositions;
  out.comparison={expertVsComputational:!expert?"NOT_REQUESTED":!comp.length?"COMPUTATIONAL_ABSTENTION":v.complete?(same(proposed,comp)?"AGREE_COMPLETE":"DISAGREE_COMPLETE"):(same(proposed.slice(0,comp.length),comp)?"AGREE_PREFIX":"DISAGREE_PREFIX"),protectedVsExpert:!out.protectedField||!expert?"NOT_COMPARABLE":same(out.protectedField.positions,proposed)?"MATCH":"CONFLICT",protectedVsComputational:!out.protectedField||!comp.length?"NOT_COMPARABLE":v.complete?(same(out.protectedField.positions,comp)?"MATCH":"CONFLICT"):(same(out.protectedField.positions.slice(0,comp.length),comp)?"MATCH_PREFIX":"CONFLICT")};
- if(out.protectedField){const invalid=out.protectedField.positions.some(p=>s.candidates.find(c=>c.position===p)?.grade==="X");out.status=invalid||Object.values(out.comparison).includes("CONFLICT")?"PROTECTED_FIELD_CONFLICT":"PROTECTED_FIELD_RETAINED";out.f3={state:"APPROVED_POSITION_FIELD_ONLY",positions:out.protectedField.positions,archetypePrefixes:[out.protectedField.positions[0]+"-"]};}
+ if(out.protectedField){const invalid=out.protectedField.positions.some(p=>s.candidates.find(c=>c.position===p)?.grade==="X");out.status=invalid||Object.values(out.comparison).includes("CONFLICT")?"PROTECTED_FIELD_CONFLICT":"PROTECTED_FIELD_RETAINED";if(out.status!=="PROTECTED_FIELD_CONFLICT")out.f3={state:"APPROVED_POSITION_FIELD_ONLY",positions:out.protectedField.positions,archetypePrefixes:[out.protectedField.positions[0]+"-"]};}
  else if(out.comparison.expertVsComputational.startsWith("DISAGREE"))out.status="CHANNEL_DISAGREEMENT";
  else if(out.expert.state==="BLOCKED_PROPOSAL")out.status="REVIEW_REQUIRED";
  else if(out.expert.state==="PENDING_RATIFICATION"){out.status="EXPERT_PENDING_RATIFICATION";out.f3={state:"PROVISIONAL_BRANCH_ONLY",positions:proposed,archetypePrefixes:[proposed[0]+"-"]};}
