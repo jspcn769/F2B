@@ -46,12 +46,16 @@
         "DEC-046",
         "DEC-047",
         "DEC-048",
-        "DEC-049"
+        "DEC-049",
+        "DEC-050",
+        "DEC-051",
+        "DEC-052",
+        "DEC-053"
       ],
       "status": "PARTIAL",
-      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes funcionals sense dependència de xA. Puntuació, evidència excepcional i sostenibilitat de posicions alternatives pendents F2.4–2.5. No tancar fins contrast F2.6.",
+      "disposition": "DEC-041 aprova franges BA: <197 N, 197–<203 E, >=203 R; cap exclusió absoluta. DEC-044 aprova procediment d'excepció; DEC-046–049 concreten indicadors i rutes sense dependència de xA; DEC-050–053 aproven puntuació, ajust físic i revisió. Evidència de sostenibilitat d'alternatives pendent F2.5 i contrast F2.6.",
       "owner": "F2",
-      "exit": "Validar puntuació i polivalència de BA alts amb casos sintètics i camps explícitament aprovats, no conversions antigues."
+      "exit": "Validar sostenibilitat i contrast independent de BA alts a F2.5–2.6; no usar conversions no validades."
     },
     {
       "id": "C04",
