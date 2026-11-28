@@ -18,11 +18,13 @@ Cinc posicions amb regles consistents, intervals i unitats explícits, criteris 
 ## Seguiment 2.1–2.7
 | Bloc | Estat |
 |---|---|
-| 2.1 | DRAFT_DOCUMENTED — [identitats](POSITION_IDENTITIES.md), [JSON](position-identities.json), [casos](phase-02-1-cases.json) |
-| 2.2 | READY — matriu física |
-| 2.3 | PENDING |
+| 2.1 | APPROVED (DEC-040) — [identitats](POSITION_IDENTITIES.md), [JSON](position-identities.json), [casos](phase-02-1-cases.json) |
+| 2.2 | REVIEW_REQUIRED — [especificació](PHYSICAL_VIABILITY.md), [matriu](physical-matrix.json), [auditoria](phase-02-2-audit.json) |
+| 2.3 | PENDING — després de ratificar F2.2 |
 | 2.4 | PENDING |
 | 2.5 | PENDING |
 | 2.6 | PENDING |
 | 2.7 | PENDING |
-No s'han fixat llindars ni ponderacions. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
+Llindars F2.2 candidats, no aprovats; sense ponderacions. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
+
+F2.2: 324 participacions, 594 assignacions, 65 E/R, cap X; 31 assignacions de 18 camps confirmats, una R (Pablo Hernández AL secundari) preservada. C02/C03/C10/G04 pendents ratificació. No recalibratge.
