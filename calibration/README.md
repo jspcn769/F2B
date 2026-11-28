@@ -83,3 +83,9 @@ A34-01–04 aprovats DEC-081–084; G01 resolt per reconstrucció ratificada, or
 
 ## F3.5 · Matriu d'encaix 1.0-RC1 — REVIEW_REQUIRED
 [Matriu](phase-03-5-fit.json) · [Especificació](ARCHETYPE_FIT.md) · [Auditoria](phase-03-5-audit.json) · [Revisió](phase-03-5-review.json). 75 files, 2 originals preservades, 73 reconstruïdes; 718 relacions, 35 codis, M2 exclòs. 60/30/10 candidat, mitjanes per grup, intervals i cobertura amb desconeguts. 10/10 controls estructurals i 8/8 proves aritmètiques; 52 parelles, 74 signatures, 1 coincidència completa AP-14/P-13. A35-01–04 pendents; G02 pendent de ratificació; F3.6 PENDING. No classificador, validació empírica ni modificació de catàlegs, fitxes, HTML o main.
+
+## F3.5 · Tancament aprovat
+DEC-085–088, G02 resolt per reconstrucció ratificada; F3.5 CLOSED.
+
+## F3.6 · Tancament tècnic amb deute — 2026-11-28
+[Contracte](ARCHETYPE_ASSIGNMENT.md) · [Resultats](phase-03-6-results.json) · [Revisió](phase-03-6-review.json) · [Entrada F3.7](phase-03-7-entry.md). DEC-089 autoritzat per l'usuari. 192/192 proves sintètiques adaptades, 9/9 combinacions de sensibilitat (675 execucions), 14/14 pins. F3.6 CLOSED_WITH_TRACKED_DEBT; F3.7 READY. D36-01–04 i D26-01–06 oberts, C03 PARTIAL; Node i integració F2 end-to-end pendents F3.7; cap validació empírica ni publicació.
