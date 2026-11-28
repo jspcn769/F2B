@@ -49,7 +49,7 @@
     },
     {
       "name": "6.3 dossiers",
-      "status": "READY"
+      "status": "IN_PROGRESS"
     },
     {
       "name": "6.4 labels",
@@ -113,5 +113,13 @@
       "calibration/GOLDEN_DATASET_PLAN.md": "b35cb397a0de4d4fe82b029ac821e918ce604b5d"
     },
     "scope": "Dimensionament orientatiu subjecte F6.2; autorització F6.1, no recollida massiva ni etiquetatge"
+  },
+  "f63Pilot": {
+    "lot": "L01",
+    "status": "REVIEW_REQUIRED_PARTIAL",
+    "results": "calibration/phase-06-3-l01-results.json",
+    "selected": 24,
+    "fullDossiersReady": 0,
+    "reviewBeforeScaling": true
   }
 }

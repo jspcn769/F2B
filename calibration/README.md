@@ -188,3 +188,6 @@ DEC-153–156; 10 lliurables verificats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 REA
 
 ## F6.2 · Tancament aprovat 2026-11-29
 DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (només primer lot de 24). [Revisió](phase-06-2-review.json) · [Entrada F6.3](phase-06-3-entry.md). Holdout candidat en quarantena; 24 deutes oberts; sense labels ni prediccions.
+
+## F6.3 · Lot experimental L01 — REVIEW_REQUIRED_PARTIAL
+[Informe](GOLDEN_DATASET_PILOT_L01.md) · [Resultats](phase-06-3-l01-results.json). 24/24 expedients amb evidència inicial parcial, 0 complets; 60 registres de font, 13/13 controls JS. F6.3 IN_PROGRESS; no etiquetatge, prediccions, holdout ni escalar fins revisió. No temps individual instrumentat ni validació empírica.

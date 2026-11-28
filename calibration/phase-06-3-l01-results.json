@@ -1,0 +1,148 @@
+{
+  "phase": "6.3",
+  "lot": "L01",
+  "status": "REVIEW_REQUIRED_PARTIAL",
+  "date": "2026-11-29",
+  "baseCommit": "3c70b1a95fd8e64b5c79309d8157d7c215fea21e",
+  "sourcePins": {
+    "calibration/golden-dataset/manifests/sample-dossiers.jsonl": "10a8ffb3b2a1708829896cef73a745e69fdc7b94",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef"
+  },
+  "stats": {
+    "selected": 24,
+    "documentaryEvidenceAcquired": 24,
+    "fullDossiersReady": 0,
+    "partialDossiers": 24,
+    "sourceRecords": 60,
+    "distinctUrls": 57,
+    "twoOrMorePublishers": 23,
+    "twoOrMoreSourceCategories": 21,
+    "sourceIndependenceEstablished": 0,
+    "physicalHeightVerified": 0,
+    "physicalWeightVerified": 0,
+    "birthDateVerified": 3,
+    "exploratoryTranslations": 11,
+    "labels": 0,
+    "predictions": 0,
+    "holdoutInvestigated": 0,
+    "reservesUsed": 0,
+    "checksPassed": 13,
+    "checksTotal": 13
+  },
+  "checks": [
+    {
+      "id": "exact_24",
+      "pass": true
+    },
+    {
+      "id": "exact_order",
+      "pass": true
+    },
+    {
+      "id": "development_only",
+      "pass": true
+    },
+    {
+      "id": "unique_ids",
+      "pass": true
+    },
+    {
+      "id": "all_sources_link",
+      "pass": true
+    },
+    {
+      "id": "all_source_ids_unique",
+      "pass": true
+    },
+    {
+      "id": "no_labels",
+      "pass": true
+    },
+    {
+      "id": "no_predictions",
+      "pass": true
+    },
+    {
+      "id": "no_imputed_physical",
+      "pass": true
+    },
+    {
+      "id": "no_holdout",
+      "pass": true
+    },
+    {
+      "id": "no_replacements",
+      "pass": true
+    },
+    {
+      "id": "no_prospective",
+      "pass": true
+    },
+    {
+      "id": "no_freeze",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Web search excerpts and selected opened pages, not complete source review; exact per-case search-pass count and elapsed minutes not instrumented",
+    "24 initial records, none ready for freeze or labels; physical data incomplete; dates/publication and canonical links unresolved",
+    "Distinct publishers/categories are not proof of independent data production",
+    "No direct match video observation, no F2B ratings or predictions, no Node execution, no debt closed"
+  ],
+  "issues": [
+    {
+      "id": "F63-L01-I01",
+      "dossiers": [
+        "GD-G135-01"
+      ],
+      "issue": "CM hint versus AM and DM evidence; retain competing roles"
+    },
+    {
+      "id": "F63-L01-I02",
+      "dossiers": [
+        "GD-G130-01",
+        "GD-G133-01",
+        "GD-G116-01"
+      ],
+      "issue": "Assist/minutes/appearance denominators differ; retain source-specific figures"
+    },
+    {
+      "id": "F63-L01-I03",
+      "dossiers": [
+        "GD-G109-01"
+      ],
+      "issue": "Only one publisher/family; additional archive needed"
+    },
+    {
+      "id": "F63-L01-I04",
+      "dossiers": [
+        "GD-G110-01",
+        "GD-G111-01",
+        "GD-G112-01",
+        "GD-G113-01",
+        "GD-G114-01",
+        "GD-G115-01",
+        "GD-G116-01",
+        "GD-G117-01",
+        "GD-G118-01",
+        "GD-G134-01",
+        "GD-G119-01",
+        "GD-G135-01",
+        "GD-G129-01",
+        "GD-G132-01",
+        "GD-G128-01",
+        "GD-G133-01",
+        "GD-G130-01",
+        "GD-G109-01",
+        "GD-G131-01",
+        "GD-G121-01",
+        "GD-G120-01",
+        "GD-G123-01",
+        "GD-G122-01",
+        "GD-G125-01"
+      ],
+      "issue": "Exact stage boundaries, physical measurements, canonical identities, representative mechanisms incomplete"
+    }
+  ],
+  "next": "Complete targeted source review of this lot and measure work/cost before expanding; no automatic F6.4"
+}
