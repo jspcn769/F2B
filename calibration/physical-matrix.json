@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.2",
-  "status": "PARTIALLY_APPROVED",
+  "status": "APPROVED",
   "sources": [
     "DEC-002",
     "DEC-003",
@@ -14,7 +14,9 @@
     "docs/POSITION_MATRIX.md (historic)",
     "DEC-041",
     "DEC-042",
-    "DEC-043"
+    "DEC-043",
+    "DEC-044",
+    "DEC-045"
   ],
   "units": {
     "canonicalInput": "real cm",
@@ -251,12 +253,12 @@
       "endurance and sustained role"
     ],
     "unknown": "Never fabricate; distinguish missing from weak. Weight absence does not change height grade but prevents final evaluation of required physical fields.",
-    "heightUncertainty": "Evaluate all intersected grades using source-supported interval; if different grades, record candidates and REVIEW_REQUIRED; if entirely below P threshold then X candidate; if entirely within one grade retain with measurement uncertainty. No rounding."
+    "heightUncertainty": "Evaluate all intersected grades using source-supported interval; if different grades, record candidates and REVIEW_REQUIRED; if entirely below P threshold then X; if entirely within one grade retain with measurement uncertainty. No rounding."
   },
   "exceptionPolicy": {
     "E": "Record season-specific function, physical mechanism, evidence against competing positions, review decision.",
     "R": "Same as E plus corroborating independent evidence where possible; if unavailable keep REVIEW_REQUIRED, not automatic exclusion.",
-    "X": "After approval, applies to primary and alternative positions alike; only explicit case-specific canon decision may override.",
+    "X": "Applies to primary and alternative positions alike; only explicit case-specific canon decision may override under F1.",
     "role": "Situational assignments do not create positions; physical grade independent of primary/secondary, role suitability F2.5."
   },
   "pending": [
@@ -280,11 +282,10 @@
     "approved": [
       "F01",
       "F02",
-      "F03"
-    ],
-    "pending": [
+      "F03",
       "F04"
-    ]
+    ],
+    "pending": []
   },
   "rangeStatus": {
     "BA": "APPROVED",
@@ -294,7 +295,8 @@
     "P": "APPROVED"
   },
   "weightPolicyStatus": "APPROVED_SCOPE_F03",
-  "exceptionPolicyStatus": "REVIEW_REQUIRED",
-  "heightUncertaintyPolicyStatus": "REVIEW_REQUIRED",
-  "gradeProcedureStatus": "REVIEW_REQUIRED_F04"
+  "exceptionPolicyStatus": "APPROVED",
+  "heightUncertaintyPolicyStatus": "APPROVED",
+  "gradeProcedureStatus": "APPROVED",
+  "referencePolicy": "reference-policy.json"
 }
