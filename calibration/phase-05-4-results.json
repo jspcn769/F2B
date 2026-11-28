@@ -1,0 +1,7101 @@
+{
+  "execution": "Exact engine and suite in V8; Node CLI not executed",
+  "sources": {
+    "engine": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+    "config": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "weights": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "profiles": "4d3afe9b44c096a887725626b64ef15661d0274b"
+  },
+  "tests": [
+    {
+      "id": "BA-uniform-0",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-uniform-1",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "id": "BA-uniform-2",
+      "pass": true,
+      "actual": 2
+    },
+    {
+      "id": "BA-uniform-3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "BA-uniform-4",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "id": "BA-uniform-5",
+      "pass": true,
+      "actual": 5
+    },
+    {
+      "id": "BA-uniform-6",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "id": "BA-uniform-7",
+      "pass": true,
+      "actual": 7
+    },
+    {
+      "id": "BA-uniform-8",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "BA-uniform-9",
+      "pass": true,
+      "actual": 9
+    },
+    {
+      "id": "BA-uniform-10",
+      "pass": true,
+      "actual": 10
+    },
+    {
+      "id": "BA-uniform-11",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "id": "BA-uniform-12",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "id": "BA-uniform-13",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "id": "BA-uniform-14",
+      "pass": true,
+      "actual": 14
+    },
+    {
+      "id": "BA-uniform-15",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "BA-uniform-16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "BA-uniform-17",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "BA-uniform-18",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "BA-uniform-19",
+      "pass": true,
+      "actual": 19
+    },
+    {
+      "id": "BA-uniform-20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "BA-uniform-21",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "BA-uniform-22",
+      "pass": true,
+      "actual": 22
+    },
+    {
+      "id": "BA-uniform-23",
+      "pass": true,
+      "actual": 23
+    },
+    {
+      "id": "BA-uniform-24",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "BA-uniform-25",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "BA-uniform-26",
+      "pass": true,
+      "actual": 26
+    },
+    {
+      "id": "BA-uniform-27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "BA-uniform-28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "BA-uniform-29",
+      "pass": true,
+      "actual": 29
+    },
+    {
+      "id": "BA-uniform-30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "BA-uniform-31",
+      "pass": true,
+      "actual": 31
+    },
+    {
+      "id": "BA-uniform-32",
+      "pass": true,
+      "actual": 32
+    },
+    {
+      "id": "BA-uniform-33",
+      "pass": true,
+      "actual": 33
+    },
+    {
+      "id": "BA-uniform-34",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "id": "BA-uniform-35",
+      "pass": true,
+      "actual": 35
+    },
+    {
+      "id": "BA-uniform-36",
+      "pass": true,
+      "actual": 36
+    },
+    {
+      "id": "BA-uniform-37",
+      "pass": true,
+      "actual": 37
+    },
+    {
+      "id": "BA-uniform-38",
+      "pass": true,
+      "actual": 38
+    },
+    {
+      "id": "BA-uniform-39",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "BA-uniform-40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "BA-uniform-41",
+      "pass": true,
+      "actual": 41
+    },
+    {
+      "id": "BA-uniform-42",
+      "pass": true,
+      "actual": 42
+    },
+    {
+      "id": "BA-uniform-43",
+      "pass": true,
+      "actual": 43
+    },
+    {
+      "id": "BA-uniform-44",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "id": "BA-uniform-45",
+      "pass": true,
+      "actual": 45
+    },
+    {
+      "id": "BA-uniform-46",
+      "pass": true,
+      "actual": 46
+    },
+    {
+      "id": "BA-uniform-47",
+      "pass": true,
+      "actual": 47
+    },
+    {
+      "id": "BA-uniform-48",
+      "pass": true,
+      "actual": 48
+    },
+    {
+      "id": "BA-uniform-49",
+      "pass": true,
+      "actual": 49
+    },
+    {
+      "id": "BA-uniform-50",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "id": "BA-uniform-51",
+      "pass": true,
+      "actual": 51
+    },
+    {
+      "id": "BA-uniform-52",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "BA-uniform-53",
+      "pass": true,
+      "actual": 53
+    },
+    {
+      "id": "BA-uniform-54",
+      "pass": true,
+      "actual": 54
+    },
+    {
+      "id": "BA-uniform-55",
+      "pass": true,
+      "actual": 55
+    },
+    {
+      "id": "BA-uniform-56",
+      "pass": true,
+      "actual": 56
+    },
+    {
+      "id": "BA-uniform-57",
+      "pass": true,
+      "actual": 57
+    },
+    {
+      "id": "BA-uniform-58",
+      "pass": true,
+      "actual": 58
+    },
+    {
+      "id": "BA-uniform-59",
+      "pass": true,
+      "actual": 59
+    },
+    {
+      "id": "BA-uniform-60",
+      "pass": true,
+      "actual": 60
+    },
+    {
+      "id": "BA-uniform-61",
+      "pass": true,
+      "actual": 61
+    },
+    {
+      "id": "BA-uniform-62",
+      "pass": true,
+      "actual": 62
+    },
+    {
+      "id": "BA-uniform-63",
+      "pass": true,
+      "actual": 64
+    },
+    {
+      "id": "BA-uniform-64",
+      "pass": true,
+      "actual": 65
+    },
+    {
+      "id": "BA-uniform-65",
+      "pass": true,
+      "actual": 66
+    },
+    {
+      "id": "BA-uniform-66",
+      "pass": true,
+      "actual": 67
+    },
+    {
+      "id": "BA-uniform-67",
+      "pass": true,
+      "actual": 68
+    },
+    {
+      "id": "BA-uniform-68",
+      "pass": true,
+      "actual": 70
+    },
+    {
+      "id": "BA-uniform-69",
+      "pass": true,
+      "actual": 71
+    },
+    {
+      "id": "BA-uniform-70",
+      "pass": true,
+      "actual": 72
+    },
+    {
+      "id": "BA-uniform-71",
+      "pass": true,
+      "actual": 73
+    },
+    {
+      "id": "BA-uniform-72",
+      "pass": true,
+      "actual": 75
+    },
+    {
+      "id": "BA-uniform-73",
+      "pass": true,
+      "actual": 76
+    },
+    {
+      "id": "BA-uniform-74",
+      "pass": true,
+      "actual": 77
+    },
+    {
+      "id": "BA-uniform-75",
+      "pass": true,
+      "actual": 79
+    },
+    {
+      "id": "BA-uniform-76",
+      "pass": true,
+      "actual": 80
+    },
+    {
+      "id": "BA-uniform-77",
+      "pass": true,
+      "actual": 81
+    },
+    {
+      "id": "BA-uniform-78",
+      "pass": true,
+      "actual": 82
+    },
+    {
+      "id": "BA-uniform-79",
+      "pass": true,
+      "actual": 84
+    },
+    {
+      "id": "BA-uniform-80",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "BA-uniform-81",
+      "pass": true,
+      "actual": 86
+    },
+    {
+      "id": "BA-uniform-82",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "BA-uniform-83",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "BA-uniform-84",
+      "pass": true,
+      "actual": 88
+    },
+    {
+      "id": "BA-uniform-85",
+      "pass": true,
+      "actual": 89
+    },
+    {
+      "id": "BA-uniform-86",
+      "pass": true,
+      "actual": 90
+    },
+    {
+      "id": "BA-uniform-87",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "BA-uniform-88",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "BA-uniform-89",
+      "pass": true,
+      "actual": 92
+    },
+    {
+      "id": "BA-uniform-90",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "BA-uniform-91",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "BA-uniform-92",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "BA-uniform-93",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "BA-uniform-94",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "BA-uniform-95",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-uniform-96",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-uniform-97",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-uniform-98",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-uniform-99",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "BA-monotone-S1",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-interval-S1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S1",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "BA-monotone-S2",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-interval-S2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S2",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "BA-monotone-S3",
+      "pass": true,
+      "actual": 0.48499999999999943
+    },
+    {
+      "id": "BA-interval-S3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S3",
+      "pass": true,
+      "actual": 0.9515
+    },
+    {
+      "id": "BA-monotone-S4",
+      "pass": true,
+      "actual": 0.19400000000000261
+    },
+    {
+      "id": "BA-interval-S4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S4",
+      "pass": true,
+      "actual": 0.9806
+    },
+    {
+      "id": "BA-monotone-S5",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "BA-interval-S5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S5",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "BA-monotone-S6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-interval-S6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-S6",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "BA-monotone-F1",
+      "pass": true,
+      "actual": 0.5829999999999984
+    },
+    {
+      "id": "BA-interval-F1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F1",
+      "pass": true,
+      "actual": 0.9417
+    },
+    {
+      "id": "BA-monotone-F2",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-interval-F2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F2",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "BA-monotone-F3",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "BA-interval-F3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F3",
+      "pass": true,
+      "actual": 0.9951
+    },
+    {
+      "id": "BA-monotone-F4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-interval-F4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F4",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "BA-monotone-F5",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "BA-interval-F5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F5",
+      "pass": true,
+      "actual": 0.9976
+    },
+    {
+      "id": "BA-monotone-F6",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "BA-interval-F6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F6",
+      "pass": true,
+      "actual": 0.9976
+    },
+    {
+      "id": "BA-monotone-F7",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-interval-F7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-F7",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "BA-monotone-C1",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "BA-interval-C1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C1",
+      "pass": true,
+      "actual": 0.9369
+    },
+    {
+      "id": "BA-monotone-C2",
+      "pass": true,
+      "actual": 0.6800000000000068
+    },
+    {
+      "id": "BA-interval-C2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C2",
+      "pass": true,
+      "actual": 0.932
+    },
+    {
+      "id": "BA-monotone-C3",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-interval-C3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C3",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "BA-monotone-C4",
+      "pass": true,
+      "actual": 0.6800000000000068
+    },
+    {
+      "id": "BA-interval-C4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C4",
+      "pass": true,
+      "actual": 0.932
+    },
+    {
+      "id": "BA-monotone-C5",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "BA-interval-C5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C5",
+      "pass": true,
+      "actual": 0.9369
+    },
+    {
+      "id": "BA-monotone-C6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-interval-C6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-C6",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "BA-monotone-D1",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-interval-D1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D1",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "BA-monotone-D2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "BA-interval-D2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D2",
+      "pass": true,
+      "actual": 0.9466
+    },
+    {
+      "id": "BA-monotone-D3",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-interval-D3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D3",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "BA-monotone-D4",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "BA-interval-D4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D4",
+      "pass": true,
+      "actual": 0.9951
+    },
+    {
+      "id": "BA-monotone-D5",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-interval-D5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D5",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "BA-monotone-D6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-interval-D6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D6",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "BA-monotone-D7",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-interval-D7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-D7",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "BA-monotone-R1",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "BA-interval-R1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-R1",
+      "pass": true,
+      "actual": 0.9927
+    },
+    {
+      "id": "BA-monotone-R2",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "BA-interval-R2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-R2",
+      "pass": true,
+      "actual": 0.9879
+    },
+    {
+      "id": "BA-monotone-A1",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-interval-A1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A1",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "BA-monotone-A2",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "BA-interval-A2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A2",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "BA-monotone-A3",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "BA-interval-A3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A3",
+      "pass": true,
+      "actual": 0.9879
+    },
+    {
+      "id": "BA-monotone-A4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-interval-A4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A4",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "BA-monotone-A5",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-interval-A5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A5",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "BA-monotone-A6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "BA-interval-A6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-A6",
+      "pass": true,
+      "actual": 0.983
+    },
+    {
+      "id": "BA-monotone-M1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-interval-M1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "BA-missing-M1",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "BA-separation",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "BA-primary",
+      "pass": true,
+      "actual": "BA"
+    },
+    {
+      "id": "ES-uniform-0",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-uniform-1",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "id": "ES-uniform-2",
+      "pass": true,
+      "actual": 2
+    },
+    {
+      "id": "ES-uniform-3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "ES-uniform-4",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "id": "ES-uniform-5",
+      "pass": true,
+      "actual": 5
+    },
+    {
+      "id": "ES-uniform-6",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "id": "ES-uniform-7",
+      "pass": true,
+      "actual": 7
+    },
+    {
+      "id": "ES-uniform-8",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "ES-uniform-9",
+      "pass": true,
+      "actual": 9
+    },
+    {
+      "id": "ES-uniform-10",
+      "pass": true,
+      "actual": 10
+    },
+    {
+      "id": "ES-uniform-11",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "id": "ES-uniform-12",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "id": "ES-uniform-13",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "id": "ES-uniform-14",
+      "pass": true,
+      "actual": 14
+    },
+    {
+      "id": "ES-uniform-15",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "ES-uniform-16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "ES-uniform-17",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "ES-uniform-18",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "ES-uniform-19",
+      "pass": true,
+      "actual": 19
+    },
+    {
+      "id": "ES-uniform-20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "ES-uniform-21",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "ES-uniform-22",
+      "pass": true,
+      "actual": 22
+    },
+    {
+      "id": "ES-uniform-23",
+      "pass": true,
+      "actual": 23
+    },
+    {
+      "id": "ES-uniform-24",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "ES-uniform-25",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "ES-uniform-26",
+      "pass": true,
+      "actual": 26
+    },
+    {
+      "id": "ES-uniform-27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "ES-uniform-28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "ES-uniform-29",
+      "pass": true,
+      "actual": 29
+    },
+    {
+      "id": "ES-uniform-30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "ES-uniform-31",
+      "pass": true,
+      "actual": 31
+    },
+    {
+      "id": "ES-uniform-32",
+      "pass": true,
+      "actual": 32
+    },
+    {
+      "id": "ES-uniform-33",
+      "pass": true,
+      "actual": 33
+    },
+    {
+      "id": "ES-uniform-34",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "id": "ES-uniform-35",
+      "pass": true,
+      "actual": 35
+    },
+    {
+      "id": "ES-uniform-36",
+      "pass": true,
+      "actual": 36
+    },
+    {
+      "id": "ES-uniform-37",
+      "pass": true,
+      "actual": 37
+    },
+    {
+      "id": "ES-uniform-38",
+      "pass": true,
+      "actual": 38
+    },
+    {
+      "id": "ES-uniform-39",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "ES-uniform-40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "ES-uniform-41",
+      "pass": true,
+      "actual": 41
+    },
+    {
+      "id": "ES-uniform-42",
+      "pass": true,
+      "actual": 42
+    },
+    {
+      "id": "ES-uniform-43",
+      "pass": true,
+      "actual": 43
+    },
+    {
+      "id": "ES-uniform-44",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "id": "ES-uniform-45",
+      "pass": true,
+      "actual": 45
+    },
+    {
+      "id": "ES-uniform-46",
+      "pass": true,
+      "actual": 46
+    },
+    {
+      "id": "ES-uniform-47",
+      "pass": true,
+      "actual": 47
+    },
+    {
+      "id": "ES-uniform-48",
+      "pass": true,
+      "actual": 48
+    },
+    {
+      "id": "ES-uniform-49",
+      "pass": true,
+      "actual": 49
+    },
+    {
+      "id": "ES-uniform-50",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "id": "ES-uniform-51",
+      "pass": true,
+      "actual": 51
+    },
+    {
+      "id": "ES-uniform-52",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "ES-uniform-53",
+      "pass": true,
+      "actual": 53
+    },
+    {
+      "id": "ES-uniform-54",
+      "pass": true,
+      "actual": 54
+    },
+    {
+      "id": "ES-uniform-55",
+      "pass": true,
+      "actual": 55
+    },
+    {
+      "id": "ES-uniform-56",
+      "pass": true,
+      "actual": 56
+    },
+    {
+      "id": "ES-uniform-57",
+      "pass": true,
+      "actual": 57
+    },
+    {
+      "id": "ES-uniform-58",
+      "pass": true,
+      "actual": 58
+    },
+    {
+      "id": "ES-uniform-59",
+      "pass": true,
+      "actual": 59
+    },
+    {
+      "id": "ES-uniform-60",
+      "pass": true,
+      "actual": 60
+    },
+    {
+      "id": "ES-uniform-61",
+      "pass": true,
+      "actual": 61
+    },
+    {
+      "id": "ES-uniform-62",
+      "pass": true,
+      "actual": 62
+    },
+    {
+      "id": "ES-uniform-63",
+      "pass": true,
+      "actual": 64
+    },
+    {
+      "id": "ES-uniform-64",
+      "pass": true,
+      "actual": 65
+    },
+    {
+      "id": "ES-uniform-65",
+      "pass": true,
+      "actual": 66
+    },
+    {
+      "id": "ES-uniform-66",
+      "pass": true,
+      "actual": 67
+    },
+    {
+      "id": "ES-uniform-67",
+      "pass": true,
+      "actual": 68
+    },
+    {
+      "id": "ES-uniform-68",
+      "pass": true,
+      "actual": 70
+    },
+    {
+      "id": "ES-uniform-69",
+      "pass": true,
+      "actual": 71
+    },
+    {
+      "id": "ES-uniform-70",
+      "pass": true,
+      "actual": 72
+    },
+    {
+      "id": "ES-uniform-71",
+      "pass": true,
+      "actual": 73
+    },
+    {
+      "id": "ES-uniform-72",
+      "pass": true,
+      "actual": 75
+    },
+    {
+      "id": "ES-uniform-73",
+      "pass": true,
+      "actual": 76
+    },
+    {
+      "id": "ES-uniform-74",
+      "pass": true,
+      "actual": 77
+    },
+    {
+      "id": "ES-uniform-75",
+      "pass": true,
+      "actual": 79
+    },
+    {
+      "id": "ES-uniform-76",
+      "pass": true,
+      "actual": 80
+    },
+    {
+      "id": "ES-uniform-77",
+      "pass": true,
+      "actual": 81
+    },
+    {
+      "id": "ES-uniform-78",
+      "pass": true,
+      "actual": 82
+    },
+    {
+      "id": "ES-uniform-79",
+      "pass": true,
+      "actual": 84
+    },
+    {
+      "id": "ES-uniform-80",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "ES-uniform-81",
+      "pass": true,
+      "actual": 86
+    },
+    {
+      "id": "ES-uniform-82",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "ES-uniform-83",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "ES-uniform-84",
+      "pass": true,
+      "actual": 88
+    },
+    {
+      "id": "ES-uniform-85",
+      "pass": true,
+      "actual": 89
+    },
+    {
+      "id": "ES-uniform-86",
+      "pass": true,
+      "actual": 90
+    },
+    {
+      "id": "ES-uniform-87",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "ES-uniform-88",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "ES-uniform-89",
+      "pass": true,
+      "actual": 92
+    },
+    {
+      "id": "ES-uniform-90",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "ES-uniform-91",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "ES-uniform-92",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "ES-uniform-93",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "ES-uniform-94",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "ES-uniform-95",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-uniform-96",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-uniform-97",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-uniform-98",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-uniform-99",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "ES-monotone-S1",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-interval-S1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S1",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "ES-monotone-S2",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-interval-S2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S2",
+      "pass": true,
+      "actual": 0.9563
+    },
+    {
+      "id": "ES-monotone-S3",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "ES-interval-S3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S3",
+      "pass": true,
+      "actual": 0.9369
+    },
+    {
+      "id": "ES-monotone-S4",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "ES-interval-S4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S4",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "ES-monotone-S5",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-interval-S5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S5",
+      "pass": true,
+      "actual": 0.9563
+    },
+    {
+      "id": "ES-monotone-S6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-interval-S6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-S6",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "ES-monotone-F1",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "ES-interval-F1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F1",
+      "pass": true,
+      "actual": 0.9369
+    },
+    {
+      "id": "ES-monotone-F2",
+      "pass": true,
+      "actual": 0.19400000000000261
+    },
+    {
+      "id": "ES-interval-F2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F2",
+      "pass": true,
+      "actual": 0.9806
+    },
+    {
+      "id": "ES-monotone-F3",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "ES-interval-F3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F3",
+      "pass": true,
+      "actual": 0.9927
+    },
+    {
+      "id": "ES-monotone-F4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "ES-interval-F4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F4",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "ES-monotone-F5",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "ES-interval-F5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F5",
+      "pass": true,
+      "actual": 0.9976
+    },
+    {
+      "id": "ES-monotone-F6",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "ES-interval-F6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F6",
+      "pass": true,
+      "actual": 0.9951
+    },
+    {
+      "id": "ES-monotone-F7",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-interval-F7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-F7",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "ES-monotone-C1",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-interval-C1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C1",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "ES-monotone-C2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "ES-interval-C2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C2",
+      "pass": true,
+      "actual": 0.9466
+    },
+    {
+      "id": "ES-monotone-C3",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-interval-C3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C3",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "ES-monotone-C4",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-interval-C4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C4",
+      "pass": true,
+      "actual": 0.9563
+    },
+    {
+      "id": "ES-monotone-C5",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-interval-C5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C5",
+      "pass": true,
+      "actual": 0.966
+    },
+    {
+      "id": "ES-monotone-C6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-C6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-C6",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-monotone-D1",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "ES-interval-D1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D1",
+      "pass": true,
+      "actual": 0.9879
+    },
+    {
+      "id": "ES-monotone-D2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "ES-interval-D2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D2",
+      "pass": true,
+      "actual": 0.9466
+    },
+    {
+      "id": "ES-monotone-D3",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-D3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D3",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-monotone-D4",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "ES-interval-D4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D4",
+      "pass": true,
+      "actual": 0.9927
+    },
+    {
+      "id": "ES-monotone-D5",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-D5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D5",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-monotone-D6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-D6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D6",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-monotone-D7",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "ES-interval-D7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-D7",
+      "pass": true,
+      "actual": 0.9757
+    },
+    {
+      "id": "ES-monotone-R1",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "ES-interval-R1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-R1",
+      "pass": true,
+      "actual": 0.9903
+    },
+    {
+      "id": "ES-monotone-R2",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-interval-R2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-R2",
+      "pass": true,
+      "actual": 0.9854
+    },
+    {
+      "id": "ES-monotone-A1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-A1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A1",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-monotone-A2",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-interval-A2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A2",
+      "pass": true,
+      "actual": 0.9612
+    },
+    {
+      "id": "ES-monotone-A3",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-interval-A3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A3",
+      "pass": true,
+      "actual": 0.9854
+    },
+    {
+      "id": "ES-monotone-A4",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-interval-A4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A4",
+      "pass": true,
+      "actual": 0.9854
+    },
+    {
+      "id": "ES-monotone-A5",
+      "pass": true,
+      "actual": 0.2189999999999941
+    },
+    {
+      "id": "ES-interval-A5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A5",
+      "pass": true,
+      "actual": 0.9781
+    },
+    {
+      "id": "ES-monotone-A6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "ES-interval-A6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-A6",
+      "pass": true,
+      "actual": 0.983
+    },
+    {
+      "id": "ES-monotone-M1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-interval-M1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "ES-missing-M1",
+      "pass": true,
+      "actual": 0.9709
+    },
+    {
+      "id": "ES-separation",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "ES-primary",
+      "pass": true,
+      "actual": "ES"
+    },
+    {
+      "id": "AL-uniform-0",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-uniform-1",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "id": "AL-uniform-2",
+      "pass": true,
+      "actual": 2
+    },
+    {
+      "id": "AL-uniform-3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "AL-uniform-4",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "id": "AL-uniform-5",
+      "pass": true,
+      "actual": 5
+    },
+    {
+      "id": "AL-uniform-6",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "id": "AL-uniform-7",
+      "pass": true,
+      "actual": 7
+    },
+    {
+      "id": "AL-uniform-8",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "AL-uniform-9",
+      "pass": true,
+      "actual": 9
+    },
+    {
+      "id": "AL-uniform-10",
+      "pass": true,
+      "actual": 10
+    },
+    {
+      "id": "AL-uniform-11",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "id": "AL-uniform-12",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "id": "AL-uniform-13",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "id": "AL-uniform-14",
+      "pass": true,
+      "actual": 14
+    },
+    {
+      "id": "AL-uniform-15",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "AL-uniform-16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "AL-uniform-17",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "AL-uniform-18",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "AL-uniform-19",
+      "pass": true,
+      "actual": 19
+    },
+    {
+      "id": "AL-uniform-20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "AL-uniform-21",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "AL-uniform-22",
+      "pass": true,
+      "actual": 22
+    },
+    {
+      "id": "AL-uniform-23",
+      "pass": true,
+      "actual": 23
+    },
+    {
+      "id": "AL-uniform-24",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "AL-uniform-25",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "AL-uniform-26",
+      "pass": true,
+      "actual": 26
+    },
+    {
+      "id": "AL-uniform-27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "AL-uniform-28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "AL-uniform-29",
+      "pass": true,
+      "actual": 29
+    },
+    {
+      "id": "AL-uniform-30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "AL-uniform-31",
+      "pass": true,
+      "actual": 31
+    },
+    {
+      "id": "AL-uniform-32",
+      "pass": true,
+      "actual": 32
+    },
+    {
+      "id": "AL-uniform-33",
+      "pass": true,
+      "actual": 33
+    },
+    {
+      "id": "AL-uniform-34",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "id": "AL-uniform-35",
+      "pass": true,
+      "actual": 35
+    },
+    {
+      "id": "AL-uniform-36",
+      "pass": true,
+      "actual": 36
+    },
+    {
+      "id": "AL-uniform-37",
+      "pass": true,
+      "actual": 37
+    },
+    {
+      "id": "AL-uniform-38",
+      "pass": true,
+      "actual": 38
+    },
+    {
+      "id": "AL-uniform-39",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "AL-uniform-40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "AL-uniform-41",
+      "pass": true,
+      "actual": 41
+    },
+    {
+      "id": "AL-uniform-42",
+      "pass": true,
+      "actual": 42
+    },
+    {
+      "id": "AL-uniform-43",
+      "pass": true,
+      "actual": 43
+    },
+    {
+      "id": "AL-uniform-44",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "id": "AL-uniform-45",
+      "pass": true,
+      "actual": 45
+    },
+    {
+      "id": "AL-uniform-46",
+      "pass": true,
+      "actual": 46
+    },
+    {
+      "id": "AL-uniform-47",
+      "pass": true,
+      "actual": 47
+    },
+    {
+      "id": "AL-uniform-48",
+      "pass": true,
+      "actual": 48
+    },
+    {
+      "id": "AL-uniform-49",
+      "pass": true,
+      "actual": 49
+    },
+    {
+      "id": "AL-uniform-50",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "id": "AL-uniform-51",
+      "pass": true,
+      "actual": 51
+    },
+    {
+      "id": "AL-uniform-52",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "AL-uniform-53",
+      "pass": true,
+      "actual": 53
+    },
+    {
+      "id": "AL-uniform-54",
+      "pass": true,
+      "actual": 54
+    },
+    {
+      "id": "AL-uniform-55",
+      "pass": true,
+      "actual": 55
+    },
+    {
+      "id": "AL-uniform-56",
+      "pass": true,
+      "actual": 56
+    },
+    {
+      "id": "AL-uniform-57",
+      "pass": true,
+      "actual": 57
+    },
+    {
+      "id": "AL-uniform-58",
+      "pass": true,
+      "actual": 58
+    },
+    {
+      "id": "AL-uniform-59",
+      "pass": true,
+      "actual": 59
+    },
+    {
+      "id": "AL-uniform-60",
+      "pass": true,
+      "actual": 60
+    },
+    {
+      "id": "AL-uniform-61",
+      "pass": true,
+      "actual": 61
+    },
+    {
+      "id": "AL-uniform-62",
+      "pass": true,
+      "actual": 62
+    },
+    {
+      "id": "AL-uniform-63",
+      "pass": true,
+      "actual": 64
+    },
+    {
+      "id": "AL-uniform-64",
+      "pass": true,
+      "actual": 65
+    },
+    {
+      "id": "AL-uniform-65",
+      "pass": true,
+      "actual": 66
+    },
+    {
+      "id": "AL-uniform-66",
+      "pass": true,
+      "actual": 67
+    },
+    {
+      "id": "AL-uniform-67",
+      "pass": true,
+      "actual": 68
+    },
+    {
+      "id": "AL-uniform-68",
+      "pass": true,
+      "actual": 70
+    },
+    {
+      "id": "AL-uniform-69",
+      "pass": true,
+      "actual": 71
+    },
+    {
+      "id": "AL-uniform-70",
+      "pass": true,
+      "actual": 72
+    },
+    {
+      "id": "AL-uniform-71",
+      "pass": true,
+      "actual": 73
+    },
+    {
+      "id": "AL-uniform-72",
+      "pass": true,
+      "actual": 75
+    },
+    {
+      "id": "AL-uniform-73",
+      "pass": true,
+      "actual": 76
+    },
+    {
+      "id": "AL-uniform-74",
+      "pass": true,
+      "actual": 77
+    },
+    {
+      "id": "AL-uniform-75",
+      "pass": true,
+      "actual": 79
+    },
+    {
+      "id": "AL-uniform-76",
+      "pass": true,
+      "actual": 80
+    },
+    {
+      "id": "AL-uniform-77",
+      "pass": true,
+      "actual": 81
+    },
+    {
+      "id": "AL-uniform-78",
+      "pass": true,
+      "actual": 82
+    },
+    {
+      "id": "AL-uniform-79",
+      "pass": true,
+      "actual": 84
+    },
+    {
+      "id": "AL-uniform-80",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "AL-uniform-81",
+      "pass": true,
+      "actual": 86
+    },
+    {
+      "id": "AL-uniform-82",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "AL-uniform-83",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "AL-uniform-84",
+      "pass": true,
+      "actual": 88
+    },
+    {
+      "id": "AL-uniform-85",
+      "pass": true,
+      "actual": 89
+    },
+    {
+      "id": "AL-uniform-86",
+      "pass": true,
+      "actual": 90
+    },
+    {
+      "id": "AL-uniform-87",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "AL-uniform-88",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "AL-uniform-89",
+      "pass": true,
+      "actual": 92
+    },
+    {
+      "id": "AL-uniform-90",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "AL-uniform-91",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "AL-uniform-92",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AL-uniform-93",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AL-uniform-94",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AL-uniform-95",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-uniform-96",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-uniform-97",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-uniform-98",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-uniform-99",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AL-monotone-S1",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-interval-S1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S1",
+      "pass": true,
+      "actual": 0.9625
+    },
+    {
+      "id": "AL-monotone-S2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-S2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S2",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-S3",
+      "pass": true,
+      "actual": 0.4680000000000035
+    },
+    {
+      "id": "AL-interval-S3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S3",
+      "pass": true,
+      "actual": 0.9532
+    },
+    {
+      "id": "AL-monotone-S4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-interval-S4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S4",
+      "pass": true,
+      "actual": 0.9813
+    },
+    {
+      "id": "AL-monotone-S5",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-S5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S5",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-S6",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-interval-S6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-S6",
+      "pass": true,
+      "actual": 0.9719
+    },
+    {
+      "id": "AL-monotone-F1",
+      "pass": true,
+      "actual": 0.5150000000000006
+    },
+    {
+      "id": "AL-interval-F1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F1",
+      "pass": true,
+      "actual": 0.9485
+    },
+    {
+      "id": "AL-monotone-F2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-F2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F2",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-F3",
+      "pass": true,
+      "actual": 0.14100000000000534
+    },
+    {
+      "id": "AL-interval-F3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F3",
+      "pass": true,
+      "actual": 0.9859
+    },
+    {
+      "id": "AL-monotone-F4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-interval-F4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F4",
+      "pass": true,
+      "actual": 0.9813
+    },
+    {
+      "id": "AL-monotone-F5",
+      "pass": true,
+      "actual": 0.06999999999999318
+    },
+    {
+      "id": "AL-interval-F5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F5",
+      "pass": true,
+      "actual": 0.993
+    },
+    {
+      "id": "AL-monotone-F6",
+      "pass": true,
+      "actual": 0.09399999999999409
+    },
+    {
+      "id": "AL-interval-F6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F6",
+      "pass": true,
+      "actual": 0.9906
+    },
+    {
+      "id": "AL-monotone-F7",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-F7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-F7",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-C1",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-C1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C1",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-C2",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-interval-C2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C2",
+      "pass": true,
+      "actual": 0.9625
+    },
+    {
+      "id": "AL-monotone-C3",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-interval-C3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C3",
+      "pass": true,
+      "actual": 0.9625
+    },
+    {
+      "id": "AL-monotone-C4",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-C4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C4",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-C5",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-interval-C5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C5",
+      "pass": true,
+      "actual": 0.9719
+    },
+    {
+      "id": "AL-monotone-C6",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-C6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-C6",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-D1",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-D1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D1",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-D2",
+      "pass": true,
+      "actual": 0.4680000000000035
+    },
+    {
+      "id": "AL-interval-D2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D2",
+      "pass": true,
+      "actual": 0.9532
+    },
+    {
+      "id": "AL-monotone-D3",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-D3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D3",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-D4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-interval-D4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D4",
+      "pass": true,
+      "actual": 0.9813
+    },
+    {
+      "id": "AL-monotone-D5",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-interval-D5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D5",
+      "pass": true,
+      "actual": 0.9719
+    },
+    {
+      "id": "AL-monotone-D6",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-interval-D6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D6",
+      "pass": true,
+      "actual": 0.9625
+    },
+    {
+      "id": "AL-monotone-D7",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-D7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-D7",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-R1",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-R1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-R1",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-R2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-R2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-R2",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-A1",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-A1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A1",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-A2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-interval-A2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A2",
+      "pass": true,
+      "actual": 0.9672
+    },
+    {
+      "id": "AL-monotone-A3",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-A3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A3",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-A4",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-interval-A4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A4",
+      "pass": true,
+      "actual": 0.9766
+    },
+    {
+      "id": "AL-monotone-A5",
+      "pass": true,
+      "actual": 0.21099999999999852
+    },
+    {
+      "id": "AL-interval-A5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A5",
+      "pass": true,
+      "actual": 0.9789
+    },
+    {
+      "id": "AL-monotone-A6",
+      "pass": true,
+      "actual": 0.16400000000000148
+    },
+    {
+      "id": "AL-interval-A6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-A6",
+      "pass": true,
+      "actual": 0.9836
+    },
+    {
+      "id": "AL-monotone-M1",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-interval-M1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AL-missing-M1",
+      "pass": true,
+      "actual": 0.9719
+    },
+    {
+      "id": "AL-separation",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "AL-primary",
+      "pass": true,
+      "actual": "AL"
+    },
+    {
+      "id": "AP-uniform-0",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-uniform-1",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "id": "AP-uniform-2",
+      "pass": true,
+      "actual": 2
+    },
+    {
+      "id": "AP-uniform-3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "AP-uniform-4",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "id": "AP-uniform-5",
+      "pass": true,
+      "actual": 5
+    },
+    {
+      "id": "AP-uniform-6",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "id": "AP-uniform-7",
+      "pass": true,
+      "actual": 7
+    },
+    {
+      "id": "AP-uniform-8",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "AP-uniform-9",
+      "pass": true,
+      "actual": 9
+    },
+    {
+      "id": "AP-uniform-10",
+      "pass": true,
+      "actual": 10
+    },
+    {
+      "id": "AP-uniform-11",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "id": "AP-uniform-12",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "id": "AP-uniform-13",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "id": "AP-uniform-14",
+      "pass": true,
+      "actual": 14
+    },
+    {
+      "id": "AP-uniform-15",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "AP-uniform-16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "AP-uniform-17",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "AP-uniform-18",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "AP-uniform-19",
+      "pass": true,
+      "actual": 19
+    },
+    {
+      "id": "AP-uniform-20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "AP-uniform-21",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "AP-uniform-22",
+      "pass": true,
+      "actual": 22
+    },
+    {
+      "id": "AP-uniform-23",
+      "pass": true,
+      "actual": 23
+    },
+    {
+      "id": "AP-uniform-24",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "AP-uniform-25",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "AP-uniform-26",
+      "pass": true,
+      "actual": 26
+    },
+    {
+      "id": "AP-uniform-27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "AP-uniform-28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "AP-uniform-29",
+      "pass": true,
+      "actual": 29
+    },
+    {
+      "id": "AP-uniform-30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "AP-uniform-31",
+      "pass": true,
+      "actual": 31
+    },
+    {
+      "id": "AP-uniform-32",
+      "pass": true,
+      "actual": 32
+    },
+    {
+      "id": "AP-uniform-33",
+      "pass": true,
+      "actual": 33
+    },
+    {
+      "id": "AP-uniform-34",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "id": "AP-uniform-35",
+      "pass": true,
+      "actual": 35
+    },
+    {
+      "id": "AP-uniform-36",
+      "pass": true,
+      "actual": 36
+    },
+    {
+      "id": "AP-uniform-37",
+      "pass": true,
+      "actual": 37
+    },
+    {
+      "id": "AP-uniform-38",
+      "pass": true,
+      "actual": 38
+    },
+    {
+      "id": "AP-uniform-39",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "AP-uniform-40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "AP-uniform-41",
+      "pass": true,
+      "actual": 41
+    },
+    {
+      "id": "AP-uniform-42",
+      "pass": true,
+      "actual": 42
+    },
+    {
+      "id": "AP-uniform-43",
+      "pass": true,
+      "actual": 43
+    },
+    {
+      "id": "AP-uniform-44",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "id": "AP-uniform-45",
+      "pass": true,
+      "actual": 45
+    },
+    {
+      "id": "AP-uniform-46",
+      "pass": true,
+      "actual": 46
+    },
+    {
+      "id": "AP-uniform-47",
+      "pass": true,
+      "actual": 47
+    },
+    {
+      "id": "AP-uniform-48",
+      "pass": true,
+      "actual": 48
+    },
+    {
+      "id": "AP-uniform-49",
+      "pass": true,
+      "actual": 49
+    },
+    {
+      "id": "AP-uniform-50",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "id": "AP-uniform-51",
+      "pass": true,
+      "actual": 51
+    },
+    {
+      "id": "AP-uniform-52",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "AP-uniform-53",
+      "pass": true,
+      "actual": 53
+    },
+    {
+      "id": "AP-uniform-54",
+      "pass": true,
+      "actual": 54
+    },
+    {
+      "id": "AP-uniform-55",
+      "pass": true,
+      "actual": 55
+    },
+    {
+      "id": "AP-uniform-56",
+      "pass": true,
+      "actual": 56
+    },
+    {
+      "id": "AP-uniform-57",
+      "pass": true,
+      "actual": 57
+    },
+    {
+      "id": "AP-uniform-58",
+      "pass": true,
+      "actual": 58
+    },
+    {
+      "id": "AP-uniform-59",
+      "pass": true,
+      "actual": 59
+    },
+    {
+      "id": "AP-uniform-60",
+      "pass": true,
+      "actual": 60
+    },
+    {
+      "id": "AP-uniform-61",
+      "pass": true,
+      "actual": 61
+    },
+    {
+      "id": "AP-uniform-62",
+      "pass": true,
+      "actual": 62
+    },
+    {
+      "id": "AP-uniform-63",
+      "pass": true,
+      "actual": 64
+    },
+    {
+      "id": "AP-uniform-64",
+      "pass": true,
+      "actual": 65
+    },
+    {
+      "id": "AP-uniform-65",
+      "pass": true,
+      "actual": 66
+    },
+    {
+      "id": "AP-uniform-66",
+      "pass": true,
+      "actual": 67
+    },
+    {
+      "id": "AP-uniform-67",
+      "pass": true,
+      "actual": 68
+    },
+    {
+      "id": "AP-uniform-68",
+      "pass": true,
+      "actual": 70
+    },
+    {
+      "id": "AP-uniform-69",
+      "pass": true,
+      "actual": 71
+    },
+    {
+      "id": "AP-uniform-70",
+      "pass": true,
+      "actual": 72
+    },
+    {
+      "id": "AP-uniform-71",
+      "pass": true,
+      "actual": 73
+    },
+    {
+      "id": "AP-uniform-72",
+      "pass": true,
+      "actual": 75
+    },
+    {
+      "id": "AP-uniform-73",
+      "pass": true,
+      "actual": 76
+    },
+    {
+      "id": "AP-uniform-74",
+      "pass": true,
+      "actual": 77
+    },
+    {
+      "id": "AP-uniform-75",
+      "pass": true,
+      "actual": 79
+    },
+    {
+      "id": "AP-uniform-76",
+      "pass": true,
+      "actual": 80
+    },
+    {
+      "id": "AP-uniform-77",
+      "pass": true,
+      "actual": 81
+    },
+    {
+      "id": "AP-uniform-78",
+      "pass": true,
+      "actual": 82
+    },
+    {
+      "id": "AP-uniform-79",
+      "pass": true,
+      "actual": 84
+    },
+    {
+      "id": "AP-uniform-80",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "AP-uniform-81",
+      "pass": true,
+      "actual": 86
+    },
+    {
+      "id": "AP-uniform-82",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "AP-uniform-83",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "AP-uniform-84",
+      "pass": true,
+      "actual": 88
+    },
+    {
+      "id": "AP-uniform-85",
+      "pass": true,
+      "actual": 89
+    },
+    {
+      "id": "AP-uniform-86",
+      "pass": true,
+      "actual": 90
+    },
+    {
+      "id": "AP-uniform-87",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "AP-uniform-88",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "AP-uniform-89",
+      "pass": true,
+      "actual": 92
+    },
+    {
+      "id": "AP-uniform-90",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "AP-uniform-91",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "AP-uniform-92",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AP-uniform-93",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AP-uniform-94",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "AP-uniform-95",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-uniform-96",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-uniform-97",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-uniform-98",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-uniform-99",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "AP-monotone-S1",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-interval-S1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S1",
+      "pass": true,
+      "actual": 0.9576
+    },
+    {
+      "id": "AP-monotone-S2",
+      "pass": true,
+      "actual": 0.2120000000000033
+    },
+    {
+      "id": "AP-interval-S2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S2",
+      "pass": true,
+      "actual": 0.9788
+    },
+    {
+      "id": "AP-monotone-S3",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-S3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S3",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-S4",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-interval-S4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S4",
+      "pass": true,
+      "actual": 0.983
+    },
+    {
+      "id": "AP-monotone-S5",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-S5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S5",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-S6",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-S6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-S6",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-F1",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-F1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F1",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-F2",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-F2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F2",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-F3",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-F3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F3",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-F4",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-interval-F4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F4",
+      "pass": true,
+      "actual": 0.9576
+    },
+    {
+      "id": "AP-monotone-F5",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-interval-F5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F5",
+      "pass": true,
+      "actual": 0.983
+    },
+    {
+      "id": "AP-monotone-F6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-interval-F6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F6",
+      "pass": true,
+      "actual": 0.983
+    },
+    {
+      "id": "AP-monotone-F7",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-interval-F7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-F7",
+      "pass": true,
+      "actual": 0.9661
+    },
+    {
+      "id": "AP-monotone-C1",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-C1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C1",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-C2",
+      "pass": true,
+      "actual": 0.2120000000000033
+    },
+    {
+      "id": "AP-interval-C2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C2",
+      "pass": true,
+      "actual": 0.9788
+    },
+    {
+      "id": "AP-monotone-C3",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-interval-C3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C3",
+      "pass": true,
+      "actual": 0.9831
+    },
+    {
+      "id": "AP-monotone-C4",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-interval-C4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C4",
+      "pass": true,
+      "actual": 0.9661
+    },
+    {
+      "id": "AP-monotone-C5",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-interval-C5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C5",
+      "pass": true,
+      "actual": 0.9703
+    },
+    {
+      "id": "AP-monotone-C6",
+      "pass": true,
+      "actual": 0.3810000000000002
+    },
+    {
+      "id": "AP-interval-C6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-C6",
+      "pass": true,
+      "actual": 0.9619
+    },
+    {
+      "id": "AP-monotone-D1",
+      "pass": true,
+      "actual": 0.465999999999994
+    },
+    {
+      "id": "AP-interval-D1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D1",
+      "pass": true,
+      "actual": 0.9534
+    },
+    {
+      "id": "AP-monotone-D2",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-D2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D2",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-D3",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-interval-D3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D3",
+      "pass": true,
+      "actual": 0.9831
+    },
+    {
+      "id": "AP-monotone-D4",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-interval-D4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D4",
+      "pass": true,
+      "actual": 0.9661
+    },
+    {
+      "id": "AP-monotone-D5",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-D5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D5",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-D6",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-interval-D6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D6",
+      "pass": true,
+      "actual": 0.9576
+    },
+    {
+      "id": "AP-monotone-D7",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-D7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-D7",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-R1",
+      "pass": true,
+      "actual": 0.3810000000000002
+    },
+    {
+      "id": "AP-interval-R1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-R1",
+      "pass": true,
+      "actual": 0.9619
+    },
+    {
+      "id": "AP-monotone-R2",
+      "pass": true,
+      "actual": 0.5510000000000019
+    },
+    {
+      "id": "AP-interval-R2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-R2",
+      "pass": true,
+      "actual": 0.9449
+    },
+    {
+      "id": "AP-monotone-A1",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-interval-A1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A1",
+      "pass": true,
+      "actual": 0.9831
+    },
+    {
+      "id": "AP-monotone-A2",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-A2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A2",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-A3",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-interval-A3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A3",
+      "pass": true,
+      "actual": 0.9661
+    },
+    {
+      "id": "AP-monotone-A4",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-A4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A4",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-monotone-A5",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-interval-A5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A5",
+      "pass": true,
+      "actual": 0.9831
+    },
+    {
+      "id": "AP-monotone-A6",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-interval-A6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-A6",
+      "pass": true,
+      "actual": 0.9831
+    },
+    {
+      "id": "AP-monotone-M1",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-interval-M1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "AP-missing-M1",
+      "pass": true,
+      "actual": 0.9746
+    },
+    {
+      "id": "AP-separation",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "AP-primary",
+      "pass": true,
+      "actual": "AP"
+    },
+    {
+      "id": "P-uniform-0",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-uniform-1",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "id": "P-uniform-2",
+      "pass": true,
+      "actual": 2
+    },
+    {
+      "id": "P-uniform-3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "P-uniform-4",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "id": "P-uniform-5",
+      "pass": true,
+      "actual": 5
+    },
+    {
+      "id": "P-uniform-6",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "id": "P-uniform-7",
+      "pass": true,
+      "actual": 7
+    },
+    {
+      "id": "P-uniform-8",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "P-uniform-9",
+      "pass": true,
+      "actual": 9
+    },
+    {
+      "id": "P-uniform-10",
+      "pass": true,
+      "actual": 10
+    },
+    {
+      "id": "P-uniform-11",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "id": "P-uniform-12",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "id": "P-uniform-13",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "id": "P-uniform-14",
+      "pass": true,
+      "actual": 14
+    },
+    {
+      "id": "P-uniform-15",
+      "pass": true,
+      "actual": 15
+    },
+    {
+      "id": "P-uniform-16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "P-uniform-17",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "P-uniform-18",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "P-uniform-19",
+      "pass": true,
+      "actual": 19
+    },
+    {
+      "id": "P-uniform-20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "P-uniform-21",
+      "pass": true,
+      "actual": 21
+    },
+    {
+      "id": "P-uniform-22",
+      "pass": true,
+      "actual": 22
+    },
+    {
+      "id": "P-uniform-23",
+      "pass": true,
+      "actual": 23
+    },
+    {
+      "id": "P-uniform-24",
+      "pass": true,
+      "actual": 24
+    },
+    {
+      "id": "P-uniform-25",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "P-uniform-26",
+      "pass": true,
+      "actual": 26
+    },
+    {
+      "id": "P-uniform-27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "P-uniform-28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "P-uniform-29",
+      "pass": true,
+      "actual": 29
+    },
+    {
+      "id": "P-uniform-30",
+      "pass": true,
+      "actual": 30
+    },
+    {
+      "id": "P-uniform-31",
+      "pass": true,
+      "actual": 31
+    },
+    {
+      "id": "P-uniform-32",
+      "pass": true,
+      "actual": 32
+    },
+    {
+      "id": "P-uniform-33",
+      "pass": true,
+      "actual": 33
+    },
+    {
+      "id": "P-uniform-34",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "id": "P-uniform-35",
+      "pass": true,
+      "actual": 35
+    },
+    {
+      "id": "P-uniform-36",
+      "pass": true,
+      "actual": 36
+    },
+    {
+      "id": "P-uniform-37",
+      "pass": true,
+      "actual": 37
+    },
+    {
+      "id": "P-uniform-38",
+      "pass": true,
+      "actual": 38
+    },
+    {
+      "id": "P-uniform-39",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "P-uniform-40",
+      "pass": true,
+      "actual": 40
+    },
+    {
+      "id": "P-uniform-41",
+      "pass": true,
+      "actual": 41
+    },
+    {
+      "id": "P-uniform-42",
+      "pass": true,
+      "actual": 42
+    },
+    {
+      "id": "P-uniform-43",
+      "pass": true,
+      "actual": 43
+    },
+    {
+      "id": "P-uniform-44",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "id": "P-uniform-45",
+      "pass": true,
+      "actual": 45
+    },
+    {
+      "id": "P-uniform-46",
+      "pass": true,
+      "actual": 46
+    },
+    {
+      "id": "P-uniform-47",
+      "pass": true,
+      "actual": 47
+    },
+    {
+      "id": "P-uniform-48",
+      "pass": true,
+      "actual": 48
+    },
+    {
+      "id": "P-uniform-49",
+      "pass": true,
+      "actual": 49
+    },
+    {
+      "id": "P-uniform-50",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "id": "P-uniform-51",
+      "pass": true,
+      "actual": 51
+    },
+    {
+      "id": "P-uniform-52",
+      "pass": true,
+      "actual": 52
+    },
+    {
+      "id": "P-uniform-53",
+      "pass": true,
+      "actual": 53
+    },
+    {
+      "id": "P-uniform-54",
+      "pass": true,
+      "actual": 54
+    },
+    {
+      "id": "P-uniform-55",
+      "pass": true,
+      "actual": 55
+    },
+    {
+      "id": "P-uniform-56",
+      "pass": true,
+      "actual": 56
+    },
+    {
+      "id": "P-uniform-57",
+      "pass": true,
+      "actual": 57
+    },
+    {
+      "id": "P-uniform-58",
+      "pass": true,
+      "actual": 58
+    },
+    {
+      "id": "P-uniform-59",
+      "pass": true,
+      "actual": 59
+    },
+    {
+      "id": "P-uniform-60",
+      "pass": true,
+      "actual": 60
+    },
+    {
+      "id": "P-uniform-61",
+      "pass": true,
+      "actual": 61
+    },
+    {
+      "id": "P-uniform-62",
+      "pass": true,
+      "actual": 62
+    },
+    {
+      "id": "P-uniform-63",
+      "pass": true,
+      "actual": 64
+    },
+    {
+      "id": "P-uniform-64",
+      "pass": true,
+      "actual": 65
+    },
+    {
+      "id": "P-uniform-65",
+      "pass": true,
+      "actual": 66
+    },
+    {
+      "id": "P-uniform-66",
+      "pass": true,
+      "actual": 67
+    },
+    {
+      "id": "P-uniform-67",
+      "pass": true,
+      "actual": 68
+    },
+    {
+      "id": "P-uniform-68",
+      "pass": true,
+      "actual": 70
+    },
+    {
+      "id": "P-uniform-69",
+      "pass": true,
+      "actual": 71
+    },
+    {
+      "id": "P-uniform-70",
+      "pass": true,
+      "actual": 72
+    },
+    {
+      "id": "P-uniform-71",
+      "pass": true,
+      "actual": 73
+    },
+    {
+      "id": "P-uniform-72",
+      "pass": true,
+      "actual": 75
+    },
+    {
+      "id": "P-uniform-73",
+      "pass": true,
+      "actual": 76
+    },
+    {
+      "id": "P-uniform-74",
+      "pass": true,
+      "actual": 77
+    },
+    {
+      "id": "P-uniform-75",
+      "pass": true,
+      "actual": 79
+    },
+    {
+      "id": "P-uniform-76",
+      "pass": true,
+      "actual": 80
+    },
+    {
+      "id": "P-uniform-77",
+      "pass": true,
+      "actual": 81
+    },
+    {
+      "id": "P-uniform-78",
+      "pass": true,
+      "actual": 82
+    },
+    {
+      "id": "P-uniform-79",
+      "pass": true,
+      "actual": 84
+    },
+    {
+      "id": "P-uniform-80",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "P-uniform-81",
+      "pass": true,
+      "actual": 86
+    },
+    {
+      "id": "P-uniform-82",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "P-uniform-83",
+      "pass": true,
+      "actual": 87
+    },
+    {
+      "id": "P-uniform-84",
+      "pass": true,
+      "actual": 88
+    },
+    {
+      "id": "P-uniform-85",
+      "pass": true,
+      "actual": 89
+    },
+    {
+      "id": "P-uniform-86",
+      "pass": true,
+      "actual": 90
+    },
+    {
+      "id": "P-uniform-87",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "P-uniform-88",
+      "pass": true,
+      "actual": 91
+    },
+    {
+      "id": "P-uniform-89",
+      "pass": true,
+      "actual": 92
+    },
+    {
+      "id": "P-uniform-90",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "P-uniform-91",
+      "pass": true,
+      "actual": 93
+    },
+    {
+      "id": "P-uniform-92",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "P-uniform-93",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "P-uniform-94",
+      "pass": true,
+      "actual": 94
+    },
+    {
+      "id": "P-uniform-95",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-uniform-96",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-uniform-97",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-uniform-98",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-uniform-99",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "id": "P-monotone-S1",
+      "pass": true,
+      "actual": 0.570999999999998
+    },
+    {
+      "id": "P-interval-S1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S1",
+      "pass": true,
+      "actual": 0.9429
+    },
+    {
+      "id": "P-monotone-S2",
+      "pass": true,
+      "actual": 0.12300000000000466
+    },
+    {
+      "id": "P-interval-S2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S2",
+      "pass": true,
+      "actual": 0.9877
+    },
+    {
+      "id": "P-monotone-S3",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-interval-S3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S3",
+      "pass": true,
+      "actual": 0.9878
+    },
+    {
+      "id": "P-monotone-S4",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-interval-S4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S4",
+      "pass": true,
+      "actual": 0.9837
+    },
+    {
+      "id": "P-monotone-S5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-S5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S5",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-S6",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-S6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-S6",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-F1",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-interval-F1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F1",
+      "pass": true,
+      "actual": 0.9837
+    },
+    {
+      "id": "P-monotone-F2",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-interval-F2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F2",
+      "pass": true,
+      "actual": 0.9714
+    },
+    {
+      "id": "P-monotone-F3",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-interval-F3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F3",
+      "pass": true,
+      "actual": 0.9592
+    },
+    {
+      "id": "P-monotone-F4",
+      "pass": true,
+      "actual": 0.5310000000000059
+    },
+    {
+      "id": "P-interval-F4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F4",
+      "pass": true,
+      "actual": 0.9469
+    },
+    {
+      "id": "P-monotone-F5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-F5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F5",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-F6",
+      "pass": true,
+      "actual": 0.20399999999999352
+    },
+    {
+      "id": "P-interval-F6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F6",
+      "pass": true,
+      "actual": 0.9796
+    },
+    {
+      "id": "P-monotone-F7",
+      "pass": true,
+      "actual": 0.3269999999999982
+    },
+    {
+      "id": "P-interval-F7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-F7",
+      "pass": true,
+      "actual": 0.9673
+    },
+    {
+      "id": "P-monotone-C1",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-C1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C1",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-C2",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-interval-C2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C2",
+      "pass": true,
+      "actual": 0.9837
+    },
+    {
+      "id": "P-monotone-C3",
+      "pass": true,
+      "actual": 0.08199999999999363
+    },
+    {
+      "id": "P-interval-C3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C3",
+      "pass": true,
+      "actual": 0.9918
+    },
+    {
+      "id": "P-monotone-C4",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-interval-C4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C4",
+      "pass": true,
+      "actual": 0.9714
+    },
+    {
+      "id": "P-monotone-C5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-C5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C5",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-C6",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-interval-C6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-C6",
+      "pass": true,
+      "actual": 0.9592
+    },
+    {
+      "id": "P-monotone-D1",
+      "pass": true,
+      "actual": 0.6119999999999948
+    },
+    {
+      "id": "P-interval-D1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D1",
+      "pass": true,
+      "actual": 0.9388
+    },
+    {
+      "id": "P-monotone-D2",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-interval-D2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D2",
+      "pass": true,
+      "actual": 0.9878
+    },
+    {
+      "id": "P-monotone-D3",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-interval-D3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D3",
+      "pass": true,
+      "actual": 0.9878
+    },
+    {
+      "id": "P-monotone-D4",
+      "pass": true,
+      "actual": 0.44899999999999807
+    },
+    {
+      "id": "P-interval-D4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D4",
+      "pass": true,
+      "actual": 0.9551
+    },
+    {
+      "id": "P-monotone-D5",
+      "pass": true,
+      "actual": 0.20399999999999352
+    },
+    {
+      "id": "P-interval-D5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D5",
+      "pass": true,
+      "actual": 0.9796
+    },
+    {
+      "id": "P-monotone-D6",
+      "pass": true,
+      "actual": 0.44899999999999807
+    },
+    {
+      "id": "P-interval-D6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D6",
+      "pass": true,
+      "actual": 0.9551
+    },
+    {
+      "id": "P-monotone-D7",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-D7",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-D7",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-monotone-R1",
+      "pass": true,
+      "actual": 0.5310000000000059
+    },
+    {
+      "id": "P-interval-R1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-R1",
+      "pass": true,
+      "actual": 0.9469
+    },
+    {
+      "id": "P-monotone-R2",
+      "pass": true,
+      "actual": 0.6940000000000026
+    },
+    {
+      "id": "P-interval-R2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-R2",
+      "pass": true,
+      "actual": 0.9306
+    },
+    {
+      "id": "P-monotone-A1",
+      "pass": true,
+      "actual": 0.10200000000000387
+    },
+    {
+      "id": "P-interval-A1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A1",
+      "pass": true,
+      "actual": 0.9898
+    },
+    {
+      "id": "P-monotone-A2",
+      "pass": true,
+      "actual": 0.14300000000000068
+    },
+    {
+      "id": "P-interval-A2",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A2",
+      "pass": true,
+      "actual": 0.9857
+    },
+    {
+      "id": "P-monotone-A3",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-interval-A3",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A3",
+      "pass": true,
+      "actual": 0.9592
+    },
+    {
+      "id": "P-monotone-A4",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-interval-A4",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A4",
+      "pass": true,
+      "actual": 0.9714
+    },
+    {
+      "id": "P-monotone-A5",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-interval-A5",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A5",
+      "pass": true,
+      "actual": 0.9837
+    },
+    {
+      "id": "P-monotone-A6",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-interval-A6",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-A6",
+      "pass": true,
+      "actual": 0.9837
+    },
+    {
+      "id": "P-monotone-M1",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-interval-M1",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 73,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "P-missing-M1",
+      "pass": true,
+      "actual": 0.9755
+    },
+    {
+      "id": "P-separation",
+      "pass": true,
+      "actual": 85
+    },
+    {
+      "id": "P-primary",
+      "pass": true,
+      "actual": "P"
+    },
+    {
+      "id": "conflict",
+      "pass": true,
+      "actual": {
+        "lower": 78,
+        "upper": 86,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "ATTRIBUTE_CONFLICT"
+        ]
+      }
+    },
+    {
+      "id": "unknown-all",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 96,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "INCOMPLETE_POINT_COVERAGE"
+        ]
+      }
+    },
+    {
+      "id": "invalid",
+      "pass": true,
+      "actual": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "scope",
+      "pass": true,
+      "actual": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "position-unresolved",
+      "pass": true,
+      "actual": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "mode",
+      "pass": true,
+      "actual": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      }
+    },
+    {
+      "id": "expert-disagreement",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "CHANNEL_DISAGREEMENT"
+        ]
+      }
+    },
+    {
+      "id": "expert-agreement",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": 85,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "expert-incomplete",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "EXPERT_INCOMPLETE"
+        ]
+      }
+    },
+    {
+      "id": "protect",
+      "pass": true,
+      "actual": {
+        "status": "APPROVED_FIELD",
+        "value": 82,
+        "lower": 82,
+        "upper": 82,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "PROTECTED_FIELD_COMPARISON_REQUIRED"
+        ],
+        "decisionIds": [
+          "SYNTHETIC"
+        ]
+      }
+    },
+    {
+      "id": "protect97",
+      "pass": true,
+      "actual": {
+        "status": "APPROVED_FIELD",
+        "value": 97,
+        "lower": 97,
+        "upper": 97,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "PROTECTED_FIELD_COMPARISON_REQUIRED"
+        ],
+        "decisionIds": [
+          "SYNTHETIC"
+        ]
+      }
+    },
+    {
+      "id": "reject97",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": 85,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "reject98",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": 85,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "authority-conflict",
+      "pass": true,
+      "actual": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "APPROVAL_CONFLICT"
+        ]
+      }
+    },
+    {
+      "id": "wrong-scope",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": 85,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "wrong-mode",
+      "pass": true,
+      "actual": {
+        "lower": 85,
+        "upper": 85,
+        "value": 85,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "extreme",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "value": 96,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    },
+    {
+      "id": "extreme-missing",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "value": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "HIGH",
+        "reasons": [
+          "EXTREME_GATE"
+        ]
+      }
+    },
+    {
+      "id": "zero",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "value": 0,
+        "status": "PROVISIONAL_ESTIMATE",
+        "confidence": "HIGH",
+        "reasons": []
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "id": "BA-director",
+      "position": "BA",
+      "index": 84.157,
+      "models": {
+        "linear": 81.60678787878788,
+        "piecewise": 88.3256,
+        "specialist": 88.45890665823609
+      },
+      "candidate": 88
+    },
+    {
+      "id": "BA-defensor",
+      "position": "BA",
+      "index": 80.8855,
+      "models": {
+        "linear": 78.43442424242424,
+        "piecewise": 85.7084,
+        "specialist": 85.88816216852119
+      },
+      "candidate": 86
+    },
+    {
+      "id": "ES-anotador",
+      "position": "ES",
+      "index": 84.7587,
+      "models": {
+        "linear": 82.19025454545455,
+        "piecewise": 88.80696,
+        "specialist": 88.98613813067823
+      },
+      "candidate": 89
+    },
+    {
+      "id": "ES-defensor",
+      "position": "ES",
+      "index": 79.3485,
+      "models": {
+        "linear": 76.944,
+        "piecewise": 84.15305000000001,
+        "specialist": 84.44918322929571
+      },
+      "candidate": 84
+    },
+    {
+      "id": "AL-bidireccional",
+      "position": "AL",
+      "index": 87.7699,
+      "models": {
+        "linear": 85.11020606060606,
+        "piecewise": 91.21592000000001,
+        "specialist": 91.23665012563222
+      },
+      "candidate": 91
+    },
+    {
+      "id": "AP-connector",
+      "position": "AP",
+      "index": 84.3574,
+      "models": {
+        "linear": 81.80111515151515,
+        "piecewise": 88.48592,
+        "specialist": 88.55060391040192
+      },
+      "candidate": 88
+    },
+    {
+      "id": "P-interior",
+      "position": "P",
+      "index": 85.5514,
+      "models": {
+        "linear": 82.95893333333333,
+        "piecewise": 89.44112,
+        "specialist": 89.67842519218165
+      },
+      "candidate": 89
+    },
+    {
+      "id": "P-anotador",
+      "position": "P",
+      "index": 80.6066,
+      "models": {
+        "linear": 78.16397575757576,
+        "piecewise": 85.48528,
+        "specialist": 85.64458308389946
+      },
+      "candidate": 85
+    }
+  ]
+}
