@@ -218,3 +218,13 @@ A34-01–04 aprovats; usuari autoritza execució directa F3.5.
 | DEC-083 | A34-03 Fronteres | APPROVED | 52 parelles i col·lisions; mecanismes discriminatoris. |
 | DEC-084 | A34-04 Governança | APPROVED | Tancament F3.4 i execució F3.5; límits empírics preservats. |
 F3.4 CLOSED, F3.5 READY. Tres blobs RC1 verificats i preservats. D26-01–06 oberts; C03 PARTIAL.
+
+## CCS · Fase 3.5 — aprovació explícita 2026-11-28
+A35-01–04 aprovats; usuari autoritza execució directa F3.6.
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-085 | A35-01 Matriu d'encaix | APPROVED | 75 files, 718 relacions, 2 originals i 73 reconstruïdes. |
+| DEC-086 | A35-02 Fórmula | APPROVED | Mitjanes 60/30/10, M2 exclòs, contrast empíric pendent. |
+| DEC-087 | A35-03 Incertesa i fronteres | APPROVED | Intervals, cobertura ponderada, desconeguts no zero, coincidències legítimes. |
+| DEC-088 | A35-04 Governança | APPROVED | G02 resolt per reconstrucció, originals absents; tancament F3.5 i execució F3.6. |
+F3.5 CLOSED; F3.6 READY. Tres blobs RC1 verificats i preservats. D26-01–06 oberts; C03 PARTIAL. No validació empírica.
