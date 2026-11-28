@@ -251,3 +251,15 @@ Onze blobs RC1 verificats i preservats. [Revisió aprovada](../calibration/phase
 | DEC-096 | A41-03 M2 | APPROVED | Camp de projecció diferenciat, preservat; exclusió OVR pendent F5. |
 | DEC-097 | A41-04 Evidència i continuïtat | APPROVED | Doble canal; 24 casos especificats; autoritza entrega conjunta F4.2/F4.3, no aprovació anticipada. |
 F4.1 CLOSED; tres blobs verificats i preservats. G05 separació semàntica resolta, implementació i relació M2/POT pendents; C09 PARTIAL, G08 MISSING. No publicació.
+
+## CCS · Fases 4.2/4.3 — aprovació explícita 2026-11-28
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-098 | A42-01 Sis atributs de tir | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-099 | A42-02 Set atributs de finalització | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-100 | A42-03 Traducció, fronteres i límits de F4.2 | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-101 | A43-01 Sis atributs de creació | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-102 | A43-02 Set atributs de defensa | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-103 | A43-03 Traducció, fronteres i límits de F4.3 | APPROVED | Metodologia i definicions; no calibratge empíric. |
+| DEC-104 | A423-01 Casos, governança i pas a F4.4 | APPROVED | Metodologia i definicions; no calibratge empíric. |
+Set aprovacions explícites; usuari autoritza F4.4 directament. Quatre blobs RC1 verificats i preservats. F4.2 CLOSED, F4.3 CLOSED, F4.4 READY. G05/C09 PARTIAL, G08 MISSING; no publicació.
