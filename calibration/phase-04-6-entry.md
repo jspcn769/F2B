@@ -1,0 +1,2 @@
+# F4.6 — Motor de traducció funcional
+2026-11-28 · READY. Revisió F4.5 27e79ed8e6414c63844acddf23e03f04a6979620; DEC-094–112 vinculants. Prototip executable de només lectura: 35 capacitats, M2 diferit; evidència estructurada, doble canal, intervals, M1, protecció camps aprovats, encaix F3 amb intervals. No convertir text lliure o estadístiques en notes sense interpretació acreditada. Proves de contracte i casos sintètics; contrast empíric F6/F7. F4.7 pendent de validació.
