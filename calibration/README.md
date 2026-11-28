@@ -179,3 +179,6 @@ DEC-149–152; [pla](GOLDEN_DATASET_PLAN.md) i [configuració](phase-06-plan.jso
 
 ## F6.1 · Inventari Golden Dataset 1.0-RC1 — REVIEW_REQUIRED
 [Informe](GOLDEN_DATASET_INVENTORY.md) · [Inventari](phase-06-1-inventory.json) · [Directori](golden-dataset/) · [Revisió](phase-06-1-review.json). 324 participacions / 323 jugadors; 12960 camps auditats, 18 aprovats al pilot + 3 caseId; 39 flags, 16 correccions, 9 marques parcials. 27 casos H02 nous recuperats audit-only; 463 files candidates no seleccionades; 28/28 comprovacions estàtiques. 296 conversions sense sourceId, 28 amb ID no registrat; 324 fonts de participació resoltes. A61-01–04 pendents. No labels nous, F6.2 NOT_STARTED.
+
+## F6.1 · Tancament aprovat 2026-11-29
+DEC-153–156; 10 lliurables verificats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 READY. 463 files candidates de procedència, no mostra independent. [Entrada F6.2](phase-06-2-entry.md).

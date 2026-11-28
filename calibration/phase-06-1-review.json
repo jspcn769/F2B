@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "6.1",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-29",
   "summary": {
     "pilot": {
@@ -139,22 +139,30 @@
     {
       "id": "A61-01",
       "title": "Inventari del pilot, reconciliació d'identitats i camps",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-153",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A61-02",
       "title": "Autoritat, correccions, flags i quarantena",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-154",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A61-03",
       "title": "Recuperació històrica, fonts i incidències",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-155",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A61-04",
       "title": "Marc mostral candidat, deutes i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-156",
+      "approvedAt": "2026-11-29"
     }
   ],
   "limitations": [
@@ -166,5 +174,22 @@
     "No Node CLI or empirical validation; no new labels",
     "296 conversion records lack sourceId, 28 have dangling shared sourceId; all 324 membership source IDs resolve; no football evidence verification"
   ],
-  "exit": "F6.1 REVIEW_REQUIRED; F6.2 NOT_STARTED; 24 debts retained; no publication"
+  "exit": "F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 READY; 24 debts retained",
+  "approval": {
+    "date": "2026-11-29",
+    "source": "A61-01–04 aprovats explícitament; observacions cap; executar íntegrament F6.2",
+    "verifiedPins": {
+      "calibration/GOLDEN_DATASET_INVENTORY.md": "ae8df5edcde9418855a9b7d6a59b07a3159780b5",
+      "calibration/golden-dataset/debt-map/f61-inventory.json": "85df648ef0ecd94c89484700567d7ea72fff1abd",
+      "calibration/golden-dataset/inventory/field-authority.json": "88dc63512861dbe08548e0667f308390073eebe6",
+      "calibration/golden-dataset/inventory/historical-references.json": "8269c71ed26f2f9dab3e3c9e0c74bc124433d14d",
+      "calibration/golden-dataset/inventory/pilot-memberships.jsonl": "a08b49d9677e89ea44cb1e24f36be80ae7690d21",
+      "calibration/golden-dataset/inventory/prior-dossiers.json": "3edbd916e1c80630068577641f0f89bf7d5b642b",
+      "calibration/golden-dataset/inventory/reconciliation-register.json": "8da1d2e275a7ab04b3b10fec757661927c8c1f92",
+      "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037",
+      "calibration/golden-dataset/sources/source-inventory.json": "f9a515171b06336b4f9f09b0c9f8079676e9d6bf",
+      "calibration/phase-06-1-inventory.json": "df5fb4184124af209466763532b8027c04435bac"
+    },
+    "scope": "Inventari amb mancances explícites; sense ratificacions individuals noves ni validació empírica"
+  }
 }

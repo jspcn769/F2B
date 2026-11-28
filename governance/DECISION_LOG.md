@@ -349,3 +349,10 @@ Sis blobs verificats i preservats. F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 51
 - DEC-151 — P6-03 Independència, etiquetatge i partició: APPROVED.
 - DEC-152 — P6-04 Proves, deutes i gates: APPROVED.
 Pla 1.0 aprovat; 180 jugadors/220 expedients objectiu orientatiu, particions per grup a ratificar F6.2. F6 IN_PROGRESS; F6.1 READY. Sense noves etiquetes individuals ni publicació.
+
+## CCS · Fase 6.1 — aprovació explícita 2026-11-29
+- DEC-153 — A61-01 Inventari del pilot, reconciliació d'identitats i camps: APPROVED.
+- DEC-154 — A61-02 Autoritat, correccions, flags i quarantena: APPROVED.
+- DEC-155 — A61-03 Recuperació històrica, fonts i incidències: APPROVED.
+- DEC-156 — A61-04 Marc mostral candidat, deutes i continuïtat: APPROVED.
+10 lliurables i 16 fonts verificades; 28 comprovacions registrades, 24 deutes preservats. F6.1 CLOSED_WITH_TRACKED_DEBT; F6.2 READY. Sense canvis de fitxes ni ratificacions noves.

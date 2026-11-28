@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.1_REVIEW_REQUIRED",
+  "execution": "F6.2_READY",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -41,11 +41,11 @@
   "subphases": [
     {
       "name": "6.1 inventory",
-      "status": "REVIEW_REQUIRED"
+      "status": "CLOSED_WITH_TRACKED_DEBT"
     },
     {
       "name": "6.2 sampling",
-      "status": "NOT_STARTED"
+      "status": "READY"
     },
     {
       "name": "6.3 dossiers",
