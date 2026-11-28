@@ -231,3 +231,14 @@ F3.5 CLOSED; F3.6 READY. Tres blobs RC1 verificats i preservats. D26-01–06 obe
 
 ## CCS · Fase 3.6 — tancament tècnic explícit 2026-11-28
 L'usuari autoritza completar proves, sensibilitat, registre i tancament formal. DEC-089: tancament tècnic amb deutes D36-01–04, no ratificació empírica dels llindars. 192/192 proves sintètiques, 9/9 combinacions de sensibilitat, 14/14 fonts; integració F2 end-to-end i runner Node pendents F3.7. [Revisió](../calibration/phase-03-6-review.json) · [Contracte](../calibration/ARCHETYPE_ASSIGNMENT.md). F3.6 CLOSED_WITH_TRACKED_DEBT; F3.7 READY. D26-01–06 oberts, C03 PARTIAL. No publicació.
+
+## CCS · Fase 3.7 — aprovació explícita 2026-11-28
+A37-01–04 aprovats sense observacions.
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-090 | A37-01 Consolidació i fonts mestres | APPROVED | 75 identitats, 375 cel·les, 718 relacions, 151 selectors, 52 parelles i fonts versionades. |
+| DEC-091 | A37-02 Regressions i integració F2–F3 | APPROVED | 346 regressions, 449 integracions, 12 controls, 35 verificacions de pins i 9 configuracions de sensibilitat; Node CLI pendent. |
+| DEC-092 | A37-03 Deutes residuals i governança | APPROVED | Nou deutes oberts, D36-03 parcial, C03 PARTIAL; gate F8 mantingut. |
+| DEC-093 | A37-04 Tancament F3 i entrada F4 | APPROVED | F3.7 CLOSED; F3 CLOSED_WITH_TRACKED_DEBT; F4 READY. No validació empírica ni autorització de publicació. |
+
+Onze blobs RC1 verificats i preservats. [Revisió aprovada](../calibration/phase-03-7-review.json) · [Deutes](../calibration/phase-03-validation-debt.json). Catàlegs, fitxes, HTML i main intactes.
