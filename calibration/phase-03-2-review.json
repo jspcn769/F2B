@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "3.2",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "phase-03-2-identities.json": "fd148855ce991fcfc526887862b534ce56b1015a",
@@ -29,22 +29,30 @@
     {
       "id": "A32-01",
       "title": "Identitats operatives BA (15)",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-073",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A32-02",
       "title": "Identitats operatives ES (15)",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-074",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A32-03",
       "title": "Fronteres prioritzades i traducció funcional",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-075",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A32-04",
       "title": "Casos, límits i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-076",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -53,5 +61,15 @@
     "No classifier execution or individual player ratification",
     "D26-01–06 and C03 PARTIAL remain"
   ],
-  "exit": "F3.2 REVIEW_REQUIRED; F3.3 only READY after explicit approval."
+  "exit": "F3.2 CLOSED; F3.3 READY; F3 IN_PROGRESS",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A32-01–04 aprovats; observació literal: Tot aprovat, valida i fes la Fase 3.3 directament.",
+    "scope": "Identitats metodològiques candidates ratificades, no etiquetes de jugadors ni validació empírica",
+    "verifiedPins": {
+      "phase-03-2-identities.json": "fd148855ce991fcfc526887862b534ce56b1015a",
+      "phase-03-2-cases.json": "6be395a6e5e5fef60d21a3516d3bccca73a841ce",
+      "PHASE_03_2_BOUNDARIES.md": "bee4d18d6c12dbc65570bb526b0702528c0f65c2"
+    }
+  }
 }
