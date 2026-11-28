@@ -1,8 +1,8 @@
-# CCS Fase 2.5 — Polivalència i posicions alternatives · v1.0-RC1
-2026-11-28 · REVIEW_REQUIRED. F2.1–2.4 aprovades; DEC-045 vinculant. Cap jugador real ni conversió antiga emprats. Font estructurada [position-versatility.json](position-versatility.json). No modificar la puntuació F2.4.
+# CCS Fase 2.5 — Polivalència i posicions alternatives · v1.0
+2026-11-28 · APPROVED (DEC-054–057). F2.1–2.4 aprovades; DEC-045 vinculant. Cap jugador real ni conversió antiga emprats. Font estructurada [position-versatility.json](position-versatility.json). No modificar la puntuació F2.4.
 ## Identitat i sostenibilitat
 Principal: identitat predominant recomanada F2.4. Secundària: alternativa funcional sostinguda, no simplement segon resultat. Terciària: tercera identitat excepcional, proposta amb ratificació humana sempre. Situacional: evidència d'ús ocasional, no posició. Pendent: evidència insuficient/conflicte. No suport: límit superior o distància no compleixen els requisits. Exclosa: X. Una posició és resultat legítim; no assignar per plantilla ni nombre de posicions.
-## Llindars candidats
+## Llindars aprovats
 | Criteri | Secundària | Terciària |
 |---|---:|---:|
 | Límit inferior ajustat (ruta acreditada) | 60 | 65 |
@@ -11,7 +11,7 @@ Principal: identitat predominant recomanada F2.4. Secundària: alternativa funci
 | Episodis d'observació diferenciats | 2 | 2 |
 | Selectors acreditats com a mínim | 1 | 2 |
 | Ratificació específica tercera | — | obligatòria |
-Tots els selectors que aporten puntuació al parell acreditat requereixen centralitat inferior >=2, capacitat i execució >=2, confiança HIGH/MEDIUM, i oportunitat ADEQUATE. MEDIUM centralitat inferior = un nivell menys, segons F2.4. No elevar OVR ni recompensar excel·lència més enllà del mínim. No exigir totes les capacitats. Nucli i suport segons ruta aprovada; amb nucli definit o estructural pot no caldre suport per secundària, però cal evidència repetida. Tercera amb dos selectors exigeix nucli i suport de la mateixa ruta. 60/65 i 40/35 són decisions candidates, no llindars empírics. No modificar mínim principal 65 ni marge 8.
+Tots els selectors que aporten puntuació al parell acreditat requereixen centralitat inferior >=2, capacitat i execució >=2, confiança HIGH/MEDIUM, i oportunitat ADEQUATE. MEDIUM centralitat inferior = un nivell menys, segons F2.4. No elevar OVR ni recompensar excel·lència més enllà del mínim. No exigir totes les capacitats. Nucli i suport segons ruta aprovada; amb nucli definit o estructural pot no caldre suport per secundària, però cal evidència repetida. Tercera amb dos selectors exigeix nucli i suport de la mateixa ruta. 60/65 i 40/35 són decisions de disseny aprovades DEC-055, no llindars empírics. Els marges són redundants amb els mínims a escala 0–100. No modificar mínim principal 65 ni marge 8.
 ## Evidència
 Cada registre manté id, groupId explícit, primaryKey, episodeId i opportunity. Episodi = finestra d'observació diferenciada (partits diferents o finestres no solapades i documentades); no imposar minuts. Grups independents no es multipliquen per repetició del mateix registre. Contradicció de metadades atura la proposta. Reservar conservadorament tots els grups positius del parell guanyador principal; triar parell acreditat de millor puntuació i testimonis independents per secundària; reservar grups testimonis abans de tercera. No reutilitzar grups entre posicions. La font, la independència real i adequació de la mostra requereixen auditoria upstream F7; etiquetes sintètiques no acrediten evidència real. Cerca de testimonis dins una ruta, assignació entre posicions conservadora i greedy: altres repartiments possibles poden provocar revisió, no certificació automàtica. No es declara inexistència de polivalència per falta d'evidència.
 ## Ordre i estat
@@ -46,7 +46,10 @@ Totes les combinacions són admissibles només si viables individualment, sense 
 - V02 Llindars i independència: Secundària 60/40, terciària 65/35, grups i episodis, ordre robust, ratificació de tercera.
 - V03 Combinacions i excepcions: 10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa.
 - V04 Prototip i proves: Contracte de sortida, proves sintètiques, sensibilitat i limitacions.
-F2.5 pendent d'aprovació. F2.6 no iniciada; C03 parcial fins contrast independent. Cap modificació de fitxes, catàlegs, HTML o main.
+F2.5 aprovada i tancada. F2.6 READY; C03 parcial fins contrast independent. Cap modificació de fitxes, catàlegs, HTML o main.
 
 ## Verificació final
 Relectura del prototip, configuracions, fixtures i suite registrats a GitHub i reexecució en aïllat JavaScript: coincidència exacta dels 31 casos, 28 invariants i 9 combinacions de sensibilitat. El prototip F2.4 conserva blob 4ebe3687d291e3369a02f241c2517097ea3beb41 (sense canvis). No s'ha executat el runner Node complet en checkout.
+
+## Aprovació definitiva del bloc
+V01–V04 aprovats sense observacions (DEC-054–057). [Registre](phase-02-5-review.json). Es mantenen codi, fórmules i resultats RC1 sense alteració. L'aprovació de la metodologia no acredita encert empíric ni autoritza publicar noves posicions individuals.
