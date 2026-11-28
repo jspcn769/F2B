@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.7",
-  "status": "REVIEW_REQUIRED",
+  "status": "APPROVED",
   "decisions": [
     "DEC-061",
     "DEC-062",
@@ -112,26 +112,34 @@
     {
       "id": "C27-01",
       "title": "Matriu mestra i precedència",
-      "status": "PENDING_USER_APPROVAL",
-      "scope": "Adoptar índex versionat de fonts aprovades, jerarquia i connexions posicionals; no crear fonts competidores ni modificar fórmules."
+      "status": "APPROVED",
+      "scope": "Adoptar índex versionat de fonts aprovades, jerarquia i connexions posicionals; no crear fonts competidores ni modificar fórmules.",
+      "decisionId": "DEC-065",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "C27-02",
       "title": "Contracte de traducció i evidència dirigida",
-      "status": "PENDING_USER_APPROVAL",
-      "scope": "Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes."
+      "status": "APPROVED",
+      "scope": "Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes.",
+      "decisionId": "DEC-066",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "C27-03",
       "title": "Doble canal, protecció i publicació",
-      "status": "PENDING_USER_APPROVAL",
-      "scope": "Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8."
+      "status": "APPROVED",
+      "scope": "Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8.",
+      "decisionId": "DEC-067",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "C27-04",
       "title": "Proves i tancament amb deute; entrada F3",
-      "status": "PENDING_USER_APPROVAL",
-      "scope": "Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació."
+      "status": "APPROVED",
+      "scope": "Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació.",
+      "decisionId": "DEC-068",
+      "approvedAt": "2026-11-28"
     }
   ],
   "checks": {
@@ -149,5 +157,19 @@
     "referenceLookupsPassed": 8,
     "frozenVerified": 13,
     "openDebts": 6
+  },
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Explicit user validation C27-01–04 all approved; no observations",
+    "observations": null,
+    "decisionIds": [
+      "DEC-065",
+      "DEC-066",
+      "DEC-067",
+      "DEC-068"
+    ],
+    "previousVersion": "1.0-RC1",
+    "verifiedRC1Pins": 21,
+    "scope": "Documentary and technical positional methodology; not empirical validation or publication authority"
   }
 }
