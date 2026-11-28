@@ -1,0 +1,874 @@
+{
+  "phase": "4.6",
+  "source": "2045d59d99f3e7c205b43556e2a8ad759e8862f3",
+  "config": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+  "fit": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+  "execution": "Exact repository source executed in V8 with export declarations stripped; Node CLI not executed; synthetic structured input, no empirical interpretation",
+  "summary": {
+    "total": 215,
+    "passed": 215,
+    "anchorTests": 170
+  },
+  "results": [
+    {
+      "id": "S1-30",
+      "pass": true
+    },
+    {
+      "id": "S1-70",
+      "pass": true
+    },
+    {
+      "id": "S1-80",
+      "pass": true
+    },
+    {
+      "id": "S1-92",
+      "pass": true
+    },
+    {
+      "id": "S1-97",
+      "pass": true
+    },
+    {
+      "id": "S2-30",
+      "pass": true
+    },
+    {
+      "id": "S2-70",
+      "pass": true
+    },
+    {
+      "id": "S2-80",
+      "pass": true
+    },
+    {
+      "id": "S2-92",
+      "pass": true
+    },
+    {
+      "id": "S2-97",
+      "pass": true
+    },
+    {
+      "id": "S3-30",
+      "pass": true
+    },
+    {
+      "id": "S3-70",
+      "pass": true
+    },
+    {
+      "id": "S3-80",
+      "pass": true
+    },
+    {
+      "id": "S3-92",
+      "pass": true
+    },
+    {
+      "id": "S3-97",
+      "pass": true
+    },
+    {
+      "id": "S4-30",
+      "pass": true
+    },
+    {
+      "id": "S4-70",
+      "pass": true
+    },
+    {
+      "id": "S4-80",
+      "pass": true
+    },
+    {
+      "id": "S4-92",
+      "pass": true
+    },
+    {
+      "id": "S4-97",
+      "pass": true
+    },
+    {
+      "id": "S5-30",
+      "pass": true
+    },
+    {
+      "id": "S5-70",
+      "pass": true
+    },
+    {
+      "id": "S5-80",
+      "pass": true
+    },
+    {
+      "id": "S5-92",
+      "pass": true
+    },
+    {
+      "id": "S5-97",
+      "pass": true
+    },
+    {
+      "id": "S6-30",
+      "pass": true
+    },
+    {
+      "id": "S6-70",
+      "pass": true
+    },
+    {
+      "id": "S6-80",
+      "pass": true
+    },
+    {
+      "id": "S6-92",
+      "pass": true
+    },
+    {
+      "id": "S6-97",
+      "pass": true
+    },
+    {
+      "id": "F1-30",
+      "pass": true
+    },
+    {
+      "id": "F1-70",
+      "pass": true
+    },
+    {
+      "id": "F1-80",
+      "pass": true
+    },
+    {
+      "id": "F1-92",
+      "pass": true
+    },
+    {
+      "id": "F1-97",
+      "pass": true
+    },
+    {
+      "id": "F2-30",
+      "pass": true
+    },
+    {
+      "id": "F2-70",
+      "pass": true
+    },
+    {
+      "id": "F2-80",
+      "pass": true
+    },
+    {
+      "id": "F2-92",
+      "pass": true
+    },
+    {
+      "id": "F2-97",
+      "pass": true
+    },
+    {
+      "id": "F3-30",
+      "pass": true
+    },
+    {
+      "id": "F3-70",
+      "pass": true
+    },
+    {
+      "id": "F3-80",
+      "pass": true
+    },
+    {
+      "id": "F3-92",
+      "pass": true
+    },
+    {
+      "id": "F3-97",
+      "pass": true
+    },
+    {
+      "id": "F4-30",
+      "pass": true
+    },
+    {
+      "id": "F4-70",
+      "pass": true
+    },
+    {
+      "id": "F4-80",
+      "pass": true
+    },
+    {
+      "id": "F4-92",
+      "pass": true
+    },
+    {
+      "id": "F4-97",
+      "pass": true
+    },
+    {
+      "id": "F5-30",
+      "pass": true
+    },
+    {
+      "id": "F5-70",
+      "pass": true
+    },
+    {
+      "id": "F5-80",
+      "pass": true
+    },
+    {
+      "id": "F5-92",
+      "pass": true
+    },
+    {
+      "id": "F5-97",
+      "pass": true
+    },
+    {
+      "id": "F6-30",
+      "pass": true
+    },
+    {
+      "id": "F6-70",
+      "pass": true
+    },
+    {
+      "id": "F6-80",
+      "pass": true
+    },
+    {
+      "id": "F6-92",
+      "pass": true
+    },
+    {
+      "id": "F6-97",
+      "pass": true
+    },
+    {
+      "id": "F7-30",
+      "pass": true
+    },
+    {
+      "id": "F7-70",
+      "pass": true
+    },
+    {
+      "id": "F7-80",
+      "pass": true
+    },
+    {
+      "id": "F7-92",
+      "pass": true
+    },
+    {
+      "id": "F7-97",
+      "pass": true
+    },
+    {
+      "id": "C1-30",
+      "pass": true
+    },
+    {
+      "id": "C1-70",
+      "pass": true
+    },
+    {
+      "id": "C1-80",
+      "pass": true
+    },
+    {
+      "id": "C1-92",
+      "pass": true
+    },
+    {
+      "id": "C1-97",
+      "pass": true
+    },
+    {
+      "id": "C2-30",
+      "pass": true
+    },
+    {
+      "id": "C2-70",
+      "pass": true
+    },
+    {
+      "id": "C2-80",
+      "pass": true
+    },
+    {
+      "id": "C2-92",
+      "pass": true
+    },
+    {
+      "id": "C2-97",
+      "pass": true
+    },
+    {
+      "id": "C3-30",
+      "pass": true
+    },
+    {
+      "id": "C3-70",
+      "pass": true
+    },
+    {
+      "id": "C3-80",
+      "pass": true
+    },
+    {
+      "id": "C3-92",
+      "pass": true
+    },
+    {
+      "id": "C3-97",
+      "pass": true
+    },
+    {
+      "id": "C4-30",
+      "pass": true
+    },
+    {
+      "id": "C4-70",
+      "pass": true
+    },
+    {
+      "id": "C4-80",
+      "pass": true
+    },
+    {
+      "id": "C4-92",
+      "pass": true
+    },
+    {
+      "id": "C4-97",
+      "pass": true
+    },
+    {
+      "id": "C5-30",
+      "pass": true
+    },
+    {
+      "id": "C5-70",
+      "pass": true
+    },
+    {
+      "id": "C5-80",
+      "pass": true
+    },
+    {
+      "id": "C5-92",
+      "pass": true
+    },
+    {
+      "id": "C5-97",
+      "pass": true
+    },
+    {
+      "id": "C6-30",
+      "pass": true
+    },
+    {
+      "id": "C6-70",
+      "pass": true
+    },
+    {
+      "id": "C6-80",
+      "pass": true
+    },
+    {
+      "id": "C6-92",
+      "pass": true
+    },
+    {
+      "id": "C6-97",
+      "pass": true
+    },
+    {
+      "id": "D1-30",
+      "pass": true
+    },
+    {
+      "id": "D1-70",
+      "pass": true
+    },
+    {
+      "id": "D1-80",
+      "pass": true
+    },
+    {
+      "id": "D1-92",
+      "pass": true
+    },
+    {
+      "id": "D1-97",
+      "pass": true
+    },
+    {
+      "id": "D2-30",
+      "pass": true
+    },
+    {
+      "id": "D2-70",
+      "pass": true
+    },
+    {
+      "id": "D2-80",
+      "pass": true
+    },
+    {
+      "id": "D2-92",
+      "pass": true
+    },
+    {
+      "id": "D2-97",
+      "pass": true
+    },
+    {
+      "id": "D3-30",
+      "pass": true
+    },
+    {
+      "id": "D3-70",
+      "pass": true
+    },
+    {
+      "id": "D3-80",
+      "pass": true
+    },
+    {
+      "id": "D3-92",
+      "pass": true
+    },
+    {
+      "id": "D3-97",
+      "pass": true
+    },
+    {
+      "id": "D4-30",
+      "pass": true
+    },
+    {
+      "id": "D4-70",
+      "pass": true
+    },
+    {
+      "id": "D4-80",
+      "pass": true
+    },
+    {
+      "id": "D4-92",
+      "pass": true
+    },
+    {
+      "id": "D4-97",
+      "pass": true
+    },
+    {
+      "id": "D5-30",
+      "pass": true
+    },
+    {
+      "id": "D5-70",
+      "pass": true
+    },
+    {
+      "id": "D5-80",
+      "pass": true
+    },
+    {
+      "id": "D5-92",
+      "pass": true
+    },
+    {
+      "id": "D5-97",
+      "pass": true
+    },
+    {
+      "id": "D6-30",
+      "pass": true
+    },
+    {
+      "id": "D6-70",
+      "pass": true
+    },
+    {
+      "id": "D6-80",
+      "pass": true
+    },
+    {
+      "id": "D6-92",
+      "pass": true
+    },
+    {
+      "id": "D6-97",
+      "pass": true
+    },
+    {
+      "id": "D7-30",
+      "pass": true
+    },
+    {
+      "id": "D7-70",
+      "pass": true
+    },
+    {
+      "id": "D7-80",
+      "pass": true
+    },
+    {
+      "id": "D7-92",
+      "pass": true
+    },
+    {
+      "id": "D7-97",
+      "pass": true
+    },
+    {
+      "id": "R1-30",
+      "pass": true
+    },
+    {
+      "id": "R1-70",
+      "pass": true
+    },
+    {
+      "id": "R1-80",
+      "pass": true
+    },
+    {
+      "id": "R1-92",
+      "pass": true
+    },
+    {
+      "id": "R1-97",
+      "pass": true
+    },
+    {
+      "id": "R2-30",
+      "pass": true
+    },
+    {
+      "id": "R2-70",
+      "pass": true
+    },
+    {
+      "id": "R2-80",
+      "pass": true
+    },
+    {
+      "id": "R2-92",
+      "pass": true
+    },
+    {
+      "id": "R2-97",
+      "pass": true
+    },
+    {
+      "id": "A1-30",
+      "pass": true
+    },
+    {
+      "id": "A1-70",
+      "pass": true
+    },
+    {
+      "id": "A1-80",
+      "pass": true
+    },
+    {
+      "id": "A1-92",
+      "pass": true
+    },
+    {
+      "id": "A1-97",
+      "pass": true
+    },
+    {
+      "id": "A2-30",
+      "pass": true
+    },
+    {
+      "id": "A2-70",
+      "pass": true
+    },
+    {
+      "id": "A2-80",
+      "pass": true
+    },
+    {
+      "id": "A2-92",
+      "pass": true
+    },
+    {
+      "id": "A2-97",
+      "pass": true
+    },
+    {
+      "id": "A3-30",
+      "pass": true
+    },
+    {
+      "id": "A3-70",
+      "pass": true
+    },
+    {
+      "id": "A3-80",
+      "pass": true
+    },
+    {
+      "id": "A3-92",
+      "pass": true
+    },
+    {
+      "id": "A3-97",
+      "pass": true
+    },
+    {
+      "id": "A4-30",
+      "pass": true
+    },
+    {
+      "id": "A4-70",
+      "pass": true
+    },
+    {
+      "id": "A4-80",
+      "pass": true
+    },
+    {
+      "id": "A4-92",
+      "pass": true
+    },
+    {
+      "id": "A4-97",
+      "pass": true
+    },
+    {
+      "id": "A5-30",
+      "pass": true
+    },
+    {
+      "id": "A5-70",
+      "pass": true
+    },
+    {
+      "id": "A5-80",
+      "pass": true
+    },
+    {
+      "id": "A5-92",
+      "pass": true
+    },
+    {
+      "id": "A5-97",
+      "pass": true
+    },
+    {
+      "id": "A6-30",
+      "pass": true
+    },
+    {
+      "id": "A6-70",
+      "pass": true
+    },
+    {
+      "id": "A6-80",
+      "pass": true
+    },
+    {
+      "id": "A6-92",
+      "pass": true
+    },
+    {
+      "id": "A6-97",
+      "pass": true
+    },
+    {
+      "id": "unknown",
+      "pass": true
+    },
+    {
+      "id": "interval-only",
+      "pass": true
+    },
+    {
+      "id": "no-midpoint",
+      "pass": true
+    },
+    {
+      "id": "one-episode",
+      "pass": true
+    },
+    {
+      "id": "duplicate",
+      "pass": true
+    },
+    {
+      "id": "conflicting-duplicate",
+      "pass": true
+    },
+    {
+      "id": "source-relabel",
+      "pass": true
+    },
+    {
+      "id": "future",
+      "pass": true
+    },
+    {
+      "id": "wrong-stage",
+      "pass": true
+    },
+    {
+      "id": "SIM",
+      "pass": true
+    },
+    {
+      "id": "audit-only",
+      "pass": true
+    },
+    {
+      "id": "synthetic-real",
+      "pass": true
+    },
+    {
+      "id": "low-confidence",
+      "pass": true
+    },
+    {
+      "id": "no-opportunity",
+      "pass": true
+    },
+    {
+      "id": "no-episode",
+      "pass": true
+    },
+    {
+      "id": "invalid-anchor",
+      "pass": true
+    },
+    {
+      "id": "point-no-bracket",
+      "pass": true
+    },
+    {
+      "id": "contradiction",
+      "pass": true
+    },
+    {
+      "id": "multiple-points",
+      "pass": true
+    },
+    {
+      "id": "expert-agree",
+      "pass": true
+    },
+    {
+      "id": "expert-disagree",
+      "pass": true
+    },
+    {
+      "id": "expert-incomplete",
+      "pass": true
+    },
+    {
+      "id": "expert-only",
+      "pass": true
+    },
+    {
+      "id": "protected",
+      "pass": true
+    },
+    {
+      "id": "protected-conflict",
+      "pass": true
+    },
+    {
+      "id": "approval-scope",
+      "pass": true
+    },
+    {
+      "id": "approval-conflict",
+      "pass": true
+    },
+    {
+      "id": "extreme-block-0",
+      "pass": true
+    },
+    {
+      "id": "extreme-authorized-0",
+      "pass": true
+    },
+    {
+      "id": "extreme-block-99",
+      "pass": true
+    },
+    {
+      "id": "extreme-authorized-99",
+      "pass": true
+    },
+    {
+      "id": "M2-excluded",
+      "pass": true
+    },
+    {
+      "id": "M2-deferred",
+      "pass": true
+    },
+    {
+      "id": "M1-mean",
+      "pass": true
+    },
+    {
+      "id": "M1-missing",
+      "pass": true
+    },
+    {
+      "id": "M1-interval",
+      "pass": true
+    },
+    {
+      "id": "M1-invalid",
+      "pass": true
+    },
+    {
+      "id": "M1-extreme-round",
+      "pass": true
+    },
+    {
+      "id": "M1-extreme-authorized",
+      "pass": true
+    },
+    {
+      "id": "M1-engine",
+      "pass": true
+    },
+    {
+      "id": "fit-unknown",
+      "pass": true
+    },
+    {
+      "id": "fit-uniform",
+      "pass": true
+    },
+    {
+      "id": "fit-interval",
+      "pass": true
+    },
+    {
+      "id": "fit-M2-invariance",
+      "pass": true
+    },
+    {
+      "id": "no-publication",
+      "pass": true
+    }
+  ]
+}
