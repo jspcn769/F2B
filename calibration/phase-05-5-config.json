@@ -1,0 +1,117 @@
+{
+  "phase": "5.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-05-5-entry.md": "8521ec9ee9b6648fba6ab37278fc91824e554d75",
+    "calibration/phase-05-4-review.json": "a27e6e4c4d68f6e6b23403275011579cc781ebce",
+    "calibration/phase-05-1-inventory.json": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+    "calibration/RATING_CONTRACT.md": "96fadbb257cbbce95a5d0eacd7b1033145805895",
+    "calibration/phase-05-2-scale.json": "9a36f0b8963de80c4e00b2b24058fce5b90153f0",
+    "calibration/prototype/ovr-assignment.mjs": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "data/seasons/laliga/2008-09/conversions.json": "1051ffc5591db8e59b9a46b3afdd8d68513816b9"
+  },
+  "definition": "POT = màxim nivell global sostenible raonablement assolible des de l'etapa actual, incloent el nivell actual com a sòl; no és predicció garantida ni pic històric passat.",
+  "horizon": {
+    "years": 10,
+    "scope": "finestra mòbil de 10 anys des de referenceDate, incloent t0; escurçable per final de carrera documentat, sense data de retirada inventada; trajectòries més llargues es reavaluen anualment",
+    "status": "NORMATIVE_CANDIDATE"
+  },
+  "modes": {
+    "PROSPECTIVE": "evidència publicada i observada fins knowledgeCutoff, cutoff <= referenceDate",
+    "RETROSPECTIVE_RECONSTRUCTION": "knowledgeCutoff >= referenceDate; trajectòria posterior admissible explícitament fins cutoff, dins horitzó, no usar resultat posterior com a predicció contemporània ni convertir-lo automàticament en POT",
+    "UNKNOWN_LEGACY": "preserve raw, no new computational point"
+  },
+  "policy": {
+    "domain": [
+      0,
+      97
+    ],
+    "ordinaryMax": 96,
+    "reserved": 97,
+    "floor": "POT >= current OVR in same exact scope, including t0; no inflation due solely to age",
+    "peak": "Career peak is separately recorded observed historical maximum, never floor for future POT",
+    "m2": "Derived read-only alias of canonical POT for future schema; preserve legacy M2 and POT raw fields; unresolved differences review; no physical migration before F8",
+    "age": "Context only, no fixed caps, increments or automatic decline",
+    "method": "Scenario-based projection of sustained global OVR, not age regression; complete evidenced trajectory required for point; unknown future upper 96, no automatic point at current OVR",
+    "scenarios": [
+      "CONSERVATIVE",
+      "REFERENCE",
+      "FAVORABLE"
+    ],
+    "point": "Reference trajectory sustainable peak, favorable scenario is plausible upside bound, conservative lower; reference is attainable ceiling in ordinary development, not probability or forecast mean",
+    "evidence": "At least two independent declared groups for each projected milestone, each with development mechanism, constraints, counterevidence, source dates; human-coded candidate, empirical sufficiency unvalidated",
+    "extreme": "0/95/96 scoped trusted contrast required for computational point; 97 only approved extraordinary field; 98/99 invalid",
+    "publication": false
+  },
+  "ageAudit": [
+    {
+      "age": [
+        0,
+        19
+      ],
+      "n": 18,
+      "meanGap": 12.444444444444445,
+      "zero": 0,
+      "maxGap": 21
+    },
+    {
+      "age": [
+        20,
+        23
+      ],
+      "n": 104,
+      "meanGap": 7.961538461538462,
+      "zero": 0,
+      "maxGap": 14
+    },
+    {
+      "age": [
+        24,
+        27
+      ],
+      "n": 98,
+      "meanGap": 4.326530612244898,
+      "zero": 5,
+      "maxGap": 9
+    },
+    {
+      "age": [
+        28,
+        31
+      ],
+      "n": 82,
+      "meanGap": 3.097560975609756,
+      "zero": 4,
+      "maxGap": 6
+    },
+    {
+      "age": [
+        32,
+        35
+      ],
+      "n": 22,
+      "meanGap": 2.8181818181818183,
+      "zero": 0,
+      "maxGap": 5
+    },
+    {
+      "age": [
+        36,
+        99
+      ],
+      "n": 0,
+      "meanGap": null,
+      "zero": 0,
+      "maxGap": null
+    }
+  ],
+  "legacy": {
+    "memberships": 324,
+    "m2EqualsPot": 324,
+    "potBelowOVR": 0,
+    "approvedPOT": 0
+  },
+  "limitations": "Ten-year horizon and scenario rules normative; no fitted growth curves or probabilities; projected milestone OVR is structured expert input, not automatically derived from attributes until F5.6/F7; no empirical validation."
+}
