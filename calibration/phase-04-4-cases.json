@@ -1,0 +1,371 @@
+{
+  "phase": "4.4",
+  "status": "SPECIFICATION_ONLY",
+  "source": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+  "checks": {
+    "count": true,
+    "unique": true,
+    "coverage": true,
+    "refs": true,
+    "noExecuted": true
+  },
+  "cases": [
+    {
+      "id": "R1-POS",
+      "attribute": "R1",
+      "scenario": "Anticipa un rebuig d'un remat del seu equip, guanya posició i conserva la segona pilota",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R1-NEG",
+      "attribute": "R1",
+      "scenario": "És alt i guanya duels aeris sense evidència d'atac a segones pilotes",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R2-POS",
+      "attribute": "R2",
+      "scenario": "Tanca el rival, anticipa trajectòria i assegura la segona pilota defensiva",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R2-NEG",
+      "attribute": "R2",
+      "scenario": "Desvia molts remats però no hi ha evidència d'assegurament de possessió posterior",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A1-POS",
+      "attribute": "A1",
+      "scenario": "Registra esprints repetibles amb acceleració i velocitat lineal destacables en context comparable",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A1-NEG",
+      "attribute": "A1",
+      "scenario": "Un regat curt reeixit sense mesura o evidència de velocitat lineal",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A2-POS",
+      "attribute": "A2",
+      "scenario": "Frena i canvia direcció mantenint control corporal sota estímuls comparables",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A2-NEG",
+      "attribute": "A2",
+      "scenario": "Esprint lineal ràpid sense canvis de direcció",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A3-POS",
+      "attribute": "A3",
+      "scenario": "Manté estabilitat davant càrregues comparables i mostra producció de força documentada",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A3-NEG",
+      "attribute": "A3",
+      "scenario": "Pesa molt però no hi ha evidència de força o resistència al contacte",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A4-POS",
+      "attribute": "A4",
+      "scenario": "Mesura comparable mostra gran elevació vertical repetible",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A4-NEG",
+      "attribute": "A4",
+      "scenario": "Jugador alt arriba a una pilota alta sense necessitat de saltar",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A5-POS",
+      "attribute": "A5",
+      "scenario": "Manté esprints i recuperació en sèries repetides amb càrrega comparable",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A5-NEG",
+      "attribute": "A5",
+      "scenario": "Disputa tots els minuts en rol de baixa intensitat sense dades de resposta a càrrega",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A6-POS",
+      "attribute": "A6",
+      "scenario": "Reitera retorns i suports útils quan la seva responsabilitat ho exigeix",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "A6-NEG",
+      "attribute": "A6",
+      "scenario": "Corre molts quilòmetres però es desconeix la responsabilitat o la utilitat de les accions",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "M1-POS",
+      "attribute": "M1",
+      "scenario": "Després d'un canvi de responsabilitat documentat reorganitza la seva funció i la coordinació del grup",
+      "expected": "Relevant evidence for construct; no automatic numeric rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "M1-NEG",
+      "attribute": "M1",
+      "scenario": "És capità o molt famós però no hi ha episodis observables d'adaptació o coordinació",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "M2-POS",
+      "attribute": "M2",
+      "scenario": "Documenta trajectòria fins a data de tall i escenaris futurs amb incertesa explícita, sense nota nova",
+      "expected": "Admissible projection context only; no new numeric rating or future certainty",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "M2-NEG",
+      "attribute": "M2",
+      "scenario": "Usa el pic de carrera posterior com si fos informació coneguda en temporada anterior",
+      "expected": "Insufficient proof; no automatic zero, rating or approval",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G01",
+      "attributes": [
+        "R1",
+        "R2"
+      ],
+      "scenario": "Same aerial skill, different offensive and defensive second-ball responsibilities",
+      "expected": "Separate possession context; neither rating inherits from the other",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G02",
+      "attributes": [
+        "R1",
+        "R2",
+        "C6"
+      ],
+      "scenario": "Receives an uncontested ball versus gains disputed rebound position and secures possession",
+      "expected": "Distinguish capture responsibility from reception control",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G03",
+      "attributes": [
+        "R2",
+        "D4",
+        "D1"
+      ],
+      "scenario": "Blocks a shot but opponent recovers the loose ball",
+      "expected": "No automatic rebound credit or rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G04",
+      "attributes": [
+        "A1",
+        "C3"
+      ],
+      "scenario": "Fast sprint without ball; no controlled progression observations",
+      "expected": "A1 evidence only, C3 unresolved",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G05",
+      "attributes": [
+        "A1",
+        "A2"
+      ],
+      "scenario": "Fast straight sprint but slow braking and direction change",
+      "expected": "Separate locomotor constructs",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G06",
+      "attributes": [
+        "A3",
+        "F4"
+      ],
+      "scenario": "Strong player loses ball repeatedly with back to opponent",
+      "expected": "Separate physical force from applied post control",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G07",
+      "attributes": [
+        "A3"
+      ],
+      "scenario": "Player gains seven kilograms by F2B conversion",
+      "expected": "No automatic increase in strength rating",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G08",
+      "attributes": [
+        "A4",
+        "F2",
+        "F3"
+      ],
+      "scenario": "Jump with run-up but no standing jump or finishing evidence",
+      "expected": "Record protocol; do not infer static jump or dunk technique",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G09",
+      "attributes": [
+        "A4"
+      ],
+      "scenario": "Tall player reaches high ball without jumping",
+      "expected": "No measured vertical displacement inferred",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G10",
+      "attributes": [
+        "A5",
+        "A6"
+      ],
+      "scenario": "Player maintains high output when required but tactical instructions limit running",
+      "expected": "Do not conflate capacity, role and effort",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G11",
+      "attributes": [
+        "A5",
+        "S6",
+        "D7"
+      ],
+      "scenario": "Stable physical output but fluctuating technical execution",
+      "expected": "Physical endurance distinct from technical regularity",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G12",
+      "attributes": [
+        "A6",
+        "M1"
+      ],
+      "scenario": "Repeated useful recovery runs, no evidence of adaptive coordination",
+      "expected": "Effort evidence only; no mental rating inferred",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G13",
+      "attributes": [
+        "M1",
+        "C4",
+        "D6"
+      ],
+      "scenario": "Excellent passing decisions and help rotations only",
+      "expected": "No automatic M1 inflation from already measured constructs",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G14",
+      "attributes": [
+        "M1"
+      ],
+      "scenario": "Captaincy and reputation without observable functional episodes",
+      "expected": "Abstain from psychological or leadership inference",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G15",
+      "attributes": [
+        "M2"
+      ],
+      "scenario": "Later peak performance is unavailable at earlier cutoff",
+      "expected": "Reject temporal leakage in prospective mode; retrospective policy F5",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G16",
+      "attributes": [
+        "M2"
+      ],
+      "scenario": "Potential field changes while present abilities stay constant",
+      "expected": "F3 fit invariant; do not compute OVR or POT",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G17",
+      "attributes": [
+        "M2"
+      ],
+      "scenario": "Existing legacy value has unknown horizon and semantics",
+      "expected": "Preserve raw value, do not equate to POT; review required",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "F44-G18",
+      "attributes": [
+        "A5",
+        "A6"
+      ],
+      "scenario": "Injury or fatigue reduces observed activity",
+      "expected": "Separate availability and context; no automatic low effort",
+      "type": "SYNTHETIC",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ]
+}
