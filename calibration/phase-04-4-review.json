@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "4.4",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
@@ -36,22 +36,30 @@
     {
       "id": "A44-01",
       "title": "Definicions R1/R2",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-105",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A44-02",
       "title": "Definicions A1–A6",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-106",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A44-03",
       "title": "Delimitació M1 i M2",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-107",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A44-04",
       "title": "Fronteres, casos i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-108",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -60,5 +68,15 @@
     "No empirical validation or new physical measurements",
     "M1 aggregation F4.5; M2 horizon, scale and POT/OVR policy F5; G05/C09 PARTIAL, G08 pending"
   ],
-  "exit": "F4.4 REVIEW_REQUIRED; F4.5 PENDING until explicit approval"
+  "exit": "F4.4 CLOSED; F4.5 READY",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A44-01–04 aprovats; usuari autoritza F4.5 completa directament",
+    "verifiedPins": {
+      "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "calibration/phase-04-4-cases.json": "36967e341b1b69c6a893663852db4688efb61cf6",
+      "calibration/ATTRIBUTE_FUNCTIONS_44.md": "fc81116f3f3b09019b856233b44f58fee08c2fce"
+    },
+    "scope": "Definicions funcionals, M1 tres components i M2 projecció; no agregació, ancoratges o validació empírica"
+  }
 }
