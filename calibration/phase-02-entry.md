@@ -21,11 +21,11 @@ Cinc posicions amb regles consistents, intervals i unitats explícits, criteris 
 | 2.1 | APPROVED (DEC-040) — [identitats](POSITION_IDENTITIES.md), [JSON](position-identities.json), [casos](phase-02-1-cases.json) |
 | 2.2 | CLOSED — F01–F04 aprovats (DEC-041–044) — [especificació](PHYSICAL_VIABILITY.md), [matriu](physical-matrix.json), [auditoria](phase-02-2-audit.json) |
 | 2.3 | CLOSED — M01–M04 aprovats (DEC-046–049) — [especificació](FUNCTIONAL_FIT.md), [matriu](functional-matrix.json), [casos](phase-02-3-cases.json) |
-| 2.4 | REVIEW_REQUIRED — [especificació](POSITION_SCORING.md), [configuració](position-scoring.json), [resultats](phase-02-4-results.json) |
-| 2.5 | PENDING |
+| 2.4 | CLOSED — Q01–Q04 aprovats (DEC-050–053) — [especificació](POSITION_SCORING.md), [configuració](position-scoring.json), [resultats](phase-02-4-results.json) |
+| 2.5 | READY — [contracte d'entrada](phase-02-5-entry.md) |
 | 2.6 | PENDING |
 | 2.7 | PENDING |
-Llindars F2.2 aprovats DEC-041–042, pes contextual DEC-043; procediment DEC-044 aprovat; sense ponderacions. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
+Llindars F2.2 aprovats DEC-041–042, pes contextual DEC-043; procediment DEC-044 aprovat; puntuació F2.4 aprovada DEC-050–053. Agrupacions descriptives dels 75 arquetips no són nova taxonomia. 18 casos confirmats i 12 sintètics especificats, no executats.
 
 F2.2: 324 participacions, 594 assignacions, 65 E/R, cap X; 31 assignacions de 18 camps confirmats, una R (Pablo Hernández AL secundari) preservada. C02/C10/G04 resolts; C03 parcial. No recalibratge.
 
@@ -37,5 +37,8 @@ Desenvolupar D01–D10 amb indicadors observables i escales descriptives, separa
 ## F2.3 · v1.0 aprovada
 [Matriu funcional](FUNCTIONAL_FIT.md) · [registre estructurat](functional-matrix.json) · [casos sintètics](phase-02-3-cases.json). 10 dimensions, 40 indicadors, 50 relacions qualitatives, 15 rutes descriptives i 20 casos sintètics. 8 comprovacions estructurals/físiques satisfactòries, no classificació funcional executada. DEC-045 aplicada: cap exemple individual ni ajust sobre conversions provisionals. M01–M04 aprovats (DEC-046–049), sense observacions. [Validació](phase-02-3-review.json). F2.4 definirà agregació, pesos, marges i incertesa; F2.5 polivalència. No canvis de fitxes; governança actualitzada amb les quatre decisions.
 
-## F2.4 · RC1
-[Contracte d'entrada](phase-02-4-entry.md). Fórmula candidata, pesos, marges i prototip desenvolupats; Q01–Q04 pendents d'aprovació. 28 casos sintètics i 23 invariants superats; sensibilitat 249/252; no contrast real. F2.5 pendent.
+## F2.4 · v1.0 aprovada
+[Contracte d'entrada](phase-02-4-entry.md). Fórmula, pesos, marges i prototip aprovats (DEC-050–053). [Validació](phase-02-4-review.json). 28 casos sintètics i 23 invariants superats; sensibilitat 249/252; no contrast real. F2.5 READY.
+
+## F2.5 · READY
+[Contracte d'entrada](phase-02-5-entry.md). Criteris de sostenibilitat, combinacions, excepcions i prototip complementari encara pendents de desenvolupament i validació. DEC-045 vinculant.
