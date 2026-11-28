@@ -122,3 +122,6 @@ DEC-109–112; escala, 175 ancoratges i M1 igualitari ratificats; F4.5 CLOSED; F
 
 ## F4.6 · Motor d'atributs 1.0-RC1 — REVIEW_REQUIRED
 [Entrada](phase-04-6-entry.md) · [Configuració](phase-04-6-config.json) · [Motor](prototype/attribute-assignment.mjs) · [Proves](prototype/test-attribute-assignment.mjs) · [Resultats](phase-04-6-results.json) · [Contracte](ATTRIBUTE_ASSIGNMENT.md) · [Revisió](phase-04-6-review.json). 215/215 proves en V8 (170 ancoratges i 45 funcionament), Node CLI pendent. Consumidor de comparacions humanes estructurades, no traducció semàntica automàtica; 325 casos documentals no completament mapats/executats. Autoritat externa de confiança necessària, cap etiqueta individual real aprovada. M1, intervals F3, doble canal i abstenció. G08 parcial proposat, G05/C09 PARTIAL; D26/D36 i C03 preservats. A46-01–04 pendents; F4.7 PENDING. No canvis de catàlegs, fitxes, HTML o main.
+
+## F4.6 · Tancament aprovat 2026-11-28
+DEC-113–116; cinc blobs verificats i preservats, resultats 215/215 verificats sense reexecució. [Revisió aprovada](phase-04-6-review.json) · [Entrada F4.7](phase-04-7-entry.md). F4.6 CLOSED_WITH_TRACKED_DEBT; F4.7 READY; F4 IN_PROGRESS. G08 PARTIAL, G05/C09 PARTIAL; Node CLI, correspondència de 325 casos, regressions i contrast empíric pendents. No publicació.
