@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "phase-03-5-audit.json": "1a7cc69233a723f5329ec016b31e7de1edd076f1",
+    "ARCHETYPE_FIT.md": "6ed6c3f31480641f94a484628e6d72154a1f181f"
+  },
+  "checks": {
+    "matrix": "10/10",
+    "auditArithmetic": "8/8",
+    "empiricalValidation": false
+  },
+  "summary": {
+    "counts": {
+      "defining": 248,
+      "support": 245,
+      "complementary": 225
+    },
+    "total": 718,
+    "used": 35,
+    "distinctSignatures": 74,
+    "collisions": [
+      [
+        "AP-14",
+        "P-13"
+      ]
+    ],
+    "sameDefiningPairs": 4,
+    "sameSignaturePairs": 1
+  },
+  "decisions": [
+    {
+      "id": "A35-01",
+      "title": "Grups i matriu de 75 files",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A35-02",
+      "title": "Ponderacions i fórmula d'encaix",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A35-03",
+      "title": "Desconeguts, sensibilitat i fronteres",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A35-04",
+      "title": "Governança i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Recovery limited; original 73 rows not located",
+    "Proxy selections not empirically calibrated; individual rationale anchored at row and group level, not independent evidence for every attribute",
+    "No classifier, no OVR/POT, no catalog modifications; G02 pending ratification",
+    "D26-01–06 open, C03 PARTIAL"
+  ],
+  "exit": "F3.5 REVIEW_REQUIRED; F3.6 PENDING until approval."
+}
