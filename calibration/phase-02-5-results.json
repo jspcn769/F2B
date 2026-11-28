@@ -20,7 +20,9 @@
       "3": 2
     },
     "sensitivitySame": 267,
-    "sensitivityTotal": 279
+    "sensitivityTotal": 279,
+    "readbackVerified": true,
+    "unchangedScoringBlob": "4ebe3687d291e3369a02f241c2517097ea3beb41"
   },
   "cases": [
     {
