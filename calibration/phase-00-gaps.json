@@ -37,9 +37,10 @@
     },
     {
       "id": "G05",
-      "status": "CONFLICT",
+      "status": "PARTIAL",
       "description": "M2 potencial dins atributs actuals",
-      "targetPhase": 4
+      "targetPhase": 4,
+      "disposition": "DEC-096: separació semàntica M2 aprovada; camp de projecció preservat, no capacitat actual ni encaix. Implementació i relació M2/POT pendents F4.4/F5; exclusió OVR no ratificada."
     },
     {
       "id": "G06",
