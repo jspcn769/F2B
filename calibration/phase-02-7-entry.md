@@ -1,5 +1,5 @@
 # CCS Fase 2.7 — Consolidació definitiva de la matriu posicional
-2026-11-28 · READY. Contracte d'entrada, no entrega consolidada ni validació final F2.
+2026-11-28 · REVIEW_REQUIRED. Entrega consolidada RC1; no validació final F2.
 ## Entrades vinculants
 F1 (27 regles), F2.1 identitats DEC-040, F2.2 física DEC-041–044, DEC-045 referències, F2.3 funcional DEC-046–049, F2.4 puntuació DEC-050–053, F2.5 polivalència DEC-054–057. F2.6 tancada amb deute DEC-064; P26B-01–03 aprovats DEC-061–063. [Manifest congelat](phase-02-6-freeze.json) 13 blobs; [suplement de referències](phase-02-6b-user-labels.json) DEC-058–060; [deutes](phase-02-validation-debt.json). No considerar conversions antigues validades ni modificar camps aprovats.
 ## Blocs de treball
@@ -14,3 +14,6 @@ F1 (27 regles), F2.1 identitats DEC-040, F2.2 física DEC-041–044, DEC-045 ref
 POSITION_ASSIGNMENT.md, position-matrix.json, contracte de traducció/doble canal, casos d'acceptació, resultats executats i registre de revisió. Noms orientatius. Especificació consolidada candidata i aprovació explícita abans del tancament F2.
 ## Límits
 Metodologia aprovada no equival a model empíricament validat. No ajustar pesos, llindars o exclusions sense decisió separada; no repetir experiments parcials com si fossin holdout. Tancar F2.7 no implica tancar els deutes D26-01–06.
+
+## F2.7 · Position Assignment 1.0-RC1 — REVIEW_REQUIRED
+[Document mestre](POSITION_ASSIGNMENT.md) · [índex versionat](position-matrix.json) · [contracte de traducció i doble canal](position-assignment-contract.json) · [prototip](prototype/position-assignment.mjs) · [suite integral](prototype/test-position-assignment.mjs) · [regressions](phase-02-7-regressions.json) · [resultats](phase-02-7-results.json) · [revisió](phase-02-7-review.json). 13/13 blobs originals intactes; 59/59 regressions, 51/51 invariants originals, 5/5 casos de priorització; 28/28 casos integrals nous i 8/8 invariants addicionals (inclou 8/8 consultes de referències aprovades). Implementació candidata de DEC-061–063; cap canvi numèric. Senyal exploratori amb nucli acreditat, proposta experta pendent de ratificació, candidatura computacional separada, discrepàncies i protecció de camps; sortides només lectura. Els sis deutes D26-01–06 i C03 parcial continuen oberts; no validació empírica ni publicació. C27-01–04 pendents d'aprovació explícita. F3 PENDING fins tancament F2. No canvi de fitxes, catàlegs ni main.
