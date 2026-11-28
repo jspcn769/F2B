@@ -6,8 +6,8 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 0 | Recuperació del coneixement original | CLOSED_WITH_TRACKED_DEBT | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
 | 1 | Principis universals | CLOSED | Regles i precedències aprovades |
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
-| 3 | 75 arquetips | IN_PROGRESS | Matrius completes i aprovades |
-| 4 | 36 atributs | PENDING | Definicions, escales i traducció funcional aprovades |
+| 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
+| 4 | 36 atributs | READY | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
 | 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
@@ -92,3 +92,6 @@ DEC-085–088, G02 resolt per reconstrucció ratificada; F3.5 CLOSED.
 
 ## F3.7 · Consolidació integral 1.0-RC1 — REVIEW_REQUIRED
 [Sistema mestre](ARCHETYPE_SYSTEM.md) · [Índex](phase-03-7-consolidation.json) · [Integració](phase-03-7-integration.json) · [Deutes](phase-03-validation-debt.json) · [Revisió](phase-03-7-review.json). 346/346 regressions, 449/449 integracions F2→F3, 12/12 controls estructurals, 35/35 verificacions de pins, 9/9 configuracions de sensibilitat. D36-03 PARTIAL: Node CLI pendent; 9 altres deutes oberts, C03 PARTIAL. A37-01–04 pendents; F3 IN_PROGRESS, F4 PENDING fins aprovació explícita. No validació empírica ni publicació, cap canvi de catàlegs, fitxes, HTML o main.
+
+## F3.7 · Tancament definitiu aprovat 2026-11-28
+DEC-090–093, A37-01–04 aprovats sense observacions; onze blobs verificats i preservats. [Revisió aprovada](phase-03-7-review.json) · [Deutes](phase-03-validation-debt.json) · [Entrada F4](phase-04-entry.md). F3.7 CLOSED; F3 CLOSED_WITH_TRACKED_DEBT; F4 READY. Nou deutes OPEN, D36-03 PARTIAL (Node CLI pendent), C03 PARTIAL. No validació empírica ni autorització de publicació; F8 subjecte a F6/F7 i resolució o acceptació explícita dels residuals. F4 preparada en set subfases, no executada.
