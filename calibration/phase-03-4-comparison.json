@@ -1,0 +1,4629 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.4",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "entry": "549221d2c6e4efc3eb60b177701b60f0b4265b00",
+    "catalog": "6371d18257a4732ec99492abc1faa283f015a789",
+    "identitiesBAES": "fd148855ce991fcfc526887862b534ce56b1015a",
+    "identitiesALAPP": "15417c7df5fc11be018ddc161c1cb96e32498c1f"
+  },
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "Creació i conducció"
+    },
+    {
+      "id": "D2",
+      "name": "Anotació i finalització"
+    },
+    {
+      "id": "D3",
+      "name": "Física i atletisme"
+    },
+    {
+      "id": "D4",
+      "name": "Joc interior"
+    },
+    {
+      "id": "D5",
+      "name": "Defensa i recuperació"
+    }
+  ],
+  "levels": {
+    "primary": "●",
+    "secondary": "◐",
+    "complementary": "○",
+    "notDeterminant": "—"
+  },
+  "rows": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Govern global",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.BA-01[0]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça anotadora de suport",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.BA-01[1]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Agilitat auxiliar",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.BA-01[2]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix ocupació interior",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.BA-01[3]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D5",
+          "grade": "◐",
+          "reason": "Contenció i coordinació de suport",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.BA-01[4]"
+          },
+          "status": "EXISTING_PRESERVE"
+        }
+      ]
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Passada obre finestra",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Tir castiga negació de receptors",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Angle i equilibri auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix joc interior propi",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Retorn i posició auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Regula temps i iniciació",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Finalització auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Resistència facilita ritme",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No depèn de pintura",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Lectura de cobertures",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Tir del portador com a resposta",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Canvi de ritme i contacte sostenen acció",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Continuació interior del company, no ocupació pròpia central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Retorn auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Penetració i descàrrega",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia fixa ajuda",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Canvi direcció i velocitat",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Entrada a pintura instrumental",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Iniciació BA sostinguda",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació multivia central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Físic variable segons recurs",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Acabament interior entre vies",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Direcció recurrent en alternança",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Recepció i finalització ES recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Adaptació física auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix responsabilitat interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "◐",
+          "reason": "Emparellaments canviants de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Bot supera primera línia",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització pròpia central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Explosivitat o control corporal sostenen ruptura",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Arribada al cèrcol central al recorregut, sense ocupació interior estable",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Inicia i distribueix sortida",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Pot acabar transició",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Velocitat i resistència sostenen camp obert",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No depèn de pintura pròpia",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Recuperació prèvia no és mecanisme propi",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Bot fabrica separació",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Tir propi central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Frenada i equilibri sostenen tir",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Retorn auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Converteix gravetat en creació",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Amenaça exterior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri i reubicació auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix ocupació interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida segura auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació no especialitzada",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Mobilitat lateral sosté contenció",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Contenció del manejador central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida després de recuperar auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Finalització posterior auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Primer pas i abast sostenen anticipació",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Recuperació activa central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Direcció sota pressió central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Finalització alternativa",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte i protecció nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Fixació propera instrumental",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Passada extra conserva avantatge",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Tir disponible auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Mans i agilitat auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix ocupació interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=BA-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Ruptura i passada adaptativa",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.ES-01[0]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Resolució anotadora nuclear",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.ES-01[1]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Canvi direcció i control sostenen ruptura",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.ES-01[2]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No determinant segons fila original",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.ES-01[3]"
+          },
+          "status": "EXISTING_PRESERVE"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "ORIGINAL_PRESERVED",
+          "source": {
+            "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+            "field": "comparison.rows.ES-01[4]"
+          },
+          "status": "EXISTING_PRESERVE"
+        }
+      ]
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Atac curt de tancament auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Tir exterior selectiu central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri de recepció auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No depèn de pintura",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Segona iniciativa central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Maneig corporal auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix ocupació interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Duel i bot nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Separació serveix tir propi",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Agilitat i frenada de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Entrada interior possible",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Bot mínim auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Conversió immediata central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Mans i primer pas auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Acabaments propers entre zones",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Crea finestra amb moviment sense pilota",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització del tall central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Acceleració curta auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Talls interiors entre rutes",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Recepció i decisió curta auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització primerenca central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Cursa i control en velocitat nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Arribada al cèrcol instrumental",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Rutes i creació de finestra de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Volum i repertori de tir centrals",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Resistència sosté repetició",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Trajectòria amb pilota de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Generació de faltes de tir central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte i control corporal nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Atac al cèrcol recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Combinació i retorn nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Finalització de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Agilitat de reorientació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix ocupació interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Atac i tall per fons de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Acabament en angle curt central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Primer pas i control de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Carril baix pròxim a pintura recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida ofensiva auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació no especialitzada",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Mobilitat i resistència de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Negació exterior central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Activació de sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Finalització posterior auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Acceleració i abast de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Intercepció central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Continuïtat ofensiva de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització de segona acció central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Control en moviment auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Arribada interior entre opcions",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació secundària acreditada",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació acreditada",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Adaptació física auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No exigeix ocupació interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Responsabilitat defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "fd148855ce991fcfc526887862b534ce56b1015a",
+            "field": "rows[id=ES-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-01",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Moviment crea finestra de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Tall amenaça finalització central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Acceleració diagonal de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Profunditat al cèrcol recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-02",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Progressió amb bot central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Acabament de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte i acceleració nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Arribada interior recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-03",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Recepció de passada auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Acabament aeri central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Salt i coordinació nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Recepció alta prop del cèrcol de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Captures i balanç auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-04",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació amb bot nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació multivia nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Equilibri i resistència de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Atac interior recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-05",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Duel i peus de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Castigar emparellament amb anotació central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Aïllament interior de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-06",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Enllaç en cursa de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització de suport central en transició",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Cursa i acceleració nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Arribada interior instrumental",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-07",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Segona via i redistribució nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Control corporal auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Arribada a espais interiors recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-08",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Iniciació i distribució central",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça anotadora de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Mida i control auxiliars",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Connexió interior instrumental",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-09",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Recepció orientada i ruptura nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Resolució anotadora nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Primer pas de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Atac a espai interior recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-10",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Connexió lateral de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Espaiat i amenaça de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "—",
+          "reason": "No defineix joc interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-11",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Funció ofensiva de creació de suport variable",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Aportació anotadora de suport variable",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Mobilitat i força de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "○",
+          "reason": "Ajuda interior auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Responsabilitat defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-12",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida després de captura auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Segona oportunitat auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Salt i força de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Captura i bloqueig de rebot nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Rebot defensiu nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-13",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Protecció de recepció auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Acabament de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte multifase nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Rebot i ajudes interiors nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Defensa física nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-14",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Desbordament i lectura nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Tir propi com a resolució nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Canvi direcció de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Penetració recurrent",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AL-15",
+      "position": "AL",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació entre papers nuclears possibles",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació entre papers nuclears possibles",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Adaptació física de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Funcions interiors de suport contextual",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Cobertures i defensa nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AL-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-01",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Passada de sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Recepció i acabament de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Guany i conservació d'espai nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "◐",
+          "reason": "Bloqueig de rebot de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-02",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Suport de passada auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Arribada de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Activitat i resistència nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Ocupació de suport interior",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Ajudes i balanç nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-03",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida després de recuperar auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Disputa i agilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Recuperació en zona interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Anticipació defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-04",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Distribució nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Abast auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Organització des de pal alt nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-05",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Redistribució de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Arribada i finalització nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Agilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Segona diana interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-06",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació per acció coordinada nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Continuació anotadora de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Força i mobilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Blocatge i continuació interior nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-07",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Abast i mobilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Protecció de zona nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Ajuda defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-08",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Atac de cara de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació híbrida nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Equilibri i força nuclears com a mecanisme d'emparellament",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Atac interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-09",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Segona oportunitat auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Força i salt de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Rebot bilateral nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Captura defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-10",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Suport exterior auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Continuació de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Mobilitat nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Feina interior i trams cinc nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Canvis i recuperació nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-11",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Descàrrega i connexió nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Fixació interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-12",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Recepció i decisió curta auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Impuls i contacte nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Arribada interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-13",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Mobilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Cobertura interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Correcció defensiva nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-14",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Atac de tancament auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Amenaça exterior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Espaiat vinculat a defensor interior de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "AP-15",
+      "position": "AP",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació variable nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació variable nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Adaptació física de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Responsabilitat interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Defensa i rebot nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=AP-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-01",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Descàrrega auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Diana estable de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Segell i força de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Ocupació de pintura nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-01].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-02",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Passada alternativa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Acabament de contacte nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contacte i control nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Recepció de proximitat nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-02].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-03",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Recepció coordinada auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Acabament aeri nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Salt i abast nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Diana vertical interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "◐",
+          "reason": "Captura alta de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-03].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-04",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Diana de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Domini físic nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Posició interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Defensa de posició i bloqueig de rebot nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-04].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-05",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Distribució i reorganització nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Protecció de recepció auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Node interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-05].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-06",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Descàrrega immediata nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Amenaça pròpia de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Recepció en superioritat interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-06].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-07",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Blocatge coordinat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Finalització de continuació nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Acceleració i força de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Continuació interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-07].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-08",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Girs i fintes de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació d'esquena nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Força i equilibri nuclears en duel",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Pal baix nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-08].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-09",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Suport exterior auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Acabament de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Mobilitat nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Responsabilitat interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Sortides i recuperacions nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-09].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-10",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Segona passada auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "◐",
+          "reason": "Segon tir de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Esforç i segon salt nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Rebot ofensiu nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Bloqueig i captura de suport estructural nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-10].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-11",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Sortida auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Verticalitat i abast nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Última barrera interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Dissuasió i protecció nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-11].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-12",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "○",
+          "reason": "Coordinació de passada auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Acabament primerenc nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Velocitat i resistència nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Diana central interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Balanç auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-12].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-13",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Gravetat obre línies de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Tir exterior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "○",
+          "reason": "Equilibri auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "◐",
+          "reason": "Relació amb protector interior de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "○",
+          "reason": "Defensa auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-13].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-14",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "◐",
+          "reason": "Blocatge i sortida de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "○",
+          "reason": "Anotació auxiliar",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "●",
+          "reason": "Contactes repetits nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Suport estructural interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Cobertures i rebot nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-14].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "id": "P-15",
+      "position": "P",
+      "cells": [
+        {
+          "dimension": "D1",
+          "grade": "●",
+          "reason": "Creació variable nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D2",
+          "grade": "●",
+          "reason": "Anotació variable nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D3",
+          "grade": "◐",
+          "reason": "Mida i mobilitat de suport",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D4",
+          "grade": "●",
+          "reason": "Referència interior nuclear",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        },
+        {
+          "dimension": "D5",
+          "grade": "●",
+          "reason": "Cobertura i defensa nuclears",
+          "origin": "RECONSTRUCTED_CANDIDATE",
+          "source": {
+            "blob": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+            "field": "rows[id=P-15].identityMechanism/functions/constraints"
+          },
+          "status": "REVIEW_REQUIRED"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "coverage": true,
+    "unique": true,
+    "allCatalog": true,
+    "fiveCells": true,
+    "validGrades": true,
+    "justification": true,
+    "originals": true,
+    "origCount": true,
+    "reconCount": true
+  }
+}
