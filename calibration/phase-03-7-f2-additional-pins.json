@@ -1,0 +1,53 @@
+{
+  "matrix": "ad8025ac087596b856e53ada8e22b00f04d09569",
+  "pins": [
+    {
+      "path": "calibration/phase-02-6b-user-labels.json",
+      "expected": "79d222452d97d49cc62781628a5494d51c31788b",
+      "actual": "79d222452d97d49cc62781628a5494d51c31788b",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-02-validation-debt.json",
+      "expected": "30eb249864c9e1b2c11a9268009d5d84d02b7544",
+      "actual": "30eb249864c9e1b2c11a9268009d5d84d02b7544",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/evidence-priorities.mjs",
+      "expected": "ff1070ffdceba2137c80d6965ad3a398e91400ad",
+      "actual": "ff1070ffdceba2137c80d6965ad3a398e91400ad",
+      "pass": true
+    },
+    {
+      "path": "calibration/position-assignment-contract.json",
+      "expected": "959014901e33941efd2fac87350b0f27d922a385",
+      "actual": "959014901e33941efd2fac87350b0f27d922a385",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/position-assignment.mjs",
+      "expected": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "actual": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/test-position-assignment.mjs",
+      "expected": "d72553c3343c4d7192dffeae7cb6e0f8fbbc9f05",
+      "actual": "d72553c3343c4d7192dffeae7cb6e0f8fbbc9f05",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-02-7-results.json",
+      "expected": "ce9f8df2ba93bfbcaad29d957944f87dfebf19a2",
+      "actual": "ce9f8df2ba93bfbcaad29d957944f87dfebf19a2",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-02-7-regressions.json",
+      "expected": "e4fbbccc994c0ddaf9feea3e3921d89aad6244e9",
+      "actual": "e4fbbccc994c0ddaf9feea3e3921d89aad6244e9",
+      "pass": true
+    }
+  ]
+}
