@@ -1,0 +1,2848 @@
+{
+  "execution": "V8; actual persisted F2 output projections consumed by F3 with F4 actual point values; F4 interval diagnostics separate from frozen F3 classifier; not single-process F2 or Node CLI",
+  "sources": {
+    "f3": "189983e6ecf4006800f69d245e3a983a99715ea2",
+    "f4": "27302e45c1b8208904fa884471c60cd4343f214f"
+  },
+  "summary": {
+    "total": 567,
+    "passed": 567
+  },
+  "results": [
+    {
+      "id": "T01:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T01:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T02:unknown",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:interval",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:point",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-01",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-02",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-03",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-04",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-05",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-06",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-07",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-08",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-09",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-10",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-11",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-12",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-13",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-14",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T02:ES-15",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T03:unknown",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:interval",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:point",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-01",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-02",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-03",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-04",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-05",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-06",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-07",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-08",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-09",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-10",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-11",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-12",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-13",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-14",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T03:AL-15",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T04:unknown",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:interval",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:point",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-01",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-02",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-03",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-04",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-05",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-06",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-07",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-08",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-09",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-10",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-11",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-12",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-13",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-14",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T04:AP-15",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T05:unknown",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:interval",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:point",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-01",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-02",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-03",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-04",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-05",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-06",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-07",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-08",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-09",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-10",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-11",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-12",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-13",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-14",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T05:P-15",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T06:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T06:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T07:unknown",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:interval",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:point",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-01",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-02",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-03",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-04",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-05",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-06",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-07",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-08",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-09",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-10",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-11",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-12",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-13",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-14",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T07:ES-15",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T08:unknown",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:interval",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:point",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-01",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-02",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-03",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-04",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-05",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-06",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-07",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-08",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-09",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-10",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-11",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-12",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-13",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-14",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T08:AL-15",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "T09:unknown",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:interval",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:point",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-01",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-02",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-03",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-04",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-05",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-06",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-07",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-08",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-09",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-10",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-11",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-12",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-13",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-14",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T09:AP-15",
+      "family": "AP",
+      "pass": true
+    },
+    {
+      "id": "T10:unknown",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:interval",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:point",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-01",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-02",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-03",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-04",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-05",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-06",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-07",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-08",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-09",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-10",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-11",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-12",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-13",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-14",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T10:P-15",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T11:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T11:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T11:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T12:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T12:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T12:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T13:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T13:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T13:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T14:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T14:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T14:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T15:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T15:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T15:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T16:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T16:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T16:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T18:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T18:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T18:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T19:unknown",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:interval",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:point",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-01",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-02",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-03",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-04",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-05",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-06",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-07",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-08",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-09",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-10",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-11",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-12",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-13",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-14",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T19:ES-15",
+      "family": "ES",
+      "pass": true
+    },
+    {
+      "id": "T20:unknown",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:interval",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:point",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-01",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-02",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-03",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-04",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-05",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-06",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-07",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-08",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-09",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-10",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-11",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-12",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-13",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-14",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T20:P-15",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "T21:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T21:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T21:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T22:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T22:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T22:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T23:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T23:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T23:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T24:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T24:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T24:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T25:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T25:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T25:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T26:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T26:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "T27:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T27:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T27:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T28:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T28:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T28:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T29:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T29:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "T29:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V01:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V01:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V02:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V03:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V03:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V03:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V04:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V04:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V04:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V05:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V05:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V05:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V06:unknown",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:interval",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:point",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-01",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-02",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-03",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-04",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-05",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-06",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-07",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-08",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-09",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-10",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-11",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-12",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-13",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-14",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V06:AL-15",
+      "family": "AL",
+      "pass": true
+    },
+    {
+      "id": "V07:unknown",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:interval",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:point",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-01",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-02",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-03",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-04",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-05",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-06",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-07",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-08",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-09",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-10",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-11",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-12",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-13",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-14",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V07:P-15",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V08:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V08:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V09:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V10:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V10:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V10:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V11:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V11:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V11:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V12:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V12:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V12:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V13:unknown",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:interval",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:point",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-01",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-02",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-03",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-04",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-05",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-06",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-07",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-08",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-09",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-10",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-11",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-12",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-13",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-14",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V13:P-15",
+      "family": "P",
+      "pass": true
+    },
+    {
+      "id": "V14:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V14:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V14:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V15:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V15:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V15:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V16:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V16:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V16:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V17:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V17:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V17:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V18:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V18:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V19:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V20:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V20:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V20:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V21:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V21:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V21:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V22:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V22:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V22:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V23:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V23:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V23:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V24:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V24:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V24:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V25:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V25:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V25:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V26:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V26:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V27:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V28:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:unknown",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:interval",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:point",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-01",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-02",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-03",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-04",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-05",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-06",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-07",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-08",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-09",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-10",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-11",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-12",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-13",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-14",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V29:BA-15",
+      "family": "BA",
+      "pass": true
+    },
+    {
+      "id": "V30:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V30:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V30:point",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V31:unknown",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V31:interval",
+      "family": null,
+      "pass": true
+    },
+    {
+      "id": "V31:point",
+      "family": null,
+      "pass": true
+    }
+  ]
+}
