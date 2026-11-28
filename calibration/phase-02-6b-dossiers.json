@@ -1,0 +1,2509 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6-B",
+  "status": "DIRECTED_DOSSIERS_FROZEN",
+  "date": "2026-11-28",
+  "sourceBaselineBlob": "4bf0faa233a49f9d74fae882daf062204386f215",
+  "profiles": [
+    {
+      "id": "A01",
+      "stratum": "A",
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "teamStage": "FC Barcelona",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 170,
+      "heightF2bCm": 185,
+      "heightSources": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "A01:E1",
+          "groupId": "A01:SRC1",
+          "primaryKey": "I05@EXEC",
+          "sourceId": "A01:SRC1",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+          "sourceLocator": "dribbling, 2008/09",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Volum reiterat de regats completats durant aquesta temporada; context d'atac individual, centralitat inferida, no només volum.",
+          "zone": "EXEC",
+          "roleContext": "EXEC",
+          "sampleScope": "dribbling, 2008/09",
+          "indicatorIds": [
+            "I05"
+          ],
+          "primaryIndicatorId": "I05",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "A01:E2",
+          "groupId": "A01:SRC2",
+          "primaryKey": "I16@WIDE",
+          "sourceId": "A01:SRC2",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+          "sourceLocator": "apartat del canvi de rol, 2 maig 2009 i tendència prèvia",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Partia habitualment de la dreta i va anar entrant més a espais centrals; el canvi de rol no demostra identitat d'ala permanent.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "apartat del canvi de rol, 2 maig 2009 i tendència prèvia",
+          "indicatorIds": [
+            "I16"
+          ],
+          "primaryIndicatorId": "I16",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "A01:E3",
+          "groupId": "A01:SRC3",
+          "primaryKey": "I10@EXEC",
+          "sourceId": "A01:SRC3",
+          "sourceUrl": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+          "sourceLocator": "24 setembre 2008, relat primer temps",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Participació en ocasions i assistència a Eto'o; exemple puntual d'execució ofensiva, evidència feble per a la centralitat.",
+          "zone": "EXEC",
+          "roleContext": "EXEC",
+          "sampleScope": "24 setembre 2008, relat primer temps",
+          "indicatorIds": [
+            "I10"
+          ],
+          "primaryIndicatorId": "I10",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 1 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 1,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Assistència no acredita recepció i finalització pròpia."
+        },
+        {
+          "id": "A01:B-E1",
+          "groupId": "A01:SRC1",
+          "sourceId": "A01:SRC1",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+          "sourceLocator": "2008/09, shooting zones and dribbles",
+          "observation": "Over six completed dribbles per 90 in each Guardiola season; drives inside from right flank.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2008/09, shooting zones and dribbles",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Defining individual advantage mechanism, not simply wing location.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A01:B-E2",
+          "groupId": "A01:B-SRC4",
+          "sourceId": "A01:B-SRC4",
+          "sourceUrl": "https://www.uefa.com/news-media/news/0220-0e9b167587c2-9a1afcb18f2f-1000--in-focus-messi-s-changing-role/",
+          "sourceLocator": "2008/09 role change",
+          "observation": "Retrospective account of role evolving from flank to false nine.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2008/09 role change",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Defining individual advantage mechanism, not simply wing location.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A01:B-E3",
+          "groupId": "A01:SRC1",
+          "sourceId": "A01:SRC1",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+          "sourceLocator": "2 May 2009 and preferred shooting zones",
+          "observation": "Creates own shooting angles driving from right; seven shots in the 2–6.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I07@EXEC",
+          "primaryIndicatorId": "I07",
+          "indicatorIds": [
+            "I07"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2 May 2009 and preferred shooting zones",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Shared source group with I05, not separate independent pair.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A01:B-E4",
+          "groupId": "A01:SRC2",
+          "sourceId": "A01:SRC2",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+          "sourceLocator": "2 May 2009, false nine",
+          "observation": "Drops off central defenders to receive between lines; wide teammates run behind.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "2 May 2009, false nine",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Central geography is not necessarily interior identity.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I16@WIDE",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A01:E2",
+              "groupId": "A01:SRC2",
+              "primaryKey": "I16@WIDE",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I05@EXEC",
+          "role": 4,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A01:E1",
+              "groupId": "A01:SRC1",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A01:B-E1",
+              "groupId": "A01:SRC1",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A01:B-E2",
+              "groupId": "A01:B-SRC4",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I07@EXEC",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A01:B-E3",
+              "groupId": "A01:SRC1",
+              "primaryKey": "I07@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Assistència no acredita recepció i finalització pròpia.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I05@EXEC",
+          "previous": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "next": {
+            "role": 4,
+            "confidence": "HIGH"
+          },
+          "rationale": "Defining individual advantage mechanism, not simply wing location."
+        },
+        {
+          "key": "I07@EXEC",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Shared source group with I05, not separate independent pair."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "A02",
+      "stratum": "A",
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "teamStage": "FC Barcelona",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 170,
+      "heightF2bCm": 185,
+      "heightSources": [
+        "https://www.transfermarkt.com/xavi/profil/spieler/7607"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "A02:E1",
+          "groupId": "A02:SRC1",
+          "primaryKey": "I01@INIT",
+          "sourceId": "A02:SRC1",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+          "sourceLocator": "apartat de les rotacions Xavi/Iniesta, línies 49–55",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Habitualment baixava a rebre i iniciar el joc, d'acord amb l'anàlisi de la temporada.",
+          "zone": "INIT",
+          "roleContext": "INIT",
+          "sampleScope": "apartat de les rotacions Xavi/Iniesta, línies 49–55",
+          "indicatorIds": [
+            "I01"
+          ],
+          "primaryIndicatorId": "I01",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "A02:E2",
+          "groupId": "A02:SRC2",
+          "primaryKey": "I04@INIT",
+          "sourceId": "A02:SRC2",
+          "sourceUrl": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+          "sourceLocator": "2 maig 2009, caracterització prèvia de la temporada",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Paper en l'estil de joc col·lectiu; contrast amb l'anàlisi de la creació de línies de passada de StatsBomb.",
+          "zone": "INIT",
+          "roleContext": "INIT",
+          "sampleScope": "2 maig 2009, caracterització prèvia de la temporada",
+          "indicatorIds": [
+            "I04"
+          ],
+          "primaryIndicatorId": "I04",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "RTVE descriu estil general; manca mecanisme individual de creació en aquesta observació."
+        },
+        {
+          "id": "A02:B-E1",
+          "groupId": "A02:SRC1",
+          "sourceId": "A02:SRC1",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+          "sourceLocator": "construction rotations",
+          "observation": "Recurrent involvement in build-up from deeper positions.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I01@INIT",
+          "primaryIndicatorId": "I01",
+          "indicatorIds": [
+            "I01"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "construction rotations",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "HIGH",
+          "inference": "Corroborated organisation.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A02:B-E2",
+          "groupId": "A02:B-SRC3",
+          "sourceId": "A02:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+          "sourceLocator": "28 May 2009, observer",
+          "observation": "Observer emphasizes Xavi's movement and distribution.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I01@INIT",
+          "primaryIndicatorId": "I01",
+          "indicatorIds": [
+            "I01"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "28 May 2009, observer",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "HIGH",
+          "inference": "Corroborated organisation.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A02:B-E3",
+          "groupId": "A02:B-SRC4",
+          "sourceId": "A02:B-SRC4",
+          "sourceUrl": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+          "sourceLocator": "2 May 2009",
+          "observation": "Six key passes, three assists in this analysis; 33 completed final-third passes.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I04@INIT",
+          "primaryIndicatorId": "I04",
+          "indicatorIds": [
+            "I04"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "2 May 2009",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Distribution in collective construction.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A02:B-E4",
+          "groupId": "A02:B-SRC3",
+          "sourceId": "A02:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+          "sourceLocator": "27 May 2009",
+          "observation": "Supplies cross for Messi; observer highlights circulation.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I04@INIT",
+          "primaryIndicatorId": "I04",
+          "indicatorIds": [
+            "I04"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "27 May 2009",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Distribution in collective construction.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A02:B-E5",
+          "groupId": "A02:B-SRC3",
+          "sourceId": "A02:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+          "sourceLocator": "technical observer",
+          "observation": "Observer highlights variation in tempo, identifies Xavi with midfield performance.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": "I03@INIT",
+          "primaryIndicatorId": "I03",
+          "indicatorIds": [
+            "I03"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "technical observer",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Rhythm hypothesis; not quantified for season.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I01@INIT",
+          "role": 3,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A02:E1",
+              "groupId": "A02:SRC1",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A02:B-E1",
+              "groupId": "A02:SRC1",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A02:B-E2",
+              "groupId": "A02:B-SRC3",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I04@INIT",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A02:B-E3",
+              "groupId": "A02:B-SRC4",
+              "primaryKey": "I04@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A02:B-E4",
+              "groupId": "A02:B-SRC3",
+              "primaryKey": "I04@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I03@INIT",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A02:B-E5",
+              "groupId": "A02:B-SRC3",
+              "primaryKey": "I03@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I04@INIT",
+          "reason": "RTVE descriu estil general; manca mecanisme individual de creació en aquesta observació.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I01@INIT",
+          "previous": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "next": {
+            "role": 3,
+            "confidence": "HIGH"
+          },
+          "rationale": "Corroborated organisation."
+        },
+        {
+          "key": "I04@INIT",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Distribution in collective construction."
+        },
+        {
+          "key": "I03@INIT",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Rhythm hypothesis; not quantified for season."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "A03",
+      "stratum": "A",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "teamStage": "FC Barcelona",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 185,
+      "heightF2bCm": 200,
+      "heightSources": [
+        "https://www.skysports.com/football/player/1262/eidur-gudjohnsen"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "A03:E1",
+          "groupId": "A03:SRC1",
+          "primaryKey": "I10@EXEC",
+          "sourceId": "A03:SRC1",
+          "sourceUrl": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+          "sourceLocator": "24 setembre 2008, gol del minut 80",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "observation": "Remat d'una centrada d'Alves després de sortir de la banqueta. El context exterior/interior no queda prou determinat; no s'acredita ruta de referència.",
+          "zone": "EXEC",
+          "roleContext": "EXEC",
+          "sampleScope": "24 setembre 2008, gol del minut 80",
+          "indicatorIds": [
+            "I10"
+          ],
+          "primaryIndicatorId": "I10",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 1 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 1,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Remat central puntual sense context EXEC documentat."
+        },
+        {
+          "id": "A03:B-E1",
+          "groupId": "A03:SRC1",
+          "sourceId": "A03:SRC1",
+          "sourceUrl": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+          "sourceLocator": "24 Sep 2008 Betis",
+          "observation": "Converts Alves cross as substitute.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "24 Sep 2008 Betis",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Neither sustained central reference nor specific support context sufficiently established; no forced selector.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        },
+        {
+          "id": "A03:B-E2",
+          "groupId": "A03:B-SRC2",
+          "sourceId": "A03:B-SRC2",
+          "sourceUrl": "https://www.uefa.com/news-media/news/01d5-0f85a45ee504-43bc73dbae9e-1000--barca-stride-on-silva-inspires-valencia/",
+          "sourceLocator": "3 Jan 2009 Mallorca",
+          "observation": "Low cross supplies Iniesta.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "3 Jan 2009 Mallorca",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Neither sustained central reference nor specific support context sufficiently established; no forced selector.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        },
+        {
+          "id": "A03:B-E3",
+          "groupId": "A03:B-SRC3",
+          "sourceId": "A03:B-SRC3",
+          "sourceUrl": "https://www.publico.es/actualidad/guardiola-situa-henry-sustituto-iniesta-recupera-gudjohnsen.html",
+          "sourceLocator": "8 Nov 2008 selection",
+          "observation": "Returns to starting selection after injury.",
+          "season": "2008/09",
+          "teamStage": "FC Barcelona",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "8 Nov 2008 selection",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Neither sustained central reference nor specific support context sufficiently established; no forced selector.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Remat central puntual sense context EXEC documentat.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "A04",
+      "stratum": "A",
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "teamStage": "Real Madrid",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 184,
+      "heightF2bCm": 199,
+      "heightSources": [
+        "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "A04:E1",
+          "groupId": "A04:SRC1",
+          "primaryKey": "I22@CENTRAL_REF",
+          "sourceId": "A04:SRC1",
+          "sourceUrl": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+          "sourceLocator": "2 maig 2009, alineació",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "observation": "Formava la parella ofensiva amb Raúl; la funció central es proposa amb evidència limitada.",
+          "zone": "CENTRAL_REF",
+          "roleContext": "CENTRAL_REF",
+          "sampleScope": "2 maig 2009, alineació",
+          "indicatorIds": [
+            "I22"
+          ],
+          "primaryIndicatorId": "I22",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Alineació i gols no acrediten mecanisme de referència central sostinguda."
+        },
+        {
+          "id": "A04:E2",
+          "groupId": "A04:SRC2",
+          "primaryKey": "I22@CENTRAL_REF",
+          "sourceId": "A04:SRC2",
+          "sourceUrl": "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html",
+          "sourceLocator": "2 maig 2009, balanç de la temporada",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "observation": "Producció anotadora rellevant en l'atac madridista; no acredita per si sola fixació, contacte o altres posicions.",
+          "zone": "CENTRAL_REF",
+          "roleContext": "CENTRAL_REF",
+          "sampleScope": "2 maig 2009, balanç de la temporada",
+          "indicatorIds": [
+            "I22"
+          ],
+          "primaryIndicatorId": "I22",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Alineació i gols no acrediten mecanisme de referència central sostinguda."
+        },
+        {
+          "id": "A04:B-E1",
+          "groupId": "A04:B-SRC3",
+          "sourceId": "A04:B-SRC3",
+          "sourceUrl": "https://elpais.com/diario/2008/11/09/deportes/1226185202_850215.html",
+          "sourceLocator": "8 Nov 2008 Málaga",
+          "observation": "As forward attacks rebound and scores; another goal from received ball outside area.",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "primaryKey": "I22@CENTRAL_REF",
+          "primaryIndicatorId": "I22",
+          "indicatorIds": [
+            "I22"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "8 Nov 2008 Málaga",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Complementary central execution hypothesis; not proof of fixation/contact.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A04:B-E2",
+          "groupId": "A04:B-SRC4",
+          "sourceId": "A04:B-SRC4",
+          "sourceUrl": "https://elpais.com/diario/2009/07/18/deportes/1247868001_850215.html",
+          "sourceLocator": "18 Jul 2009 retrospective",
+          "observation": "Striker with prior wide deployments and 22 goals in 34 league games in 2008/09.",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "primaryKey": "I22@CENTRAL_REF",
+          "primaryIndicatorId": "I22",
+          "indicatorIds": [
+            "I22"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "18 Jul 2009 retrospective",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Complementary central execution hypothesis; not proof of fixation/contact.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A04:B-E3",
+          "groupId": "A04:B-SRC4",
+          "sourceId": "A04:B-SRC4",
+          "sourceUrl": "https://elpais.com/diario/2009/07/18/deportes/1247868001_850215.html",
+          "sourceLocator": "18 Jul 2009",
+          "observation": "Prior wide roles noted without precise 2008/09 frequency.",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "18 Jul 2009",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "No AL/AP route established.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I22@CENTRAL_REF",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A04:B-E1",
+              "groupId": "A04:B-SRC3",
+              "primaryKey": "I22@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "A04:B-E2",
+              "groupId": "A04:B-SRC4",
+              "primaryKey": "I22@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I22@CENTRAL_REF",
+          "reason": "Alineació i gols no acrediten mecanisme de referència central sostinguda.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I22@CENTRAL_REF",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Complementary central execution hypothesis; not proof of fixation/contact."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "A05",
+      "stratum": "A",
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "teamStage": "Real Madrid",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 180,
+      "heightF2bCm": 195,
+      "heightSources": [
+        "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "A05:E1",
+          "groupId": "A05:SRC1",
+          "primaryKey": "I05@WIDE",
+          "sourceId": "A05:SRC1",
+          "sourceUrl": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+          "sourceLocator": "2 maig 2009, caracterització del joc del Madrid",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "observation": "El desequilibri individual era un recurs ofensiu recurrent del Madrid.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "2 maig 2009, caracterització del joc del Madrid",
+          "indicatorIds": [
+            "I05"
+          ],
+          "primaryIndicatorId": "I05",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "A05:E2",
+          "groupId": "A05:SRC2",
+          "primaryKey": "I13@WIDE",
+          "sourceId": "A05:SRC2",
+          "sourceUrl": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+          "sourceLocator": "2 maig 2009, alineació",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "observation": "Responsabilitat a la banda en el clàssic; centralitat estacional encara limitada.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "2 maig 2009, alineació",
+          "indicatorIds": [
+            "I13"
+          ],
+          "primaryIndicatorId": "I13",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "A05:B-E1",
+          "groupId": "A05:B-SRC3",
+          "sourceId": "A05:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/news-media/news/01d5-0f85a483265f-92eba9ee953e-1000--robben-gets-madrid-on-the-move/",
+          "sourceLocator": "4 Jan 2009 Villarreal",
+          "observation": "Runs at defence and curls winning shot.",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "primaryKey": "I07@EXEC",
+          "primaryIndicatorId": "I07",
+          "indicatorIds": [
+            "I07"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "4 Jan 2009 Villarreal",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "One example of individual shot creation.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "A05:B-E2",
+          "groupId": "A05:B-SRC4",
+          "sourceId": "A05:B-SRC4",
+          "sourceUrl": "https://elpais.com/diario/2009/03/02/deportes/1235948406_850215.html",
+          "sourceLocator": "2 Mar 2009",
+          "observation": "Coach and teammates reportedly ask him to reduce dribbling.",
+          "season": "2008/09",
+          "teamStage": "Real Madrid",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "2 Mar 2009",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Tactical instruction affects use, not necessarily identity.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I05@WIDE",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A05:E1",
+              "groupId": "A05:SRC1",
+              "primaryKey": "I05@WIDE",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I13@WIDE",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A05:E2",
+              "groupId": "A05:SRC2",
+              "primaryKey": "I13@WIDE",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I07@EXEC",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "A05:B-E1",
+              "groupId": "A05:B-SRC3",
+              "primaryKey": "I07@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [],
+      "directedRevision": [
+        {
+          "key": "I07@EXEC",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "One example of individual shot creation."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "B02",
+      "stratum": "B",
+      "name": "Rodri",
+      "season": "2022/23",
+      "teamStage": "Manchester City",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 190,
+      "heightF2bCm": 205,
+      "heightSources": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "B02:E1",
+          "groupId": "B02:SRC1",
+          "primaryKey": "I01@INIT",
+          "sourceId": "B02:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+          "sourceLocator": "apartat estructura de sortida 2022/23",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "observation": "Node de la segona línia de construcció al costat de Stones; iniciació documentada.",
+          "zone": "INIT",
+          "roleContext": "INIT",
+          "sampleScope": "apartat estructura de sortida 2022/23",
+          "indicatorIds": [
+            "I01"
+          ],
+          "primaryIndicatorId": "I01",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B02:E2",
+          "groupId": "B02:SRC1",
+          "primaryKey": "I18@SUPPORT",
+          "sourceId": "B02:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+          "sourceLocator": "mateix apartat, doble pivot",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "observation": "Connexió central compartida que facilita recepcions dels companys; no s'acredita per si sola defensa interior.",
+          "zone": "SUPPORT",
+          "roleContext": "SUPPORT",
+          "sampleScope": "mateix apartat, doble pivot",
+          "indicatorIds": [
+            "I18"
+          ],
+          "primaryIndicatorId": "I18",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Doble pivot descriu estructura col·lectiva, no prou evidència individual de connexió interior."
+        },
+        {
+          "id": "B02:B-E1",
+          "groupId": "B02:B-SRC2",
+          "sourceId": "B02:B-SRC2",
+          "sourceUrl": "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+          "sourceLocator": "2022/23 season review",
+          "observation": "Deep midfield base, starts sequences and regulates possession.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I01@INIT",
+          "primaryIndicatorId": "I01",
+          "indicatorIds": [
+            "I01"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "2022/23 season review",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Preserve organisation signal; no lowering to match label.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E2",
+          "groupId": "B02:B-SRC3",
+          "sourceId": "B02:B-SRC3",
+          "sourceUrl": "https://www.premierleague.com/en/news/3121780",
+          "sourceLocator": "2022/23 comparison",
+          "observation": "Regular deep playmaker and usually sole defensive midfielder.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I01@INIT",
+          "primaryIndicatorId": "I01",
+          "indicatorIds": [
+            "I01"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "2022/23 comparison",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Preserve organisation signal; no lowering to match label.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E3",
+          "groupId": "B02:B-SRC4",
+          "sourceId": "B02:B-SRC4",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/0282-183fa8a707c0-4056c043e3d1-1000--in-the-zone-man-city-1-0-inter-performance-analysis/",
+          "sourceLocator": "10 Jun 2023, formation and progression",
+          "observation": "Central pairing with Stones to circulate against man-marking.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I18@SUPPORT",
+          "primaryIndicatorId": "I18",
+          "indicatorIds": [
+            "I18"
+          ],
+          "roleContext": "SUPPORT",
+          "zone": null,
+          "sampleScope": "10 Jun 2023, formation and progression",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "MEDIUM",
+          "inference": "Structural central connector hypothesis, football centrality not direct basketball equivalence.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E4",
+          "groupId": "B02:B-SRC5",
+          "sourceId": "B02:B-SRC5",
+          "sourceUrl": "https://www.premierleague.com/en/news/3450189",
+          "sourceLocator": "2022/23 tactical changes",
+          "observation": "Central pairing in 3-2-4-1 toward season end.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I18@SUPPORT",
+          "primaryIndicatorId": "I18",
+          "indicatorIds": [
+            "I18"
+          ],
+          "roleContext": "SUPPORT",
+          "zone": null,
+          "sampleScope": "2022/23 tactical changes",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "MEDIUM",
+          "inference": "Structural central connector hypothesis, football centrality not direct basketball equivalence.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E5",
+          "groupId": "B02:B-SRC2",
+          "sourceId": "B02:B-SRC2",
+          "sourceUrl": "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+          "sourceLocator": "2022/23 review",
+          "observation": "Central responsibility for team's defensive shape despite changes of partner.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I20@SUPPORT",
+          "primaryIndicatorId": "I20",
+          "indicatorIds": [
+            "I20"
+          ],
+          "roleContext": "SUPPORT",
+          "zone": null,
+          "sampleScope": "2022/23 review",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Central support role, not literal basketball blocking.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E6",
+          "groupId": "B02:B-SRC3",
+          "sourceId": "B02:B-SRC3",
+          "sourceUrl": "https://www.premierleague.com/en/news/3121780",
+          "sourceLocator": "2022/23 comparison",
+          "observation": "Often sole defensive midfielder, frequent recoveries.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I24@CENTRAL_REF",
+          "primaryIndicatorId": "I24",
+          "indicatorIds": [
+            "I24"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "2022/23 comparison",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Possible central defensive responsibility, not proof of interior anchor.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B02:B-E7",
+          "groupId": "B02:B-SRC2",
+          "sourceId": "B02:B-SRC2",
+          "sourceUrl": "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+          "sourceLocator": "aerial duels and pressure",
+          "observation": "69% league aerial duel success, 87% UCL pass completion under high pressure.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "aerial duels and pressure",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "D08/D09 evidence, no scoring bonus or automatic P.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        },
+        {
+          "id": "B02:B-E8",
+          "groupId": "B02:B-SRC4",
+          "sourceId": "B02:B-SRC4",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/0282-183fa8a707c0-4056c043e3d1-1000--in-the-zone-man-city-1-0-inter-performance-analysis/",
+          "sourceLocator": "final analysis",
+          "observation": "Wins three of four aerial duels; intercepts clearance before winner.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "final analysis",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "D08/D09 evidence, no scoring bonus or automatic P.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I01@INIT",
+          "role": 4,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B02:E1",
+              "groupId": "B02:SRC1",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B02:B-E1",
+              "groupId": "B02:B-SRC2",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B02:B-E2",
+              "groupId": "B02:B-SRC3",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I18@SUPPORT",
+          "role": 4,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B02:B-E3",
+              "groupId": "B02:B-SRC4",
+              "primaryKey": "I18@SUPPORT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B02:B-E4",
+              "groupId": "B02:B-SRC5",
+              "primaryKey": "I18@SUPPORT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I20@SUPPORT",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B02:B-E5",
+              "groupId": "B02:B-SRC2",
+              "primaryKey": "I20@SUPPORT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I24@CENTRAL_REF",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B02:B-E6",
+              "groupId": "B02:B-SRC3",
+              "primaryKey": "I24@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I18@SUPPORT",
+          "reason": "Doble pivot descriu estructura col·lectiva, no prou evidència individual de connexió interior.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I01@INIT",
+          "previous": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "next": {
+            "role": 4,
+            "confidence": "HIGH"
+          },
+          "rationale": "Preserve organisation signal; no lowering to match label."
+        },
+        {
+          "key": "I18@SUPPORT",
+          "previous": null,
+          "next": {
+            "role": 4,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Structural central connector hypothesis, football centrality not direct basketball equivalence."
+        },
+        {
+          "key": "I20@SUPPORT",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Central support role, not literal basketball blocking."
+        },
+        {
+          "key": "I24@CENTRAL_REF",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Possible central defensive responsibility, not proof of interior anchor."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "B08",
+      "stratum": "B",
+      "name": "Phil Foden",
+      "season": "2020/21",
+      "teamStage": "Manchester City",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 171,
+      "heightF2bCm": 186,
+      "heightSources": [
+        "https://www.laliga.com/en-ES/player/phil-foden"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "B08:E1",
+          "groupId": "B08:SRC1",
+          "primaryKey": "I16@WIDE",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "role at Manchester City, 2020/21",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "observation": "Des de l'esquerra de l'atac busca rebre als espais intermedis.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "role at Manchester City, 2020/21",
+          "indicatorIds": [
+            "I16"
+          ],
+          "primaryIndicatorId": "I16",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 3 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 3,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B08:E2",
+          "groupId": "B08:SRC1",
+          "primaryKey": "I10@EXEC",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "mateix apartat",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "observation": "Control orientat i gir o passada ràpida; execució ofensiva inferida, no identitat diferenciada acreditada.",
+          "zone": "EXEC",
+          "roleContext": "EXEC",
+          "sampleScope": "mateix apartat",
+          "indicatorIds": [
+            "I10"
+          ],
+          "primaryIndicatorId": "I10",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Control i passada no acrediten finalització ni context EXEC diferenciat."
+        },
+        {
+          "id": "B08:B-E1",
+          "groupId": "B08:SRC1",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "2020/21 technique",
+          "observation": "Close touches, body feints, bursts beyond opponents.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2020/21 technique",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "HIGH",
+          "inference": "Structural individual exterior creation; geography not determinant.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E2",
+          "groupId": "B08:B-SRC2",
+          "sourceId": "B08:B-SRC2",
+          "sourceUrl": "https://www.premierleague.com/en/news/2152505",
+          "sourceLocator": "29 May 2021",
+          "observation": "2.12 successful dribbles per 90 and attacking output across several roles.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "29 May 2021",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "HIGH",
+          "inference": "Structural individual exterior creation; geography not determinant.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E3",
+          "groupId": "B08:SRC1",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "2020/21 movement",
+          "observation": "Curves runs away from marker and receives facing goal.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I09@EXEC",
+          "primaryIndicatorId": "I09",
+          "indicatorIds": [
+            "I09"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2020/21 movement",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Off-ball execution; not full-match coding.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E4",
+          "groupId": "B08:B-SRC3",
+          "sourceId": "B08:B-SRC3",
+          "sourceUrl": "https://beta.mancity.com/news/mens/phil-foden-manchester-city-season-statistics-63759180",
+          "sourceLocator": "2020/21 review",
+          "observation": "Decisive attacks including both Dortmund legs.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I09@EXEC",
+          "primaryIndicatorId": "I09",
+          "indicatorIds": [
+            "I09"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2020/21 review",
+          "polarity": "SUPPORTS",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "inference": "Off-ball execution; not full-match coding.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E5",
+          "groupId": "B08:SRC1",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "deeper reception",
+          "observation": "Receives deep, progresses and provides return option.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I01@INIT",
+          "primaryIndicatorId": "I01",
+          "indicatorIds": [
+            "I01"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "deeper reception",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Complementary construction; no primary direction established.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E6",
+          "groupId": "B08:SRC1",
+          "sourceId": "B08:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+          "sourceLocator": "distribution from deeper positions",
+          "observation": "Spreads play, combines forward and seeks return pass.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": "I04@INIT",
+          "primaryIndicatorId": "I04",
+          "indicatorIds": [
+            "I04"
+          ],
+          "roleContext": "INIT",
+          "zone": null,
+          "sampleScope": "distribution from deeper positions",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Possible distributive creation, not certified BA.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B08:B-E7",
+          "groupId": "B08:B-SRC2",
+          "sourceId": "B08:B-SRC2",
+          "sourceUrl": "https://www.premierleague.com/en/news/2152505",
+          "sourceLocator": "2020/21 review",
+          "observation": "Played left forward, midfield three and false nine.",
+          "season": "2020/21",
+          "teamStage": "Manchester City",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "2020/21 review",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Three football deployments not three F2B positions.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I16@WIDE",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B08:E1",
+              "groupId": "B08:SRC1",
+              "primaryKey": "I16@WIDE",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I05@EXEC",
+          "role": 3,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B08:B-E1",
+              "groupId": "B08:SRC1",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B08:B-E2",
+              "groupId": "B08:B-SRC2",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I09@EXEC",
+          "role": 3,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B08:B-E3",
+              "groupId": "B08:SRC1",
+              "primaryKey": "I09@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B08:B-E4",
+              "groupId": "B08:B-SRC3",
+              "primaryKey": "I09@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I01@INIT",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B08:B-E5",
+              "groupId": "B08:SRC1",
+              "primaryKey": "I01@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I04@INIT",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B08:B-E6",
+              "groupId": "B08:SRC1",
+              "primaryKey": "I04@INIT",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Control i passada no acrediten finalització ni context EXEC diferenciat.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I05@EXEC",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "HIGH"
+          },
+          "rationale": "Structural individual exterior creation; geography not determinant."
+        },
+        {
+          "key": "I09@EXEC",
+          "previous": null,
+          "next": {
+            "role": 3,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Off-ball execution; not full-match coding."
+        },
+        {
+          "key": "I01@INIT",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Complementary construction; no primary direction established."
+        },
+        {
+          "key": "I04@INIT",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Possible distributive creation, not certified BA."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "B12",
+      "stratum": "B",
+      "name": "Jérémy Doku",
+      "season": "2023/24",
+      "teamStage": "Manchester City",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 173,
+      "heightF2bCm": 188,
+      "heightSources": [
+        "https://www.laliga.com/en-GB/player/jeremy-doku"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "B12:E1",
+          "groupId": "B12:SRC1",
+          "primaryKey": "I13@WIDE",
+          "sourceId": "B12:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+          "sourceLocator": "3 desembre 2023",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "observation": "Mantenia amplada a l'esquerra per facilitar canvis d'orientació.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "3 desembre 2023",
+          "indicatorIds": [
+            "I13"
+          ],
+          "primaryIndicatorId": "I13",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B12:E2",
+          "groupId": "B12:SRC2",
+          "primaryKey": "I05@WIDE",
+          "sourceId": "B12:SRC2",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/",
+          "sourceLocator": "17 abril 2024",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "observation": "Incrementà l'amenaça davant Carvajal; una centrada seva originà la segona acció del gol.",
+          "zone": "WIDE",
+          "roleContext": "WIDE",
+          "sampleScope": "17 abril 2024",
+          "indicatorIds": [
+            "I05"
+          ],
+          "primaryIndicatorId": "I05",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 2 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 2,
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Amenaces i centrada no acrediten directament superació en duel."
+        },
+        {
+          "id": "B12:B-E1",
+          "groupId": "B12:B-SRC3",
+          "sourceId": "B12:B-SRC3",
+          "sourceUrl": "https://theanalyst.com/articles/jeremy-doku-changed-pep-guardiola",
+          "sourceLocator": "early 2023/24 take-ons",
+          "observation": "Frequent deliberate isolation and repeated duels; 5.3 successes per 90 at publication.",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "early 2023/24 take-ons",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Defining duel mechanism across sampled season; not inference from touchline alone.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B12:B-E2",
+          "groupId": "B12:B-SRC4",
+          "sourceId": "B12:B-SRC4",
+          "sourceUrl": "https://www.premierleague.com/es/news/4025758",
+          "sourceLocator": "24 May 2024 ranking",
+          "observation": "87 successful league dribbles, second overall.",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "24 May 2024 ranking",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Defining duel mechanism across sampled season; not inference from touchline alone.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B12:B-E3",
+          "groupId": "B12:B-SRC5",
+          "sourceId": "B12:B-SRC5",
+          "sourceUrl": "https://live.mancity.com/news/mens/city-player-stats-2023-24-haaland-rodrigo-foden-63852998",
+          "sourceLocator": "2023/24 all competitions review",
+          "observation": "Almost twice as many completed dribbles as any teammate.",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "primaryKey": "I05@EXEC",
+          "primaryIndicatorId": "I05",
+          "indicatorIds": [
+            "I05"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "2023/24 all competitions review",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Defining duel mechanism across sampled season; not inference from touchline alone.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B12:B-E4",
+          "groupId": "B12:B-SRC6",
+          "sourceId": "B12:B-SRC6",
+          "sourceUrl": "https://totalfootballanalysis.com/article/jeremy-doku-at-manchester-city-2023-24-scout-report-tactical-analysis",
+          "sourceLocator": "ball progression / half-spaces",
+          "observation": "Dribbling advances team and offers passing options.",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "primaryKey": "I08@EXEC",
+          "primaryIndicatorId": "I08",
+          "indicatorIds": [
+            "I08"
+          ],
+          "roleContext": "EXEC",
+          "zone": null,
+          "sampleScope": "ball progression / half-spaces",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Possible complementary release; limited source.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B12:B-E5",
+          "groupId": "B12:B-SRC3",
+          "sourceId": "B12:B-SRC3",
+          "sourceUrl": "https://theanalyst.com/articles/jeremy-doku-changed-pep-guardiola",
+          "sourceLocator": "early-season progressive carries",
+          "observation": "17.2 progressive carries per 90 at publication.",
+          "season": "2023/24",
+          "teamStage": "Manchester City",
+          "primaryKey": null,
+          "primaryIndicatorId": null,
+          "indicatorIds": [],
+          "roleContext": null,
+          "zone": null,
+          "sampleScope": "early-season progressive carries",
+          "polarity": "NEUTRAL",
+          "role": null,
+          "confidence": "UNKNOWN",
+          "inference": "Wide starting position does not itself establish AL; retain prior amplitude signal.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "CONTEXT_ONLY"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I13@WIDE",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B12:E1",
+              "groupId": "B12:SRC1",
+              "primaryKey": "I13@WIDE",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I05@EXEC",
+          "role": 4,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B12:B-E1",
+              "groupId": "B12:B-SRC3",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B12:B-E2",
+              "groupId": "B12:B-SRC4",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B12:B-E3",
+              "groupId": "B12:B-SRC5",
+              "primaryKey": "I05@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I08@EXEC",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B12:B-E4",
+              "groupId": "B12:B-SRC6",
+              "primaryKey": "I08@EXEC",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I05@WIDE",
+          "reason": "Amenaces i centrada no acrediten directament superació en duel.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
+      ],
+      "directedRevision": [
+        {
+          "key": "I05@EXEC",
+          "previous": null,
+          "next": {
+            "role": 4,
+            "confidence": "HIGH"
+          },
+          "rationale": "Defining duel mechanism across sampled season; not inference from touchline alone."
+        },
+        {
+          "key": "I08@EXEC",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Possible complementary release; limited source."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    },
+    {
+      "id": "B17",
+      "stratum": "B",
+      "name": "Erling Haaland",
+      "season": "2022/23",
+      "teamStage": "Manchester City",
+      "profileStatus": "DIRECTED_PARTIAL_DOSSIER",
+      "heightRealCm": 195,
+      "heightF2bCm": 210,
+      "heightSources": [
+        "https://www.sofascore.com/football/player/erling-haaland/839956"
+      ],
+      "heightStatus": "PUBLISHED_RETROSPECTIVE_NOT_SEASON_VERIFIED",
+      "weightRealKg": null,
+      "eligibility": "ELIGIBLE",
+      "eligibilityBasis": "Documented midfield/attacking role in target stage; preliminary",
+      "observations": [
+        {
+          "id": "B17:E1",
+          "groupId": "B17:SRC1",
+          "primaryKey": "I21@CENTRAL_REF",
+          "sourceId": "B17:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+          "sourceLocator": "apartat Erling Haaland, recepció directa",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "observation": "Rep d'esquena i condiciona els centrals perquè altres jugadors ataquin l'espai.",
+          "zone": "CENTRAL_REF",
+          "roleContext": "CENTRAL_REF",
+          "sampleScope": "apartat Erling Haaland, recepció directa",
+          "indicatorIds": [
+            "I21"
+          ],
+          "primaryIndicatorId": "I21",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 4 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 4,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B17:E2",
+          "groupId": "B17:SRC1",
+          "primaryKey": "I22@CENTRAL_REF",
+          "sourceId": "B17:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+          "sourceLocator": "apartat Erling Haaland, moviments d'àrea",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "observation": "Ataca zones de remat amb moviments repetits, sovint finalitzant al primer toc.",
+          "zone": "CENTRAL_REF",
+          "roleContext": "CENTRAL_REF",
+          "sampleScope": "apartat Erling Haaland, moviments d'àrea",
+          "indicatorIds": [
+            "I22"
+          ],
+          "primaryIndicatorId": "I22",
+          "polarity": "SUPPORTS",
+          "inference": "Centralitat 4 candidata; el context i la centralitat són interpretacions F2B, no dades futbolístiques observades directament.",
+          "confidence": "MEDIUM",
+          "role": 4,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B17:E3",
+          "groupId": "B17:SRC1",
+          "primaryKey": "I24@CENTRAL_REF",
+          "sourceId": "B17:SRC1",
+          "sourceUrl": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+          "sourceLocator": "apartat pressió alta",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "observation": "La pressió als centrals no acredita per si mateixa protecció interior F2B.",
+          "zone": "CENTRAL_REF",
+          "roleContext": "CENTRAL_REF",
+          "sampleScope": "apartat pressió alta",
+          "indicatorIds": [
+            "I24"
+          ],
+          "primaryIndicatorId": "I24",
+          "polarity": "NEUTRAL",
+          "inference": "No codifiable",
+          "confidence": "UNKNOWN",
+          "role": null,
+          "episodeId": null,
+          "opportunity": "UNKNOWN"
+        },
+        {
+          "id": "B17:B-E1",
+          "groupId": "B17:B-SRC2",
+          "sourceId": "B17:B-SRC2",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/027f-178e8314b364-2bccc56c6e59-1000--in-the-zone-city-shine-in-all-areas/",
+          "sourceLocator": "14 Mar 2023 Leipzig",
+          "observation": "Technical observer highlights arrival and finishing, including adaptation to one touch.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I22@CENTRAL_REF",
+          "primaryIndicatorId": "I22",
+          "indicatorIds": [
+            "I22"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "14 Mar 2023 Leipzig",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Strong central reference hypothesis, not approved F2B label.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B17:B-E2",
+          "groupId": "B17:B-SRC3",
+          "sourceId": "B17:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/0282-1839121e5648-4e3e6286e1b8-1000--tactical-talking-points/",
+          "sourceLocator": "2022/23 tactical review",
+          "observation": "Direct pass to Haaland releases midfield support.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I22@CENTRAL_REF",
+          "primaryIndicatorId": "I22",
+          "indicatorIds": [
+            "I22"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "2022/23 tactical review",
+          "polarity": "SUPPORTS",
+          "role": 4,
+          "confidence": "HIGH",
+          "inference": "Strong central reference hypothesis, not approved F2B label.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        },
+        {
+          "id": "B17:B-E3",
+          "groupId": "B17:B-SRC3",
+          "sourceId": "B17:B-SRC3",
+          "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/0282-1839121e5648-4e3e6286e1b8-1000--tactical-talking-points/",
+          "sourceLocator": "2022/23 tactical review",
+          "observation": "Receives direct central passes and lays off to midfield.",
+          "season": "2022/23",
+          "teamStage": "Manchester City",
+          "primaryKey": "I23@CENTRAL_REF",
+          "primaryIndicatorId": "I23",
+          "indicatorIds": [
+            "I23"
+          ],
+          "roleContext": "CENTRAL_REF",
+          "zone": null,
+          "sampleScope": "2022/23 tactical review",
+          "polarity": "SUPPORTS",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "inference": "Complementary associative reference.",
+          "episodeId": null,
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "INCLUDED"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "I21@CENTRAL_REF",
+          "role": 4,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B17:E1",
+              "groupId": "B17:SRC1",
+              "primaryKey": "I21@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I22@CENTRAL_REF",
+          "role": 4,
+          "confidence": "HIGH",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B17:E2",
+              "groupId": "B17:SRC1",
+              "primaryKey": "I22@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B17:B-E1",
+              "groupId": "B17:B-SRC2",
+              "primaryKey": "I22@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            },
+            {
+              "id": "B17:B-E2",
+              "groupId": "B17:B-SRC3",
+              "primaryKey": "I22@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "key": "I23@CENTRAL_REF",
+          "role": 2,
+          "confidence": "MEDIUM",
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "evidence": [
+            {
+              "id": "B17:B-E3",
+              "groupId": "B17:B-SRC3",
+              "primaryKey": "I23@CENTRAL_REF",
+              "episodeId": null,
+              "opportunity": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Not exhaustive observation sample; all unassessed selectors unknown",
+        "Source article group is conservative, not verified independent action-level group",
+        "No independent opportunity/capacity/execution/episode certification",
+        "Context mapping and centrality are provisional judgments; no raw match video independently reviewed",
+        "Known labels before retest; no full match coding or adequate opportunity for absence assessments."
+      ],
+      "preExecutionQualityGate": [],
+      "directedRevision": [
+        {
+          "key": "I22@CENTRAL_REF",
+          "previous": {
+            "role": 4,
+            "confidence": "MEDIUM"
+          },
+          "next": {
+            "role": 4,
+            "confidence": "HIGH"
+          },
+          "rationale": "Strong central reference hypothesis, not approved F2B label."
+        },
+        {
+          "key": "I23@CENTRAL_REF",
+          "previous": null,
+          "next": {
+            "role": 2,
+            "confidence": "MEDIUM"
+          },
+          "rationale": "Complementary associative reference."
+        }
+      ],
+      "originalDossierBlob": "4bf0faa233a49f9d74fae882daf062204386f215"
+    }
+  ],
+  "sourceCount": 30,
+  "notes": [
+    "Source summaries and ordinal judgments, not direct F2B observations. HIGH is a candidate judgment for corroborated mechanism, not empirical certainty.",
+    "No zeros for unknowns; no new episode or opportunity asserted; no capacity/execution invented.",
+    "9 profiles, 8 approved fields and one unlabeled comparison. User labels excluded from executable profiles.",
+    "Source-level dependence conservative; shared underlying data across publishers possible. No full-season audit."
+  ]
+}
