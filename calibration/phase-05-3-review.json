@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "5.3",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
@@ -28,22 +28,30 @@
     {
       "id": "A53-01",
       "title": "Matriu de 175 pesos i normalització",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-129",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A53-02",
       "title": "Exclusió M2 de l'OVR",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-130",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A53-03",
       "title": "Especialització, redundàncies i política posicional",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-131",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A53-04",
       "title": "Diagnòstics, incertesa i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-132",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -53,5 +61,16 @@
     "Group-uniform synthetic profiles do not establish equal sporting quality; non-primary indices are hypothetical, not F2 viability claims",
     "24 semantic scenarios specified, not executed; no new individual reference ratification"
   ],
-  "exit": "F5.3 REVIEW_REQUIRED; F5.4 PENDING; G06 MISSING until approval of reconstruction; G05/C09 PARTIAL pending M2 approval and POT policy; G07 PARTIAL; 16 debts preserved"
+  "exit": "F5.3 CLOSED_WITH_TRACKED_DEBT; F5.4 READY; G06 RESOLVED_NORMATIVE; G05/C09 PARTIAL pending POT F5.5",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A53-01–04 aprovats explícitament",
+    "verifiedPins": {
+      "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+      "calibration/phase-05-3-diagnostics.json": "4d3afe9b44c096a887725626b64ef15661d0274b",
+      "calibration/OVR_WEIGHTS.md": "cdbf2fc934e21d2e5d73cd1e01c4f62b61cd6d75",
+      "calibration/phase-05-3-cases.json": "a79f66abe43502303c1899c49130f81da9eced39"
+    },
+    "scope": "Matriu normativa, exclusió M2 de qualitat actual, política posicional, diagnòstics; no fórmula final ni validació empírica"
+  }
 }
