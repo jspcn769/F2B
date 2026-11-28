@@ -1,0 +1,4180 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "entry": "25a1f0eb218e6d43d2cf3d91864c8c9bd727d00c",
+    "contract": "98595641e52ae7bdaef6a7969720f1c67cd52713",
+    "inventory": "76dd323a69a1f73874fcc967aa3dc17b84f22560",
+    "review": "4b63beb703922866fd8018bfcfbaa94f9531a3c0",
+    "catalog": "6371d18257a4732ec99492abc1faa283f015a789",
+    "profiles": "b01960240aa7e98f2ee48015a7bc9b412873b2a2"
+  },
+  "summary": {
+    "rows": 30,
+    "prioritizedDirectedBoundaries": 30,
+    "uniquePriorityPairs": 20,
+    "originalDirectedEdges": 91,
+    "nonReciprocalOriginalEdges": 33,
+    "references": 44,
+    "crossPositionPriority": 2
+  },
+  "checks": {
+    "coverage": true,
+    "unique": true,
+    "families": true,
+    "eightBlocks": true,
+    "validRivals": true,
+    "referencesAuditOnly": true,
+    "counterexamples": true,
+    "noRatification": true,
+    "namesPreserved": true,
+    "pins": true
+  },
+  "rows": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-01]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-01",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "govern global de la possessió",
+        "advantage": "selecció i reorganització de l'acció",
+        "context": "Observa sortida, atac posicional, primera jugada frustrada i final ajustat. Assigna’l si recurrentment decideix com s’organitza l’equip en aquests contextos.",
+        "observableConditions": [
+          "orientar costat",
+          "reiniciar davant bloqueig"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "orientar costat",
+          "reiniciar davant bloqueig"
+        ],
+        "support": [
+          "passada de seguretat",
+          "canvi de costat"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Escull costat i acció a partir del quintet, coordina els moviments i cedeix la pilota al company que té l’avantatge. Si la defensa ja ha tornat, organitza la mitja pista; si encara corre, activa la transició.",
+          "offBallDefense": "Es reubica com a sortida de seguretat i pot orientar el portador rival o coordinar assignacions segons la seva capacitat defensiva.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "director futbolístic que ordena sortida, progressió i reinici sota pressió",
+        "translation": "triar i reordenar seqüències de mitja pista",
+        "opportunities": "sortides i reinicis davant plans rivals diferents",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "crea només l'última passada sense dirigir la seqüència",
+        "observables": [
+          "Possessions iniciades",
+          "reorganitzacions resoltes",
+          "avantatges creats",
+          "assistències directes i secundàries"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-02",
+          "discriminant": "Dirigeix la seqüència sencera; el rival obre directament la finestra de passada.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Un base rep al final i filtra una passada decisiva, però mai selecciona ni reorganitza l'atac.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-02",
+            "distinction": "La passada és una de les seves eines; BA-02 es defineix per la creació directa amb passada.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-03",
+            "distinction": "Pot controlar el ritme; BA-03 té el rellotge i la velocitat de joc com a especialitat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-04",
+            "distinction": "Pot usar el blocatge; BA-04 hi concentra la creació.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "Ordena la primera acció; BA-15 manté un avantatge ja creat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "L’agilitat i la resistència ajuden a repetir el treball de direcció. La talla i l’explosivitat amplien recursos, però no defineixen el perfil.",
+        "opportunity": "sortides i reinicis davant plans rivals diferents",
+        "teamDependence": "Un anotador exterior, un interior que dona continuïtat i un tallador li permeten canviar de focus dins del mateix quintet. Un segon creador li dona una sortida sota pressió.",
+        "limitations": "Sense espai ni amenaces al voltant, veu opcions que el quintet no pot executar. Negar-li la recepció pot trencar l’atac si és l’únic director.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-01.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-001",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-02]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-02",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "creació directa per passada",
+        "advantage": "finestra de recepció avantatjosa",
+        "context": "Pregunta d’on surten les bones ocasions. Si recurrentment les obre la seva passada en contextos diferents, encaixa aquí.",
+        "observableConditions": [
+          "anticipar receptor",
+          "variar angle i moment"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "anticipar receptor",
+          "variar angle i moment"
+        ],
+        "support": [
+          "fixar amb mirada o bot",
+          "reubicar-se"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Fixa un defensor amb la mirada o el bot, anticipa el tall i troba la finestra mentre encara és oberta. Pot crear des del centre, l’ala o una recepció estàtica.",
+          "offBallDefense": "En segon pla es col·loca per tornar a rebre de cara. En defensa, la visió ofensiva per si sola no prediu recuperacions ni cobertura.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "passades que trenquen línies o alliberen un receptor en contextos diversos",
+        "translation": "crear una ocasió amb la passada abans de l'avantatge del receptor",
+        "opportunities": "receptors mòbils i defenses que tanquen línies",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "passa després d'una ruptura aliena sense obrir finestra nova",
+        "observables": [
+          "Ocasions creades per passada",
+          "qualitat de tir del receptor",
+          "passades de ruptura",
+          "pèrdues de passada"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-15",
+          "discriminant": "Obre una finestra nova; el connector prolonga una finestra existent.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Rep després de la ruptura d'un company i fa una passada extra a un tirador lliure.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-01",
+            "distinction": "El resultat característic és l’ocasió creada amb una passada; BA-01 dirigeix el conjunt.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-04",
+            "distinction": "Pot generar amb qualsevol acció; BA-04 destaca pel blocatge directe.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "Sovint fabrica la primera finestra; BA-15 enllaça després de la ruptura.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Veure per damunt de la pressió ajuda, però l’avantatge també es pot crear amb audàcia, canvis d’angle i precisió des de poca alçada.",
+        "opportunity": "receptors mòbils i defenses que tanquen línies",
+        "teamDependence": "Eleva talladors, tiradors i interiors mòbils. Funciona millor amb companys que es mouen abans de la passada i un segon manejador si el pressionen a tota pista.",
+        "limitations": "Pot cedir un tir propi clar per una passada massa difícil. Contra defenses que es queden amb els receptors, la seva amenaça de tir i penetració es posa a prova.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-02.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-JOSE-MARIA-GUTIERREZ",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-005",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-DANIEL-PAREJO",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-03]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-03",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "regulació temporal",
+        "advantage": "avantatge temporal col·lectiu",
+        "context": "Comprova si canvia la durada i velocitat dels atacs segons la situació, també quan el marcador exigeix accelerar. Anar lent sistemàticament és una evidència insuficient.",
+        "observableConditions": [
+          "accelerar o frenar segons context",
+          "gestionar reinici"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "accelerar o frenar segons context",
+          "gestionar reinici"
+        ],
+        "support": [
+          "protegir possessió",
+          "activar sortida"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Dona la primera passada si veu superioritat. En atac posicional reté, reinicia o avança l’acció per aprofitar el rellotge, el marcador i la fatiga rival.",
+          "offBallDefense": "S’ofereix perquè el quintet pugui tornar a començar amb control. La pressió defensiva pròpia és una eina addicional quan el perfil individual la permet.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "jugador que modifica ritme de circulació i verticalitat segons pressió i estat de partit",
+        "translation": "variar durada i velocitat de possessió segons oportunitat",
+        "opportunities": "marcadors i ritmes rivals contrastats",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "juga lent sempre o corre sempre sense ajustar",
+        "observables": [
+          "Temps fins a la primera acció",
+          "possessions amb avantatge aprofitades en transició",
+          "pèrdues en reinici",
+          "decisions de rellotge al tram final"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-09",
+          "discriminant": "Regula ritmes oposats; el motor crea principalment en camp obert.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Accelera totes les recuperacions però no governa el tempo en atac establert.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-01",
+            "distinction": "El domini distintiu és el temps; BA-01 dirigeix més dimensions de la possessió.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-09",
+            "distinction": "BA-09 busca que el joc obert sigui la font principal d’avantatge.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "BA-03 regula el ritme global encara que el seu volum d’assistències sigui modest.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Resistència i agilitat sostenen els canvis de ritme. Un jugador ràpid també pot ser gestor si sap restringir i alliberar la velocitat del conjunt.",
+        "opportunity": "marcadors i ritmes rivals contrastats",
+        "teamDependence": "Dona estabilitat a quintets joves o que alternen transició i atac posicional. Va bé al costat d’un anotador capaç de resoldre si queda poc rellotge.",
+        "limitations": "Pot desaprofitar avantatges fugaços si prioritza massa el control. En un equip que va per darrere, retenir sense preparar una segona via penalitza.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-03.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FERNANDO-GAGO",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-002",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-04]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-04",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "lectura d'acció coordinada de dos",
+        "advantage": "avantatge davant cobertura",
+        "context": "Busca que el blocatge directe sigui un centre estable de l’atac i que el jugador castigui més d’una cobertura amb respostes diferenciades.",
+        "observableConditions": [
+          "identificar resposta rival",
+          "escollir portador o continuador"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "identificar resposta rival",
+          "escollir portador o continuador"
+        ],
+        "support": [
+          "atraure segon defensor",
+          "passar a continuació curta"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Fa servir angle, pausa i canvi de direcció per llegir si el defensor passa per sota, hi ha canvi o dos defensors salten al portador. Alterna tir, passada al continuador i sortida exterior.",
+          "offBallDefense": "Si cedeix la pilota, es reubica per rebre un segon blocatge o castigar la rotació. La defensa del blocatge rival s’avalua independentment.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "parets i combinacions amb suport que fixen i castiguen respostes alternatives de marcadors",
+        "translation": "hipòtesi de lectura de blocatge directe, no equivalència literal paret-blocatge",
+        "opportunities": "accions coordinades davant cobertures diferents; evidència específica de transferència",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "utilitza el company només per obtenir tir propi",
+        "observables": [
+          "Blocatge directe per cobertura",
+          "tirs del portador i del continuador",
+          "passades a continuació curta",
+          "pèrdues davant dos defensors"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-10",
+          "discriminant": "Optimitza tota l'acció de dos; el rival usa l'acció per fabricar tir propi.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Sempre surt del blocatge per tirar, sense llegir continuador o ajuda.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-02",
+            "distinction": "La passada és una sortida d’una acció de dues persones, mentre BA-02 crea en contextos diversos.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-10",
+            "distinction": "BA-10 pot usar el blocatge com a via al seu tir; BA-04 tria entre diverses respostes.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-05",
+            "distinction": "BA-05 compromet ajudes sobretot amb la penetració.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Equilibri en el maneig, agilitat i canvi de velocitat fan sostenibles les lectures. La força determina fins on pot aguantar el contacte al blocatge.",
+        "opportunity": "accions coordinades davant cobertures diferents; evidència específica de transferència",
+        "teamDependence": "Un bon blocador, un interior que pugui continuar o obrir-se i tiradors al costat feble multipliquen les lectures disponibles.",
+        "limitations": "Si el blocador ofereix poca amenaça o el base no pot castigar quan passen per sota, la defensa pot simplificar la cobertura. Contra canvis cal aprofitar l’emparellament nou.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-04.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-001",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-05]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-05",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "penetració i descàrrega",
+        "advantage": "ocasió del receptor després d'ajuda",
+        "context": "Quan supera el primer marcador, mira quina acció explica més valor. Si la descàrrega després de l’ajuda és recurrent i decisiva, és BA-05.",
+        "observableConditions": [
+          "superar primera línia",
+          "fixar ajuda i descarregar"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "superar primera línia",
+          "fixar ajuda i descarregar"
+        ],
+        "support": [
+          "amenaçar finalització",
+          "conservar angle de passada"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Ataca el peu avançat, canvia de velocitat i manté oberta la passada mentre s’acosta a la zona. Si l’ajuda no arriba, resol al cèrcol o allarga la penetració.",
+          "offBallDefense": "Pot atacar una recepció contra un defensor que arriba tard. En defensa, la seva agilitat útil en atac es tradueix en contenció només si l’acompanya de lectura i execució.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "conduccions que atrauen cobertura i alliberen companys amb passada posterior",
+        "translation": "penetrar i passar quan col·lapsa l'ajuda",
+        "opportunities": "ajudes presents i companys disponibles",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "supera i finalitza sense explotar regularment receptors",
+        "observables": [
+          "Penetracions",
+          "ajudes atretes",
+          "descàrregues a tir obert",
+          "pèrdues després de penetrar"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-08",
+          "discriminant": "La descàrrega és la sortida distintiva; el rival amenaça sobretot finalitzar al cèrcol.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Penetra repetidament i resol al cèrcol fins i tot quan apareix ajuda.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-08",
+            "distinction": "Comparteixen penetració, però BA-08 busca acabar amb més freqüència.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-02",
+            "distinction": "BA-02 obre finestres amb passada encara que no trenqui amb bot.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-10",
+            "distinction": "BA-10 explota la separació per tirar en conducció.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "El canvi de direcció i la velocitat amb pilota obren la primera esquerda. Un perfil poc explosiu pot assolir-la amb fintes, control i bon ús del cos.",
+        "opportunity": "ajudes presents i companys disponibles",
+        "teamDependence": "Necessita amplada i amenaces al costat feble. Complementa un director que li entrega la pilota amb la defensa a mig desplaçar.",
+        "limitations": "Una pintura tancada redueix els angles. Saltar sense sortida o descarregar tard converteix la pressió interior en pèrdues.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-05.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-06]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-06",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "anotació principal des del base",
+        "advantage": "punts propis per vies diverses",
+        "context": "Assigna’l si la primera responsabilitat amb pilota és produir punts per vies diverses i continua essent base funcional.",
+        "observableConditions": [
+          "assumir finalització",
+          "variar recursos anotadors"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "assumir finalització",
+          "variar recursos anotadors"
+        ],
+        "support": [
+          "dirigir iniciació",
+          "llegir ajudes"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Inicia per amenaçar amb el seu tir. Pot atacar aïllat, a través d’un blocatge o amb recepció de retorn; passa quan la defensa desplaça prou recursos per obrir el company.",
+          "offBallDefense": "Pot descansar de la direcció al costat d’un segon base i mantenir el volum amb recepcions de retorn. La defensa varia segons el jugador.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "organitzador que lidera amenaces de gol mitjançant conducció, tir i arribada",
+        "translation": "primera opció anotadora amb responsabilitat de base mantinguda",
+        "opportunities": "possessions amb direcció i oportunitats de finalitzar diverses",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "anota només per una via o abandona la direcció per jugar de receptor",
+        "observables": [
+          "Possessions acabades",
+          "punts per tipus de tir",
+          "eficiència amb volum",
+          "passades després d’ajuda"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-07",
+          "discriminant": "Anota mantenint funció BA; l'híbrid alterna funcions BA i ES.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Alterna trams com a director i com a receptor exterior sense liderar l'anotació.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-07",
+            "distinction": "BA-07 alterna dirigir i jugar d’escolta; BA-06 pot anotar molt amb la mateixa funció de base.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-10",
+            "distinction": "BA-10 es defineix pel mecanisme del tir en conducció.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-08",
+            "distinction": "BA-08 concentra l’amenaça al cèrcol.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Cap físic únic: es pot construir des de canvi de ritme, força en penetració o equilibri en suspensió.",
+        "opportunity": "possessions amb direcció i oportunitats de finalitzar diverses",
+        "teamDependence": "Funciona amb un segon director i interiors que bloquegin o alliberin espai. Quan la resta del quintet crea poc, pot sostenir possessions al final del rellotge.",
+        "limitations": "Si el volum força tirs de baixa qualitat, l’atac pot perdre circulació. Contra dobles defenses necessita criteri de passada i bons receptors.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-06.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-009",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-07]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-07",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "alternança funcional BA–ES",
+        "advantage": "continuïtat de dues responsabilitats",
+        "context": "Demana trams útils i repetits en ambdós papers. Tenir ES com a segona posició és una pista, però cal observar les dues funcions.",
+        "observableConditions": [
+          "dirigir trams",
+          "jugar de receptor i finalitzador en altres"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "dirigir trams",
+          "jugar de receptor i finalitzador en altres"
+        ],
+        "support": [
+          "adaptar-se al manejador",
+          "defensar emparellaments contextuals"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Amb un quintet sense base porta la pilota i crea el primer avantatge. Amb un director al costat talla, rep o ataca com a segona amenaça sense reclamar la primera passada.",
+          "offBallDefense": "Manté valor en recepció i es reubica després de descarregar. Pot defensar un dels dos exteriors segons la mobilitat i la força disponibles.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "alternança documentada entre organització central i funcions ofensives de recepció",
+        "translation": "sostenir responsabilitats diferenciades de base i escorta",
+        "opportunities": "trams amb i sense director principal; viabilitat F2",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només anotació elevada o etiqueta secundària sense execució",
+        "observables": [
+          "Temps amb cada rol",
+          "iniciacions sense el director titular",
+          "tir de recepció",
+          "eficiència per rol"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-06",
+          "discriminant": "Alterna papers sostinguts; el golejador anota des del paper BA.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Base que inicia totes les possessions i anota molt però no juga com a escorta.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-06",
+            "distinction": "BA-06 es defineix per l’anotació liderant des del base.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "BA-15 connecta però no necessita assumir direcció sostinguda.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-01",
+            "distinction": "BA-01 destaca per la direcció, encara que pugui jugar al costat d’un altre base.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mobilitat lateral i capacitat de mantenir-se físicament contra escortes afavoreixen l’alternança. El perfil pot adaptar-se amb lectura i bona ocupació.",
+        "opportunity": "trams amb i sense director principal; viabilitat F2",
+        "teamDependence": "Dona flexibilitat a rotacions de dos bases i cobreix absències d’un director. Un entrenador pot canviar qui porta la pilota sense substituir-lo.",
+        "limitations": "Si necessita bot per anotar i aporta poc en recepció, la hibridació és nominal. Si li falta criteri en direcció, també pot perdre valor quan lidera la segona unitat.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-07.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-WESLEY-SNEIJDER",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-08]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-08",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "ruptura amb finalització al cèrcol",
+        "advantage": "pressió interior per amenaça pròpia",
+        "context": "Comprova si l’arribada al cèrcol continua sent l’amenaça distintiva quan el partit va a mitja pista.",
+        "observableConditions": [
+          "superar marcador",
+          "acabar a prop"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "superar marcador",
+          "acabar a prop"
+        ],
+        "support": [
+          "protegir pilota",
+          "adaptar angle davant ajuda"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Busca avantatge amb el primer pas, canvia la mà abans del contacte i resol amb safata, esmaixada o tir lliure. Pot passar quan la segona ajuda ja li treu la finalització.",
+          "offBallDefense": "Talla darrere un defensor orientat a la pilota si un altre base inicia. A l’altre costat, la seva agressivitat ofensiva no implica que pressioni o anticipi bé en defensa.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "conducció i arribada pròpia a zones de finalització amb defensa establerta",
+        "translation": "penetració de finalització en mitja pista",
+        "opportunities": "defensa organitzada i vies d'entrada disponibles",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només corre en transició o descarrega sistemàticament",
+        "observables": [
+          "Tirs al cèrcol",
+          "faltes forçades",
+          "punts per penetració",
+          "eficiència contra ajuda"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-05",
+          "discriminant": "Finalització pròpia central; el rival crea per descàrrega posterior a ajuda.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Supera el primer defensor per atraure la cobertura i passar al company lliure.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-05",
+            "distinction": "BA-05 usa la penetració especialment per trobar receptors.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-06",
+            "distinction": "BA-06 reparteix la seva anotació entre més vies.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-09",
+            "distinction": "BA-09 depèn de fer mal abans que la defensa s’organitzi.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Explosivitat, control del cos i força de contacte ofereixen camins diferents cap a la mateixa finalització. El salt és útil per variants aèries.",
+        "opportunity": "defensa organitzada i vies d'entrada disponibles",
+        "teamDependence": "Millora envoltat de tiradors i d’un interior que arrossegui el protector fora de la zona. Pot donar sortida en atacs que generen poc des de la passada.",
+        "limitations": "Contra defenses tancades o amb protectors de cèrcol forts necessita tir de suport o passada de sortida. El contacte pot reduir l’eficiència si força la mateixa via.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-08.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-09]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-09",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "iniciació de transició",
+        "advantage": "avantatge abans de l'organització rival",
+        "context": "Si expliques la seva aportació mirant els primers segons després de guanyar la pilota, comprova que crea o distribueix l’avantatge de manera recurrent.",
+        "observableConditions": [
+          "detectar sortida",
+          "avançar o distribuir ràpid"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "detectar sortida",
+          "avançar o distribuir ràpid"
+        ],
+        "support": [
+          "ocupar línia de suport",
+          "decidir si frenar"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Aixeca el cap a la primera recepció i decideix si avançar la pilota amb passada o bot. Fa servir els carrils per crear superioritat i pot reiniciar si la defensa ja ha tornat.",
+          "offBallDefense": "Surt com a primer receptor o fa el carril si un altre jugador captura i condueix. Pot preparar la transició amb una recuperació, tot i que la seva feina comença quan l’equip controla la pilota.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "organitzador que activa contraatacs després de recuperació amb conducció o passada avançada",
+        "translation": "iniciar i repartir avantatge en camp obert",
+        "opportunities": "recuperacions amb espai, receptors i defenses en replegament",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només acaba el contraatac o només recupera la pilota",
+        "observables": [
+          "Avantatges creats en transició",
+          "passades avançades",
+          "tirs primerencs de qualitat",
+          "pèrdues en transició"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-07",
+          "discriminant": "Inicia i distribueix; l'escorta ocupa carril i resol.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Corre el carril i rep una passada avançada sense haver iniciat l'acció.",
+          "scope": "INTER_POSITION_DIAGNOSTIC",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-03",
+            "distinction": "BA-03 administra ritmes diversos; BA-09 extreu avantatge del camp obert.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-08",
+            "distinction": "BA-08 continua atacant el cèrcol amb la defensa col·locada.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-13",
+            "distinction": "BA-13 destaca pel robatori; BA-09 aprofita la possessió recuperada.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Velocitat amb i sense pilota i resistència sostenen el ritme. Una passada avançada precisa pot suplir part de la velocitat de cursa.",
+        "opportunity": "recuperacions amb espai, receptors i defenses en replegament",
+        "teamDependence": "Encaixa amb rebotejadors que obren ràpid i ales que corren. Dona valor a un quintet que vol convertir aturades en tirs de qualitat primerencs.",
+        "limitations": "Si l’equip captura poc rebot o el rival replega bé, ha de generar en mitja pista. Forçar sortides sense superioritat exposa el balanç defensiu.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-09.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-10]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-10",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "fabricació de tir amb bot",
+        "advantage": "separació per llançament propi",
+        "context": "Busca tir propi generat a partir del bot en contextos diversos, amb separació buscada de forma repetida. Un gran percentatge en recepció no és suficient.",
+        "observableConditions": [
+          "crear distància",
+          "frenar i tirar"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "crear distància",
+          "frenar i tirar"
+        ],
+        "support": [
+          "castigar cobertura",
+          "passar si queda tancat"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Manipula la distància amb frenada, canvi de mà i pas enrere. Pot sortir d’un blocatge o aïllar-se i llegeix si el defensor pot recuperar abans de la suspensió.",
+          "offBallDefense": "En recepció pot atacar el tancament amb un o dos bots. El tir estàtic i la disponibilitat defensiva s’avaluen al perfil individual.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "genera finestra de rematada pròpia després de conducció o canvi de direcció",
+        "translation": "hipòtesi de creació de tir en bot; tècnica de suspensió no inferible",
+        "opportunities": "duels i cobertures que permeten variar la separació",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "tir exterior de recepció sense separació pròpia",
+        "observables": [
+          "Tirs en conducció",
+          "encert per zona",
+          "tirs amb separació",
+          "pèrdues en creació pròpia"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-11",
+          "discriminant": "Crea separació amb bot; el rival deforma la defensa per abast.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Amenaça des de molt lluny i obre passades sense necessitar fabricar tir amb bot.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-06",
+            "distinction": "BA-06 agrupa un volum de punts per vies diferents.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-11",
+            "distinction": "BA-11 crea sobretot estirant la defensa des de lluny, també sense bot.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-04",
+            "distinction": "BA-04 optimitza les respostes del blocatge sencer.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Equilibri en la frenada i agilitat importen més que una cursa llarga. L’alçada pot facilitar la finestra de tir contra un defensor que recupera.",
+        "opportunity": "duels i cobertures que permeten variar la separació",
+        "teamDependence": "Complementa un interior que fixa una cobertura baixa. Dona resposta quan la defensa elimina primeres passades i la possessió escurça el rellotge.",
+        "limitations": "Contra canvis llargs i agressius pot necessitar passada ràpida. Si pren la suspensió just després de qualsevol separació, adapta malament la qualitat del tir.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-10.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-009",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-11]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-11",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "deformació defensiva per abast",
+        "advantage": "espai per al quintet",
+        "context": "Observa si el rival modifica les ajudes i la distància de marca. BA-11 explota aquesta resposta per crear fins i tot quan acaba tirant un company.",
+        "observableConditions": [
+          "amenaçar lluny",
+          "explotar tancaments amb creació"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "amenaçar lluny",
+          "explotar tancaments amb creació"
+        ],
+        "support": [
+          "reubicar-se",
+          "trobar interior lliure"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "S’ofereix prou lluny per obligar el defensor a sortir. Converteix persecucions i ajudes llargues en tir, passada ràpida o una entrada contra un rival desequilibrat.",
+          "offBallDefense": "Manté l’amenaça en recepció, es reubica després de passar i força vigilància encara que un altre iniciï. La seva influència exterior és observable també quan no tira.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "amenaça de rematada distant que modifica la pressió i obre línies als companys",
+        "translation": "hipòtesi de gravetat exterior i creació; distància futbolística no equival a triple",
+        "opportunities": "defenses que modifiquen distància de marca",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "llança sovint però no hi ha efecte observable sobre ajuda o creació",
+        "observables": [
+          "Tirs exteriors per situació",
+          "recepcions perseguides",
+          "passades després de tancament",
+          "tirs interiors oberts generats"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-10",
+          "discriminant": "Abast i resposta rival expliquen valor; el rival fabrica separació amb bot.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Crea suspensions de mitja distància amb frenada però no estira la defensa.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-10",
+            "distinction": "BA-10 busca separació amb el bot; BA-11 deforma la defensa per distància.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-02",
+            "distinction": "BA-02 crea per passada sense dependre d’una amenaça llunyana.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-06",
+            "distinction": "BA-06 se centra en volum anotador general.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "L’equilibri de tir i l’agilitat per reubicar-se sostenen el perfil. El físic determina quines cistelles pot buscar quan li neguen l’exterior.",
+        "opportunity": "defenses que modifiquen distància de marca",
+        "teamDependence": "Dona espai a interiors i penetradors. Amb un segon creador pot alternar recepció llunyana i direcció sense perdre el seu efecte sobre la defensa.",
+        "limitations": "Un defensor capaç de perseguir-lo sense ajuda pot limitar l’avantatge. Forçar tirs llunyans sota pressió redueix el valor que genera la seva amenaça.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-11.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-WESLEY-SNEIJDER",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-12]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-12",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "contenció del manejador",
+        "advantage": "negar progressió preferida",
+        "context": "Comprova què passa quan defensa un manejador de volum. Forçar una passada o evitar que arribi al centre són senyals útils encara que no robi.",
+        "observableConditions": [
+          "orientar portador",
+          "recuperar posició"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "orientar portador",
+          "recuperar posició"
+        ],
+        "support": [
+          "passar blocatges",
+          "forçar reinici"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "En atac porta la pilota amb seguretat, activa un company i tria accions senzilles quan el quintet disposa de creadors més forts.",
+          "offBallDefense": "Controla distància i angle al punt d’atac, s’orienta segons l’ajuda prevista i intenta recuperar la posició si queda enganxat en un blocatge.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "pressió de contenció que nega progressió central sense buscar sempre robatori",
+        "translation": "defensa de primera línia i orientació del manejador",
+        "opportunities": "marques exigents i possessions defensives completes",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "salts repetits a robatori que abandonen posició",
+        "observables": [
+          "Superacions concedides",
+          "reinicis forçats",
+          "qualitat del tir concedit",
+          "faltes defensives"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-13",
+          "discriminant": "Prioritza posició i contenció; el rival busca recuperar possessió.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Abandona sovint el carril per atacar una pilota exposada, amb risc de superació.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-13",
+            "distinction": "BA-13 arrisca més per recuperar; BA-12 prioritza contenir i recuperar posició.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-14",
+            "distinction": "BA-14 destaca sobretot pel contacte en la direcció ofensiva.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-01",
+            "distinction": "BA-01 contribueix principalment amb l’organització de l’atac.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Agilitat lateral, força de tronc i resistència l’ajuden a repetir esforços. La tècnica d’angle li permet compensar part del desavantatge físic.",
+        "opportunity": "marques exigents i possessions defensives completes",
+        "teamDependence": "Pot assumir el manejador rival més perillós al costat d’un anotador que necessita protegir energia o evitar un emparellament difícil.",
+        "limitations": "Si l’equip va per darrere i necessita més tir o creació, cal combinar-lo amb un altre iniciador. Les marques més grans poden castigar-lo d’esquena.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-12.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-LASSANA-DIARRA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-13]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-13",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "recuperació activa sobre possessió rival",
+        "advantage": "canvi de possessió",
+        "context": "Valora la qualitat i el cost de les recuperacions. Ha de canviar possessions amb accions anticipades recurrents, sense basar-se en un parell de robatoris ocasionals.",
+        "observableConditions": [
+          "anticipar passada o exposició",
+          "tancar trampa"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "anticipar passada o exposició",
+          "tancar trampa"
+        ],
+        "support": [
+          "recuperar posició",
+          "activar sortida"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Després de recuperar, entrega ràpid la pilota o condueix si veu superioritat. La capacitat de distribuir en estàtic depèn dels atributs ofensius.",
+          "offBallDefense": "Llegeix ulls i espatlles, amaga la sortida a línia de passada i salta quan un company pot tancar l’espai que deixa. Sap fer un pas enrere si el risc no compensa.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "robatoris i pressió anticipada sobre portador o línia, valorant cost quan falla",
+        "translation": "recuperacions actives des de funció BA",
+        "opportunities": "pilotes exposades, línies accessibles i risc de fallada",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només força reinicis sense buscar recuperació o suma robatoris ocasionals",
+        "observables": [
+          "Intercepcions",
+          "recuperacions de pilota viva",
+          "trampes resoltes",
+          "tirs i faltes després d’anticipacions fallides"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-12",
+          "discriminant": "Busca canvi de possessió; el rival nega progressió preservant posició.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Orienta el portador durant tota la possessió i evita el centre sense intentar robatori.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-12",
+            "distinction": "BA-12 preserva la posició com a prioritat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-09",
+            "distinction": "BA-09 converteix una recuperació en ocasió, amb independència de qui recupera.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "BA-15 es defineix per la continuïtat ofensiva.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Primer pas, canvi de direcció i esforç li permeten tancar finestra i recuperar posició. L’abast amplia l’intercepció si la lectura és correcta.",
+        "opportunity": "pilotes exposades, línies accessibles i risc de fallada",
+        "teamDependence": "Encaixa amb cobertura al darrere i ales que aprofitin pilotes vives. Permet variar pressió i trampa sentint menys dependència del tir fallat rival.",
+        "limitations": "Si anticipa malament o salta sense cobertura, obre tirs lliures de marca. Pressionar constantment pot carregar-lo de faltes i desgast.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-13.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-LASSANA-DIARRA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-14]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-14",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "direcció sota contacte",
+        "advantage": "conservació i sortida d'avantatge sota pressió",
+        "context": "Comprova si els companys el busquen específicament per superar pressió i si l’acció acaba en una bona sortida amb la pilota controlada.",
+        "observableConditions": [
+          "protegir pilota",
+          "trobar sortida malgrat contacte"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "protegir pilota",
+          "trobar sortida malgrat contacte"
+        ],
+        "support": [
+          "fixar defensor",
+          "reorganitzar angle"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Utilitza el cos per protegir el bot i mantenir la línia de passada. Pot fixar el defensor amb l’espatlla, aguantar una pressió lateral i activar un company des de l’avantatge físic.",
+          "offBallDefense": "Dona línia de recepció quan el rival nega el centre. Pot absorbir un canvi contra un exterior físic si la defensa perimetral i la força l’acompanyen.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "organitzador que rep sota pressió física, protegeix i surt amb passada útil",
+        "translation": "direcció de base en pressió i contacte; no inferir força només per massa",
+        "opportunities": "pressió física real, suport i alternatives de sortida",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "contacte utilitzat principalment per finalitzar o defensa",
+        "observables": [
+          "Sortides sota pressió",
+          "pèrdues amb contacte",
+          "passades després de fixar",
+          "faltes forçades o d’atac"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-08",
+          "discriminant": "Conserva i organitza; el rival busca acabar.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Absorbeix contacte per completar la penetració però no resol la sortida col·lectiva.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-01",
+            "distinction": "BA-01 governa l’atac globalment; BA-14 obté el seu valor distintiu davant el contacte.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-08",
+            "distinction": "BA-08 cerca finalitzar; BA-14 conserva i organitza sota contacte.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-12",
+            "distinction": "BA-12 se centra en la contenció defensiva.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "La força i el control de pilota són centrals. Una talla gran ajuda en angles de passada; també hi pot encaixar un base compacte amb molt equilibri.",
+        "opportunity": "pressió física real, suport i alternatives de sortida",
+        "teamDependence": "Estabilitza quintets que pateixen pressió o volen atacar canvis de marca. Un tirador i un tallador li donen sortides quan el contacte arrossega una ajuda.",
+        "limitations": "Contra bases molt ràpids pot cedir separació defensiva. Si converteix cada recepció en un duel de cos, perd ritme i pot acumular faltes d’atac.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-14.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-LASSANA-DIARRA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=BA-15]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "BA-15",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "continuïtat de l'avantatge",
+        "advantage": "millora de la segona acció",
+        "context": "Segueix les segones recepcions. Si el seu efecte recurrent és allargar o convertir l’avantatge d’un altre i millorar la qualitat del tir, és un connector.",
+        "observableConditions": [
+          "rebre després de ruptura",
+          "passada extra o reinici curt"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "rebre després de ruptura",
+          "passada extra o reinici curt"
+        ],
+        "support": [
+          "reubicar-se",
+          "conservar temps de finestra"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Rep després del primer desequilibri i tria de seguida entre una passada extra, un bot per millorar l’angle o un tir obert. També pot reiniciar si la defensa es recupera.",
+          "offBallDefense": "Es mou a l’espai que deixa la rotació, fa d’enllaç entre costat fort i feble i retorna una passada ràpida al creador. La defensa d’ajudes pot sumar valor si disposa de lectura.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "combinacions que mantenen superioritat ja creada per un company",
+        "translation": "connectar segona recepció amb millor opció sense reiniciar de zero",
+        "opportunities": "avantatge preexistent i múltiples receptors",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "crea primera finestra o governa iniciació com a funció dominant",
+        "observables": [
+          "Passades extra",
+          "assistències secundàries",
+          "avantatges conservats",
+          "temps entre recepció i decisió"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-01",
+          "discriminant": "Conserva avantatge existent; el rival organitza la possessió des de l'inici.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Tria el sistema i reorganitza quan encara no hi ha cap avantatge.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-01",
+            "distinction": "BA-01 organitza la possessió des de l’inici.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-02",
+            "distinction": "BA-02 obre el tir amb una passada creadora, sovint abans de la ruptura.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-07",
+            "distinction": "BA-07 canvia entre dues posicions funcionals; BA-15 es defineix per la connexió.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mans fiables, agilitat i criteri ajuden a actuar en finestres curtes. La velocitat i la talla són recursos d’execució complementaris.",
+        "opportunity": "avantatge preexistent i múltiples receptors",
+        "teamDependence": "És valuós amb estrelles que concentren pilota i amb quintets de passada ràpida. Permet que un avantatge inicial arribi al tirador correctament.",
+        "limitations": "Amb un quintet incapaç de generar la primera ruptura, pot quedar reduït a moure pilota per fora. Un tir feble facilita que el rival salti directament a la següent passada.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "BA-15.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-01]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-01",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "ruptura i resolució posterior",
+        "advantage": "tir propi o ocasió segons ajuda",
+        "context": "Busca ruptura amb pilota i capacitat d’alternar tir i passada segons l’ajuda, en diversos tipus d’acció. Un volum alt de tirs eventual és una pista insuficient.",
+        "observableConditions": [
+          "trencar primera línia",
+          "decidir tir o passada"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "trencar primera línia",
+          "decidir tir o passada"
+        ],
+        "support": [
+          "atraure ajuda",
+          "variar finalització"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Canvia de ritme i direcció, amenaça el cèrcol i manté el tir en suspensió com a resposta. Quan rep la segona ajuda, pot fer la passada que allibera el costat feble.",
+          "offBallDefense": "Pot rebre després d’una primera acció del base i renovar l’avantatge. En defensa, la càrrega ofensiva i els atributs individuals determinen quina marca pot assumir.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "desequilibri en conducció seguit de resolucions diferents segons cobertura",
+        "translation": "creació pròpia i lectura posterior a la ruptura",
+        "opportunities": "duels i ajudes diverses amb opcions de passada i tir",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només supera marcador sense evidència de resolució adaptativa",
+        "observables": [
+          "Avantatges creats amb pilota",
+          "ajudes atretes",
+          "tirs propis després de ruptura",
+          "ocasions per a companys"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-04",
+          "discriminant": "Es defineix per la cadena ruptura-resolució; el duelista per la separació inicial.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Supera marcadors amb fintes però no mostra decisions diferenciades quan arriba ajuda.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-04",
+            "distinction": "El duelista se centra en superar el primer defensor; ES-01 es defineix per resoldre també el que passa després de l’ajuda.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-03",
+            "distinction": "El segon creador prioritza sostenir la creació col·lectiva quan el focus principal queda tancat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-06",
+            "distinction": "El base golejador assumeix de manera regular la direcció inicial del quintet.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Canvi de direcció i control corporal sostenen la ruptura. El primer pas i la força determinen quines vies té contra cada marcador.",
+        "opportunity": "duels i ajudes diverses amb opcions de passada i tir",
+        "teamDependence": "Un base que li faci arribar la pilota en moviment i companys que castiguin ajudes li permeten generar tant punts com tirs per a la resta.",
+        "limitations": "Contra dues línies d’ajuda i poc espaiat, les penetracions poden acabar en tirs difícils o pèrdues. L’equip necessita una altra sortida quan el rival li nega la pilota.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-01.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-009",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-02]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-02",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "amenaça exterior selectiva de recepció",
+        "advantage": "espaiat i conversió amb poc ús",
+        "context": "Identifica si la principal aportació és l’espai i l’encert exterior en recepció, fins i tot en partits amb pocs intents.",
+        "observableConditions": [
+          "rebre preparat",
+          "amenaçar tir exterior"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "rebre preparat",
+          "amenaçar tir exterior"
+        ],
+        "support": [
+          "reubicar-se",
+          "atacar tancament curt"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Tria la recepció equilibrada i llança amb poc bot. Si el defensor arriba a temps, retorna la pilota o fa un ajust curt per recuperar la finestra.",
+          "offBallDefense": "Surt de blocatges, es reubica quan la pilota entra a la zona i manté les cantonades ocupades. A l’altre costat, el seu valor defensiu depèn de la contenció i les ajudes.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "rematada de recepció i ocupació de zones que condicionen marca sense monopolitzar pilota",
+        "translation": "hipòtesi de tir exterior de recepció; encert de triple no transferible directament",
+        "opportunities": "finestres de recepció i resposta del marcador",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "volum sostingut de tir difícil és el mecanisme central",
+        "observables": [
+          "Triples de recepció",
+          "tirs oberts rebutjats o aprofitats",
+          "qualitat del tir",
+          "recepcions negades"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-08",
+          "discriminant": "Selectivitat i espaiat amb baix ús; el rival sosté volum i repertori.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Busca repetidament intents perseguits amb rutes diverses i alta demanda de llançaments.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-08",
+            "distinction": "El tirador de volum manté molts intents i un repertori més ampli de llançaments.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-05",
+            "distinction": "El finalitzador de recepció també castiga a prop del cèrcol i amb acabaments curts.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-11",
+            "distinction": "El creador de llarg abast fa servir la distància per dirigir i generar passades.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Equilibri ràpid de peus i coordinació de recepció. La talla i la velocitat de gest ajuden a sostenir la finestra de tir.",
+        "opportunity": "finestres de recepció i resposta del marcador",
+        "teamDependence": "Encaixa amb penetradors i interiors que obliguin el rival a ajudar. Pot estirar la defensa amb poc volum si els rivals respecten la seva selecció de tir.",
+        "limitations": "Si li neguen la recepció i no pot atacar el tancament, necessita companys que li canviïn l’angle de sortida. Aïllar-lo amb bot sostingut redueix el seu valor.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-02.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-012",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-WESLEY-SNEIJDER",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-03]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-03",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "segona iniciativa",
+        "advantage": "reactivació de possessió",
+        "context": "Busca responsabilitat repetida en possessions que necessiten un segon inici o en trams sense el primer director.",
+        "observableConditions": [
+          "assumir bot quan cedeix director",
+          "seleccionar segona acció"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "assumir bot quan cedeix director",
+          "seleccionar segona acció"
+        ],
+        "support": [
+          "trobar receptors",
+          "gestionar trams sense director"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Pot portar un blocatge, atacar un tancament o trobar un receptor després de la primera rotació. Sosté una part de la direcció de la segona unitat quan el quintet ho necessita.",
+          "offBallDefense": "S’ofereix a l’ala com a segona sortida, manté l’amenaça en recepció i ajusta la marca segons les necessitats del quintet.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "creador secundari que reprèn progressió quan el conductor principal és neutralitzat",
+        "translation": "reiniciar atac des de funció ES",
+        "opportunities": "director present o absent, primera acció tancada",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només fa combinacions curtes sense assumir iniciativa sostinguda",
+        "observables": [
+          "Reiniciacions",
+          "ocasions creades amb el director a pista i a la banqueta",
+          "pèrdues en segona acció",
+          "qualitat de les passades"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-10",
+          "discriminant": "Pot assumir una seqüència completa; el combinador encadena intervencions curtes.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Passa i talla per retornar immediatament sense dirigir el nou atac.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-07",
+            "distinction": "El base-escorta híbrid sosté de manera recurrent les dues funcions posicionals.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-10",
+            "distinction": "El combinador destaca per enllaçar accions curtes i moure’s després de passar.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-01",
+            "distinction": "L’anotador de desequilibri concentra més responsabilitat en la ruptura i la resolució pròpia.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mans, maneig i equilibri faciliten assumir el bot a mitja possessió. El físic determina fins on pot penetrar o defensar bases.",
+        "opportunity": "director present o absent, primera acció tancada",
+        "teamDependence": "Encaixa amb un director o una estrella que atrau ajudes. Al costat de tiradors pot assumir més minuts d’iniciació sense quedar-se sense línies de passada.",
+        "limitations": "Si ha de sostenir tot el sistema sota pressió, poden aparèixer límits de volum i seguretat. Un rol reduït a tir estàtic desaprofita la seva lectura.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-03.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-RAFAEL-VAN-DER-VAART",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-007",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-04]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-04",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "duel individual de conducció",
+        "advantage": "separació del marcador directe",
+        "context": "Valora si genera separació des d’un emparellament inicialment tancat i si aquest duel explica bona part del seu valor.",
+        "observableConditions": [
+          "finta i canvi de direcció",
+          "superar emparellament"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "finta i canvi de direcció",
+          "superar emparellament"
+        ],
+        "support": [
+          "protegir bot",
+          "aprofitar espai creat"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Llegeix el cos del marcador i fabrica una sortida pròpia. Alterna entrada i suspensió curta encara que la possessió hagi començat sense un avantatge clar.",
+          "offBallDefense": "Demana la pilota en espais amb marge de maniobra i es retira del centre si un company té millor emparellament. En defensa, la seva habilitat amb el bot no es trasllada automàticament a la contenció.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "desbordament individual des d'emparellament tancat amb control de distància",
+        "translation": "separació per duel amb pilota",
+        "opportunities": "duels inicialment equilibrats i espai per conduir",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "avantatge rebut sense duel o valor central en contacte sancionable",
+        "observables": [
+          "Duels iniciats",
+          "superacions",
+          "tirs amb separació",
+          "pèrdues en aïllament"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-01",
+          "discriminant": "Separació inicial és el nucli; el rival es defineix també per resposta a ajuda.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Trenca i alterna tir i passada segons segona línia en múltiples contextos.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-01",
+            "distinction": "El duelista es reconeix per la superació directa; ES-01 aborda la cadena completa després de la ruptura.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-10",
+            "distinction": "El creador de tir en conducció s’especialitza en suspensió i actua des del rol de base.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-09",
+            "distinction": "El creador de falta busca especialment convertir la reacció defensiva en contacte favorable.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Agilitat, control de la frenada i velocitat amb pilota són més determinants que la talla. El contacte modula si pot acabar a prop.",
+        "opportunity": "duels inicialment equilibrats i espai per conduir",
+        "teamDependence": "Pot salvar possessions amb el rellotge baix. Encaixa amb un quintet capaç de donar-li espai i una sortida clara si rep una ajuda.",
+        "limitations": "Els canvis llargs o una ajuda ben preparada poden allargar el duel i consumir rellotge. Si força el tir invariablement, la qualitat baixa.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-04.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-ARJEN-ROBBEN",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-009",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-05]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-05",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "resolució immediata de recepció",
+        "advantage": "conversió de finestra rebuda",
+        "context": "Comprova si la major part del seu valor arriba en la primera decisió després de rebre, amb varietat de zones i poca conducció.",
+        "observableConditions": [
+          "preparar cos",
+          "acabar abans del tancament"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "preparar cos",
+          "acabar abans del tancament"
+        ],
+        "support": [
+          "ajustar angle",
+          "mínim bot funcional"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Ataca el tancament amb un o dos bots quan cal. La seva seqüència habitual és rebre orientat, decidir ràpid i acabar o retornar la pilota.",
+          "offBallDefense": "Prepara els peus abans de rebre, es reubica quan canvia l’angle i manté sortides útils a l’ala o a prop del cèrcol. En defensa pot orientar-se cap a la recuperació de posició si té lectura.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "rematada o acabament immediat després de passada final en zones diverses",
+        "translation": "finalitzar recepció sense necessitat de fabricar la finestra",
+        "opportunities": "passades finals i finestres curtes de diferents zones",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "desmarcatge creador o segona acció específica explica més valor",
+        "observables": [
+          "Tirs després de recepció",
+          "temps recepció–tir",
+          "percentatge d’assistides",
+          "acabaments amb un màxim de dos bots"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-06",
+          "discriminant": "Valor després de rebre; el rival fabrica la recepció amb moviment.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "El tall previ obre la línia encara que el jugador no acabi l'acció.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-02",
+            "distinction": "L’especialista és sobretot exterior; ES-05 defineix què passa a partir de la recepció.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-06",
+            "distinction": "El caçador d’espais crea la finestra sobretot amb el desmarcatge.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-14",
+            "distinction": "L’anotador de continuació arriba des d’una segona acció, sovint en moviment.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mans fiables, equilibri i primer pas curt faciliten acabar abans que el rival recuperi. El salt determina quins acabaments interiors té disponibles.",
+        "opportunity": "passades finals i finestres curtes de diferents zones",
+        "teamDependence": "Aprofita bases que creen passades a temps. Complementa quintets de mobilitat i passada ràpida perquè ocupa poc rellotge i pot finalitzar en més d’una zona.",
+        "limitations": "Si rep tard, parat o massa lluny de la seva zona útil, li costa crear un tir per iniciativa pròpia. Un tancament controlat pot obligar-lo a tornar-la.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-05.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-012",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-06]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-06",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "desmarcatge anticipatori",
+        "advantage": "finestra nova sense pilota",
+        "context": "Observa els instants previs a rebre. Si el desmarcatge crea reiteradament la finestra de passada o tir, és un candidat a ES-06.",
+        "observableConditions": [
+          "llegir buit",
+          "sincronitzar tall"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "llegir buit",
+          "sincronitzar tall"
+        ],
+        "support": [
+          "variar ruta",
+          "coordinar receptor i passador"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Fa servir bots curts per acabar o entrega de primer toc si l’ajuda tanca la cistella. La principal via de creació ha passat abans de rebre.",
+          "offBallDefense": "Travessa l’esquena del defensor, surt a l’espai entre ajudes i adapta el temps del tall al passador. En defensa procura recuperar posició després de canvi de costat.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "moviment sense pilota que obre línia de passada abans de recepció",
+        "translation": "crear finestra amb tall i temporalitat",
+        "opportunities": "defensa orientada a pilota i passadors disponibles",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només converteix passades a espais oberts per altres",
+        "observables": [
+          "Talls que obren finestra",
+          "recepcions en moviment",
+          "punts de tall",
+          "pèrdues per coordinació de temps"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-05",
+          "discriminant": "Crea la finestra abans de rebre; el rival la converteix després.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Es manté estàtic en espai lliure creat per companys i finalitza de primer toc.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-05",
+            "distinction": "ES-05 destaca en la decisió després de rebre; ES-06 guanya primer la recepció.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-11",
+            "distinction": "ES-11 es defineix per la banda baixa i la línia de fons.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-14",
+            "distinction": "ES-14 s’activa per prolongar una acció prèvia concreta.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "La lectura temporal preval sobre la cursa llarga. Acceleració curta i control del cos permeten aprofitar espais que duren pocs segons.",
+        "opportunity": "defensa orientada a pilota i passadors disponibles",
+        "teamDependence": "Creix amb passadors que veuen finestres petites i amb companys que fixen dues marques. Bon encaix en atacs de talls i recepcions dinàmiques.",
+        "limitations": "Contra zones molt compactes o amb pocs passadors capaços d’activar-lo, pot quedar invisible. Tallar abans de temps pot tapar una penetració pròpia.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-06.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-010",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-JAVIER-SAVIOLA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-07]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-07",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "execució de transició",
+        "advantage": "conversió primerenca en camp obert",
+        "context": "Busca volum i qualitat com a corredor o receptor en atacs primerencs, mantenint separada la capacitat de dirigir el contraatac.",
+        "observableConditions": [
+          "ocupar carril",
+          "rebre i acabar"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "ocupar carril",
+          "rebre i acabar"
+        ],
+        "support": [
+          "ajustar cursa",
+          "resoldre últim defensor"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Amb avantatge obert, ataca l’últim defensor i finalitza amb el mínim de bots. En superioritat pot cedir la pilota al corredor que té una via més neta.",
+          "offBallDefense": "Surt en acceleració quan el seu equip assegura pilota, tria carril i adapta el tall a la posició del portador. Si ha de balancejar, protegeix el retorn defensiu.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "corredor que ataca espai en contraatac i resol passada avançada",
+        "translation": "finalitzar transició des de rol receptor",
+        "opportunities": "recuperacions amb carrils i passador disponible",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "inicia i distribueix principalment o només talla en mitja pista",
+        "observables": [
+          "Carrils ocupats",
+          "recepcions primerenques",
+          "punts en transició",
+          "eficiència contra l’últim defensor"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "BA-09",
+          "discriminant": "Executa com a corredor; el motor inicia i reparteix.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Recull la pilota i selecciona el carril dels companys amb passada avançada.",
+          "scope": "INTER_POSITION_DIAGNOSTIC",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "BA-09",
+            "distinction": "El motor de transició inicia i reparteix; ES-07 corre i resol.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-08",
+            "distinction": "ES-08 manté volum de tir també en atac organitzat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-11",
+            "distinction": "ES-11 concentra les rutes a la línia de fons en mitja pista.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Velocitat sense pilota, resistència i control de l’acabament en cursa. El salt i la força amplien els angles disponibles.",
+        "opportunity": "recuperacions amb carrils i passador disponible",
+        "teamDependence": "Ideal amb un base de primera passada ràpida i una defensa capaç de generar pilotes vives. Obre espai al portador fins i tot quan un tercer acaba l’acció.",
+        "limitations": "Els rivals que repleguen bé li fan jugar més en estàtic. Sortir abans que el rebot estigui controlat pot perjudicar el balanç.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-07.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "pilot",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-08]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-08",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "amenaça exterior de volum sostingut",
+        "advantage": "pressió per repertori i freqüència",
+        "context": "Compara intents per minut i varietat de finestres en diversos quintets. Un partit de molt encert sense volum repetit no defineix el perfil.",
+        "observableConditions": [
+          "buscar finestres repetides",
+          "llançar davant seguiment"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "buscar finestres repetides",
+          "llançar davant seguiment"
+        ],
+        "support": [
+          "córrer rutes",
+          "reubicar-se amb fatiga"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Accepta una gamma ampla de tirs viables, en recepció o després d’un bot curt. Utilitza la velocitat d’execució i el moviment per repetir finestres en un mateix partit.",
+          "offBallDefense": "Enllaça sortides de blocatge, canvis de costat i reubicacions profundes. La seva ruta pot endur-se un defensor encara que no rebi.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "rematador que sosté demanda de finalització a distància en contextos diversos",
+        "translation": "hipòtesi de repertori i volum exterior; no convertir intents de futbol en triples",
+        "opportunities": "seguiment específic, oportunitats i context de volum",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només recepcions selectives o un partit d'encert",
+        "observables": [
+          "Triples per 36 minuts",
+          "intents per situació",
+          "qualitat i eficiència sota volum",
+          "fatiga en sèries de tirs"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-02",
+          "discriminant": "Volum i repertori sostinguts; el rival espaiat selectiu.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Manté la marca oberta amb pocs tirs de recepció seleccionats.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-02",
+            "distinction": "ES-02 pot tenir gran eficàcia amb menys intents i més selectivitat.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-04",
+            "distinction": "ES-04 crea separació amb duel i bot; ES-08 també la fabrica amb rutes sense pilota.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-11",
+            "distinction": "BA-11 dirigeix i converteix l’amenaça llunyana en creació general.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Resistència, mans i equilibri permeten mantenir el gest després de córrer. La talla facilita tirar per damunt de recuperacions.",
+        "opportunity": "seguiment específic, oportunitats i context de volum",
+        "teamDependence": "Un director que reconeix la primera finestra i bons blocadors sostenen el volum. El seu moviment pot obrir tirs interiors a la mateixa seqüència.",
+        "limitations": "Una tria massa permissiva genera intents contestats de baixa qualitat. Contra un rival que nega la recepció pot cansar-se si el quintet repeteix sempre la mateixa sortida.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-08.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-WESLEY-SNEIJDER",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-012",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-09]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-09",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "contacte defensiu favorable",
+        "advantage": "sanció i continuïtat legítima de finalització",
+        "context": "Compta faltes forçades per atac de cèrcol i compara-les amb qualitat i volum de penetració. Els tirs lliures de final de partit no defineixen el perfil.",
+        "observableConditions": [
+          "atacar trajectòria",
+          "provocar resposta sancionable"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "atacar trajectòria",
+          "provocar resposta sancionable"
+        ],
+        "support": [
+          "protegir cos",
+          "evitar falta ofensiva"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Ataca l’avantatge primer. Si el defensor perd verticalitat o arriba tard, protegeix la pilota i manté una opció real d’acabament a través del contacte.",
+          "offBallDefense": "Es mostra com a receptor contra un marcador que ha de recuperar des de lluny. En defensa, generar faltes a l’altre cèrcol no implica que concedeixi poc contacte.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "atacs legítims que forcen faltes en zones de perill amb control corporal",
+        "translation": "hipòtesi de generar faltes de tir; regles i contacte diferents exigeixen contrast",
+        "opportunities": "duels amb recuperació defensiva i registre de faltes pròpies",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "faltes de final de partit o contacte sense benefici recurrent",
+        "observables": [
+          "Faltes de tir forçades",
+          "lliures per atac al cèrcol",
+          "cistella i addicional",
+          "faltes d’atac"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-04",
+          "discriminant": "Contacte sancionable és central; el rival busca separació.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Supera amb fintes i acaba evitant contacte sistemàticament.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-04",
+            "distinction": "El duelista busca sobretot separació.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-01",
+            "distinction": "El perfil de desequilibri fa servir la falta com una sortida més.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-08",
+            "distinction": "El rupturista de cistella amenaça el cèrcol com a base, amb contacte o sense.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Força funcional, sincronització i control del cos ajuden a mantenir una trajectòria legítima després del contacte. Pot funcionar amb acceleració curta i bona protecció.",
+        "opportunity": "duels amb recuperació defensiva i registre de faltes pròpies",
+        "teamDependence": "Dona una via de producció contra quintets que pressionen molt i pot carregar de faltes els seus protectors. Millora si també converteix els lliures.",
+        "limitations": "Contra defenses verticals que no salten a la finta pot quedar amb un tir difícil. Buscar contacte sense avantatge pot portar a pèrdues o faltes d’atac.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-09.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-009",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-10]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-10",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "combinació curta amb moviment",
+        "advantage": "avantatge encadenat amb companys",
+        "context": "Busca valor repetit en seqüències de dues o tres intervencions curtes i comprova si es crea una finestra gràcies a la passada seguida de moviment.",
+        "observableConditions": [
+          "passar i moure's",
+          "retornar o trobar tercer"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "passar i moure's",
+          "retornar o trobar tercer"
+        ],
+        "support": [
+          "reorientar cos",
+          "mantenir finestra"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Juga de primer toc o amb control breu i es mou per tornar a intervenir. Pot generar una ruptura mitjançant una paret, una passada mà a mà o un triangle.",
+          "offBallDefense": "Després de donar la pilota, ocupa el buit al qual es desplaça el marcador. En defensa pot fer ajudes curtes i tornar si la lectura i la mobilitat ho permeten.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "parets, tercer home i passades seguides de desmarcatge",
+        "translation": "encadenar accions curtes des de funció ES",
+        "opportunities": "companys disponibles i seqüències amb retorn",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "assumeix direcció completa o acaba sense enllaçar",
+        "observables": [
+          "Passades de retorn",
+          "seqüències de passar i tallar",
+          "avantatges conservats",
+          "recepcions de continuació"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-03",
+          "discriminant": "Intervencions curtes interdependents; el rival assumeix segona direcció.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Rep quan el director queda tancat i organitza tota la possessió següent.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-03",
+            "distinction": "El segon creador pot dirigir una possessió sencera; ES-10 es defineix per les accions encadenades.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-15",
+            "distinction": "El connector de joc exerceix la continuïtat des del base; ES-10 hi afegeix desmarcatge i retorn des de l’escolta.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-05",
+            "distinction": "El finalitzador tendeix a resoldre la recepció, no a enllaçar una altra acció.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mans i agilitat per reorientar el cos entre passades. La resistència ajuda a repetir desmarcatges encara que no finalitzi.",
+        "opportunity": "companys disponibles i seqüències amb retorn",
+        "teamDependence": "Encaixa amb interiors passadors i alers que llegeixen talls. Aporta solucions en espais curts sense requerir el control sostingut de la pilota.",
+        "limitations": "Amb companys estàtics o una defensa que canvia i talla les devolucions, les combinacions poden quedar en circulació lateral. Necessita una amenaça real a la recepció.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-10.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-RAFAEL-VAN-DER-VAART",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-007",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-11]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-11",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "explotació de carril baix",
+        "advantage": "avantatge per geometria de línia de fons",
+        "context": "Comprova quants avantatges genera deliberadament per la línia de fons en atac posicional i si el patró es manté amb diversos passadors.",
+        "observableConditions": [
+          "tallar o entrar per fons",
+          "acabar angle curt"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "tallar o entrar per fons",
+          "acabar angle curt"
+        ],
+        "support": [
+          "llegir orientació al centre",
+          "coordinar passador"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Des de la cantonada ataca per baix quan el marcador tanca l’angle interior. Pot invertir la mà sota cistella o retornar al costat feble si el protector gira.",
+          "offBallDefense": "Canvia entre cantonada i zona curta darrere les ajudes. En defensa vigila el tall pel mateix carril si queda com a defensor del costat feble.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "atacs recurrents per carril baix o darrere de defensa orientada al centre",
+        "translation": "hipòtesi de ruta de línia de fons; geometria no literal",
+        "opportunities": "atac posicional, carril baix disponible i passadors diversos",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "talls dispersos sense preferència funcional de carril",
+        "observables": [
+          "Talls i entrades de fons",
+          "recepcions a la zona curta",
+          "punts per la ruta baixa",
+          "pèrdues prop de la línia"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-06",
+          "discriminant": "Geografia baixa és distintiva; el rival caça buits en qualsevol zona.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Alterna talls centrals i laterals segons espai sense patró de carril baix.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-06",
+            "distinction": "El caçador treballa buits a tot arreu; ES-11 es defineix per una geografia concreta.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-05",
+            "distinction": "El finalitzador es defineix per la decisió de recepció, independentment de la zona.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-14",
+            "distinction": "La continuació descriu una seqüència; la línia de fons descriu el carril.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Control del cos per finalitzar des d’angles tancats i bon primer pas. L’abast i la mà exterior l’ajuden a evitar el tap.",
+        "opportunity": "atac posicional, carril baix disponible i passadors diversos",
+        "teamDependence": "Funciona amb passadors des del colze i tiradors que impedeixin que la defensa s’enfonsi. Aporta una via clara contra ajudes orientades a la pilota.",
+        "limitations": "La línia exterior redueix línies de passada i espai de gir. Un rival que espera baix pot tancar-li el camí si no té sortida de retorn.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-11.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-012",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-010",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-12]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-12",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "negació exterior sostinguda",
+        "advantage": "reducció d'opcions del receptor o atacant",
+        "context": "Valora el tipus de rivals assignats, les recepcions negades i el que concedeix en possessions completes. Els robatoris són complementaris.",
+        "observableConditions": [
+          "perseguir recepció",
+          "contenir entrada preferida"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "perseguir recepció",
+          "contenir entrada preferida"
+        ],
+        "support": [
+          "passar blocatges",
+          "contestar sense abandonar marca"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Aporta valor amb tir o passada curta quan rep amb avantatge i pot quedar com a tercer exterior mentre els creadors principals inicien.",
+          "offBallDefense": "Persegueix a través de blocatges, ajusta distància de tancament i manté la posició quan el rival cerca la primera línia de penetració.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "marcatge exterior exigent que nega recepcions i progressions en possessions completes",
+        "translation": "defensa perimetral sostinguda des de rol ES",
+        "opportunities": "assignacions exigents i seguiment de possessions completes",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "prioritza salts a intercepció amb cost de marca",
+        "observables": [
+          "Recepcions negades",
+          "tirs contestats",
+          "superacions concedides",
+          "faltes de persecució"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-13",
+          "discriminant": "Protegeix marca i recepció; el rival prioritza salt a passada.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Abandona marca del costat feble per tallar una línia amb risc de tir obert.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-13",
+            "distinction": "ES-13 prioritza anticipar la passada i canviar la possessió.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-12",
+            "distinction": "BA-12 conté des del lloc de base i sol treballar sobre el manejador principal.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-15",
+            "distinction": "ES-15 cobreix diverses funcions a banda i banda de la pista.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mobilitat lateral, resistència i força per passar blocatges. La tècnica també permet sostenir marques contra rivals més grans.",
+        "opportunity": "assignacions exigents i seguiment de possessions completes",
+        "teamDependence": "Encaixa amb bases anotadors als quals convé alleugerir la marca i amb interiors que comuniquen cobertures. Permet variar emparellaments sense canviar el quintet.",
+        "limitations": "Metres de persecució i contactes poden desgastar-lo. Si l’atac rival pot ignorar-lo quan rep, necessita un paper clar de tall o tir de suport.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-12.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-LASSANA-DIARRA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-13]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-13",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "anticipació de línia de passada",
+        "advantage": "recuperació per intercepció",
+        "context": "Busca intercepcions repetides i ocasions generades, amb un balanç entre pilotes recuperades i tirs oberts que concedeix quan falla.",
+        "observableConditions": [
+          "llegir ruta",
+          "saltar a passada"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "llegir ruta",
+          "saltar a passada"
+        ],
+        "support": [
+          "tornar a marca",
+          "activar transició"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Quan intercepta, activa la primera passada o corre si el seu equip té superioritat. La creació posicional es valora per separat.",
+          "offBallDefense": "Llegeix cap, mans i orientació dels receptors; resol quan pot abandonar la marca sense regalar el tir fàcil. Pot mostrar una línia com a esquer i tancar-la en el moment de la passada.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "intercepcions anticipades des de cobertura o costat feble amb cost registrat",
+        "translation": "recuperar tallant línia de passada exterior",
+        "opportunities": "línies interceptables, cobertura i conseqüències de fallada",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "només nega recepcions sense buscar recuperar o només culmina contraatacs",
+        "observables": [
+          "Intercepcions",
+          "passades desviades",
+          "encerts i errors dels salts",
+          "punts de transició després d’intercepció"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-12",
+          "discriminant": "Recuperació per salt és central; el rival preserva negació de marca.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Segueix receptor i li nega passada sense abandonar assignació.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-12",
+            "distinction": "ES-12 protegeix la recepció i la posició; ES-13 surt quan pot recuperar.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-13",
+            "distinction": "BA-13 tendeix a atacar també el bot i les trampes sobre el portador des del lloc de base.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-07",
+            "distinction": "ES-07 acaba el contraatac; ES-13 pot originar-lo amb la seva lectura.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Acceleració curta, abast i mans actives amplien la finestra útil. L’agilitat condiciona la capacitat de tornar a la marca.",
+        "opportunity": "línies interceptables, cobertura i conseqüències de fallada",
+        "teamDependence": "Encaixa amb una defensa coordinada que li cobreix el salt i amb ales que converteixen les pilotes vives en ocasions.",
+        "limitations": "Una lectura tardana deixa un tirador lliure. L’agressivitat ha de reduir-se quan el costat feble no està cobert o l’altre equip manipula les mirades.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-13.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-LASSANA-DIARRA",
+            "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-14]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-14",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "finalització de segona acció",
+        "advantage": "conversió de defensa ja desplaçada",
+        "context": "Comprova si anota sovint a la segona acció i si la seva ruta depèn d’haver-se mogut la defensa amb la primera.",
+        "observableConditions": [
+          "activar ruta després de primera acció",
+          "acabar en rotació"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "activar ruta després de primera acció",
+          "acabar en rotació"
+        ],
+        "support": [
+          "coordinar temps",
+          "atacar ajuda tardana"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Rep amb el cos en moviment després d’un blocatge, una mà a mà o una passada després d’ajuda. Resol amb tir curt, safata o parada abans que tornin les assignacions.",
+          "offBallDefense": "Enllaça la seva ruta amb l’acció del creador o de l’interior. Pot rellançar un tall que semblava acabat quan el rival salta a la pilota.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "arribades que exploten reacció defensiva a una acció anterior",
+        "translation": "segona amenaça que finalitza la continuïtat",
+        "opportunities": "primera acció identificable i defensa en reacció",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "crea finestra autònoma abans de qualsevol ruptura o només rep estàtic",
+        "observables": [
+          "Punts en segona acció",
+          "recepcions després d’una continuació",
+          "tirs amb defensa en rotació",
+          "talls coordinats"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-06",
+          "discriminant": "Depèn de moviment defensiu previ; el rival pot generar finestra autònoma.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Talla abans de qualsevol acció i obre una línia nova per si mateix.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-05",
+            "distinction": "ES-05 s’identifica per acabar després de rebre; ES-14 pel lloc que ocupa a la seqüència.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-06",
+            "distinction": "El caçador d’espais pot obrir una finestra autònoma amb el tall.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-07",
+            "distinction": "ES-07 arriba en transició; ES-14 explota sobretot la continuïtat de l’acció ja iniciada.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Mans, agilitat i control en moviment. Força i salt modulen els acabaments segons la proximitat de l’ajuda.",
+        "opportunity": "primera acció identificable i defensa en reacció",
+        "teamDependence": "Rendeix amb creadors que atreuen ajudes i un interior que pot passar en continuació. Manté una segona sortida si el primer acabament es tanca.",
+        "limitations": "Si la primera jugada no obliga a moure cap defensor, la segona entrada perd valor. Amb poca coordinació pot arribar al mateix espai que el pivot.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-14.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-012",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "sourceRefs": [
+        {
+          "path": "data/catalog/archetypes.json",
+          "blob": "6371d18257a4732ec99492abc1faa283f015a789",
+          "field": "entries[id=ES-15]",
+          "status": "APPROVED",
+          "scope": "name/code"
+        },
+        {
+          "path": "data/catalog/archetype-profiles.json",
+          "blob": "b01960240aa7e98f2ee48015a7bc9b412873b2a2",
+          "field": "ES-15",
+          "status": "DESCRIPTIVE",
+          "scope": "identity, offense, offBallDefense, physical, assignment, near, indicators, fit, limits, references"
+        }
+      ],
+      "identityMechanism": {
+        "status": "CANDIDATE",
+        "mechanism": "pluralitat funcional sostinguda",
+        "advantage": "adaptació real a diferents quintets",
+        "context": "Demana proves en diversos quintets i rols, inclosa una responsabilitat defensiva recurrent. Una valoració global alta no basta.",
+        "observableConditions": [
+          "creació secundària",
+          "anotació i defensa acreditades"
+        ]
+      },
+      "functions": {
+        "status": "CANDIDATE",
+        "nuclear": [
+          "creació secundària",
+          "anotació i defensa acreditades"
+        ],
+        "support": [
+          "canviar ús segons companys",
+          "assumir emparellaments diversos"
+        ],
+        "complementary": {
+          "status": "DESCRIPTIVE",
+          "offense": "Alterna recepció, tir, tall i segona conducció segons qui acompanya. Pot prendre un blocatge al tram sense el director i deixar-lo quan torna.",
+          "offBallDefense": "Adapta espais, ritme i emparellaments. Pot perseguir un escolta o encaixar contra un aler si els atributs i la cobertura li donen suport.",
+          "notDeterminant": "La resta de funcions no defineixen per si soles aquesta identitat; desconegut no equival a absent."
+        }
+      },
+      "evidenceRequirements": {
+        "status": "CANDIDATE",
+        "footballManifestation": "jugador que manté funcions ofensives i defensives diferenciades en configuracions contrastades",
+        "translation": "escorta que cobreix múltiples responsabilitats sense exigir canvi de posició",
+        "opportunities": "diversos quintets, rols i marques amb execució sostinguda",
+        "recurrence": "Contrastar episodis independents i contextos representatius; no convertir freqüència en llindar inventat.",
+        "counterEvidence": "OVR elevat, una sola especialitat o diversitat només potencial",
+        "observables": [
+          "Rols efectius per quintet",
+          "defensa per tipus de rival",
+          "participació en avantatges secundaris",
+          "eficiència per funció"
+        ],
+        "transferLimit": "No inferir atributs, eficiència ni tècnica específica de bàsquet a partir de dades futbolístiques; contrastar alternatives i absència d'oportunitat."
+      },
+      "boundaries": {
+        "status": "CANDIDATE",
+        "priority": {
+          "rival": "ES-03",
+          "discriminant": "Pluralitat a banda i banda de pista; el rival s'especialitza en segona creació.",
+          "overlap": "Capacitats compartides admissibles; centralitat i mecanisme decideixen, si no es poden distingir registrar abstenció.",
+          "counterexample": "Reinicia l'atac amb eficàcia però no hi ha responsabilitat defensiva recurrent.",
+          "scope": "INTRA_POSITION",
+          "resolution": "CANDIDATE_NOT_EMPIRICAL"
+        },
+        "originalNear": [
+          {
+            "id": "ES-12",
+            "distinction": "ES-12 és sobretot la referència defensiva del perímetre.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": true,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "ES-03",
+            "distinction": "ES-03 resol principalment la segona creació.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTRA_POSITION",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          },
+          {
+            "id": "BA-07",
+            "distinction": "BA-07 es defineix pel canvi base–escolta; ES-15 pot cobrir més funcions sense canviar de posició principal.",
+            "status": "DESCRIPTIVE",
+            "reciprocal": false,
+            "scope": "INTER_POSITION_DIAGNOSTIC",
+            "review": "Frontera original preservada; formalització completa no certificada."
+          }
+        ]
+      },
+      "constraints": {
+        "status": "CANDIDATE",
+        "physical": "Equilibri entre mobilitat i força per assumir marques diferents. La seva adaptació es comprova amb els usos reals, no només amb la talla.",
+        "opportunity": "diversos quintets, rols i marques amb execució sostinguda",
+        "teamDependence": "Permet sostenir canvis tàctics amb menys substitucions. Especialment valuós si l’entrenador alterna formacions grans, petites i de dos creadors.",
+        "limitations": "La versatilitat per si sola no garanteix que resolgui un problema extrem. Pot requerir un especialista en tir, contenció o direcció en emparellaments concrets.",
+        "positionGate": "F2 principal vinculant; provisional si posició provisional, conflicte impedeix entrada operativa."
+      },
+      "links": {
+        "status": "CANDIDATE",
+        "comparison": "F3.4",
+        "fit": "F3.5",
+        "assignment": "F3.6",
+        "attributes": "F4",
+        "quality": "F5",
+        "engine": {
+          "status": "DESCRIPTIVE",
+          "sourceField": "ES-15.engine"
+        }
+      },
+      "evidenceStatus": {
+        "status": "CANDIDATE",
+        "references": [
+          {
+            "playerId": "PLY-FCB-2008-09-008",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          },
+          {
+            "playerId": "PLY-FCB-2008-09-002",
+            "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+            "kind": "contrast",
+            "admissibility": "AUDIT_ONLY_UNLESS_ARCHETYPE_STAGE_APPROVED"
+          }
+        ],
+        "syntheticOnly": true,
+        "ratification": "PENDING_USER_APPROVAL",
+        "expertChannel": "PROPOSAL_ONLY",
+        "computationalChannel": "NOT_IMPLEMENTED",
+        "uncertainty": "Abstenció si evidència insuficient o mecanismes rivals indistinguibles."
+      }
+    }
+  ]
+}
