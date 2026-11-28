@@ -77,3 +77,13 @@ Font: validació de l'usuari P01–P06, tots aprovats, observacions: cap. Àmbit
 | ID | Decisió | Estat | Àmbit |
 |---|---|---|---|
 | DEC-040 | Identitats funcionals de BA, ES, AL, AP i P; fronteres, dimensions descriptives i nivells de classificació de F2.1. | APPROVED | Validació explícita de l'usuari «Valido la Fase 2.1». [Especificació](../calibration/POSITION_IDENTITIES.md), [registre estructurat](../calibration/position-identities.json). Famílies descriptives sense canviar catàleg; no aprova llindars, ponderacions, classificacions noves ni F2.2. |
+
+## CCS · Fase 2.2 — aprovació parcial 2026-11-28
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-041 | F01: Franges físiques BA, ES, AL i AP de la matriu RC1. | APPROVED | Intervals exactes a calibration/physical-matrix.json; cap exclusió absoluta per aquestes quatre posicions. |
+| DEC-042 | F02: Restricció física P. | APPROVED | <195 cm F2B exclòs; 195–197 inclosos excepcional; >197 i <200 viable; >=200 natural. Equivalents reals <180, 180–182 inclosos, >182 i <185, >=185. |
+| DEC-043 | F03: Pes i constitució física. | APPROVED | Sense llindars absoluts de pes; avaluació contextual. |
+
+F04 (excepcions i incertesa) queda REVIEW_REQUIRED, observació literal «No vs», significat no determinat. No altera les normes F1 ja aprovades (incloent no arrodonir, protegir decisions i tractar incertesa). [Registre de validació](../calibration/phase-02-2-review.json). No es tanca F2.2 ni s'aproven ponderacions o conversions individuals.
