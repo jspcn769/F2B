@@ -370,5 +370,123 @@
     "Height sensitivity ranges are published measurements from different dates; not verified season-specific heights. None changes grade in tested intervals.",
     "Directed retest cannot be used to tune parameters and then report holdout accuracy.",
     "No modification of frozen inputs, player records or artefact."
-  ]
+  ],
+  "codingSensitivity": {
+    "status": "COUNTERFACTUAL_DIAGNOSTIC_ONLY",
+    "tests": [
+      {
+        "id": "B02",
+        "variant": "BASELINE",
+        "keyTested": "I18@SUPPORT",
+        "leader": "AP",
+        "lower": 72.5,
+        "margin": -27.5,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B02",
+        "variant": "HIGH_TO_MEDIUM",
+        "keyTested": "I18@SUPPORT",
+        "leader": "AP",
+        "lower": 72.5,
+        "margin": -27.5,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B02",
+        "variant": "REMOVE_KEY_CONTEXT",
+        "keyTested": "I18@SUPPORT",
+        "leader": "BA",
+        "lower": 63,
+        "margin": -37,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B02",
+        "variant": "MERGE_ALL_SOURCE_GROUPS",
+        "keyTested": "I18@SUPPORT",
+        "leader": "BA",
+        "lower": 63,
+        "margin": -37,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B08",
+        "variant": "BASELINE",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 60,
+        "margin": -40,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B08",
+        "variant": "HIGH_TO_MEDIUM",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 37.5,
+        "margin": -62.5,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B08",
+        "variant": "REMOVE_KEY_CONTEXT",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 37.5,
+        "margin": -62.5,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B08",
+        "variant": "MERGE_ALL_SOURCE_GROUPS",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 60,
+        "margin": -40,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B12",
+        "variant": "BASELINE",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 80,
+        "margin": -20,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B12",
+        "variant": "HIGH_TO_MEDIUM",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 65,
+        "margin": -35,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B12",
+        "variant": "REMOVE_KEY_CONTEXT",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 5,
+        "margin": -95,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "id": "B12",
+        "variant": "MERGE_ALL_SOURCE_GROUPS",
+        "keyTested": "I05@EXEC",
+        "leader": "ES",
+        "lower": 75,
+        "margin": -25,
+        "status": "REVIEW_REQUIRED"
+      }
+    ],
+    "notes": [
+      "High-to-medium and omission are hypothetical stress tests, not evidence revisions.",
+      "Merging all source groups is extreme dependency assumption; does not establish actual dependence.",
+      "No results used to change approved weights or original predictions."
+    ]
+  }
 }
