@@ -135,3 +135,13 @@ Font: validació de l'usuari V01–V04, tots aprovats, observacions: cap. [Espec
 | DEC-057 | V04: Prototip i proves | APPROVED | Contracte de sortida, proves sintètiques, sensibilitat i limitacions. |
 
 F2.5 tancada documentalment i tècnicament com a prototip; F2.6 READY. Secundària: mínim 60, distància màxima 40, 2 grups, 2 episodis, 1 selector. Terciària: mínim 65, distància màxima 35, 3 grups, 2 episodis, 2 selectors i ratificació específica. Centralitat inferior, capacitat i execució mínimes 2; confiança alta/mitjana i oportunitat adequada. Els marges relatius són redundants amb els mínims absoluts a escala 0–100. Màxim tres posicions; ordre justificat, X exclòs, excepcions i incertesa revisades. Cap canvi de puntuació F2.4, cap conversió individual ni validació empírica. DEC-045 vinculant.
+
+## CCS · Fase 2.6-B — correccions explícites 2026-11-28
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-058 | Rodri 2022/23: AP/P | APPROVED | Només camp posicional ordenat; expedient B02. |
+| DEC-059 | Phil Foden 2020/21: ES/BA | APPROVED | Només camp posicional ordenat; expedient B08. |
+| DEC-060 | Jérémy Doku 2023/24: ES | APPROVED | Només camp posicional ordenat; expedient B12. |
+
+Font: correcció explícita de l'usuari després de l'execució inicial F2.6. [Registre suplementari](../calibration/phase-02-6b-user-labels.json). No modificar la política DEC-045 congelada, ni les prediccions prèvies, ni fitxes individuals; identitats canòniques pendents de vincular. Conformitat general amb els altres senyals exploratoris no equival a validació completa. L'usuari autoritza F2.6-B; no implica aprovació empírica de F2.6. Les noves etiquetes són conegudes abans del recontrast, per tant no holdout.
