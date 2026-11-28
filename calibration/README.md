@@ -134,3 +134,6 @@ DEC-117–120. [Attribute System 1.0](ATTRIBUTE_SYSTEM.md) · [Revisió](phase-0
 
 ## F5.1 · Tancament aprovat 2026-11-28
 DEC-121–124; tres blobs verificats i preservats. [Revisió aprovada](phase-05-1-review.json) · [Entrada F5.2](phase-05-2-entry.md). F5.1 CLOSED; F5.2 READY; F5 IN_PROGRESS. C05 política conceptual ratificada, implementació pendent; C08 modes ratificats, POT F5.5 pendent. 13 OVR aprovats, 0 POT allowlisted; 28 casos especificats no executats; 16 deutes preservats. No canvis de fitxes ni publicació.
+
+## F5.2 · Escala OVR i ancoratges 1.0-RC1 — REVIEW_REQUIRED
+[Escala](phase-05-2-scale.json) · [Contracte](OVR_SCALE.md) · [Casos](phase-05-2-cases.json) · [Revisió](phase-05-2-review.json). Domini 0–97 candidat; 0–96 ordinari, 97 reservat, 98/99 fora OVR. 10 bandes, 50 ancoratges sintètics (10 per posició), 13 OVR aprovats, 1 amb posició ratificada, 8 camps candidats i 6 H07 audit-only; cap nova ratificació individual. 16/16 controls, 100/100 comprovacions de domini, 70 casos nous (98 acumulats) no executats semànticament. A52-01–04 pendents, ratificacions individuals opcionals separades, F5.3 PENDING; C04 candidat, G07 CONFLICT fins ratificació i resolució POT. 16 deutes preservats. No canvis de fitxes, catàlegs, HTML o main.
