@@ -225,7 +225,17 @@
     "No automatic publication or secondary/tertiary assignment; explicit eligibility and known height required for principal recommendation."
   ],
   "checks": {
-    "routeRefs": true
+    "routeRefs": true,
+    "cases": 28,
+    "passed": 28,
+    "primary": 15,
+    "review": 13,
+    "properties": 23,
+    "propertyPassed": 23,
+    "sensitivityCombinations": 9,
+    "sensitivitySame": 249,
+    "sensitivityTotal": 252,
+    "readbackVerified": true
   },
   "decisions": [
     {
