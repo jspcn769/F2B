@@ -87,3 +87,12 @@ Font: validació de l'usuari P01–P06, tots aprovats, observacions: cap. Àmbit
 | DEC-043 | F03: Pes i constitució física. | APPROVED | Sense llindars absoluts de pes; avaluació contextual. |
 
 F04 (excepcions i incertesa) queda REVIEW_REQUIRED, observació literal «No vs», significat no determinat. No altera les normes F1 ja aprovades (incloent no arrodonir, protegir decisions i tractar incertesa). [Registre de validació](../calibration/phase-02-2-review.json). No es tanca F2.2 ni s'aproven ponderacions o conversions individuals.
+
+## CCS · Fase 2.2 — aprovació final i política d'evidència 2026-11-28
+
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-044 | F04: excepcions i incertesa. | APPROVED | L'usuari aclareix que marcar Revisar fou un error. Aprova el procediment RC1 sense canvis; F01–F04 aprovats. |
+| DEC-045 | Referències positives exclusivament de conversions explícitament validades; no usar proves antigues o conversions no validades com a exemples correctes. | APPROVED | Totes les fases CCS. Validació per camp/temporada; els flags sols no acrediten aprovació. Dades provisionals i proves antigues només per auditoria i recalibratge, no per ajustar regles com a veritat de referència. Casos sintètics i evidència futbolística independent per desenvolupar metodologia. [Política](../calibration/reference-policy.json). |
+
+L'observació anterior «No vs» i estat REVIEW_REQUIRED es mantenen com a historial superat per l'aclariment explícit. F2.2 tancada documentalment; F2.3 READY.
