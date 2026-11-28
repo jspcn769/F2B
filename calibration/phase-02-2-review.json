@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "phase": "2.2",
-  "version": "1.0-RC1",
-  "status": "PARTIALLY_APPROVED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "source": "Explicit user validation in ChatGPT",
   "observationsRaw": "No vs",
-  "observationsInterpretation": null,
+  "observationsInterpretation": "Superseded by explicit user clarification: marking review was a mistake; F04 approved",
   "groups": [
     {
       "id": "F01",
@@ -28,10 +28,15 @@
     },
     {
       "id": "F04",
-      "status": "REVIEW_REQUIRED",
-      "decisionId": null,
-      "scope": "Exception and uncertainty procedure; grade review requirements; clarify raw observation before changing candidate"
+      "status": "APPROVED",
+      "decisionId": "DEC-044",
+      "scope": "Exception and uncertainty procedure RC1 approved without modification"
     }
   ],
-  "closure": "Blocked pending F04. No new player conversions; F2.3 pending."
+  "closure": "CLOSED; F2.3 READY",
+  "followup": {
+    "date": "2026-11-28",
+    "decisionId": "DEC-045",
+    "referencePolicy": "reference-policy.json"
+  }
 }
