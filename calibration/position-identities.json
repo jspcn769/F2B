@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0-RC1",
+  "phase": "2.1",
+  "status": "DRAFT",
+  "sources": [
+    "UNIVERSAL_PRINCIPLES.md v1.0",
+    "DEC-004",
+    "DEC-037",
+    "DEC-014",
+    "docs/POSITION_MATRIX.md (historical)",
+    "data/catalog/archetypes.json",
+    "confirmed-field-baseline.json"
+  ],
+  "positions": [
+    {
+      "code": "BA",
+      "name": "Base",
+      "identity": "Exterior amb identitat vinculada a la iniciació, gestió o continuïtat del joc i/o defensa de la primera línia, amb adequació física i funcional al rol de base.",
+      "core": [
+        "Iniciar i reorganitzar possessions o facilitar-ne la continuïtat",
+        "Gestionar pilota, ritme i decisions sota pressió segons rol",
+        "Operar en espais exteriors i gestionar la primera línia defensiva segons perfil"
+      ],
+      "offense": [
+        "Pujar la pilota i establir atac",
+        "Lectures de bloqueig directe, inversions i passades de descàrrega",
+        "Crear per a companys o per a si mateix sense perdre responsabilitat de gestió",
+        "Connexió secundària, atac de transició, tir o penetració segons estil"
+      ],
+      "defense": [
+        "Contenció exterior i orientació del portador",
+        "Navegació de bloqueigs, pressió i lectura de línies",
+        "Recuperació i transició; no exigir elit defensiva"
+      ],
+      "zones": [
+        "Capçalera",
+        "Carrils exteriors",
+        "Zones de recepció i reinici",
+        "Interior puntual per penetració"
+      ],
+      "physical": [
+        "Mobilitat, coordinació i control sota pressió",
+        "Agilitat i canvi de ritme útils, no obligatoris d'elit",
+        "Força i alçada poden permetre base de contacte; alçada real primer"
+      ],
+      "evidence": [
+        "Direcció de circulació, orientació del joc, gestió de ritme",
+        "Recepció sota pressió, sortida de pressió, passada i anticipació",
+        "Recuperació i contenció exterior quan el perfil és defensiu",
+        "Creació individual si també pot assumir funcions de base sostenibles"
+      ],
+      "notRequired": [
+        "Moltes assistències",
+        "Ser màxim creador de l'equip",
+        "Tir exterior d'elit",
+        "Ser baix o tenir poca força",
+        "Ser creador ofensiu pur"
+      ],
+      "counterSignals": [
+        "Creació concentrada només en finalització pròpia sense gestió sostenible",
+        "Identitat de contacte, cobertura i connexió interior predominant",
+        "Només dirigir possessions esporàdicament"
+      ],
+      "families": [
+        [
+          "Direcció i gestió",
+          "BA-01",
+          "BA-02",
+          "BA-03",
+          "BA-04"
+        ],
+        [
+          "Ruptura i anotació",
+          "BA-05",
+          "BA-06",
+          "BA-07",
+          "BA-08",
+          "BA-09",
+          "BA-10",
+          "BA-11"
+        ],
+        [
+          "Contenció i recuperació",
+          "BA-12",
+          "BA-13"
+        ],
+        [
+          "Contacte i connexió",
+          "BA-14",
+          "BA-15"
+        ]
+      ],
+      "anchors": [
+        "Xavi Hernández BA",
+        "Andrés Iniesta BA/ES"
+      ],
+      "diagnostic": "Pot assumir la responsabilitat exterior de gestionar o sostenir possessions i/o la primera línia com a identitat natural, no només executar una passada decisiva?"
+    },
+    {
+      "code": "ES",
+      "name": "Escolta",
+      "identity": "Exterior amb identitat vinculada a l'execució, creació d'avantatge individual o col·lectiu i/o neutralització exterior; la direcció global no és necessàriament el seu eix principal.",
+      "core": [
+        "Atacar o explotar avantatges des del perímetre i espais de recepció",
+        "Crear tir, penetrar, finalitzar, moure's sense pilota o connectar com a exterior",
+        "Defensar exteriors o intercepcions segons especialitat"
+      ],
+      "offense": [
+        "Un contra un, tir després de bot o recepció, atac de closeout",
+        "Talls, canvis de direcció, desmarcatges, continuació exterior",
+        "Segona creació, combinació, penetració i descàrrega",
+        "Transició com a executor o creador"
+      ],
+      "defense": [
+        "Contenció i persecució exterior",
+        "Intercepció, rotació exterior i retorn",
+        "Especialista defensiu possible sense volum anotador alt"
+      ],
+      "zones": [
+        "Perímetre",
+        "Ales",
+        "Línia de fons",
+        "Carrils de penetració"
+      ],
+      "physical": [
+        "Coordinació, acceleració, mobilitat lateral o canvi ritme",
+        "Control amb pilota o moviment sense ella",
+        "Contacte i alçada no exclouen ES si funció i viabilitat ho justifiquen"
+      ],
+      "evidence": [
+        "Regat, acceleració i accions decisives en espais reduïts",
+        "Finalització i desmarcatges, combinacions ràpides, generació d'ocasions",
+        "Pressió exterior i lectura de recuperació",
+        "Creativitat ofensiva sense necessitat de governar tot el ritme"
+      ],
+      "notRequired": [
+        "Tir de tres elevat",
+        "Ser anotador principal",
+        "Ser baix",
+        "Absència de capacitat de passada",
+        "Ser extrem futbolístic"
+      ],
+      "counterSignals": [
+        "Direcció i reorganització són identitat central sostinguda (BA)",
+        "Impacte d'ala amb profunditat, contacte i cobertura de múltiples zones predomina (AL)",
+        "Identitat interior i contacte central predominen"
+      ],
+      "families": [
+        [
+          "Desequilibri i creació",
+          "ES-01",
+          "ES-03",
+          "ES-04",
+          "ES-09",
+          "ES-10"
+        ],
+        [
+          "Tir i recepció",
+          "ES-02",
+          "ES-05",
+          "ES-08"
+        ],
+        [
+          "Moviment i transició",
+          "ES-06",
+          "ES-07",
+          "ES-11",
+          "ES-14"
+        ],
+        [
+          "Defensa i polivalència",
+          "ES-12",
+          "ES-13",
+          "ES-15"
+        ]
+      ],
+      "anchors": [
+        "Lionel Messi ES",
+        "Samuel Eto’o ES/AL",
+        "Pablo Hernández ES/AL"
+      ],
+      "diagnostic": "La seva contribució natural és la d'un exterior executor, desequilibrant, combinador o defensor, més que governar possessions o assumir la identitat d'ala?"
+    },
+    {
+      "code": "AL",
+      "name": "Aler",
+      "identity": "Jugador d'ala que connecta perímetre i profunditat, amb impacte exterior i capacitat funcional/física d'explotar amplitud, mobilitat, contacte o cobertura d'espais; pot ser especialista o creador.",
+      "core": [
+        "Operar des d'ales i espais de profunditat amb o sense pilota",
+        "Explotar avantatges en transició, atac de cara o contacte segons perfil",
+        "Cobrir i connectar espais exteriors i interiors auxiliars segons capacitat"
+      ],
+      "offense": [
+        "Atac de cara, penetració llarga i transició",
+        "Finalització de talls, segona línia o joc aeri",
+        "Creació exterior, atac d'aïllament o amplitud sense pilota",
+        "Rebot ofensiu o contacte com a complement"
+      ],
+      "defense": [
+        "Cobertura d'ales, ajudes, canvis i retorn segons perfil",
+        "Contestació i rebot auxiliar",
+        "Pot ser especialista ofensiu sense defensa d'elit"
+      ],
+      "zones": [
+        "Ales i cantonades",
+        "Carrils de transició",
+        "Espais intermedis",
+        "Interior auxiliar"
+      ],
+      "physical": [
+        "Mobilitat en espai ampli, longitud, potència o coordinació",
+        "Capacitat de funcionar en duels d'ala segons físic real",
+        "No exigeix ser més alt que qualsevol ES ni ser universal"
+      ],
+      "evidence": [
+        "Desbordament amb amplitud i profunditat, conducció en cursa",
+        "Finalització en moviment, atac de l'espai, joc aeri",
+        "Duels físics, transicions, cobertura de banda",
+        "Creació amb amplitud funcional i connexió de zones"
+      ],
+      "notRequired": [
+        "Ser complet en tots els atributs",
+        "Ser defensor d'elit",
+        "Ser gran rebotador",
+        "Ser extrem futbolístic",
+        "Ser creador principal"
+      ],
+      "counterSignals": [
+        "Identitat d'exterior de recepció, combinació o desequilibri curt sense funció d'ala suficient (ES)",
+        "Responsabilitat interior, cobertura central i contacte sostinguts (AP)",
+        "Ancoratge interior predominant (P)"
+      ],
+      "families": [
+        [
+          "Profunditat i moviment",
+          "AL-01",
+          "AL-03",
+          "AL-06",
+          "AL-07",
+          "AL-09",
+          "AL-10"
+        ],
+        [
+          "Potència i contacte",
+          "AL-02",
+          "AL-05",
+          "AL-12",
+          "AL-13"
+        ],
+        [
+          "Creació i anotació",
+          "AL-04",
+          "AL-08",
+          "AL-14"
+        ],
+        [
+          "Dos sentits i polivalència",
+          "AL-11",
+          "AL-15"
+        ]
+      ],
+      "anchors": [
+        "Arjen Robben AL/ES",
+        "Joaquín Sánchez AL/ES",
+        "Thierry Henry AL/AP",
+        "Miguel Ángel Angulo AL/ES"
+      ],
+      "diagnostic": "La seva identitat és la d'una ala que crea o explota avantatges amb profunditat i amplitud funcional, no només un exterior executor ni un interior?"
+    },
+    {
+      "code": "AP",
+      "name": "Ala-pivot",
+      "identity": "Interior híbrid o ala de naturalesa interior que aporta contacte, connexió, cobertura, rebot o anotació entre espais centrals i intermedis sense necessitat de ser la referència interior única.",
+      "core": [
+        "Disputar o connectar espais interiors i intermedis",
+        "Aportar contacte, cobertura, bloqueigs, rebot o organització interior segons perfil",
+        "Mantenir mobilitat i capacitat d'enllaç entre línies segons estil"
+      ],
+      "offense": [
+        "Bloqueig, continuació, descàrrega, joc entre línies i pal alt",
+        "Arribada de segona onada, rebot, finalització de contacte",
+        "Organització des d'espais centrals o interiors",
+        "Tir exterior i anotació de cara si transferibles"
+      ],
+      "defense": [
+        "Ajudes, cobertures, contenció de contacte, rebot",
+        "Canvis i defensa de zones intermedis segons mobilitat",
+        "Protecció interior compartida; no exigir ser tapador principal"
+      ],
+      "zones": [
+        "Pal alt i baix",
+        "Colzes i espais intermedis",
+        "Interior auxiliar",
+        "Perímetre funcional"
+      ],
+      "physical": [
+        "Força, equilibri, resistència o mobilitat de contacte segons perfil",
+        "Constitució apta per disputes interiors sostingudes; no només alçada",
+        "Mobilitat lateral i agilitat poden distingir AP/P"
+      ],
+      "evidence": [
+        "Recuperació, cobertura, duels i ocupació central",
+        "Joc de suport i connexió, passada profunda amb responsabilitats de contenció",
+        "Arribada de segona línia, potència, treball sense pilota",
+        "Capacitat de sostenir contacte i canviar zones"
+      ],
+      "notRequired": [
+        "Ser anotador interior principal",
+        "Ser altíssim",
+        "Ser gran tirador",
+        "Ser especialista defensiu",
+        "Ser migcentre defensiu futbolístic"
+      ],
+      "counterSignals": [
+        "Identitat de direcció exterior predominant (BA)",
+        "Atac d'ala i amplitud sense funció interior sostenible (AL)",
+        "Referència interior primària sostinguda (P)"
+      ],
+      "families": [
+        [
+          "Contacte i defensa",
+          "AP-01",
+          "AP-03",
+          "AP-07",
+          "AP-09",
+          "AP-13"
+        ],
+        [
+          "Connexió i organització",
+          "AP-04",
+          "AP-06",
+          "AP-11"
+        ],
+        [
+          "Arribada i potència",
+          "AP-02",
+          "AP-05",
+          "AP-12"
+        ],
+        [
+          "Anotació, mobilitat i amplitud",
+          "AP-08",
+          "AP-10",
+          "AP-14",
+          "AP-15"
+        ]
+      ],
+      "anchors": [
+        "David Albelda AP",
+        "Rubén Baraja AP",
+        "Yaya Touré AP/P",
+        "Hedwiges Maduro AP/P",
+        "Edu Gaspar AP/P"
+      ],
+      "diagnostic": "És un interior funcional de suport, connexió, cobertura o anotació amb capacitat d'operar entre zones, més que referència central principal?"
+    },
+    {
+      "code": "P",
+      "name": "Pivot",
+      "identity": "Referència interior natural que estructura, ocupa o defensa l'espai central amb capacitat sostenible de finalització, contacte, bloqueig, rebot, associació o protecció; no exigeix domini de totes elles.",
+      "core": [
+        "Funcionar com a referència de zona interior ofensiva i/o defensiva",
+        "Sostenir responsabilitats interiors segons perfil, amb viabilitat física",
+        "Generar o neutralitzar avantatges a prop de cistella, mitjançant contacte, ocupació, moviment o connexió"
+      ],
+      "offense": [
+        "Finalització pròxima, joc d'esquena o de cara",
+        "Bloqueig, continuació, rebot ofensiu, segell i ocupació",
+        "Descàrrega, associació i organització interior",
+        "Transició, mobilitat i tir exterior si el perfil ho permet"
+      ],
+      "defense": [
+        "Defensa interior, rebot, cobertura i protecció de cistella segons especialitat",
+        "Posicionament, comunicació i tancament d'espais",
+        "Un pivot anotador pot tenir limitacions defensives; no exigir tap d'elit"
+      ],
+      "zones": [
+        "Pintura",
+        "Pal baix i alt",
+        "Entorn de cistella",
+        "Perímetre funcional per blocatge, tir o connexió"
+      ],
+      "physical": [
+        "Viabilitat física segons matriu F2.2 i restriccions aprovades",
+        "Contacte, longitud, equilibri, salt o mobilitat segons estil",
+        "No confondre pivot mòbil amb AP automàticament"
+      ],
+      "evidence": [
+        "Joc d'esquena, fixació, ocupació de zona central, finalització i duels aeris",
+        "Desmarcatges centrals i finalització en moviment",
+        "Descàrregues, protecció de pilota i associació",
+        "Contenció central, contacte, rebot o protecció segons perfil"
+      ],
+      "notRequired": [
+        "Ser el més alt de l'equip",
+        "Ser lent o estàtic",
+        "Ser golejador",
+        "Ser gran tapador",
+        "Jugar exclusivament a prop de cistella"
+      ],
+      "counterSignals": [
+        "Alçada sense mecanismes interiors transferibles",
+        "Identitat de connexió/cobertura interior auxiliar sense referència central (AP)",
+        "Identitat d'ala exterior, atac de cara i profunditat sense referència interior sostenible (AL)"
+      ],
+      "families": [
+        [
+          "Zona i contacte",
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-08",
+          "P-10"
+        ],
+        [
+          "Associació i descàrrega",
+          "P-05",
+          "P-06"
+        ],
+        [
+          "Moviment i transició",
+          "P-07",
+          "P-09",
+          "P-12"
+        ],
+        [
+          "Protecció, amplitud i sacrifici",
+          "P-11",
+          "P-13",
+          "P-14",
+          "P-15"
+        ]
+      ],
+      "anchors": [
+        "Nikola Žigić P",
+        "Fernando Morientes P",
+        "Eiður Guðjohnsen P/AP",
+        "Gonzalo Higuaín P/AL/AP"
+      ],
+      "diagnostic": "Pot ser referència interior natural i sostenible segons funció i físic, fins i tot si és mòbil, associatiu o juga lluny de cistella en certes accions?"
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "B01",
+      "positions": [
+        "BA",
+        "ES"
+      ],
+      "distinction": "Direcció/continuïtat de possessions vs execució/desequilibri exterior",
+      "overlap": "Assistències, tir i conducció",
+      "question": "Qui sosté la gestió quan l'atac es reinicia? La creació serveix principalment dirigir o executar avantatge?",
+      "examples": "Xavi BA / Messi ES; Iniesta BA/ES",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B02",
+      "positions": [
+        "BA",
+        "AL"
+      ],
+      "distinction": "Identitat de gestió exterior vs identitat d'ala amb creació",
+      "overlap": "Visió, passada, creació amb pilota",
+      "question": "La direcció és estructural o sorgeix d'atacar des d'ala? Pot sostenir primera línia?",
+      "examples": "Nico Paz AL/BA/ES (històric)",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B03",
+      "positions": [
+        "BA",
+        "AP"
+      ],
+      "distinction": "Gestió exterior vs connexió, contacte i cobertura interior",
+      "overlap": "Organització, recuperació i lectura",
+      "question": "On i com genera equilibri? Pot sostenir responsabilitat exterior o interior?",
+      "examples": "Albelda AP; Rego AP/BA (històric)",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B04",
+      "positions": [
+        "BA",
+        "P"
+      ],
+      "distinction": "Iniciació exterior vs referència central",
+      "overlap": "Passada, bloqueig directe, lectura",
+      "question": "És organitzador exterior o hub interior? No confondre assistències amb BA.",
+      "examples": "Xavi BA / Guðjohnsen P/AP",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B05",
+      "positions": [
+        "ES",
+        "AL"
+      ],
+      "distinction": "Execució exterior vs identitat d'ala amb profunditat i amplitud funcional",
+      "overlap": "Regat, tir, penetració, transició",
+      "question": "Com genera avantatge: desequilibri exterior/recepció o atac d'ala amb profunditat, cobertura i contacte?",
+      "examples": "Pablo Hernández ES/AL / Joaquín AL/ES; Robben AL/ES",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B06",
+      "positions": [
+        "ES",
+        "AP"
+      ],
+      "distinction": "Exterior executor/defensor vs interior híbrid",
+      "overlap": "Anotació, pressió, contacte",
+      "question": "Les disputes i connexions interiors són sostenibles i centrals o complementàries?",
+      "examples": "Messi ES / Baraja AP",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B07",
+      "positions": [
+        "ES",
+        "P"
+      ],
+      "distinction": "Execució exterior vs referència interior",
+      "overlap": "Finalització, anotació, desmarcatges",
+      "question": "Com i on fixa o supera defensors? No convertir qualsevol golejador en P.",
+      "examples": "Eto’o ES/AL / Morientes P",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B08",
+      "positions": [
+        "AL",
+        "AP"
+      ],
+      "distinction": "Ala exterior/profunditat vs connexió i cobertura interior",
+      "overlap": "Potència, rebot, mobilitat, transició",
+      "question": "Responsabilitat interior estructural o auxiliar? Capacitat de contacte no és suficient.",
+      "examples": "Henry AL/AP / Touré AP/P",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B09",
+      "positions": [
+        "AL",
+        "P"
+      ],
+      "distinction": "Impacte d'ala vs referència interior",
+      "overlap": "Mobilitat, finalització, joc aeri",
+      "question": "És referència central o atacant que entra a zona?",
+      "examples": "Higuaín P/AL/AP; Robben AL/ES",
+      "status": "DRAFT"
+    },
+    {
+      "id": "B10",
+      "positions": [
+        "AP",
+        "P"
+      ],
+      "distinction": "Interior híbrid/connector vs referència interior primària",
+      "overlap": "Contacte, rebot, bloqueig, protecció",
+      "question": "Pot sostenir funció de referència interior com a identitat natural o és principalment connexió/cobertura?",
+      "examples": "Touré AP/P / Guðjohnsen P/AP; Maduro AP/P",
+      "status": "DRAFT"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Direcció i iniciació",
+      "evidence": "Recepció de sortida, gestió sota pressió, reinici, responsabilitat de ritme; no només assistències.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D02",
+      "name": "Desequilibri i creació individual",
+      "evidence": "Regat, acceleració, canvis de ritme, atac de defensor, generació d'espai per tirar o passar.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D03",
+      "name": "Execució i joc sense pilota",
+      "evidence": "Desmarcatges, recepció, finalització, oportunisme, continuació; no gols com a equivalent de tir.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D04",
+      "name": "Profunditat i amplitud d'ala",
+      "evidence": "Amplitud, conducció llarga, atac d'espais, transició, cobertura de zones.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D05",
+      "name": "Contacte i connexió interior",
+      "evidence": "Protecció, duels, suport central, descàrrega, cobertura i treball de segona línia.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D06",
+      "name": "Referència interior",
+      "evidence": "Fixació, ocupació central, joc d'esquena o finalització en moviment, responsabilitat interior defensiva.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D07",
+      "name": "Defensa exterior",
+      "evidence": "Contenció, pressió, lectura, mobilitat lateral, intercepcions.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D08",
+      "name": "Defensa interior i rebot",
+      "evidence": "Contacte, cobertura, disputa aèria, anticipació; no inferir rebot/tap de talla sola.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D09",
+      "name": "Mobilitat i físic contextual",
+      "evidence": "Força, agilitat, acceleració, equilibri, resistència, coordinació; evidència específica.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    },
+    {
+      "id": "D10",
+      "name": "Decisió i adaptació",
+      "evidence": "Lectura, selecció d'accions, regularitat i responsabilitats; distingir ús puntual i sostenible.",
+      "status": "DRAFT",
+      "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
+    }
+  ],
+  "classificationLevels": [
+    {
+      "id": "PRIMARY",
+      "definition": "Identitat funcional predominant entre posicions físicament viables."
+    },
+    {
+      "id": "SECONDARY",
+      "definition": "Alternativa sostenible i documentada, no simple ús puntual."
+    },
+    {
+      "id": "TERTIARY",
+      "definition": "Alternativa addicional excepcional justificada; no automàtica."
+    },
+    {
+      "id": "SITUATIONAL",
+      "definition": "Assignació tàctica concreta, no posició registrada."
+    },
+    {
+      "id": "REVIEW_REQUIRED",
+      "definition": "Evidència insuficient, conflicte o excepció pendent."
+    }
+  ],
+  "checks": {
+    "fivePositions": true,
+    "allPairs": true,
+    "allArchetypes": true,
+    "eachPosition15": true
+  },
+  "limitations": [
+    "No numeric height gates or weights",
+    "Families are descriptive clusters, not new archetypes",
+    "No new player classifications or approval",
+    "No simulation tests executed"
+  ]
+}
