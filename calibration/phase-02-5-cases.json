@@ -2206,13 +2206,21 @@
           }
         ]
       },
-      "expectedStatus": "DUAL_CANDIDATE",
+      "expectedStatus": "REVIEW_REQUIRED",
       "expectedPositions": [
         "BA",
         "ES"
       ],
       "modifier": null,
-      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown."
+      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown.",
+      "initialExpectation": {
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ]
+      },
+      "revisionRationale": "AL has 65 points but its only qualified selector cannot establish the third; candidate stays pending, not automatically discarded."
     },
     {
       "profile": {
@@ -16263,11 +16271,16 @@
         ]
       },
       "expectedStatus": "REVIEW_REQUIRED",
-      "expectedPositions": [
-        "BA"
-      ],
+      "expectedPositions": [],
       "modifier": "groupConflict",
-      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown."
+      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown.",
+      "initialExpectation": {
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "BA"
+        ]
+      },
+      "revisionRationale": "Conflicting group/episode metadata blocks list proposal, including primary prefix; F2.4 primary diagnostic preserved separately."
     },
     {
       "profile": {
@@ -16663,10 +16676,10 @@
           },
           {
             "key": "I16@WIDE",
-            "role": 2,
+            "role": 0,
             "confidence": "HIGH",
-            "capacity": 1,
-            "execution": 2,
+            "capacity": null,
+            "execution": null,
             "evidence": [
               {
                 "id": "V23:I16@WIDE:1",
@@ -17022,20 +17035,28 @@
           }
         ]
       },
-      "expectedStatus": "DUAL_CANDIDATE",
+      "expectedStatus": "REVIEW_REQUIRED",
       "expectedPositions": [
         "BA",
         "ES"
       ],
       "modifier": "thirdSingleSelector",
-      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown."
+      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown.",
+      "initialExpectation": {
+        "status": "DUAL_CANDIDATE",
+        "positions": [
+          "BA",
+          "ES"
+        ]
+      },
+      "revisionRationale": "Corrected construction: AL core 4 and support absent gives 75, below ES 80. Three groups but only one qualifying selector cannot establish a third."
     },
     {
       "profile": {
         "id": "V24",
         "type": "SYNTHETIC",
         "eligibility": "ELIGIBLE",
-        "heightRealCm": 184,
+        "heightRealCm": 186,
         "assessments": [
           {
             "key": "I01@INIT",
@@ -17167,7 +17188,7 @@
           },
           {
             "key": "I05@EXEC",
-            "role": 3,
+            "role": 4,
             "confidence": "HIGH",
             "capacity": 2,
             "execution": 2,
@@ -17222,7 +17243,7 @@
           },
           {
             "key": "I10@EXEC",
-            "role": 3,
+            "role": 2,
             "confidence": "HIGH",
             "capacity": 2,
             "execution": 2,
@@ -17554,7 +17575,7 @@
           },
           {
             "key": "I20@SUPPORT",
-            "role": 2,
+            "role": 3,
             "confidence": "HIGH",
             "capacity": 2,
             "execution": 2,
@@ -17786,10 +17807,19 @@
       "expectedStatus": "REVIEW_REQUIRED",
       "expectedPositions": [
         "AL",
-        "ES"
+        "ES",
+        "AP"
       ],
       "modifier": null,
-      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown."
+      "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown.",
+      "initialExpectation": {
+        "status": "REVIEW_REQUIRED",
+        "positions": [
+          "AL",
+          "ES"
+        ]
+      },
+      "revisionRationale": "Rebuilt overflow fixture at 186 cm real, with N/V positions and distinct scores: AL 100, ES 84.5, AP 80, P 72.5. Fourth must be retained for review."
     },
     {
       "profile": {
@@ -19279,6 +19309,3697 @@
       ],
       "modifier": "missingOpportunity",
       "assumption": "All unspecified roles are documented absent in a fictional adequate sample, not unknown."
+    },
+    {
+      "profile": {
+        "id": "V27",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 181,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I01@INIT:1",
+                "groupId": "V27:I01@INIT:1",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I01@INIT:2",
+                "groupId": "V27:I01@INIT:2",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I03@INIT:1",
+                "groupId": "V27:I03@INIT:1",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I03@INIT:2",
+                "groupId": "V27:I03@INIT:2",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I02@INIT:1",
+                "groupId": "V27:I02@INIT:1",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I02@INIT:2",
+                "groupId": "V27:I02@INIT:2",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I04@INIT:1",
+                "groupId": "V27:I04@INIT:1",
+                "primaryKey": "I04@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I25@FIRST_LINE:1",
+                "groupId": "V27:I25@FIRST_LINE:1",
+                "primaryKey": "I25@FIRST_LINE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I27@FIRST_LINE:1",
+                "groupId": "V27:I27@FIRST_LINE:1",
+                "primaryKey": "I27@FIRST_LINE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I06@INIT:1",
+                "groupId": "V27:I06@INIT:1",
+                "primaryKey": "I06@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I08@INIT:1",
+                "groupId": "V27:I08@INIT:1",
+                "primaryKey": "I08@INIT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I05@EXEC:1",
+                "groupId": "V27:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I05@EXEC:2",
+                "groupId": "V27:I05@EXEC:2",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I07@EXEC:1",
+                "groupId": "V27:I07@EXEC:1",
+                "primaryKey": "I07@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I08@EXEC:1",
+                "groupId": "V27:I08@EXEC:1",
+                "primaryKey": "I08@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I10@EXEC:1",
+                "groupId": "V27:I10@EXEC:1",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I10@EXEC:2",
+                "groupId": "V27:I10@EXEC:2",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I09@EXEC:1",
+                "groupId": "V27:I09@EXEC:1",
+                "primaryKey": "I09@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I11@EXEC:1",
+                "groupId": "V27:I11@EXEC:1",
+                "primaryKey": "I11@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I12@EXEC:1",
+                "groupId": "V27:I12@EXEC:1",
+                "primaryKey": "I12@EXEC",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I26@RECEIVER:1",
+                "groupId": "V27:I26@RECEIVER:1",
+                "primaryKey": "I26@RECEIVER",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I27@RECEIVER:1",
+                "groupId": "V27:I27@RECEIVER:1",
+                "primaryKey": "I27@RECEIVER",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I28@RECEIVER:1",
+                "groupId": "V27:I28@RECEIVER:1",
+                "primaryKey": "I28@RECEIVER",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V27:I13@WIDE:1",
+                "groupId": "V27:I13@WIDE:1",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V27:I13@WIDE:2",
+                "groupId": "V27:I13@WIDE:2",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V27:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I14@WIDE:1",
+                "groupId": "V27:I14@WIDE:1",
+                "primaryKey": "I14@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I15@WIDE:1",
+                "groupId": "V27:I15@WIDE:1",
+                "primaryKey": "I15@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I16@WIDE:1",
+                "groupId": "V27:I16@WIDE:1",
+                "primaryKey": "I16@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I05@WIDE:1",
+                "groupId": "V27:I05@WIDE:1",
+                "primaryKey": "I05@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I08@WIDE:1",
+                "groupId": "V27:I08@WIDE:1",
+                "primaryKey": "I08@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I28@WIDE:1",
+                "groupId": "V27:I28@WIDE:1",
+                "primaryKey": "I28@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I30@WIDE:1",
+                "groupId": "V27:I30@WIDE:1",
+                "primaryKey": "I30@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I31@WIDE:1",
+                "groupId": "V27:I31@WIDE:1",
+                "primaryKey": "I31@WIDE",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I17@SUPPORT:1",
+                "groupId": "V27:I17@SUPPORT:1",
+                "primaryKey": "I17@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I18@SUPPORT:1",
+                "groupId": "V27:I18@SUPPORT:1",
+                "primaryKey": "I18@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I19@SUPPORT:1",
+                "groupId": "V27:I19@SUPPORT:1",
+                "primaryKey": "I19@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I20@SUPPORT:1",
+                "groupId": "V27:I20@SUPPORT:1",
+                "primaryKey": "I20@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I29@SUPPORT:1",
+                "groupId": "V27:I29@SUPPORT:1",
+                "primaryKey": "I29@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I30@SUPPORT:1",
+                "groupId": "V27:I30@SUPPORT:1",
+                "primaryKey": "I30@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I09@SUPPORT:1",
+                "groupId": "V27:I09@SUPPORT:1",
+                "primaryKey": "I09@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I10@SUPPORT:1",
+                "groupId": "V27:I10@SUPPORT:1",
+                "primaryKey": "I10@SUPPORT",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I21@CENTRAL_REF:1",
+                "groupId": "V27:I21@CENTRAL_REF:1",
+                "primaryKey": "I21@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I22@CENTRAL_REF:1",
+                "groupId": "V27:I22@CENTRAL_REF:1",
+                "primaryKey": "I22@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I23@CENTRAL_REF:1",
+                "groupId": "V27:I23@CENTRAL_REF:1",
+                "primaryKey": "I23@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I18@CENTRAL_REF:1",
+                "groupId": "V27:I18@CENTRAL_REF:1",
+                "primaryKey": "I18@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I24@CENTRAL_REF:1",
+                "groupId": "V27:I24@CENTRAL_REF:1",
+                "primaryKey": "I24@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I29@CENTRAL_REF:1",
+                "groupId": "V27:I29@CENTRAL_REF:1",
+                "primaryKey": "I29@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I30@CENTRAL_REF:1",
+                "groupId": "V27:I30@CENTRAL_REF:1",
+                "primaryKey": "I30@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V27:I32@CENTRAL_REF:1",
+                "groupId": "V27:I32@CENTRAL_REF:1",
+                "primaryKey": "I32@CENTRAL_REF",
+                "episodeId": "V27:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          }
+        ]
+      },
+      "expectedStatus": "DUAL_CANDIDATE",
+      "expectedPositions": [
+        "BA",
+        "ES"
+      ],
+      "note": "AL 60 meets secondary gate but not third gate; no accumulation.",
+      "assumption": "Unspecified roles documented absent in fictional adequate sample."
+    },
+    {
+      "profile": {
+        "id": "V28",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 175,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V28:I01@INIT:1",
+                "groupId": "V28:I01@INIT:1",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V28:I01@INIT:2",
+                "groupId": "V28:I01@INIT:2",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V28:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V28:I03@INIT:1",
+                "groupId": "V28:I03@INIT:1",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V28:I03@INIT:2",
+                "groupId": "V28:I03@INIT:2",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V28:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V28:I02@INIT:1",
+                "groupId": "V28:I02@INIT:1",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V28:I02@INIT:2",
+                "groupId": "V28:I02@INIT:2",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V28:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I04@INIT:1",
+                "groupId": "V28:I04@INIT:1",
+                "primaryKey": "I04@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I25@FIRST_LINE:1",
+                "groupId": "V28:I25@FIRST_LINE:1",
+                "primaryKey": "I25@FIRST_LINE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I27@FIRST_LINE:1",
+                "groupId": "V28:I27@FIRST_LINE:1",
+                "primaryKey": "I27@FIRST_LINE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I06@INIT:1",
+                "groupId": "V28:I06@INIT:1",
+                "primaryKey": "I06@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I08@INIT:1",
+                "groupId": "V28:I08@INIT:1",
+                "primaryKey": "I08@INIT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V28:I05@EXEC:1",
+                "groupId": "V28:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V28:I05@EXEC:2",
+                "groupId": "V28:I05@EXEC:2",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V28:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I07@EXEC:1",
+                "groupId": "V28:I07@EXEC:1",
+                "primaryKey": "I07@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I08@EXEC:1",
+                "groupId": "V28:I08@EXEC:1",
+                "primaryKey": "I08@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V28:I10@EXEC:1",
+                "groupId": "V28:I10@EXEC:1",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V28:I10@EXEC:2",
+                "groupId": "V28:I10@EXEC:2",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V28:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I09@EXEC:1",
+                "groupId": "V28:I09@EXEC:1",
+                "primaryKey": "I09@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I11@EXEC:1",
+                "groupId": "V28:I11@EXEC:1",
+                "primaryKey": "I11@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I12@EXEC:1",
+                "groupId": "V28:I12@EXEC:1",
+                "primaryKey": "I12@EXEC",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I26@RECEIVER:1",
+                "groupId": "V28:I26@RECEIVER:1",
+                "primaryKey": "I26@RECEIVER",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I27@RECEIVER:1",
+                "groupId": "V28:I27@RECEIVER:1",
+                "primaryKey": "I27@RECEIVER",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I28@RECEIVER:1",
+                "groupId": "V28:I28@RECEIVER:1",
+                "primaryKey": "I28@RECEIVER",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I13@WIDE:1",
+                "groupId": "V28:I13@WIDE:1",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I14@WIDE:1",
+                "groupId": "V28:I14@WIDE:1",
+                "primaryKey": "I14@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I15@WIDE:1",
+                "groupId": "V28:I15@WIDE:1",
+                "primaryKey": "I15@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I16@WIDE:1",
+                "groupId": "V28:I16@WIDE:1",
+                "primaryKey": "I16@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I05@WIDE:1",
+                "groupId": "V28:I05@WIDE:1",
+                "primaryKey": "I05@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I08@WIDE:1",
+                "groupId": "V28:I08@WIDE:1",
+                "primaryKey": "I08@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I28@WIDE:1",
+                "groupId": "V28:I28@WIDE:1",
+                "primaryKey": "I28@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I30@WIDE:1",
+                "groupId": "V28:I30@WIDE:1",
+                "primaryKey": "I30@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I31@WIDE:1",
+                "groupId": "V28:I31@WIDE:1",
+                "primaryKey": "I31@WIDE",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I17@SUPPORT:1",
+                "groupId": "V28:I17@SUPPORT:1",
+                "primaryKey": "I17@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I18@SUPPORT:1",
+                "groupId": "V28:I18@SUPPORT:1",
+                "primaryKey": "I18@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I19@SUPPORT:1",
+                "groupId": "V28:I19@SUPPORT:1",
+                "primaryKey": "I19@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I20@SUPPORT:1",
+                "groupId": "V28:I20@SUPPORT:1",
+                "primaryKey": "I20@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I29@SUPPORT:1",
+                "groupId": "V28:I29@SUPPORT:1",
+                "primaryKey": "I29@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I30@SUPPORT:1",
+                "groupId": "V28:I30@SUPPORT:1",
+                "primaryKey": "I30@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I09@SUPPORT:1",
+                "groupId": "V28:I09@SUPPORT:1",
+                "primaryKey": "I09@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I10@SUPPORT:1",
+                "groupId": "V28:I10@SUPPORT:1",
+                "primaryKey": "I10@SUPPORT",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I21@CENTRAL_REF:1",
+                "groupId": "V28:I21@CENTRAL_REF:1",
+                "primaryKey": "I21@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I22@CENTRAL_REF:1",
+                "groupId": "V28:I22@CENTRAL_REF:1",
+                "primaryKey": "I22@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I23@CENTRAL_REF:1",
+                "groupId": "V28:I23@CENTRAL_REF:1",
+                "primaryKey": "I23@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I18@CENTRAL_REF:1",
+                "groupId": "V28:I18@CENTRAL_REF:1",
+                "primaryKey": "I18@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I24@CENTRAL_REF:1",
+                "groupId": "V28:I24@CENTRAL_REF:1",
+                "primaryKey": "I24@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I29@CENTRAL_REF:1",
+                "groupId": "V28:I29@CENTRAL_REF:1",
+                "primaryKey": "I29@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I30@CENTRAL_REF:1",
+                "groupId": "V28:I30@CENTRAL_REF:1",
+                "primaryKey": "I30@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V28:I32@CENTRAL_REF:1",
+                "groupId": "V28:I32@CENTRAL_REF:1",
+                "primaryKey": "I32@CENTRAL_REF",
+                "episodeId": "V28:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          }
+        ]
+      },
+      "expectedStatus": "DUAL_CANDIDATE",
+      "expectedPositions": [
+        "BA",
+        "ES"
+      ],
+      "note": "ES-EXE core 4 with no support can sustain secondary with repeated core evidence.",
+      "assumption": "Unspecified roles documented absent in fictional adequate sample."
+    },
+    {
+      "profile": {
+        "id": "V29",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 175,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V29:I01@INIT:1",
+                "groupId": "V29:I01@INIT:1",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V29:I01@INIT:2",
+                "groupId": "V29:I01@INIT:2",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V29:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V29:I03@INIT:1",
+                "groupId": "V29:I03@INIT:1",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V29:I03@INIT:2",
+                "groupId": "V29:I03@INIT:2",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V29:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V29:I02@INIT:1",
+                "groupId": "V29:I02@INIT:1",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V29:I02@INIT:2",
+                "groupId": "V29:I02@INIT:2",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V29:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I04@INIT:1",
+                "groupId": "V29:I04@INIT:1",
+                "primaryKey": "I04@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I25@FIRST_LINE:1",
+                "groupId": "V29:I25@FIRST_LINE:1",
+                "primaryKey": "I25@FIRST_LINE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I27@FIRST_LINE:1",
+                "groupId": "V29:I27@FIRST_LINE:1",
+                "primaryKey": "I27@FIRST_LINE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I06@INIT:1",
+                "groupId": "V29:I06@INIT:1",
+                "primaryKey": "I06@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I08@INIT:1",
+                "groupId": "V29:I08@INIT:1",
+                "primaryKey": "I08@INIT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V29:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V29:I05@EXEC:2",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V29:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I07@EXEC:1",
+                "groupId": "V29:I07@EXEC:1",
+                "primaryKey": "I07@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I08@EXEC:1",
+                "groupId": "V29:I08@EXEC:1",
+                "primaryKey": "I08@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V29:I10@EXEC:1",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V29:I10@EXEC:2",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V29:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I09@EXEC:1",
+                "groupId": "V29:I09@EXEC:1",
+                "primaryKey": "I09@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I11@EXEC:1",
+                "groupId": "V29:I11@EXEC:1",
+                "primaryKey": "I11@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I12@EXEC:1",
+                "groupId": "V29:I12@EXEC:1",
+                "primaryKey": "I12@EXEC",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I26@RECEIVER:1",
+                "groupId": "V29:I26@RECEIVER:1",
+                "primaryKey": "I26@RECEIVER",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I27@RECEIVER:1",
+                "groupId": "V29:I27@RECEIVER:1",
+                "primaryKey": "I27@RECEIVER",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I28@RECEIVER:1",
+                "groupId": "V29:I28@RECEIVER:1",
+                "primaryKey": "I28@RECEIVER",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I13@WIDE:1",
+                "groupId": "V29:I13@WIDE:1",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I14@WIDE:1",
+                "groupId": "V29:I14@WIDE:1",
+                "primaryKey": "I14@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I15@WIDE:1",
+                "groupId": "V29:I15@WIDE:1",
+                "primaryKey": "I15@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I16@WIDE:1",
+                "groupId": "V29:I16@WIDE:1",
+                "primaryKey": "I16@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I05@WIDE:1",
+                "groupId": "V29:I05@WIDE:1",
+                "primaryKey": "I05@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I08@WIDE:1",
+                "groupId": "V29:I08@WIDE:1",
+                "primaryKey": "I08@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I28@WIDE:1",
+                "groupId": "V29:I28@WIDE:1",
+                "primaryKey": "I28@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I30@WIDE:1",
+                "groupId": "V29:I30@WIDE:1",
+                "primaryKey": "I30@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I31@WIDE:1",
+                "groupId": "V29:I31@WIDE:1",
+                "primaryKey": "I31@WIDE",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I17@SUPPORT:1",
+                "groupId": "V29:I17@SUPPORT:1",
+                "primaryKey": "I17@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I18@SUPPORT:1",
+                "groupId": "V29:I18@SUPPORT:1",
+                "primaryKey": "I18@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I19@SUPPORT:1",
+                "groupId": "V29:I19@SUPPORT:1",
+                "primaryKey": "I19@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I20@SUPPORT:1",
+                "groupId": "V29:I20@SUPPORT:1",
+                "primaryKey": "I20@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I29@SUPPORT:1",
+                "groupId": "V29:I29@SUPPORT:1",
+                "primaryKey": "I29@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I30@SUPPORT:1",
+                "groupId": "V29:I30@SUPPORT:1",
+                "primaryKey": "I30@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I09@SUPPORT:1",
+                "groupId": "V29:I09@SUPPORT:1",
+                "primaryKey": "I09@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I10@SUPPORT:1",
+                "groupId": "V29:I10@SUPPORT:1",
+                "primaryKey": "I10@SUPPORT",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I21@CENTRAL_REF:1",
+                "groupId": "V29:I21@CENTRAL_REF:1",
+                "primaryKey": "I21@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I22@CENTRAL_REF:1",
+                "groupId": "V29:I22@CENTRAL_REF:1",
+                "primaryKey": "I22@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I23@CENTRAL_REF:1",
+                "groupId": "V29:I23@CENTRAL_REF:1",
+                "primaryKey": "I23@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I18@CENTRAL_REF:1",
+                "groupId": "V29:I18@CENTRAL_REF:1",
+                "primaryKey": "I18@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I24@CENTRAL_REF:1",
+                "groupId": "V29:I24@CENTRAL_REF:1",
+                "primaryKey": "I24@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I29@CENTRAL_REF:1",
+                "groupId": "V29:I29@CENTRAL_REF:1",
+                "primaryKey": "I29@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I30@CENTRAL_REF:1",
+                "groupId": "V29:I30@CENTRAL_REF:1",
+                "primaryKey": "I30@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V29:I32@CENTRAL_REF:1",
+                "groupId": "V29:I32@CENTRAL_REF:1",
+                "primaryKey": "I32@CENTRAL_REF",
+                "episodeId": "V29:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          }
+        ]
+      },
+      "expectedStatus": "REVIEW_REQUIRED",
+      "expectedPositions": [
+        "BA"
+      ],
+      "note": "Missing explicit group IDs on secondary evidence do not certify independence.",
+      "assumption": "Unspecified roles documented absent in fictional adequate sample."
+    },
+    {
+      "profile": {
+        "id": "V30",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 175,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I01@INIT:1",
+                "groupId": "V30:I01@INIT:1",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V30:I01@INIT:2",
+                "groupId": "V30:I01@INIT:2",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V30:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I03@INIT:1",
+                "groupId": "V30:I03@INIT:1",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V30:I03@INIT:2",
+                "groupId": "V30:I03@INIT:2",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V30:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I02@INIT:1",
+                "groupId": "V30:I02@INIT:1",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V30:I02@INIT:2",
+                "groupId": "V30:I02@INIT:2",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V30:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I04@INIT:1",
+                "groupId": "V30:I04@INIT:1",
+                "primaryKey": "I04@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I25@FIRST_LINE:1",
+                "groupId": "V30:I25@FIRST_LINE:1",
+                "primaryKey": "I25@FIRST_LINE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I27@FIRST_LINE:1",
+                "groupId": "V30:I27@FIRST_LINE:1",
+                "primaryKey": "I27@FIRST_LINE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I06@INIT:1",
+                "groupId": "V30:I06@INIT:1",
+                "primaryKey": "I06@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I08@INIT:1",
+                "groupId": "V30:I08@INIT:1",
+                "primaryKey": "I08@INIT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I05@EXEC:1",
+                "groupId": "V30:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V30:I05@EXEC:2",
+                "groupId": "V30:I05@EXEC:2",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V30:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I07@EXEC:1",
+                "groupId": "V30:I07@EXEC:1",
+                "primaryKey": "I07@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I08@EXEC:1",
+                "groupId": "V30:I08@EXEC:1",
+                "primaryKey": "I08@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I10@EXEC:1",
+                "groupId": "V30:I10@EXEC:1",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V30:I10@EXEC:2",
+                "groupId": "V30:I10@EXEC:2",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V30:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I09@EXEC:1",
+                "groupId": "V30:I09@EXEC:1",
+                "primaryKey": "I09@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I11@EXEC:1",
+                "groupId": "V30:I11@EXEC:1",
+                "primaryKey": "I11@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I12@EXEC:1",
+                "groupId": "V30:I12@EXEC:1",
+                "primaryKey": "I12@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I26@RECEIVER:1",
+                "groupId": "V30:I26@RECEIVER:1",
+                "primaryKey": "I26@RECEIVER",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I27@RECEIVER:1",
+                "groupId": "V30:I27@RECEIVER:1",
+                "primaryKey": "I27@RECEIVER",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I28@RECEIVER:1",
+                "groupId": "V30:I28@RECEIVER:1",
+                "primaryKey": "I28@RECEIVER",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I13@WIDE:1",
+                "groupId": "V30:I13@WIDE:1",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I14@WIDE:1",
+                "groupId": "V30:I14@WIDE:1",
+                "primaryKey": "I14@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I15@WIDE:1",
+                "groupId": "V30:I15@WIDE:1",
+                "primaryKey": "I15@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I16@WIDE:1",
+                "groupId": "V30:I16@WIDE:1",
+                "primaryKey": "I16@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I05@WIDE:1",
+                "groupId": "V30:I05@WIDE:1",
+                "primaryKey": "I05@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I08@WIDE:1",
+                "groupId": "V30:I08@WIDE:1",
+                "primaryKey": "I08@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I28@WIDE:1",
+                "groupId": "V30:I28@WIDE:1",
+                "primaryKey": "I28@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I30@WIDE:1",
+                "groupId": "V30:I30@WIDE:1",
+                "primaryKey": "I30@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I31@WIDE:1",
+                "groupId": "V30:I31@WIDE:1",
+                "primaryKey": "I31@WIDE",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I17@SUPPORT:1",
+                "groupId": "V30:I17@SUPPORT:1",
+                "primaryKey": "I17@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I18@SUPPORT:1",
+                "groupId": "V30:I18@SUPPORT:1",
+                "primaryKey": "I18@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I19@SUPPORT:1",
+                "groupId": "V30:I19@SUPPORT:1",
+                "primaryKey": "I19@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I20@SUPPORT:1",
+                "groupId": "V30:I20@SUPPORT:1",
+                "primaryKey": "I20@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I29@SUPPORT:1",
+                "groupId": "V30:I29@SUPPORT:1",
+                "primaryKey": "I29@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I30@SUPPORT:1",
+                "groupId": "V30:I30@SUPPORT:1",
+                "primaryKey": "I30@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I09@SUPPORT:1",
+                "groupId": "V30:I09@SUPPORT:1",
+                "primaryKey": "I09@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I10@SUPPORT:1",
+                "groupId": "V30:I10@SUPPORT:1",
+                "primaryKey": "I10@SUPPORT",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I21@CENTRAL_REF:1",
+                "groupId": "V30:I21@CENTRAL_REF:1",
+                "primaryKey": "I21@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I22@CENTRAL_REF:1",
+                "groupId": "V30:I22@CENTRAL_REF:1",
+                "primaryKey": "I22@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I23@CENTRAL_REF:1",
+                "groupId": "V30:I23@CENTRAL_REF:1",
+                "primaryKey": "I23@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I18@CENTRAL_REF:1",
+                "groupId": "V30:I18@CENTRAL_REF:1",
+                "primaryKey": "I18@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I24@CENTRAL_REF:1",
+                "groupId": "V30:I24@CENTRAL_REF:1",
+                "primaryKey": "I24@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I29@CENTRAL_REF:1",
+                "groupId": "V30:I29@CENTRAL_REF:1",
+                "primaryKey": "I29@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I30@CENTRAL_REF:1",
+                "groupId": "V30:I30@CENTRAL_REF:1",
+                "primaryKey": "I30@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V30:I32@CENTRAL_REF:1",
+                "groupId": "V30:I32@CENTRAL_REF:1",
+                "primaryKey": "I32@CENTRAL_REF",
+                "episodeId": "V30:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 3,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V30:I05@EXEC:1",
+                "groupId": "V30:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V30:A",
+                "opportunity": "INADEQUATE"
+              }
+            ]
+          }
+        ]
+      },
+      "expectedStatus": "REVIEW_REQUIRED",
+      "expectedPositions": [],
+      "note": "Same evidence ID with inconsistent opportunity metadata must halt.",
+      "assumption": "Unspecified roles documented absent in fictional adequate sample."
+    },
+    {
+      "profile": {
+        "id": "V31",
+        "type": "SYNTHETIC",
+        "eligibility": "ELIGIBLE",
+        "heightRealCm": 175,
+        "assessments": [
+          {
+            "key": "I01@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V31:I01@INIT:1",
+                "groupId": "V31:I01@INIT:1",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V31:I01@INIT:2",
+                "groupId": "V31:I01@INIT:2",
+                "primaryKey": "I01@INIT",
+                "episodeId": "V31:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I03@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V31:I03@INIT:1",
+                "groupId": "V31:I03@INIT:1",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V31:I03@INIT:2",
+                "groupId": "V31:I03@INIT:2",
+                "primaryKey": "I03@INIT",
+                "episodeId": "V31:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I02@INIT",
+            "role": 4,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V31:I02@INIT:1",
+                "groupId": "V31:I02@INIT:1",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V31:I02@INIT:2",
+                "groupId": "V31:I02@INIT:2",
+                "primaryKey": "I02@INIT",
+                "episodeId": "V31:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I04@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I04@INIT:1",
+                "groupId": "V31:I04@INIT:1",
+                "primaryKey": "I04@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I25@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I25@FIRST_LINE:1",
+                "groupId": "V31:I25@FIRST_LINE:1",
+                "primaryKey": "I25@FIRST_LINE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@FIRST_LINE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I27@FIRST_LINE:1",
+                "groupId": "V31:I27@FIRST_LINE:1",
+                "primaryKey": "I27@FIRST_LINE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I06@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I06@INIT:1",
+                "groupId": "V31:I06@INIT:1",
+                "primaryKey": "I06@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@INIT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I08@INIT:1",
+                "groupId": "V31:I08@INIT:1",
+                "primaryKey": "I08@INIT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@EXEC",
+            "role": 2,
+            "confidence": "HIGH",
+            "capacity": 2,
+            "execution": 2,
+            "evidence": [
+              {
+                "id": "V31:I05@EXEC:1",
+                "groupId": "V31:I05@EXEC:1",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              },
+              {
+                "id": "V31:I05@EXEC:2",
+                "groupId": "V31:I05@EXEC:2",
+                "primaryKey": "I05@EXEC",
+                "episodeId": "V31:B",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I09@EXEC:1",
+                "groupId": "V31:I09@EXEC:1",
+                "primaryKey": "I09@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I11@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I11@EXEC:1",
+                "groupId": "V31:I11@EXEC:1",
+                "primaryKey": "I11@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I12@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I12@EXEC:1",
+                "groupId": "V31:I12@EXEC:1",
+                "primaryKey": "I12@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I26@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I26@RECEIVER:1",
+                "groupId": "V31:I26@RECEIVER:1",
+                "primaryKey": "I26@RECEIVER",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I27@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I27@RECEIVER:1",
+                "groupId": "V31:I27@RECEIVER:1",
+                "primaryKey": "I27@RECEIVER",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@RECEIVER",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I28@RECEIVER:1",
+                "groupId": "V31:I28@RECEIVER:1",
+                "primaryKey": "I28@RECEIVER",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I13@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I13@WIDE:1",
+                "groupId": "V31:I13@WIDE:1",
+                "primaryKey": "I13@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I14@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I14@WIDE:1",
+                "groupId": "V31:I14@WIDE:1",
+                "primaryKey": "I14@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I15@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I15@WIDE:1",
+                "groupId": "V31:I15@WIDE:1",
+                "primaryKey": "I15@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I16@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I16@WIDE:1",
+                "groupId": "V31:I16@WIDE:1",
+                "primaryKey": "I16@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I05@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I05@WIDE:1",
+                "groupId": "V31:I05@WIDE:1",
+                "primaryKey": "I05@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I08@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I08@WIDE:1",
+                "groupId": "V31:I08@WIDE:1",
+                "primaryKey": "I08@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I28@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I28@WIDE:1",
+                "groupId": "V31:I28@WIDE:1",
+                "primaryKey": "I28@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I30@WIDE:1",
+                "groupId": "V31:I30@WIDE:1",
+                "primaryKey": "I30@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I31@WIDE",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I31@WIDE:1",
+                "groupId": "V31:I31@WIDE:1",
+                "primaryKey": "I31@WIDE",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I17@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I17@SUPPORT:1",
+                "groupId": "V31:I17@SUPPORT:1",
+                "primaryKey": "I17@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I18@SUPPORT:1",
+                "groupId": "V31:I18@SUPPORT:1",
+                "primaryKey": "I18@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I19@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I19@SUPPORT:1",
+                "groupId": "V31:I19@SUPPORT:1",
+                "primaryKey": "I19@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I20@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I20@SUPPORT:1",
+                "groupId": "V31:I20@SUPPORT:1",
+                "primaryKey": "I20@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I29@SUPPORT:1",
+                "groupId": "V31:I29@SUPPORT:1",
+                "primaryKey": "I29@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I30@SUPPORT:1",
+                "groupId": "V31:I30@SUPPORT:1",
+                "primaryKey": "I30@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I09@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I09@SUPPORT:1",
+                "groupId": "V31:I09@SUPPORT:1",
+                "primaryKey": "I09@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@SUPPORT",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I10@SUPPORT:1",
+                "groupId": "V31:I10@SUPPORT:1",
+                "primaryKey": "I10@SUPPORT",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I21@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I21@CENTRAL_REF:1",
+                "groupId": "V31:I21@CENTRAL_REF:1",
+                "primaryKey": "I21@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I22@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I22@CENTRAL_REF:1",
+                "groupId": "V31:I22@CENTRAL_REF:1",
+                "primaryKey": "I22@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I23@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I23@CENTRAL_REF:1",
+                "groupId": "V31:I23@CENTRAL_REF:1",
+                "primaryKey": "I23@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I18@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I18@CENTRAL_REF:1",
+                "groupId": "V31:I18@CENTRAL_REF:1",
+                "primaryKey": "I18@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I24@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I24@CENTRAL_REF:1",
+                "groupId": "V31:I24@CENTRAL_REF:1",
+                "primaryKey": "I24@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I29@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I29@CENTRAL_REF:1",
+                "groupId": "V31:I29@CENTRAL_REF:1",
+                "primaryKey": "I29@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I30@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I30@CENTRAL_REF:1",
+                "groupId": "V31:I30@CENTRAL_REF:1",
+                "primaryKey": "I30@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I32@CENTRAL_REF",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I32@CENTRAL_REF:1",
+                "groupId": "V31:I32@CENTRAL_REF:1",
+                "primaryKey": "I32@CENTRAL_REF",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I10@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I10@EXEC:1",
+                "groupId": "V31:I10@EXEC:1",
+                "primaryKey": "I10@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          },
+          {
+            "key": "I07@EXEC",
+            "role": 0,
+            "confidence": "HIGH",
+            "capacity": null,
+            "execution": null,
+            "evidence": [
+              {
+                "id": "V31:I07@EXEC:1",
+                "groupId": "V31:I07@EXEC:1",
+                "primaryKey": "I07@EXEC",
+                "episodeId": "V31:A",
+                "opportunity": "ADEQUATE"
+              }
+            ]
+          }
+        ]
+      },
+      "expectedStatus": "REVIEW_REQUIRED",
+      "expectedPositions": [
+        "BA"
+      ],
+      "note": "Unknown alternative interval may cross threshold; no imputed zero.",
+      "assumption": "Unspecified roles documented absent in fictional adequate sample."
     }
   ]
 }
