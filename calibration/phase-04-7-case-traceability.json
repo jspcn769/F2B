@@ -1,0 +1,2999 @@
+{
+  "sources": {
+    "phase-04-1-cases.json": "66898c37df80237c9fbd33f4cfc19af95794bf68",
+    "phase-04-2-3-cases.json": "85cb51fec5b23788de72e07828810f0204be8c60",
+    "phase-04-4-cases.json": "36967e341b1b69c6a893663852db4688efb61cf6",
+    "phase-04-5-cases.json": "42c13c90601452175199c272fe1ae791e277d86d",
+    "phase-04-7-attribute-regressions.json": "6ad1925bdb48e9a07d67daa72b9d08514f095806",
+    "phase-04-7-integration.json": "ec280c07cd9beacf2bfa01f6f2b3047489a9cdcc",
+    "phase-04-7-m1-fix.json": "a09b9b3e8b19b17a1f6e9b900ff2d2ef505248b6"
+  },
+  "summary": {
+    "total": 325,
+    "partialMechanicalAnalogue": 190,
+    "documentaryOnly": 135,
+    "semanticScenariosIndependentlyExecuted": 0
+  },
+  "rows": [
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-01",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "unknown"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-02",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "no-opportunity"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-03",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-04",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-05",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-06",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-07",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-08",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-09",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "source-relabel"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-10",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "contradiction"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-11",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-12",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "future"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-13",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "approval-scope"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-14",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "fit-M2-invariance"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-15",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "SIM"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-16",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-17",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-18",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "M1-invalid"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-19",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "no-midpoint"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-20",
+      "attribute": null,
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "expert-disagree"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-21",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-22",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-23",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-1-cases.json",
+      "id": "U41-24",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S1-POS",
+      "attribute": "S1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S1-NEG",
+      "attribute": "S1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S2-POS",
+      "attribute": "S2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S2-NEG",
+      "attribute": "S2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S3-POS",
+      "attribute": "S3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S3-NEG",
+      "attribute": "S3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S4-POS",
+      "attribute": "S4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S4-NEG",
+      "attribute": "S4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S5-POS",
+      "attribute": "S5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S5-NEG",
+      "attribute": "S5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S6-POS",
+      "attribute": "S6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "S6-NEG",
+      "attribute": "S6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F1-POS",
+      "attribute": "F1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F1-NEG",
+      "attribute": "F1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F2-POS",
+      "attribute": "F2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F2-NEG",
+      "attribute": "F2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F3-POS",
+      "attribute": "F3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F3-NEG",
+      "attribute": "F3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F4-POS",
+      "attribute": "F4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F4-NEG",
+      "attribute": "F4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F5-POS",
+      "attribute": "F5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F5-NEG",
+      "attribute": "F5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F6-POS",
+      "attribute": "F6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F6-NEG",
+      "attribute": "F6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F7-POS",
+      "attribute": "F7",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F7-NEG",
+      "attribute": "F7",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C1-POS",
+      "attribute": "C1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C1-NEG",
+      "attribute": "C1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C2-POS",
+      "attribute": "C2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C2-NEG",
+      "attribute": "C2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C3-POS",
+      "attribute": "C3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C3-NEG",
+      "attribute": "C3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C4-POS",
+      "attribute": "C4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C4-NEG",
+      "attribute": "C4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C5-POS",
+      "attribute": "C5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C5-NEG",
+      "attribute": "C5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C6-POS",
+      "attribute": "C6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "C6-NEG",
+      "attribute": "C6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D1-POS",
+      "attribute": "D1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D1-NEG",
+      "attribute": "D1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D2-POS",
+      "attribute": "D2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D2-NEG",
+      "attribute": "D2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D3-POS",
+      "attribute": "D3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D3-NEG",
+      "attribute": "D3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D4-POS",
+      "attribute": "D4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D4-NEG",
+      "attribute": "D4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D5-POS",
+      "attribute": "D5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D5-NEG",
+      "attribute": "D5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D6-POS",
+      "attribute": "D6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D6-NEG",
+      "attribute": "D6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D7-POS",
+      "attribute": "D7",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "D7-NEG",
+      "attribute": "D7",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G01",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G02",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G03",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G04",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G05",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G06",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G07",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G08",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G09",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G10",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G11",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G12",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G13",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G14",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G15",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-2-3-cases.json",
+      "id": "F423-G16",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "R1-POS",
+      "attribute": "R1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "R1-NEG",
+      "attribute": "R1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "R2-POS",
+      "attribute": "R2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "R2-NEG",
+      "attribute": "R2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A1-POS",
+      "attribute": "A1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A1-NEG",
+      "attribute": "A1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A2-POS",
+      "attribute": "A2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A2-NEG",
+      "attribute": "A2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A3-POS",
+      "attribute": "A3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A3-NEG",
+      "attribute": "A3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A4-POS",
+      "attribute": "A4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A4-NEG",
+      "attribute": "A4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A5-POS",
+      "attribute": "A5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A5-NEG",
+      "attribute": "A5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A6-POS",
+      "attribute": "A6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "A6-NEG",
+      "attribute": "A6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "M1-POS",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "M1-NEG",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "M2-POS",
+      "attribute": "M2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "M2-NEG",
+      "attribute": "M2",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G01",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G02",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G03",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G04",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G05",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G06",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G07",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G08",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G09",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G10",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G11",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G12",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G13",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G14",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G15",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G16",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G17",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-4-cases.json",
+      "id": "F44-G18",
+      "attribute": null,
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S1-A30",
+      "attribute": "S1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S1-A70",
+      "attribute": "S1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S1-A80",
+      "attribute": "S1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S1-A92",
+      "attribute": "S1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S1-A97",
+      "attribute": "S1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S2-A30",
+      "attribute": "S2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S2-A70",
+      "attribute": "S2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S2-A80",
+      "attribute": "S2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S2-A92",
+      "attribute": "S2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S2-A97",
+      "attribute": "S2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S3-A30",
+      "attribute": "S3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S3-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S3-A70",
+      "attribute": "S3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S3-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S3-A80",
+      "attribute": "S3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S3-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S3-A92",
+      "attribute": "S3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S3-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S3-A97",
+      "attribute": "S3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S3-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S4-A30",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S4-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S4-A70",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S4-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S4-A80",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S4-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S4-A92",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S4-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S4-A97",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S4-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S5-A30",
+      "attribute": "S5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S5-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S5-A70",
+      "attribute": "S5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S5-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S5-A80",
+      "attribute": "S5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S5-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S5-A92",
+      "attribute": "S5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S5-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S5-A97",
+      "attribute": "S5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S5-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S6-A30",
+      "attribute": "S6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S6-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S6-A70",
+      "attribute": "S6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S6-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S6-A80",
+      "attribute": "S6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S6-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S6-A92",
+      "attribute": "S6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S6-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "S6-A97",
+      "attribute": "S6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "S6-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F1-A30",
+      "attribute": "F1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F1-A70",
+      "attribute": "F1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F1-A80",
+      "attribute": "F1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F1-A92",
+      "attribute": "F1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F1-A97",
+      "attribute": "F1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F2-A30",
+      "attribute": "F2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F2-A70",
+      "attribute": "F2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F2-A80",
+      "attribute": "F2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F2-A92",
+      "attribute": "F2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F2-A97",
+      "attribute": "F2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F3-A30",
+      "attribute": "F3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F3-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F3-A70",
+      "attribute": "F3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F3-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F3-A80",
+      "attribute": "F3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F3-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F3-A92",
+      "attribute": "F3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F3-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F3-A97",
+      "attribute": "F3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F3-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F4-A30",
+      "attribute": "F4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F4-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F4-A70",
+      "attribute": "F4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F4-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F4-A80",
+      "attribute": "F4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F4-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F4-A92",
+      "attribute": "F4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F4-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F4-A97",
+      "attribute": "F4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F4-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F5-A30",
+      "attribute": "F5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F5-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F5-A70",
+      "attribute": "F5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F5-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F5-A80",
+      "attribute": "F5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F5-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F5-A92",
+      "attribute": "F5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F5-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F5-A97",
+      "attribute": "F5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F5-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F6-A30",
+      "attribute": "F6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F6-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F6-A70",
+      "attribute": "F6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F6-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F6-A80",
+      "attribute": "F6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F6-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F6-A92",
+      "attribute": "F6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F6-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F6-A97",
+      "attribute": "F6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F6-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F7-A30",
+      "attribute": "F7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F7-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F7-A70",
+      "attribute": "F7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F7-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F7-A80",
+      "attribute": "F7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F7-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F7-A92",
+      "attribute": "F7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F7-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F7-A97",
+      "attribute": "F7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "F7-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C1-A30",
+      "attribute": "C1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C1-A70",
+      "attribute": "C1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C1-A80",
+      "attribute": "C1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C1-A92",
+      "attribute": "C1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C1-A97",
+      "attribute": "C1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C2-A30",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C2-A70",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C2-A80",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C2-A92",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C2-A97",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C3-A30",
+      "attribute": "C3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C3-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C3-A70",
+      "attribute": "C3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C3-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C3-A80",
+      "attribute": "C3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C3-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C3-A92",
+      "attribute": "C3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C3-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C3-A97",
+      "attribute": "C3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C3-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C4-A30",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C4-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C4-A70",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C4-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C4-A80",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C4-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C4-A92",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C4-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C4-A97",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C4-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C5-A30",
+      "attribute": "C5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C5-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C5-A70",
+      "attribute": "C5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C5-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C5-A80",
+      "attribute": "C5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C5-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C5-A92",
+      "attribute": "C5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C5-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C5-A97",
+      "attribute": "C5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C5-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C6-A30",
+      "attribute": "C6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C6-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C6-A70",
+      "attribute": "C6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C6-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C6-A80",
+      "attribute": "C6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C6-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C6-A92",
+      "attribute": "C6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C6-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "C6-A97",
+      "attribute": "C6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "C6-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D1-A30",
+      "attribute": "D1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D1-A70",
+      "attribute": "D1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D1-A80",
+      "attribute": "D1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D1-A92",
+      "attribute": "D1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D1-A97",
+      "attribute": "D1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D2-A30",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D2-A70",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D2-A80",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D2-A92",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D2-A97",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D3-A30",
+      "attribute": "D3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D3-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D3-A70",
+      "attribute": "D3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D3-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D3-A80",
+      "attribute": "D3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D3-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D3-A92",
+      "attribute": "D3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D3-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D3-A97",
+      "attribute": "D3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D3-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D4-A30",
+      "attribute": "D4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D4-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D4-A70",
+      "attribute": "D4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D4-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D4-A80",
+      "attribute": "D4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D4-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D4-A92",
+      "attribute": "D4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D4-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D4-A97",
+      "attribute": "D4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D4-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D5-A30",
+      "attribute": "D5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D5-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D5-A70",
+      "attribute": "D5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D5-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D5-A80",
+      "attribute": "D5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D5-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D5-A92",
+      "attribute": "D5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D5-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D5-A97",
+      "attribute": "D5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D5-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D6-A30",
+      "attribute": "D6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D6-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D6-A70",
+      "attribute": "D6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D6-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D6-A80",
+      "attribute": "D6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D6-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D6-A92",
+      "attribute": "D6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D6-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D6-A97",
+      "attribute": "D6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D6-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D7-A30",
+      "attribute": "D7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D7-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D7-A70",
+      "attribute": "D7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D7-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D7-A80",
+      "attribute": "D7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D7-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D7-A92",
+      "attribute": "D7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D7-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "D7-A97",
+      "attribute": "D7",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "D7-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R1-A30",
+      "attribute": "R1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R1-A70",
+      "attribute": "R1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R1-A80",
+      "attribute": "R1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R1-A92",
+      "attribute": "R1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R1-A97",
+      "attribute": "R1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R2-A30",
+      "attribute": "R2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R2-A70",
+      "attribute": "R2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R2-A80",
+      "attribute": "R2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R2-A92",
+      "attribute": "R2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "R2-A97",
+      "attribute": "R2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "R2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A1-A30",
+      "attribute": "A1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A1-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A1-A70",
+      "attribute": "A1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A1-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A1-A80",
+      "attribute": "A1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A1-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A1-A92",
+      "attribute": "A1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A1-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A1-A97",
+      "attribute": "A1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A1-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A2-A30",
+      "attribute": "A2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A2-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A2-A70",
+      "attribute": "A2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A2-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A2-A80",
+      "attribute": "A2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A2-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A2-A92",
+      "attribute": "A2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A2-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A2-A97",
+      "attribute": "A2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A2-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A3-A30",
+      "attribute": "A3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A3-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A3-A70",
+      "attribute": "A3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A3-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A3-A80",
+      "attribute": "A3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A3-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A3-A92",
+      "attribute": "A3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A3-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A3-A97",
+      "attribute": "A3",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A3-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A4-A30",
+      "attribute": "A4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A4-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A4-A70",
+      "attribute": "A4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A4-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A4-A80",
+      "attribute": "A4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A4-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A4-A92",
+      "attribute": "A4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A4-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A4-A97",
+      "attribute": "A4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A4-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A5-A30",
+      "attribute": "A5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A5-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A5-A70",
+      "attribute": "A5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A5-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A5-A80",
+      "attribute": "A5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A5-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A5-A92",
+      "attribute": "A5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A5-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A5-A97",
+      "attribute": "A5",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A5-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A6-A30",
+      "attribute": "A6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A6-30"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A6-A70",
+      "attribute": "A6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A6-70"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A6-A80",
+      "attribute": "A6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A6-80"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A6-A92",
+      "attribute": "A6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A6-92"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "A6-A97",
+      "attribute": "A6",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "A6-97"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "M1-A30",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "M1-A70",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "M1-A80",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "M1-A92",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "M1-A97",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G01",
+      "attribute": "M1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "M1-mean"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G02",
+      "attribute": "M1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "M1-missing"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G03",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G04",
+      "attribute": "M1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "M1-mean"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G05",
+      "attribute": "M1",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "M1-extreme-authorized"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G06",
+      "attribute": "M2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "fit-M2-invariance"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G07",
+      "attribute": "S6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G08",
+      "attribute": "D7",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G09",
+      "attribute": "A4",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G10",
+      "attribute": "S3",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G11",
+      "attribute": "C5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G12",
+      "attribute": "C1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G13",
+      "attribute": "F5",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G14",
+      "attribute": "A1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G15",
+      "attribute": "C4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "no-midpoint"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G16",
+      "attribute": "D2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "expert-disagree"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G17",
+      "attribute": "S4",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "no-opportunity"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G18",
+      "attribute": "A6",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G19",
+      "attribute": "M1",
+      "coverage": "DOCUMENTARY_ONLY",
+      "testIds": [],
+      "reason": "No verified one-to-one executable mapping; requires expert review or future fixture"
+    },
+    {
+      "source": "phase-04-5-cases.json",
+      "id": "F45-G20",
+      "attribute": "C2",
+      "coverage": "PARTIAL_MECHANICAL_ANALOGUE",
+      "testIds": [
+        "extreme-block-99"
+      ],
+      "reason": "Related executed assertion; original semantic scenario not independently evaluated"
+    }
+  ]
+}
