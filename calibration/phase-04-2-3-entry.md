@@ -1,0 +1,2 @@
+# F4.2/F4.3 — Entrega conjunta autoritzada
+2026-11-28 · READY. Revisió F4.1 092453af8c1ec13b4d7878bd587c3780244a4e11; DEC-094–097. Desenvolupar S1–S6/F1–F7 i C1–C6/D1–D7 (13+13), amb definicions, fronteres, traducció causal, oportunitat, contraevidència, qualitat i incertesa, context interèpoca, casos sintètics. Preservar catàleg i 718 relacions; ancoratges numèrics F4.5, motor F4.6. Revisió conjunta amb decisions diferenciades; F4.4 pendent fins aprovació. M2 semàntica aprovada, C09 PARTIAL; G08 pendent fins contracte complet.
