@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/phase-04-5-cases.json": "42c13c90601452175199c272fe1ae791e277d86d",
+    "calibration/ATTRIBUTE_ANCHORS.md": "bebc0600470ec0613a15a6c8a36ecd8d5d1b852e"
+  },
+  "checks": {
+    "definitionChecks": "10/10",
+    "caseChecks": "6/6",
+    "arithmeticChecks": "105/105",
+    "casesSpecified": 195,
+    "casesExecuted": 0,
+    "globalCasesSpecified": 325,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A45-01",
+      "title": "Escala universal i extrems",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A45-02",
+      "title": "175 ancoratges funcionals",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A45-03",
+      "title": "Agregació M1 i separació M2",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A45-04",
+      "title": "Incertesa, casos i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Normative synthetic anchors, not empirical calibration",
+    "M1 equal weights candidate, no independent subcomponent empirical anchors; extreme gate and supplied intervals not yet executable",
+    "No actual player ratings or OVR/POT; 195 cases specified not executed as motor"
+  ],
+  "exit": "F4.5 REVIEW_REQUIRED; F4.6 PENDING until approval"
+}
