@@ -230,7 +230,68 @@
   },
   "checks": {
     "frozenVerified": 13,
-    "referentialConsistency": true
+    "referentialConsistency": true,
+    "regressionCases": 59,
+    "regressionPassed": 59,
+    "regressionProperties": 51,
+    "regressionPropertiesPassed": 51,
+    "prioritizerCases": 5,
+    "prioritizerPassed": 5,
+    "cases": 28,
+    "passed": 28,
+    "properties": 8,
+    "propertyPassed": 8,
+    "referenceLookups": 8,
+    "referenceLookupsPassed": 8,
+    "openDebts": 6
   },
-  "note": "Index only; formulas/intervals authoritative in referenced files. All frozen inputs preserved. Additional pins refer to historical closure evidence; future modifications require a new version, not silent replacement."
+  "note": "Index only; formulas/intervals authoritative in referenced files. All frozen inputs preserved. Additional pins refer to historical closure evidence; future modifications require a new version, not silent replacement.",
+  "implementation": [
+    {
+      "path": "calibration/position-assignment-contract.json",
+      "blobSha": "34fcd0a4052a9cdb31394b7e64945c8b3378e55c"
+    },
+    {
+      "path": "calibration/prototype/position-assignment.mjs",
+      "blobSha": "8d3e7cb480cfd0b4134e33a99303abdf53987151"
+    },
+    {
+      "path": "calibration/prototype/test-position-assignment.mjs",
+      "blobSha": "d72553c3343c4d7192dffeae7cb6e0f8fbbc9f05"
+    },
+    {
+      "path": "calibration/phase-02-7-results.json",
+      "blobSha": "ce9f8df2ba93bfbcaad29d957944f87dfebf19a2"
+    },
+    {
+      "path": "calibration/phase-02-7-regressions.json",
+      "blobSha": "e4fbbccc994c0ddaf9feea3e3921d89aad6244e9"
+    }
+  ],
+  "validation": [
+    {
+      "id": "C27-01",
+      "title": "Matriu mestra i precedència",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Adoptar índex versionat de fonts aprovades, jerarquia i connexions posicionals; no crear fonts competidores ni modificar fórmules."
+    },
+    {
+      "id": "C27-02",
+      "title": "Contracte de traducció i evidència dirigida",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes."
+    },
+    {
+      "id": "C27-03",
+      "title": "Doble canal, protecció i publicació",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8."
+    },
+    {
+      "id": "C27-04",
+      "title": "Proves i tancament amb deute; entrada F3",
+      "status": "PENDING_USER_APPROVAL",
+      "scope": "Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació."
+    }
+  ]
 }
