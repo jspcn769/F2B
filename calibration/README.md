@@ -77,3 +77,9 @@ A33-01–04 aprovats sense observacions (DEC-077–080). [Revisió aprovada](pha
 
 ## F3.4 · Matriu comparativa 1.0-RC1 — REVIEW_REQUIRED
 [Matriu](phase-03-4-comparison.json) · [Especificació](ARCHETYPE_COMPARISON.md) · [Auditoria](phase-03-4-audit.json) · [Revisió](phase-03-4-review.json). 75×5=375 cel·les, 10 originals preservades i 365 reconstruïdes candidates; G01 originals absents, recuperació limitada. 52 parelles contrastades (10 vectors idèntics), 221 connexions, 44 vectors diferents, 16 grups de coincidència. 9/9 i 5/5 controls estructurals. A34-01–04 pendents; F3.5 PENDING. G02 pendent; no validació empírica ni canvis de catàleg, fitxes, HTML o main.
+
+## F3.4 · Tancament aprovat 2026-11-28
+A34-01–04 aprovats DEC-081–084; G01 resolt per reconstrucció ratificada, originals absents. [Revisió](phase-03-4-review.json) · [Entrada F3.5](phase-03-5-entry.md). F3.4 CLOSED; F3.5 autoritzada.
+
+## F3.5 · Matriu d'encaix 1.0-RC1 — REVIEW_REQUIRED
+[Matriu](phase-03-5-fit.json) · [Especificació](ARCHETYPE_FIT.md) · [Auditoria](phase-03-5-audit.json) · [Revisió](phase-03-5-review.json). 75 files, 2 originals preservades, 73 reconstruïdes; 718 relacions, 35 codis, M2 exclòs. 60/30/10 candidat, mitjanes per grup, intervals i cobertura amb desconeguts. 10/10 controls estructurals i 8/8 proves aritmètiques; 52 parelles, 74 signatures, 1 coincidència completa AP-14/P-13. A35-01–04 pendents; G02 pendent de ratificació; F3.6 PENDING. No classificador, validació empírica ni modificació de catàlegs, fitxes, HTML o main.
