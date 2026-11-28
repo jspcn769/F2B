@@ -47,3 +47,6 @@ Totes les combinacions són admissibles només si viables individualment, sense 
 - V03 Combinacions i excepcions: 10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa.
 - V04 Prototip i proves: Contracte de sortida, proves sintètiques, sensibilitat i limitacions.
 F2.5 pendent d'aprovació. F2.6 no iniciada; C03 parcial fins contrast independent. Cap modificació de fitxes, catàlegs, HTML o main.
+
+## Verificació final
+Relectura del prototip, configuracions, fixtures i suite registrats a GitHub i reexecució en aïllat JavaScript: coincidència exacta dels 31 casos, 28 invariants i 9 combinacions de sensibilitat. El prototip F2.4 conserva blob 4ebe3687d291e3369a02f241c2517097ea3beb41 (sense canvis). No s'ha executat el runner Node complet en checkout.
