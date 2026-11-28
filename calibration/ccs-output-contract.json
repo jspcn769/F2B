@@ -1,0 +1,29 @@
+{
+  "version": "1.0-RC1",
+  "fields": [
+    "identity",
+    "mode",
+    "status",
+    "physical",
+    "position",
+    "attributes",
+    "archetype",
+    "ovr",
+    "pot",
+    "m2",
+    "legacy",
+    "authority",
+    "channels",
+    "issues",
+    "provenance",
+    "publication",
+    "debts"
+  ],
+  "states": [
+    "EXCLUDED",
+    "REVIEW_REQUIRED",
+    "PROVISIONAL_DOSSIER"
+  ],
+  "canonicalRating": "channels.ovr.selected / channels.pot.selected; raw motors diagnostic",
+  "publication": false
+}

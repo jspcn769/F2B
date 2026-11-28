@@ -1,0 +1,36 @@
+{
+  "version": "1.0-RC1",
+  "required": [
+    "identity",
+    "mode",
+    "physical",
+    "position"
+  ],
+  "optional": [
+    "attributes",
+    "archetype",
+    "development",
+    "expert",
+    "legacy"
+  ],
+  "identity": [
+    "name",
+    "season",
+    "teamStage",
+    "playerId",
+    "membershipId",
+    "caseId",
+    "asOf"
+  ],
+  "mode": [
+    "REAL_REVIEW",
+    "SYNTHETIC_TEST"
+  ],
+  "rules": [
+    "F2/F3 dated scoped evidence",
+    "No caller authority or precomputed outputs",
+    "F4/F5 engine contracts unchanged",
+    "Eligibility supplied by structured dossier; no automated semantic inference",
+    "Physical source required for real measurements"
+  ]
+}

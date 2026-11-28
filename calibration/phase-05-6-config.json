@@ -1,0 +1,18 @@
+{
+  "phase": "5.6",
+  "version": "1.0-RC1",
+  "status": "IMPLEMENTATION_PENDING_TESTS",
+  "readOnly": true,
+  "publication": false,
+  "sequence": [
+    "F1",
+    "F2",
+    "F4",
+    "F3",
+    "OVR",
+    "POT"
+  ],
+  "authority": "PINNED_POLICY_AND_INVENTORY",
+  "scope": "Canonical club code for membership, exact team for supplementary case",
+  "sourcePins": "phase-05-6-source-pins.json"
+}
