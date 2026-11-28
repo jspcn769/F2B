@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "sources": {
+    "calibration/phase-04-5-entry.md": "5fc06e615de02881ebd16a4ced4ed6c739ebd674",
+    "calibration/phase-04-4-review.json": "b3e05d2c91477f28dea61db818a13eb8ad696350",
+    "calibration/phase-04-2-3-review.json": "6bc6487b0c4302d741769dc44704dca0a4d28c11",
+    "calibration/phase-04-1-review.json": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-00-historical-recovery.md": "f947f1f7fd0aba64bd56eae0d3e2bc7d7c7321fb",
+    "calibration/ATTRIBUTE_CONTRACT.md": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5"
+  },
+  "bands": [
+    {
+      "id": "B0",
+      "min": 0,
+      "max": 19,
+      "label": "Residual"
+    },
+    {
+      "id": "B1",
+      "min": 20,
+      "max": 39,
+      "label": "Molt limitat"
+    },
+    {
+      "id": "B2",
+      "min": 40,
+      "max": 54,
+      "label": "Limitat"
+    },
+    {
+      "id": "B3",
+      "min": 55,
+      "max": 64,
+      "label": "Bàsic"
+    },
+    {
+      "id": "B4",
+      "min": 65,
+      "max": 74,
+      "label": "Funcional"
+    },
+    {
+      "id": "B5",
+      "min": 75,
+      "max": 84,
+      "label": "Avançat"
+    },
+    {
+      "id": "B6",
+      "min": 85,
+      "max": 89,
+      "label": "Elit"
+    },
+    {
+      "id": "B7",
+      "min": 90,
+      "max": 94,
+      "label": "Excepcional"
+    },
+    {
+      "id": "B8",
+      "min": 95,
+      "max": 98,
+      "label": "Extraordinari"
+    },
+    {
+      "id": "B9",
+      "min": 99,
+      "max": 99,
+      "label": "Referència extrema"
+    }
+  ],
+  "rows": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tocs curts imprecisos fins i tot en situacions netes"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs curts equilibrats amb espai"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i angle davant pressió ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol tirs curts difícils amb contacte i angles diversos"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i trajectòria en finestres mínimes"
+        }
+      ],
+      "construct": "Control de la trajectòria i tacte del llançament curt en proximitat, sense exigir penetració o esmaixada",
+      "qualityCriteria": "Precisió, tacte, adaptació angular i control del contacte",
+      "opportunity": "Separar recepció franca de finalització amb oposició i angle difícil",
+      "transferLimit": "Transferir calibratge de distància i orientació sota pressió; no assumir tècnica manual",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla trajectòria intermèdia en situació neta"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs intermedis preparats i equilibrats"
+        },
+        {
+          "value": 80,
+          "description": "Manté precisió amb preparació curta i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Genera i converteix separació intermèdia sota pressió diversa"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de distància i equilibri en tirs intermedis difícils"
+        }
+      ],
+      "construct": "Capacitat de convertir llançaments de mitja distància des de parada, recepció o elevació convencional",
+      "qualityCriteria": "Control de distància, estabilitat i precisió sota pressió",
+      "opportunity": "Comparar preparació, pressió, angle i qualitat d'opció; no volum de xuts",
+      "transferLimit": "Transferir control de trajectòria i resolució a distància intermèdia, no metres futbolístics a zones F2B",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S3]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Control exterior molt deficient amb espai"
+        },
+        {
+          "value": 70,
+          "description": "Tir exterior funcional en recepció franca"
+        },
+        {
+          "value": 80,
+          "description": "Rang i precisió sostinguts en recepció i alguna creació"
+        },
+        {
+          "value": 92,
+          "description": "Rang exterior excepcional amb preparació curta i oposició"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria exterior en contextos variats i exigents"
+        }
+      ],
+      "construct": "Capacitat de convertir llançaments més enllà de la línia exterior F2B",
+      "qualityCriteria": "Rang funcional, precisió i manteniment de tècnica amb oposició",
+      "opportunity": "Mostra de xuts pertinents, distingir pilota aturada, joc obert i pressió",
+      "transferLimit": "Transferir calibratge de força, precisió i estabilitat a distància; la tècnica de tres és contrafactual",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S4]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Rutina i trajectòria molt inestables sense oposició"
+        },
+        {
+          "value": 70,
+          "description": "Rutina funcional repetible en condicions estàndard"
+        },
+        {
+          "value": 80,
+          "description": "Precisió estable amb pressió situacional diversa"
+        },
+        {
+          "value": 92,
+          "description": "Control excepcional de rutina i precisió sota pressió"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de precisió i repetibilitat en execució reglada"
+        }
+      ],
+      "construct": "Execució d'un llançament estàndard sense oposició activa amb rutina repetible",
+      "qualityCriteria": "Repetibilitat i precisió de gest en condicions estandarditzades",
+      "opportunity": "Separar tipus de pilota aturada, dificultat, pressió i mostra",
+      "transferLimit": "Transferir control i consistència d'una acció tancada; penal i falta no equivalen a tir lliure",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S5]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Escull reiteradament tirs clarament desfavorables"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix opcions netes i evita tirs evidentment forçats"
+        },
+        {
+          "value": 80,
+          "description": "Pondera oposició, temps i alternatives en situacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres breus i renuncia amb criteri a tirs atractius però pobres"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari davant alternatives subtils i pressió extrema"
+        }
+      ],
+      "construct": "Qualitat de l'elecció de llançament segons espai, oposició, temps i alternatives",
+      "qualityCriteria": "Valoració de risc, temps, oposició i alternatives",
+      "opportunity": "Observar alternatives realment accessibles i instrucció tàctica",
+      "transferLimit": "Transferir decisió relativa a alternatives; no equiparar xG brut amb criteri",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=S6]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat extrema no explicada en oportunitats comparables"
+        },
+        {
+          "value": 70,
+          "description": "Manté un nivell propi bàsicament estable en finestres similars"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat del nivell propi amb diversitat contextual moderada"
+        },
+        {
+          "value": 92,
+          "description": "Variabilitat residual excepcionalment baixa sota contextos exigents"
+        },
+        {
+          "value": 97,
+          "description": "Repetibilitat extraordinària del nivell propi en mostres àmplies i diverses"
+        }
+      ],
+      "construct": "Estabilitat de l'execució ofensiva pròpia en situacions representatives repetides",
+      "qualityCriteria": "Dispersió contextualitzada, estabilitat i recuperació d'errors",
+      "opportunity": "Necessita múltiples finestres temporals comparables; separar canvis de rol i lesió",
+      "transferLimit": "Transferir repetibilitat ajustada per rol, dificultat i mostra; no punts per partit",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o angle fins i tot en penetració neta"
+        },
+        {
+          "value": 70,
+          "description": "Finalitza penetracions clares amb control"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta trajectòria i protecció sota ajuda ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol penetracions difícils amb contacte i angles canviants"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i control en penetracions molt exigents"
+        }
+      ],
+      "construct": "Finalització de penetració amb control de pilota, angle i protecció en moviment",
+      "qualityCriteria": "Control en carrera, protecció, adaptació d'angle i precisió",
+      "opportunity": "Comparar velocitat, contacte, angle, oposició i control de recepció",
+      "transferLimit": "Transferir coordinació en moviment, protecció i resolució angular; no inferir mà dominant",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls i recepció dinàmics descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Coordina esmaixada amb carrera en situació franca viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls i pilota amb trajectòries variables i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Culmina amb elevació dinàmica sota contacte i finestres exigents"
+        },
+        {
+          "value": 97,
+          "description": "Coordinació extraordinària d'impuls, recepció i culminació dinàmica"
+        }
+      ],
+      "construct": "Capacitat de culminar elevant-se en moviment i coordinant impuls, recepció i finalització",
+      "qualityCriteria": "Coordinació en cursa, control de recepció i impuls aplicat",
+      "opportunity": "Observar carrera, impuls, contacte, recepció i viabilitat física; separar falta d'ocasió",
+      "transferLimit": "Transferir impuls dinàmic i coordinació vertical; no assumir que l'alçada permet esmaixar",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F3]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls curt i control descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Culmina elevació estàtica en espai franc viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls curt i control amb contacte moderat"
+        },
+        {
+          "value": 92,
+          "description": "Culmina elevació estàtica amb espai mínim i oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de culminació elevada amb impuls curt i pressió"
+        }
+      ],
+      "construct": "Capacitat de culminar amb elevació des d'una posició establerta i poc recorregut d'impuls",
+      "qualityCriteria": "Impuls curt, estabilitat i coordinació en recepció interior",
+      "opportunity": "Separar impuls estàtic de carrera, contacte i alçada efectiva d'accés",
+      "transferLimit": "Transferir producció d'impuls curt i estabilitat en espai reduït; no inferir tècnica manual",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F4]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o base amb pressió mínima d'esquena"
+        },
+        {
+          "value": 70,
+          "description": "Conserva posició i prepara sortida amb contacte ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Protegeix, gira i conserva avantatge sota pressió diversa"
+        },
+        {
+          "value": 92,
+          "description": "Domina control i preparació de sortides davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari d'espai, base i pilota al pal baix"
+        }
+      ],
+      "construct": "Control de pilota i posició d'avantatge al pal baix sota pressió de contacte",
+      "qualityCriteria": "Protecció, equilibri, gir i conservació de l'avantatge",
+      "opportunity": "Oportunitats reals d'esquena i pressió, no només mida o rol interior",
+      "transferLimit": "Transferir ús del cos, base de suport i control sota contacte; el peu de pivot reglamentari és inferència",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F5]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No coordina extensió lateral protegida en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa ganxo protegit en situació favorable"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i extensió lateral davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Converteix ganxos amb angles i contacte exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del ganxo protegit en contextos difícils"
+        }
+      ],
+      "construct": "Capacitat contrafactual de finalitzar amb ganxo protegit lateralment des del pal baix",
+      "qualityCriteria": "Tacte, orientació lateral i protecció; incertesa tècnica alta",
+      "opportunity": "Requereix evidència funcional específica i ancoratge F4.5; sense proxy discriminant, abstenció",
+      "transferLimit": "Transferència feble: coordinació lateral i protecció només sustenten hipòtesi de gest",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F6]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla gir i separació enrere en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa suspensió enrere al pal baix amb espai favorable"
+        },
+        {
+          "value": 80,
+          "description": "Manté equilibri i trajectòria davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Crea separació i converteix sota contacte exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de gir, separació i precisió en retrocés"
+        }
+      ],
+      "construct": "Capacitat contrafactual de convertir una suspensió amb separació cap enrere des del pal baix",
+      "qualityCriteria": "Equilibri en retrocés, separació i precisió; incertesa tècnica alta",
+      "opportunity": "Cal observar mecànica funcional discriminant; no deduir de mida, gols o tir genèric",
+      "transferLimit": "Transferència feble: equilibri i precisió en separació enrere no demostren gest de bàsquet",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "source": {
+        "path": "calibration/phase-04-2-attributes.json",
+        "blob": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+        "field": "rows[id=F7]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No crea avantatge amb contacte legítim en ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Genera contacte sancionable mitjançant avantatge ofensiu clar"
+        },
+        {
+          "value": 80,
+          "description": "Atrau contacte amb protecció i canvis de ritme diversos"
+        },
+        {
+          "value": 92,
+          "description": "Força respostes tardanes legítimament sota oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria i ritme per generar faltes legítimes"
+        }
+      ],
+      "construct": "Capacitat de generar contactes reglamentàriament sancionables en accions ofensives legítimes",
+      "qualityCriteria": "Control del contacte, ritme i capacitat de forçar resposta defensiva",
+      "opportunity": "Separar faltes rebudes per rol, volum, criteri arbitral i oportunitats",
+      "transferLimit": "Transferir generació d'avantatge que obliga el rival a defensar tard; arbitratge diferent",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Lliuraments imprecisos fins i tot amb destinació clara"
+        },
+        {
+          "value": 70,
+          "description": "Passades precises en distàncies i pressió ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta força, trajectòria i moment a receptors mòbils"
+        },
+        {
+          "value": 92,
+          "description": "Executa passades complexes amb precisió sota pressió alta"
+        },
+        {
+          "value": 97,
+          "description": "Precisió extraordinària en finestres estretes i trajectòries diverses"
+        }
+      ],
+      "construct": "Precisió i control del lliurament de pilota cap al receptor o espai intencionat",
+      "qualityCriteria": "Precisió, força, temps i adaptació al receptor",
+      "opportunity": "Comparar distància, pressió, risc i moviment del receptor",
+      "transferLimit": "Transferir precisió espacial i temporal; no copiar percentatge de passades ni tècnica de peu",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control actiu amb pressió mínima"
+        },
+        {
+          "value": 70,
+          "description": "Manté control i protecció en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Manipula pilota amb seguretat sota pressió i espais reduïts"
+        },
+        {
+          "value": 92,
+          "description": "Domina control actiu i adaptació davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de pilota en espais i pressions extremes"
+        }
+      ],
+      "construct": "Control de pilota durant maneig actiu, protecció i canvis de mà/direcció contrafactuals",
+      "qualityCriteria": "Seguretat, adaptabilitat, protecció i control sota pressió",
+      "opportunity": "Separar control en espai, oposició, velocitat i risc; no només regats reeixits",
+      "transferLimit": "Transferir control dinàmic i coordinació; tècnica de bot manual no observada directament",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C3]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Progressió amb control molt lenta o inestable"
+        },
+        {
+          "value": 70,
+          "description": "Progressa a ritme funcional mantenint control"
+        },
+        {
+          "value": 80,
+          "description": "Manté ritme elevat amb control i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Progressió molt ràpida i estable sota pressió exigent"
+        },
+        {
+          "value": 97,
+          "description": "Velocitat funcional extraordinària amb control en contextos diversos"
+        }
+      ],
+      "construct": "Velocitat funcional de progressió mentre es manté el control de pilota",
+      "qualityCriteria": "Ritme amb control, estabilitat i eficiència de progressió",
+      "opportunity": "Comparar recorregut, espai, pressió i control; diferenciar acceleració sense pilota",
+      "transferLimit": "Transferir pèrdua relativa de velocitat sota control i estabilitat; no copiar km/h a nota",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C4]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tria reiteradament passades pobres entre opcions detectades"
+        },
+        {
+          "value": 70,
+          "description": "Escull receptor i moment adequats en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Gestiona risc i prioritats entre alternatives complexes"
+        },
+        {
+          "value": 92,
+          "description": "Escull opcions d'alt valor amb pressió temporal i tàctica"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari de passada entre alternatives subtils i exigents"
+        }
+      ],
+      "construct": "Qualitat de la selecció de passada entre opcions detectades i disponibles",
+      "qualityCriteria": "Adequació de risc, moment i priorització",
+      "opportunity": "Reconstruir opcions i temps disponibles, instrucció i conseqüències",
+      "transferLimit": "Transferir judici de decisió entre opcions reals; assistència final no prova criteri",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C5]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet opcions de passada evidents amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Detecta opcions accessibles i anticipa moviments simples"
+        },
+        {
+          "value": 80,
+          "description": "Detecta receptors no trivials i finestres anticipades"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres ocultes i anticipa moviments complexos"
+        },
+        {
+          "value": 97,
+          "description": "Percepció extraordinària d'opcions subtils abans que es materialitzin"
+        }
+      ],
+      "construct": "Capacitat de detectar opcions de passada i anticipar finestres abans que siguin evidents",
+      "qualityCriteria": "Amplitud perceptiva, anticipació i detecció de finestres",
+      "opportunity": "Necessita oportunitats amb alternatives visibles i no trivials; distingir visió de decisió",
+      "transferLimit": "Transferir percepció i anticipació d'espai i temps; no deduir només d'assistències",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=C6]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Falla controls inicials manejables amb poca pressió"
+        },
+        {
+          "value": 70,
+          "description": "Assegura recepcions ordinàries i prepara continuïtat"
+        },
+        {
+          "value": 80,
+          "description": "Controla serveis difícils en moviment i pressió moderada"
+        },
+        {
+          "value": 92,
+          "description": "Assegura recepcions molt exigents amb orientació funcional"
+        },
+        {
+          "value": 97,
+          "description": "Control inicial extraordinari davant trajectòries i contactes diversos"
+        }
+      ],
+      "construct": "Capacitat de rebre, assegurar i preparar la pilota per a l'acció següent",
+      "qualityCriteria": "Seguretat inicial, adaptació i continuïtat",
+      "opportunity": "Comparar qualitat de servei, pressió, angle i moviment del receptor",
+      "transferLimit": "Transferir coordinació percepció–control i preparació; no assumir literalment habilitat manual",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Cedeix espai interior fins i tot en contenció favorable"
+        },
+        {
+          "value": 70,
+          "description": "Manté posició i dificulta accés interior ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Controla espai i contacte davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega accés interior sota oposició exigent sense dependre del tap"
+        },
+        {
+          "value": 97,
+          "description": "Contenció interior extraordinària davant amenaces complexes"
+        }
+      ],
+      "construct": "Capacitat de defensar accions interiors amb posició, contacte legítim i control d'espai",
+      "qualityCriteria": "Posició, contenció, ús del cos i control de zona",
+      "opportunity": "Oportunitats de contenció interior, responsabilitat i suport de companys",
+      "transferLimit": "Transferir ocupació d'espai i contenció de proximitat; no copiar posició futbolística",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd orientació i distància en duels favorables"
+        },
+        {
+          "value": 70,
+          "description": "Conté i orienta adversaris en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta distància i recupera lateralment davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega progressió exterior sota canvis de ritme exigents"
+        },
+        {
+          "value": 97,
+          "description": "Contenció perimetral extraordinària davant amenaces diverses i difícils"
+        }
+      ],
+      "construct": "Capacitat de contenir i orientar adversari exterior sense perdre equilibri ni accés defensiu",
+      "qualityCriteria": "Distància, orientació, equilibri i contenció",
+      "opportunity": "Comparar rival, espai, ajuda disponible i responsabilitat",
+      "transferLimit": "Transferir control de distància i direcció sota amenaça; regles de contacte diferents",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D3]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions directes mal sincronitzades amb ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Recupera pilota amb intervencions legítimes en ocasions favorables"
+        },
+        {
+          "value": 80,
+          "description": "Executa recuperacions precises amb risc controlat sota pressió"
+        },
+        {
+          "value": 92,
+          "description": "Recupera directament en finestres breus davant control rival exigent"
+        },
+        {
+          "value": 97,
+          "description": "Timing i execució extraordinaris de recuperació directa legítima"
+        }
+      ],
+      "construct": "Capacitat d'executar recuperació directa de pilota mitjançant intervenció defensiva legítima",
+      "qualityCriteria": "Timing, precisió, control de risc i recuperació efectiva",
+      "opportunity": "Distingir recuperació directa, intercepció, error rival i pilota lliure",
+      "transferLimit": "Transferir timing i execució de recuperació; no sumar totes les recuperacions com robatoris",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D4]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions sobre tir descoordinades en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Sincronitza desviació legal en oportunitats favorables"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta abast i timing davant llançaments diversos"
+        },
+        {
+          "value": 92,
+          "description": "Intervé legalment sobre tirs difícils sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de sincronització i control de taps viables"
+        }
+      ],
+      "construct": "Capacitat contrafactual d'interceptar o desviar el llançament rival abans que arribi al cèrcol, legalment",
+      "qualityCriteria": "Timing, abast funcional i control de la intervenció",
+      "opportunity": "Separar bloqueig de trajectòria, duel aeri i simple altura; considerar viabilitat",
+      "transferLimit": "Transferència parcial: anticipació i sincronització defensiva; legalitat i gest manual F2B inferits",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D5]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet línies de passada detectables amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa línies accessibles i nega receptors clars"
+        },
+        {
+          "value": 80,
+          "description": "Llegeix trajectòries i moviments rivals no trivials"
+        },
+        {
+          "value": 92,
+          "description": "Nega finestres subtils abans de l'execució rival"
+        },
+        {
+          "value": 97,
+          "description": "Anticipació extraordinària de canals de passada complexos"
+        }
+      ],
+      "construct": "Capacitat de percebre i anticipar línies de passada rivals i ajustar-se per negar-les",
+      "qualityCriteria": "Anticipació, posició preventiva i lectura de trajectòries",
+      "opportunity": "Observar moviments previs i alternatives rivals, no sols resultat",
+      "transferLimit": "Transferir lectura d'intencions i espais; intercepció comptada no prova procés",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D6]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Ajudes tardanes o inadequades en situacions clares"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix ajuda necessària i retorna en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Prioritza amenaces i ajusta rotacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Llegeix i selecciona cobertures exigents sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Lectura extraordinària de desajustos i responsabilitats col·lectives"
+        }
+      ],
+      "construct": "Capacitat de reconèixer i seleccionar ajudes, cobertures i rotacions davant amenaces col·lectives",
+      "qualityCriteria": "Priorització, anticipació, timing i adaptació col·lectiva",
+      "opportunity": "Reconstruir responsabilitats, companys, amenaça i alternatives de cobertura",
+      "transferLimit": "Transferir lectura defensiva col·lectiva i responsabilitat; no confondre disciplina general amb tota la capacitat",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "source": {
+        "path": "calibration/phase-04-3-attributes.json",
+        "blob": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+        "field": "rows[id=D7]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat defensiva extrema no explicada en context comparable"
+        },
+        {
+          "value": 70,
+          "description": "Manté el nivell propi en responsabilitats ordinàries repetides"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat defensiva en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Repetibilitat excepcional del nivell propi en tasques exigents"
+        },
+        {
+          "value": 97,
+          "description": "Estabilitat extraordinària de decisions i execució defensives contextualitzades"
+        }
+      ],
+      "construct": "Estabilitat de la qualitat d'execució i decisió defensiva en situacions comparables repetides",
+      "qualityCriteria": "Variabilitat contextualitzada i manteniment de qualitat defensiva",
+      "opportunity": "Necessita mostres temporals i contextos comparables; separar lesió i canvi de funció",
+      "transferLimit": "Transferir consistència ajustada per rol, dificultat i oportunitat; no equiparar minuts amb regularitat",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=R1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd captures ofensives manejables i posició favorable"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa i assegura rebots ofensius accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Guanya posició i captura sota disputa diversa"
+        },
+        {
+          "value": 92,
+          "description": "Genera segones possessions en trajectòries i oposició exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de lectura, disputa i assegurament ofensiu"
+        }
+      ],
+      "construct": "Capacitat de recuperar i assegurar una possessió després d'un tir fallat del propi equip, mitjançant anticipació, ocupació, disputa i control",
+      "qualityCriteria": "Lectura de trajectòria, anticipació, posicionament, disputa i assegurament",
+      "opportunity": "Comparar disponibilitat real de segones pilotes, rol d'atac al rebot versus balanç, oposició, trajectòria i zona",
+      "transferLimit": "Transferir lectura de segona pilota, posicionament i disputa; no equiparar rebot futbolístic, remats de cap o duels aeris a rebots ofensius F2B",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=R2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd tancaments i captures defensives favorables"
+        },
+        {
+          "value": 70,
+          "description": "Tanca rival i assegura rebots accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Controla tancament i captura amb trajectòries diverses"
+        },
+        {
+          "value": 92,
+          "description": "Finalitza possessions rivals sota disputa exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de tancament, lectura i assegurament defensiu"
+        }
+      ],
+      "construct": "Capacitat d'acabar la possessió defensiva recuperant i assegurant la pilota després d'un tir fallat del rival",
+      "qualityCriteria": "Tancament, lectura, disputa, control i consistència davant pressió",
+      "opportunity": "Comparar responsabilitat de tancament, posició inicial, companys, trajectòria i oposició; no atribuir captures lliures a domini disputat",
+      "transferLimit": "Transferir responsabilitat de finalització defensiva i control de segones pilotes; distingir rebuig sense possessió de recuperació assegurada",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Desplaçament lineal molt limitat en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Acceleració i velocitat funcionals en recorreguts pertinents"
+        },
+        {
+          "value": 80,
+          "description": "Genera separació lineal elevada en recorreguts diversos"
+        },
+        {
+          "value": 92,
+          "description": "Acceleració i velocitat excepcionals en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de desplaçament lineal, amb subcomponents documentats"
+        }
+      ],
+      "construct": "Capacitat de desplaçament lineal ràpid sense pilota, amb acceleració i velocitat assolible en recorreguts representatius",
+      "qualityCriteria": "Acceleració, velocitat assolible i manteniment en recorregut pertinent",
+      "opportunity": "Distingir distància, superfície, sortida, fatiga, protocol i oportunitat; màxima registrada no sempre és màxima possible",
+      "transferLimit": "Transferir capacitat locomotora documentada; normalitzar unitats i protocol; no aplicar km/h a nota sense ancoratge F4.5 ni convertir velocitat futbolística en velocitat F2B exacta",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A2]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Frenada i reorientació molt limitades en tasques comparables"
+        },
+        {
+          "value": 70,
+          "description": "Canvia direcció mantenint control en tasques ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Frena i reaccelera amb equilibri sota angles diversos"
+        },
+        {
+          "value": 92,
+          "description": "Reorientació excepcional amb velocitat inicial i estímuls exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini locomotor extraordinari de frenada, ajust i reacceleració"
+        }
+      ],
+      "construct": "Capacitat de frenar, reorientar i accelerar el cos amb control i equilibri davant canvis de trajectòria",
+      "qualityCriteria": "Desacceleració, equilibri, reacceleració i control de canvis angulars",
+      "opportunity": "Comparar angles, velocitat inicial, espai, càrrega, estímul i fatiga; distingir circuit preprogramat de reacció",
+      "transferLimit": "Transferir control locomotor i reorientació; separar resposta perceptiva de capacitat física i regat de tècnica específica",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A3]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Producció o resistència de força molt limitada en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Força funcional en càrregues esportives ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Genera i resisteix força elevada en càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Força excepcional amb estabilitat davant càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Producció i resistència de força extraordinàries contextualitzades"
+        }
+      ],
+      "construct": "Capacitat física de generar i resistir força rellevant per al contacte, estabilitat i desplaçament corporal",
+      "qualityCriteria": "Força absoluta i relativa contextualitzades, estabilitat i capacitat de resistir càrrega",
+      "opportunity": "Comparar massa, postura, tipus de càrrega, contacte, oposició i tècnica; duels guanyats no són prova única",
+      "transferLimit": "Transferir capacitat de producció i resistència de força; diferenciar força relativa i absoluta, palanques i tècnica; +7 kg no implica força addicional quantificada",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A4]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Elevació vertical molt limitada en protocol pertinent"
+        },
+        {
+          "value": 70,
+          "description": "Elevació funcional en protocol documentat"
+        },
+        {
+          "value": 80,
+          "description": "Elevació elevada i repetible amb impuls pertinent"
+        },
+        {
+          "value": 92,
+          "description": "Elevació excepcional en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària d'elevació vertical documentada"
+        }
+      ],
+      "construct": "Capacitat física de produir elevació vertical del cos mitjançant impuls, independentment de la tècnica de finalització",
+      "qualityCriteria": "Magnitud d'elevació, producció d'impuls i repetibilitat sota protocol",
+      "opportunity": "Distingir salt amb carrera, sense carrera, unilateral/bilateral, superfície, fatiga i mesura d'abast",
+      "transferLimit": "Transferir capacitat d'impuls vertical; no deduir centímetres de vídeo sense escala ni confondre altura de contacte amb desplaçament vertical",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A5]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Caiguda física marcada sota càrrega intermitent moderada"
+        },
+        {
+          "value": 70,
+          "description": "Sosté càrrega ordinària i recupera funcionalment"
+        },
+        {
+          "value": 80,
+          "description": "Manté rendiment físic sota sèries i càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Tolerància i recuperació excepcionals sota càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Sosteniment extraordinari de rendiment intermitent contextualitzat"
+        }
+      ],
+      "construct": "Capacitat de sostenir i recuperar rendiment físic durant períodes d'activitat intermitent representativa",
+      "qualityCriteria": "Manteniment de rendiment, recuperació i tolerància a esforç repetit",
+      "opportunity": "Controlar ritme, rol, substitucions, minuts, intensitat, descans i estat físic; separar càrrega externa i resposta",
+      "transferLimit": "Transferir tolerància a càrrega intermitent; no igualar 90 minuts futbolístics a minuts F2B ni copiar distància total",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=A6]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet reiteradament esforços útils exigibles amb capacitat i oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Executa esforços útils exigibles en responsabilitats ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Reitera suports, retorns i esforços útils en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Esforç funcional excepcionalment recurrent sota responsabilitats exigents"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de continuïtat d'esforç útil contextualitzat"
+        }
+      ],
+      "construct": "Disposició funcional observable a executar i reiterar esforços útils exigits per la responsabilitat esportiva",
+      "qualityCriteria": "Recurrència d'esforç útil, resposta a responsabilitat i context de càrrega",
+      "opportunity": "Reconstruir instrucció, responsabilitat, oportunitat, fatiga i limitació física; no penalitzar estalvi tàctic d'energia",
+      "transferLimit": "Transferir patró d'esforç esportiu observable; no inferir motivació íntima, caràcter moral ni esforç a partir de distància sola",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "source": {
+        "path": "calibration/phase-04-4-attributes.json",
+        "blob": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+        "field": "rows[id=M1]"
+      },
+      "status": "CANDIDATE_NORMATIVE_NOT_EMPIRICAL",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Dificultat recurrent d'adaptació, resposta i coordinació observables"
+        },
+        {
+          "value": 70,
+          "description": "Ajust funcional ordinari dels tres components quan hi ha oportunitat"
+        },
+        {
+          "value": 80,
+          "description": "Adaptació, resposta i coordinació sòlides en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Domini conjunt excepcional dels tres components en situacions exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini conjunt extraordinari amb evidència específica dels tres components"
+        }
+      ],
+      "construct": "Capacitat mental i col·lectiva residual estrictament delimitada: adaptació a canvis de responsabilitat, resposta funcional a adversitat i coordinació comunicativa observable no cobertes per altres atributs",
+      "qualityCriteria": "Adaptabilitat, resposta funcional a adversitat i coordinació comunicativa; no agregar sense regla F4.5",
+      "opportunity": "Necessita situacions diverses amb responsabilitat observable; separar oportunitat de lideratge i context col·lectiu; valorar subconstructes sense fórmula anticipada",
+      "transferLimit": "Transferir adaptabilitat i coordinació funcional; no convertir reputació, capitania o èxit col·lectiu en valor mental; no usar M1 com a residu d'incertesa",
+      "extremes": {
+        "zero": "Only if construct-specific evidence supports residual/no usable capacity in viable representative conditions; never absence of evidence",
+        "ninetyNine": "Requires exceptional construct-specific contrast beyond 97 across representative contexts and admissible reference evidence; no automatic assignment"
+      },
+      "interpolation": "Ordinal expert judgment within bracket, no linear conversion of football stats; if exact integer not defensible return interval and null",
+      "individualReferences": []
+    }
+  ],
+  "m1": {
+    "components": [
+      "adaptability",
+      "adversityResponse",
+      "observableCoordination"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "status": "CANDIDATE",
+    "method": "Arithmetic mean of three equally weighted construct-specific scores; equal weights are neutral design choice, not empirical; require all three defensible point values for point output, round once half-up; intervals propagated by equal-weight bounds, unknown component [0,99], coverage fraction of documented components, no midpoint imputation; component ratings require same anchors and independent evidence, do not double count other attributes"
+  },
+  "m2": {
+    "id": "M2",
+    "name": "Potencial",
+    "status": "DEFERRED_F5",
+    "anchors": [],
+    "scale": "Legacy storage preserved; projection semantics/horizon/rating mapping F5",
+    "fitEligible": false
+  },
+  "checks": {
+    "pins": true,
+    "coverage": true,
+    "unique": true,
+    "catalog": true,
+    "bands": true,
+    "anchors": true,
+    "m2Excluded": true,
+    "trace": true,
+    "noRealLabels": true,
+    "m1weights": true
+  },
+  "limitations": "Normative synthetic anchor rubric, not empirical calibration; no real player scores or statistical conversion, M2 deferred."
+}
