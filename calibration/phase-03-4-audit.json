@@ -1,0 +1,3513 @@
+{
+  "schemaVersion": 1,
+  "phase": "3.4",
+  "status": "REVIEW_REQUIRED",
+  "matrixBlob": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+  "summary": {
+    "pairs": 52,
+    "identicalPriority": 10,
+    "distinctVectors": 44,
+    "collisionGroups": 16,
+    "rowsInCollisions": 47,
+    "originalEdges": 221,
+    "identicalOriginalEdges": 35,
+    "gradeCounts": {
+      "●": 140,
+      "◐": 91,
+      "○": 125,
+      "—": 19
+    },
+    "familyCounts": {
+      "BA": [
+        9,
+        5,
+        2,
+        0,
+        2
+      ],
+      "ES": [
+        4,
+        11,
+        2,
+        0,
+        3
+      ],
+      "AL": [
+        7,
+        9,
+        5,
+        2,
+        4
+      ],
+      "AP": [
+        4,
+        5,
+        6,
+        13,
+        7
+      ],
+      "P": [
+        3,
+        7,
+        10,
+        14,
+        6
+      ]
+    }
+  },
+  "checks": {
+    "pairs52": true,
+    "edges221": true,
+    "allPairDiscriminants": true,
+    "allCollisionMechanisms": true,
+    "counts375": true
+  },
+  "pairs": [
+    {
+      "ids": [
+        "BA-01",
+        "BA-02"
+      ],
+      "directions": [
+        {
+          "from": "BA-01",
+          "to": "BA-02",
+          "discriminant": "Dirigeix la seqüència sencera; el rival obre directament la finestra de passada."
+        }
+      ],
+      "differingDimensions": [
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-01",
+          "mechanism": "govern global de la possessió"
+        },
+        {
+          "id": "BA-02",
+          "mechanism": "creació directa per passada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-02",
+        "BA-15"
+      ],
+      "directions": [
+        {
+          "from": "BA-02",
+          "to": "BA-15",
+          "discriminant": "Obre una finestra nova; el connector prolonga una finestra existent."
+        }
+      ],
+      "differingDimensions": [
+        "D2"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-02",
+          "mechanism": "creació directa per passada"
+        },
+        {
+          "id": "BA-15",
+          "mechanism": "continuïtat de l'avantatge"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-03",
+        "BA-09"
+      ],
+      "directions": [
+        {
+          "from": "BA-03",
+          "to": "BA-09",
+          "discriminant": "Regula ritmes oposats; el motor crea principalment en camp obert."
+        }
+      ],
+      "differingDimensions": [
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-03",
+          "mechanism": "regulació temporal"
+        },
+        {
+          "id": "BA-09",
+          "mechanism": "iniciació de transició"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-04",
+        "BA-10"
+      ],
+      "directions": [
+        {
+          "from": "BA-04",
+          "to": "BA-10",
+          "discriminant": "Optimitza tota l'acció de dos; el rival usa l'acció per fabricar tir propi."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-04",
+          "mechanism": "lectura d'acció coordinada de dos"
+        },
+        {
+          "id": "BA-10",
+          "mechanism": "fabricació de tir amb bot"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-05",
+        "BA-08"
+      ],
+      "directions": [
+        {
+          "from": "BA-05",
+          "to": "BA-08",
+          "discriminant": "La descàrrega és la sortida distintiva; el rival amenaça sobretot finalitzar al cèrcol."
+        },
+        {
+          "from": "BA-08",
+          "to": "BA-05",
+          "discriminant": "Finalització pròpia central; el rival crea per descàrrega posterior a ajuda."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-05",
+          "mechanism": "penetració i descàrrega"
+        },
+        {
+          "id": "BA-08",
+          "mechanism": "ruptura amb finalització al cèrcol"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-06",
+        "BA-07"
+      ],
+      "directions": [
+        {
+          "from": "BA-06",
+          "to": "BA-07",
+          "discriminant": "Anota mantenint funció BA; l'híbrid alterna funcions BA i ES."
+        },
+        {
+          "from": "BA-07",
+          "to": "BA-06",
+          "discriminant": "Alterna papers sostinguts; el golejador anota des del paper BA."
+        }
+      ],
+      "differingDimensions": [
+        "D4",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-06",
+          "mechanism": "anotació principal des del base"
+        },
+        {
+          "id": "BA-07",
+          "mechanism": "alternança funcional BA–ES"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-09",
+        "ES-07"
+      ],
+      "directions": [
+        {
+          "from": "BA-09",
+          "to": "ES-07",
+          "discriminant": "Inicia i distribueix; l'escorta ocupa carril i resol."
+        },
+        {
+          "from": "ES-07",
+          "to": "BA-09",
+          "discriminant": "Executa com a corredor; el motor inicia i reparteix."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-09",
+          "mechanism": "iniciació de transició"
+        },
+        {
+          "id": "ES-07",
+          "mechanism": "execució de transició"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-10",
+        "BA-11"
+      ],
+      "directions": [
+        {
+          "from": "BA-10",
+          "to": "BA-11",
+          "discriminant": "Crea separació amb bot; el rival deforma la defensa per abast."
+        },
+        {
+          "from": "BA-11",
+          "to": "BA-10",
+          "discriminant": "Abast i resposta rival expliquen valor; el rival fabrica separació amb bot."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-10",
+          "mechanism": "fabricació de tir amb bot"
+        },
+        {
+          "id": "BA-11",
+          "mechanism": "deformació defensiva per abast"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-12",
+        "BA-13"
+      ],
+      "directions": [
+        {
+          "from": "BA-12",
+          "to": "BA-13",
+          "discriminant": "Prioritza posició i contenció; el rival busca recuperar possessió."
+        },
+        {
+          "from": "BA-13",
+          "to": "BA-12",
+          "discriminant": "Busca canvi de possessió; el rival nega progressió preservant posició."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "BA-12",
+          "mechanism": "contenció del manejador"
+        },
+        {
+          "id": "BA-13",
+          "mechanism": "recuperació activa sobre possessió rival"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-08",
+        "BA-14"
+      ],
+      "directions": [
+        {
+          "from": "BA-14",
+          "to": "BA-08",
+          "discriminant": "Conserva i organitza; el rival busca acabar."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-08",
+          "mechanism": "ruptura amb finalització al cèrcol"
+        },
+        {
+          "id": "BA-14",
+          "mechanism": "direcció sota contacte"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "BA-01",
+        "BA-15"
+      ],
+      "directions": [
+        {
+          "from": "BA-15",
+          "to": "BA-01",
+          "discriminant": "Conserva avantatge existent; el rival organitza la possessió des de l'inici."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "BA-01",
+          "mechanism": "govern global de la possessió"
+        },
+        {
+          "id": "BA-15",
+          "mechanism": "continuïtat de l'avantatge"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-01",
+        "ES-04"
+      ],
+      "directions": [
+        {
+          "from": "ES-01",
+          "to": "ES-04",
+          "discriminant": "Es defineix per la cadena ruptura-resolució; el duelista per la separació inicial."
+        },
+        {
+          "from": "ES-04",
+          "to": "ES-01",
+          "discriminant": "Separació inicial és el nucli; el rival es defineix també per resposta a ajuda."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-01",
+          "mechanism": "ruptura i resolució posterior"
+        },
+        {
+          "id": "ES-04",
+          "mechanism": "duel individual de conducció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-02",
+        "ES-08"
+      ],
+      "directions": [
+        {
+          "from": "ES-02",
+          "to": "ES-08",
+          "discriminant": "Selectivitat i espaiat amb baix ús; el rival sosté volum i repertori."
+        },
+        {
+          "from": "ES-08",
+          "to": "ES-02",
+          "discriminant": "Volum i repertori sostinguts; el rival espaiat selectiu."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-02",
+          "mechanism": "amenaça exterior selectiva de recepció"
+        },
+        {
+          "id": "ES-08",
+          "mechanism": "amenaça exterior de volum sostingut"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-03",
+        "ES-10"
+      ],
+      "directions": [
+        {
+          "from": "ES-03",
+          "to": "ES-10",
+          "discriminant": "Pot assumir una seqüència completa; el combinador encadena intervencions curtes."
+        },
+        {
+          "from": "ES-10",
+          "to": "ES-03",
+          "discriminant": "Intervencions curtes interdependents; el rival assumeix segona direcció."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "ES-03",
+          "mechanism": "segona iniciativa"
+        },
+        {
+          "id": "ES-10",
+          "mechanism": "combinació curta amb moviment"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-05",
+        "ES-06"
+      ],
+      "directions": [
+        {
+          "from": "ES-05",
+          "to": "ES-06",
+          "discriminant": "Valor després de rebre; el rival fabrica la recepció amb moviment."
+        },
+        {
+          "from": "ES-06",
+          "to": "ES-05",
+          "discriminant": "Crea la finestra abans de rebre; el rival la converteix després."
+        }
+      ],
+      "differingDimensions": [
+        "D1"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-05",
+          "mechanism": "resolució immediata de recepció"
+        },
+        {
+          "id": "ES-06",
+          "mechanism": "desmarcatge anticipatori"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-04",
+        "ES-09"
+      ],
+      "directions": [
+        {
+          "from": "ES-09",
+          "to": "ES-04",
+          "discriminant": "Contacte sancionable és central; el rival busca separació."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-04",
+          "mechanism": "duel individual de conducció"
+        },
+        {
+          "id": "ES-09",
+          "mechanism": "contacte defensiu favorable"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-06",
+        "ES-11"
+      ],
+      "directions": [
+        {
+          "from": "ES-11",
+          "to": "ES-06",
+          "discriminant": "Geografia baixa és distintiva; el rival caça buits en qualsevol zona."
+        }
+      ],
+      "differingDimensions": [
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-06",
+          "mechanism": "desmarcatge anticipatori"
+        },
+        {
+          "id": "ES-11",
+          "mechanism": "explotació de carril baix"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-12",
+        "ES-13"
+      ],
+      "directions": [
+        {
+          "from": "ES-12",
+          "to": "ES-13",
+          "discriminant": "Protegeix marca i recepció; el rival prioritza salt a passada."
+        },
+        {
+          "from": "ES-13",
+          "to": "ES-12",
+          "discriminant": "Recuperació per salt és central; el rival preserva negació de marca."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "ES-12",
+          "mechanism": "negació exterior sostinguda"
+        },
+        {
+          "id": "ES-13",
+          "mechanism": "anticipació de línia de passada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-06",
+        "ES-14"
+      ],
+      "directions": [
+        {
+          "from": "ES-14",
+          "to": "ES-06",
+          "discriminant": "Depèn de moviment defensiu previ; el rival pot generar finestra autònoma."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "ES-06",
+          "mechanism": "desmarcatge anticipatori"
+        },
+        {
+          "id": "ES-14",
+          "mechanism": "finalització de segona acció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "ES-03",
+        "ES-15"
+      ],
+      "directions": [
+        {
+          "from": "ES-15",
+          "to": "ES-03",
+          "discriminant": "Pluralitat a banda i banda de pista; el rival s'especialitza en segona creació."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "ES-03",
+          "mechanism": "segona iniciativa"
+        },
+        {
+          "id": "ES-15",
+          "mechanism": "pluralitat funcional sostinguda"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-01",
+        "AL-09"
+      ],
+      "directions": [
+        {
+          "from": "AL-01",
+          "to": "AL-09",
+          "discriminant": "El primer crea amenaça abans de rebre; el segon trenca amb recepció orientada."
+        }
+      ],
+      "differingDimensions": [
+        "D1"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-01",
+          "mechanism": "amenaça de profunditat"
+        },
+        {
+          "id": "AL-09",
+          "mechanism": "ruptura immediata després de recepció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-02",
+        "AL-05"
+      ],
+      "directions": [
+        {
+          "from": "AL-02",
+          "to": "AL-05",
+          "discriminant": "Progressió sostinguda en moviment versus duel físic localitzat."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-02",
+          "mechanism": "progressió amb pilota sota contacte"
+        },
+        {
+          "id": "AL-05",
+          "mechanism": "duel físic localitzat"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-03",
+        "AL-12"
+      ],
+      "directions": [
+        {
+          "from": "AL-03",
+          "to": "AL-12",
+          "discriminant": "Acabament aeri versus captura de pilota després del tir."
+        },
+        {
+          "from": "AL-12",
+          "to": "AL-03",
+          "discriminant": "Captura després de tir versus acabament aeri de passada."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-03",
+          "mechanism": "finalització aèria exterior"
+        },
+        {
+          "id": "AL-12",
+          "mechanism": "anticipació de rebot exterior"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-04",
+        "AL-14"
+      ],
+      "directions": [
+        {
+          "from": "AL-04",
+          "to": "AL-14",
+          "discriminant": "Centralitat de punts per vies diverses versus desbordament que manipula segona ajuda."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "AL-04",
+          "mechanism": "anotació multivia des de l'ala"
+        },
+        {
+          "id": "AL-14",
+          "mechanism": "desbordament amb lectura de segona ajuda"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-05",
+        "AL-13"
+      ],
+      "directions": [
+        {
+          "from": "AL-05",
+          "to": "AL-13",
+          "discriminant": "Duel ofensiu específic versus impacte físic a diverses fases."
+        },
+        {
+          "from": "AL-13",
+          "to": "AL-05",
+          "discriminant": "Contacte transversal a diverses fases versus aïllament ofensiu."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-05",
+          "mechanism": "duel físic localitzat"
+        },
+        {
+          "id": "AL-13",
+          "mechanism": "contacte multifase"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-06",
+        "ES-07"
+      ],
+      "directions": [
+        {
+          "from": "AL-06",
+          "to": "ES-07",
+          "discriminant": "L'aler amplia opcions com a corredor o enllaç; ES-07 prioritza acabar des del carril."
+        }
+      ],
+      "differingDimensions": [
+        "D1"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-06",
+          "mechanism": "ampliació de transició des de l'ala"
+        },
+        {
+          "id": "ES-07",
+          "mechanism": "execució de transició"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-07",
+        "ES-14"
+      ],
+      "directions": [
+        {
+          "from": "AL-07",
+          "to": "ES-14",
+          "discriminant": "Segona via des d'AL amb resolució flexible versus finalització de continuació des d'ES."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-07",
+          "mechanism": "atac de segona línia"
+        },
+        {
+          "id": "ES-14",
+          "mechanism": "finalització de segona acció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-08",
+        "AL-14"
+      ],
+      "directions": [
+        {
+          "from": "AL-08",
+          "to": "AL-14",
+          "discriminant": "Organitza sense exigir desbordament; el rival crea després de superar marcador."
+        },
+        {
+          "from": "AL-14",
+          "to": "AL-08",
+          "discriminant": "La ruptura individual inicia l'avantatge; el creador exterior pot organitzar sense ella."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-08",
+          "mechanism": "creació exterior des de l'ala"
+        },
+        {
+          "id": "AL-14",
+          "mechanism": "desbordament amb lectura de segona ajuda"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-02",
+        "AL-09"
+      ],
+      "directions": [
+        {
+          "from": "AL-09",
+          "to": "AL-02",
+          "discriminant": "Primer atac curt després de rebre versus progressió llarga sota contacte."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-02",
+          "mechanism": "progressió amb pilota sota contacte"
+        },
+        {
+          "id": "AL-09",
+          "mechanism": "ruptura immediata després de recepció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-10",
+        "ES-02"
+      ],
+      "directions": [
+        {
+          "from": "AL-10",
+          "to": "ES-02",
+          "discriminant": "Geometria lateral i connexió versus amenaça de tir selectiva com a nucli."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-10",
+          "mechanism": "ocupació funcional del carril exterior"
+        },
+        {
+          "id": "ES-02",
+          "mechanism": "amenaça exterior selectiva de recepció"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AL-11",
+        "AL-15"
+      ],
+      "directions": [
+        {
+          "from": "AL-11",
+          "to": "AL-15",
+          "discriminant": "Doble responsabilitat atac-defensa versus adaptació plural a diversos papers."
+        },
+        {
+          "from": "AL-15",
+          "to": "AL-11",
+          "discriminant": "Pluralitat contextual de papers versus doble responsabilitat ofensiva-defensiva específica."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AL-11",
+          "mechanism": "aportació de dos sentits"
+        },
+        {
+          "id": "AL-15",
+          "mechanism": "adaptació funcional plural"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-01",
+        "P-04"
+      ],
+      "directions": [
+        {
+          "from": "AP-01",
+          "to": "P-04",
+          "discriminant": "Mateix mecanisme físic però responsabilitat principal de quatre versus cinc."
+        }
+      ],
+      "differingDimensions": [
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-01",
+          "mechanism": "domini de contacte al quatre"
+        },
+        {
+          "id": "P-04",
+          "mechanism": "domini físic de posició com a cinc"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-02",
+        "AP-05"
+      ],
+      "directions": [
+        {
+          "from": "AP-02",
+          "to": "AP-05",
+          "discriminant": "Activitat transversal sostinguda versus arribada específica després de primera amenaça."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-02",
+          "mechanism": "activitat sostinguda de suport"
+        },
+        {
+          "id": "AP-05",
+          "mechanism": "arribada de segona onada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-03",
+        "AP-07"
+      ],
+      "directions": [
+        {
+          "from": "AP-03",
+          "to": "AP-07",
+          "discriminant": "Recuperar pilota versus negar penetració i tall."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "AP-03",
+          "mechanism": "recuperació interior anticipada"
+        },
+        {
+          "id": "AP-07",
+          "mechanism": "protecció de zona com a segon interior"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-04",
+        "AP-11"
+      ],
+      "directions": [
+        {
+          "from": "AP-04",
+          "to": "AP-11",
+          "discriminant": "Organitza diverses accions; el connector transmet un avantatge immediat després de contacte."
+        },
+        {
+          "from": "AP-11",
+          "to": "AP-04",
+          "discriminant": "Traspàs curt d'avantatge versus organització de diverses accions."
+        }
+      ],
+      "differingDimensions": [
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-04",
+          "mechanism": "organització des de pal alt"
+        },
+        {
+          "id": "AP-11",
+          "mechanism": "connexió mitjançant contacte"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-05",
+        "AP-12"
+      ],
+      "directions": [
+        {
+          "from": "AP-05",
+          "to": "AP-12",
+          "discriminant": "Moment i origen del buit versus impuls i acabament sota contacte."
+        },
+        {
+          "from": "AP-12",
+          "to": "AP-05",
+          "discriminant": "Impuls i contacte en acabament versus moment de segona arribada."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-05",
+          "mechanism": "arribada de segona onada"
+        },
+        {
+          "id": "AP-12",
+          "mechanism": "arribada de potència"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-06",
+        "P-07"
+      ],
+      "directions": [
+        {
+          "from": "AP-06",
+          "to": "P-07",
+          "discriminant": "Crear amb angle i alternatives des d'AP versus finalitzar continuació des de P."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-06",
+          "mechanism": "creació per blocatge i moviment posterior"
+        },
+        {
+          "id": "P-07",
+          "mechanism": "finalització de continuació"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-07",
+        "P-11"
+      ],
+      "directions": [
+        {
+          "from": "AP-07",
+          "to": "P-11",
+          "discriminant": "Segona barrera i ajuda des d'AP versus última barrera com a P."
+        },
+        {
+          "from": "P-11",
+          "to": "AP-07",
+          "discriminant": "Última barrera principal versus ajuda del segon interior."
+        }
+      ],
+      "differingDimensions": [
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-07",
+          "mechanism": "protecció de zona com a segon interior"
+        },
+        {
+          "id": "P-11",
+          "mechanism": "protecció primària del cèrcol"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-08",
+        "AP-14"
+      ],
+      "directions": [
+        {
+          "from": "AP-08",
+          "to": "AP-14",
+          "discriminant": "Anotació en emparellaments diversos versus espaiat exterior com a mecanisme central."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-08",
+          "mechanism": "anotació híbrida del quatre"
+        },
+        {
+          "id": "AP-14",
+          "mechanism": "espaiat exterior des del quatre"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-09",
+        "P-10"
+      ],
+      "directions": [
+        {
+          "from": "AP-09",
+          "to": "P-10",
+          "discriminant": "Rebot bilateral del quatre versus segona oportunitat ofensiva del cinc."
+        },
+        {
+          "from": "P-10",
+          "to": "AP-09",
+          "discriminant": "Segones oportunitats ofensives des de cinc versus responsabilitat bilateral del quatre."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-09",
+          "mechanism": "responsabilitat central de rebot"
+        },
+        {
+          "id": "P-10",
+          "mechanism": "rebot ofensiu com a mecanisme"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-10",
+        "P-09"
+      ],
+      "directions": [
+        {
+          "from": "AP-10",
+          "to": "P-09",
+          "discriminant": "AP principal amb trams de cinc versus P principal mòbil."
+        },
+        {
+          "from": "P-09",
+          "to": "AP-10",
+          "discriminant": "P principal mòbil versus AP que assumeix trams de cinc."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "AP-10",
+          "mechanism": "mobilitat interior i cobertura de cinc"
+        },
+        {
+          "id": "P-09",
+          "mechanism": "mobilitat del cinc fora de pintura"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-07",
+        "AP-13"
+      ],
+      "directions": [
+        {
+          "from": "AP-13",
+          "to": "AP-07",
+          "discriminant": "Adaptació entre cobertures versus protecció de zona com a segon interior."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "AP-07",
+          "mechanism": "protecció de zona com a segon interior"
+        },
+        {
+          "id": "AP-13",
+          "mechanism": "correcció de desajustos defensius"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-14",
+        "P-13"
+      ],
+      "directions": [
+        {
+          "from": "AP-14",
+          "to": "P-13",
+          "discriminant": "Desplaça defensor del quatre; P-13 treu el protector principal com a cinc."
+        },
+        {
+          "from": "P-13",
+          "to": "AP-14",
+          "discriminant": "Desplaça protector principal com a cinc versus defensor del quatre."
+        }
+      ],
+      "differingDimensions": [
+        "D1"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "AP-14",
+          "mechanism": "espaiat exterior des del quatre"
+        },
+        {
+          "id": "P-13",
+          "mechanism": "espaiat exterior del cinc"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "AP-15",
+        "P-15"
+      ],
+      "directions": [
+        {
+          "from": "AP-15",
+          "to": "P-15",
+          "discriminant": "Pluralitat des del quatre versus referència de cinc en sistemes diversos."
+        },
+        {
+          "from": "P-15",
+          "to": "AP-15",
+          "discriminant": "Pluralitat des de cinc principal versus quatre principal."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "AP-15",
+          "mechanism": "pluralitat funcional del quatre"
+        },
+        {
+          "id": "P-15",
+          "mechanism": "pluralitat funcional del cinc"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-01",
+        "P-04"
+      ],
+      "directions": [
+        {
+          "from": "P-01",
+          "to": "P-04",
+          "discriminant": "Gravetat i referència estable versus domini físic de posició i duel."
+        }
+      ],
+      "differingDimensions": [
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-01",
+          "mechanism": "ocupació interior de referència"
+        },
+        {
+          "id": "P-04",
+          "mechanism": "domini físic de posició com a cinc"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-02",
+        "P-04"
+      ],
+      "directions": [
+        {
+          "from": "P-02",
+          "to": "P-04",
+          "discriminant": "Valor central en acabament amb contacte versus guany d'espai abans de rebre."
+        },
+        {
+          "from": "P-04",
+          "to": "P-02",
+          "discriminant": "Guany d'espai previ i defensa de posició versus finalització sota contacte."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-02",
+          "mechanism": "finalització interior sota contacte"
+        },
+        {
+          "id": "P-04",
+          "mechanism": "domini físic de posició com a cinc"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-03",
+        "P-11"
+      ],
+      "directions": [
+        {
+          "from": "P-03",
+          "to": "P-11",
+          "discriminant": "Domini del punt alt ofensiu i captures versus dissuasió defensiva del cèrcol."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-03",
+          "mechanism": "verticalitat interior"
+        },
+        {
+          "id": "P-11",
+          "mechanism": "protecció primària del cèrcol"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-05",
+        "P-06"
+      ],
+      "directions": [
+        {
+          "from": "P-05",
+          "to": "P-06",
+          "discriminant": "Organització de diverses accions versus sortida immediata després d'ajuda."
+        },
+        {
+          "from": "P-06",
+          "to": "P-05",
+          "discriminant": "Passada immediata després d'avantatge versus organització de seqüències."
+        }
+      ],
+      "differingDimensions": [],
+      "status": "IDENTICAL_VECTOR_USE_MECHANISM",
+      "mechanisms": [
+        {
+          "id": "P-05",
+          "mechanism": "organització interior com a cinc"
+        },
+        {
+          "id": "P-06",
+          "mechanism": "descàrrega interior immediata"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-06",
+        "P-07"
+      ],
+      "directions": [
+        {
+          "from": "P-07",
+          "to": "P-06",
+          "discriminant": "Acaba la continuació versus descarrega la superioritat."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-06",
+          "mechanism": "descàrrega interior immediata"
+        },
+        {
+          "id": "P-07",
+          "mechanism": "finalització de continuació"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-01",
+        "P-08"
+      ],
+      "directions": [
+        {
+          "from": "P-08",
+          "to": "P-01",
+          "discriminant": "Mecanisme anotador específic d'esquena versus ocupació i diana estable."
+        }
+      ],
+      "differingDimensions": [
+        "D1",
+        "D2"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-01",
+          "mechanism": "ocupació interior de referència"
+        },
+        {
+          "id": "P-08",
+          "mechanism": "anotació d'esquena al pal baix"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-09",
+        "P-12"
+      ],
+      "directions": [
+        {
+          "from": "P-12",
+          "to": "P-09",
+          "discriminant": "Arribada primerenca al cèrcol versus mobilitat general fora de pintura."
+        }
+      ],
+      "differingDimensions": [
+        "D2",
+        "D5"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-09",
+          "mechanism": "mobilitat del cinc fora de pintura"
+        },
+        {
+          "id": "P-12",
+          "mechanism": "pressió interior en transició"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "P-11",
+        "P-14"
+      ],
+      "directions": [
+        {
+          "from": "P-14",
+          "to": "P-11",
+          "discriminant": "Conjunt de suports a dues fases versus protecció del cèrcol com a mecanisme dominant."
+        }
+      ],
+      "differingDimensions": [
+        "D1"
+      ],
+      "status": "DIFFERENT_VECTOR_NOT_PROOF",
+      "mechanisms": [
+        {
+          "id": "P-11",
+          "mechanism": "protecció primària del cèrcol"
+        },
+        {
+          "id": "P-14",
+          "mechanism": "suport estructural del quintet"
+        }
+      ]
+    }
+  ],
+  "collisions": [
+    {
+      "vector": "●◐○—○",
+      "ids": [
+        "BA-02",
+        "ES-03",
+        "ES-10"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-02",
+          "mechanism": "creació directa per passada"
+        },
+        {
+          "id": "ES-03",
+          "mechanism": "segona iniciativa"
+        },
+        {
+          "id": "ES-10",
+          "mechanism": "combinació curta amb moviment"
+        }
+      ]
+    },
+    {
+      "vector": "●○○—○",
+      "ids": [
+        "BA-03",
+        "BA-15"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-03",
+          "mechanism": "regulació temporal"
+        },
+        {
+          "id": "BA-15",
+          "mechanism": "continuïtat de l'avantatge"
+        }
+      ]
+    },
+    {
+      "vector": "●◐◐○○",
+      "ids": [
+        "BA-04",
+        "BA-05"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-04",
+          "mechanism": "lectura d'acció coordinada de dos"
+        },
+        {
+          "id": "BA-05",
+          "mechanism": "penetració i descàrrega"
+        }
+      ]
+    },
+    {
+      "vector": "◐●○○○",
+      "ids": [
+        "BA-06",
+        "ES-06",
+        "ES-14"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-06",
+          "mechanism": "anotació principal des del base"
+        },
+        {
+          "id": "ES-06",
+          "mechanism": "desmarcatge anticipatori"
+        },
+        {
+          "id": "ES-14",
+          "mechanism": "finalització de segona acció"
+        }
+      ]
+    },
+    {
+      "vector": "◐●●◐○",
+      "ids": [
+        "BA-08",
+        "ES-09",
+        "AL-05"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-08",
+          "mechanism": "ruptura amb finalització al cèrcol"
+        },
+        {
+          "id": "ES-09",
+          "mechanism": "contacte defensiu favorable"
+        },
+        {
+          "id": "AL-05",
+          "mechanism": "duel físic localitzat"
+        }
+      ]
+    },
+    {
+      "vector": "◐●◐—○",
+      "ids": [
+        "BA-10",
+        "ES-01",
+        "ES-08"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-10",
+          "mechanism": "fabricació de tir amb bot"
+        },
+        {
+          "id": "ES-01",
+          "mechanism": "ruptura i resolució posterior"
+        },
+        {
+          "id": "ES-08",
+          "mechanism": "amenaça exterior de volum sostingut"
+        }
+      ]
+    },
+    {
+      "vector": "○○◐—●",
+      "ids": [
+        "BA-12",
+        "BA-13",
+        "ES-12",
+        "ES-13"
+      ],
+      "mechanisms": [
+        {
+          "id": "BA-12",
+          "mechanism": "contenció del manejador"
+        },
+        {
+          "id": "BA-13",
+          "mechanism": "recuperació activa sobre possessió rival"
+        },
+        {
+          "id": "ES-12",
+          "mechanism": "negació exterior sostinguda"
+        },
+        {
+          "id": "ES-13",
+          "mechanism": "anticipació de línia de passada"
+        }
+      ]
+    },
+    {
+      "vector": "◐●◐◐○",
+      "ids": [
+        "ES-11",
+        "AL-01"
+      ],
+      "mechanisms": [
+        {
+          "id": "ES-11",
+          "mechanism": "explotació de carril baix"
+        },
+        {
+          "id": "AL-01",
+          "mechanism": "amenaça de profunditat"
+        }
+      ]
+    },
+    {
+      "vector": "●●◐◐○",
+      "ids": [
+        "AL-04",
+        "AL-09",
+        "AL-14"
+      ],
+      "mechanisms": [
+        {
+          "id": "AL-04",
+          "mechanism": "anotació multivia des de l'ala"
+        },
+        {
+          "id": "AL-09",
+          "mechanism": "ruptura immediata després de recepció"
+        },
+        {
+          "id": "AL-14",
+          "mechanism": "desbordament amb lectura de segona ajuda"
+        }
+      ]
+    },
+    {
+      "vector": "○○◐●●",
+      "ids": [
+        "AL-12",
+        "AP-03",
+        "AP-07",
+        "AP-09",
+        "AP-13"
+      ],
+      "mechanisms": [
+        {
+          "id": "AL-12",
+          "mechanism": "anticipació de rebot exterior"
+        },
+        {
+          "id": "AP-03",
+          "mechanism": "recuperació interior anticipada"
+        },
+        {
+          "id": "AP-07",
+          "mechanism": "protecció de zona com a segon interior"
+        },
+        {
+          "id": "AP-09",
+          "mechanism": "responsabilitat central de rebot"
+        },
+        {
+          "id": "AP-13",
+          "mechanism": "correcció de desajustos defensius"
+        }
+      ]
+    },
+    {
+      "vector": "○◐●●●",
+      "ids": [
+        "AL-13",
+        "AP-10",
+        "P-04",
+        "P-09",
+        "P-10"
+      ],
+      "mechanisms": [
+        {
+          "id": "AL-13",
+          "mechanism": "contacte multifase"
+        },
+        {
+          "id": "AP-10",
+          "mechanism": "mobilitat interior i cobertura de cinc"
+        },
+        {
+          "id": "P-04",
+          "mechanism": "domini físic de posició com a cinc"
+        },
+        {
+          "id": "P-09",
+          "mechanism": "mobilitat del cinc fora de pintura"
+        },
+        {
+          "id": "P-10",
+          "mechanism": "rebot ofensiu com a mecanisme"
+        }
+      ]
+    },
+    {
+      "vector": "●◐○●○",
+      "ids": [
+        "AP-04",
+        "P-05",
+        "P-06"
+      ],
+      "mechanisms": [
+        {
+          "id": "AP-04",
+          "mechanism": "organització des de pal alt"
+        },
+        {
+          "id": "P-05",
+          "mechanism": "organització interior com a cinc"
+        },
+        {
+          "id": "P-06",
+          "mechanism": "descàrrega interior immediata"
+        }
+      ]
+    },
+    {
+      "vector": "◐●◐●○",
+      "ids": [
+        "AP-05",
+        "P-07"
+      ],
+      "mechanisms": [
+        {
+          "id": "AP-05",
+          "mechanism": "arribada de segona onada"
+        },
+        {
+          "id": "P-07",
+          "mechanism": "finalització de continuació"
+        }
+      ]
+    },
+    {
+      "vector": "◐●●●○",
+      "ids": [
+        "AP-08",
+        "P-08"
+      ],
+      "mechanisms": [
+        {
+          "id": "AP-08",
+          "mechanism": "anotació híbrida del quatre"
+        },
+        {
+          "id": "P-08",
+          "mechanism": "anotació d'esquena al pal baix"
+        }
+      ]
+    },
+    {
+      "vector": "○●●●○",
+      "ids": [
+        "AP-12",
+        "P-02",
+        "P-12"
+      ],
+      "mechanisms": [
+        {
+          "id": "AP-12",
+          "mechanism": "arribada de potència"
+        },
+        {
+          "id": "P-02",
+          "mechanism": "finalització interior sota contacte"
+        },
+        {
+          "id": "P-12",
+          "mechanism": "pressió interior en transició"
+        }
+      ]
+    },
+    {
+      "vector": "●●◐●●",
+      "ids": [
+        "AP-15",
+        "P-15"
+      ],
+      "mechanisms": [
+        {
+          "id": "AP-15",
+          "mechanism": "pluralitat funcional del quatre"
+        },
+        {
+          "id": "P-15",
+          "mechanism": "pluralitat funcional del cinc"
+        }
+      ]
+    }
+  ],
+  "originalEdges": [
+    {
+      "from": "BA-01",
+      "to": "BA-02",
+      "distinction": "La passada és una de les seves eines; BA-02 es defineix per la creació directa amb passada.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-01",
+      "to": "BA-03",
+      "distinction": "Pot controlar el ritme; BA-03 té el rellotge i la velocitat de joc com a especialitat.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-01",
+      "to": "BA-04",
+      "distinction": "Pot usar el blocatge; BA-04 hi concentra la creació.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-01",
+      "to": "BA-15",
+      "distinction": "Ordena la primera acció; BA-15 manté un avantatge ja creat.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-02",
+      "to": "BA-01",
+      "distinction": "El resultat característic és l’ocasió creada amb una passada; BA-01 dirigeix el conjunt.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-02",
+      "to": "BA-04",
+      "distinction": "Pot generar amb qualsevol acció; BA-04 destaca pel blocatge directe.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-02",
+      "to": "BA-15",
+      "distinction": "Sovint fabrica la primera finestra; BA-15 enllaça després de la ruptura.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-03",
+      "to": "BA-01",
+      "distinction": "El domini distintiu és el temps; BA-01 dirigeix més dimensions de la possessió.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-03",
+      "to": "BA-09",
+      "distinction": "BA-09 busca que el joc obert sigui la font principal d’avantatge.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-03",
+      "to": "BA-15",
+      "distinction": "BA-03 regula el ritme global encara que el seu volum d’assistències sigui modest.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "BA-04",
+      "to": "BA-02",
+      "distinction": "La passada és una sortida d’una acció de dues persones, mentre BA-02 crea en contextos diversos.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-04",
+      "to": "BA-10",
+      "distinction": "BA-10 pot usar el blocatge com a via al seu tir; BA-04 tria entre diverses respostes.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-04",
+      "to": "BA-05",
+      "distinction": "BA-05 compromet ajudes sobretot amb la penetració.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "BA-05",
+      "to": "BA-08",
+      "distinction": "Comparteixen penetració, però BA-08 busca acabar amb més freqüència.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-05",
+      "to": "BA-02",
+      "distinction": "BA-02 obre finestres amb passada encara que no trenqui amb bot.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-05",
+      "to": "BA-10",
+      "distinction": "BA-10 explota la separació per tirar en conducció.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-06",
+      "to": "BA-07",
+      "distinction": "BA-07 alterna dirigir i jugar d’escolta; BA-06 pot anotar molt amb la mateixa funció de base.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-06",
+      "to": "BA-10",
+      "distinction": "BA-10 es defineix pel mecanisme del tir en conducció.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-06",
+      "to": "BA-08",
+      "distinction": "BA-08 concentra l’amenaça al cèrcol.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-07",
+      "to": "BA-06",
+      "distinction": "BA-06 es defineix per l’anotació liderant des del base.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-07",
+      "to": "BA-15",
+      "distinction": "BA-15 connecta però no necessita assumir direcció sostinguda.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-07",
+      "to": "BA-01",
+      "distinction": "BA-01 destaca per la direcció, encara que pugui jugar al costat d’un altre base.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-08",
+      "to": "BA-05",
+      "distinction": "BA-05 usa la penetració especialment per trobar receptors.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-08",
+      "to": "BA-06",
+      "distinction": "BA-06 reparteix la seva anotació entre més vies.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-08",
+      "to": "BA-09",
+      "distinction": "BA-09 depèn de fer mal abans que la defensa s’organitzi.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-09",
+      "to": "BA-03",
+      "distinction": "BA-03 administra ritmes diversos; BA-09 extreu avantatge del camp obert.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-09",
+      "to": "BA-08",
+      "distinction": "BA-08 continua atacant el cèrcol amb la defensa col·locada.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-09",
+      "to": "BA-13",
+      "distinction": "BA-13 destaca pel robatori; BA-09 aprofita la possessió recuperada.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-10",
+      "to": "BA-06",
+      "distinction": "BA-06 agrupa un volum de punts per vies diferents.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-10",
+      "to": "BA-11",
+      "distinction": "BA-11 crea sobretot estirant la defensa des de lluny, també sense bot.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-10",
+      "to": "BA-04",
+      "distinction": "BA-04 optimitza les respostes del blocatge sencer.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-11",
+      "to": "BA-10",
+      "distinction": "BA-10 busca separació amb el bot; BA-11 deforma la defensa per distància.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-11",
+      "to": "BA-02",
+      "distinction": "BA-02 crea per passada sense dependre d’una amenaça llunyana.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-11",
+      "to": "BA-06",
+      "distinction": "BA-06 se centra en volum anotador general.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-12",
+      "to": "BA-13",
+      "distinction": "BA-13 arrisca més per recuperar; BA-12 prioritza contenir i recuperar posició.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "BA-12",
+      "to": "BA-14",
+      "distinction": "BA-14 destaca sobretot pel contacte en la direcció ofensiva.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-12",
+      "to": "BA-01",
+      "distinction": "BA-01 contribueix principalment amb l’organització de l’atac.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-13",
+      "to": "BA-12",
+      "distinction": "BA-12 preserva la posició com a prioritat.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "BA-13",
+      "to": "BA-09",
+      "distinction": "BA-09 converteix una recuperació en ocasió, amb independència de qui recupera.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-13",
+      "to": "BA-15",
+      "distinction": "BA-15 es defineix per la continuïtat ofensiva.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-14",
+      "to": "BA-01",
+      "distinction": "BA-01 governa l’atac globalment; BA-14 obté el seu valor distintiu davant el contacte.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-14",
+      "to": "BA-08",
+      "distinction": "BA-08 cerca finalitzar; BA-14 conserva i organitza sota contacte.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-14",
+      "to": "BA-12",
+      "distinction": "BA-12 se centra en la contenció defensiva.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "BA-15",
+      "to": "BA-01",
+      "distinction": "BA-01 organitza la possessió des de l’inici.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-15",
+      "to": "BA-02",
+      "distinction": "BA-02 obre el tir amb una passada creadora, sovint abans de la ruptura.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "BA-15",
+      "to": "BA-07",
+      "distinction": "BA-07 canvia entre dues posicions funcionals; BA-15 es defineix per la connexió.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-01",
+      "to": "ES-04",
+      "distinction": "El duelista se centra en superar el primer defensor; ES-01 es defineix per resoldre també el que passa després de l’ajuda.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-01",
+      "to": "ES-03",
+      "distinction": "El segon creador prioritza sostenir la creació col·lectiva quan el focus principal queda tancat.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-01",
+      "to": "BA-06",
+      "distinction": "El base golejador assumeix de manera regular la direcció inicial del quintet.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-02",
+      "to": "ES-08",
+      "distinction": "El tirador de volum manté molts intents i un repertori més ampli de llançaments.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-02",
+      "to": "ES-05",
+      "distinction": "El finalitzador de recepció també castiga a prop del cèrcol i amb acabaments curts.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-02",
+      "to": "BA-11",
+      "distinction": "El creador de llarg abast fa servir la distància per dirigir i generar passades.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-03",
+      "to": "BA-07",
+      "distinction": "El base-escorta híbrid sosté de manera recurrent les dues funcions posicionals.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-03",
+      "to": "ES-10",
+      "distinction": "El combinador destaca per enllaçar accions curtes i moure’s després de passar.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-03",
+      "to": "ES-01",
+      "distinction": "L’anotador de desequilibri concentra més responsabilitat en la ruptura i la resolució pròpia.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-04",
+      "to": "ES-01",
+      "distinction": "El duelista es reconeix per la superació directa; ES-01 aborda la cadena completa després de la ruptura.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-04",
+      "to": "BA-10",
+      "distinction": "El creador de tir en conducció s’especialitza en suspensió i actua des del rol de base.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-04",
+      "to": "ES-09",
+      "distinction": "El creador de falta busca especialment convertir la reacció defensiva en contacte favorable.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-05",
+      "to": "ES-02",
+      "distinction": "L’especialista és sobretot exterior; ES-05 defineix què passa a partir de la recepció.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-05",
+      "to": "ES-06",
+      "distinction": "El caçador d’espais crea la finestra sobretot amb el desmarcatge.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-05",
+      "to": "ES-14",
+      "distinction": "L’anotador de continuació arriba des d’una segona acció, sovint en moviment.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-06",
+      "to": "ES-05",
+      "distinction": "ES-05 destaca en la decisió després de rebre; ES-06 guanya primer la recepció.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-06",
+      "to": "ES-11",
+      "distinction": "ES-11 es defineix per la banda baixa i la línia de fons.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-06",
+      "to": "ES-14",
+      "distinction": "ES-14 s’activa per prolongar una acció prèvia concreta.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-07",
+      "to": "BA-09",
+      "distinction": "El motor de transició inicia i reparteix; ES-07 corre i resol.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-07",
+      "to": "ES-08",
+      "distinction": "ES-08 manté volum de tir també en atac organitzat.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-07",
+      "to": "ES-11",
+      "distinction": "ES-11 concentra les rutes a la línia de fons en mitja pista.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-08",
+      "to": "ES-02",
+      "distinction": "ES-02 pot tenir gran eficàcia amb menys intents i més selectivitat.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-08",
+      "to": "ES-04",
+      "distinction": "ES-04 crea separació amb duel i bot; ES-08 també la fabrica amb rutes sense pilota.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-08",
+      "to": "BA-11",
+      "distinction": "BA-11 dirigeix i converteix l’amenaça llunyana en creació general.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-09",
+      "to": "ES-04",
+      "distinction": "El duelista busca sobretot separació.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-09",
+      "to": "ES-01",
+      "distinction": "El perfil de desequilibri fa servir la falta com una sortida més.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-09",
+      "to": "BA-08",
+      "distinction": "El rupturista de cistella amenaça el cèrcol com a base, amb contacte o sense.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "ES-10",
+      "to": "ES-03",
+      "distinction": "El segon creador pot dirigir una possessió sencera; ES-10 es defineix per les accions encadenades.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-10",
+      "to": "BA-15",
+      "distinction": "El connector de joc exerceix la continuïtat des del base; ES-10 hi afegeix desmarcatge i retorn des de l’escolta.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-10",
+      "to": "ES-05",
+      "distinction": "El finalitzador tendeix a resoldre la recepció, no a enllaçar una altra acció.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-11",
+      "to": "ES-06",
+      "distinction": "El caçador treballa buits a tot arreu; ES-11 es defineix per una geografia concreta.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-11",
+      "to": "ES-05",
+      "distinction": "El finalitzador es defineix per la decisió de recepció, independentment de la zona.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-11",
+      "to": "ES-14",
+      "distinction": "La continuació descriu una seqüència; la línia de fons descriu el carril.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-12",
+      "to": "ES-13",
+      "distinction": "ES-13 prioritza anticipar la passada i canviar la possessió.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-12",
+      "to": "BA-12",
+      "distinction": "BA-12 conté des del lloc de base i sol treballar sobre el manejador principal.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "ES-12",
+      "to": "ES-15",
+      "distinction": "ES-15 cobreix diverses funcions a banda i banda de la pista.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-13",
+      "to": "ES-12",
+      "distinction": "ES-12 protegeix la recepció i la posició; ES-13 surt quan pot recuperar.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-13",
+      "to": "BA-13",
+      "distinction": "BA-13 tendeix a atacar també el bot i les trampes sobre el portador des del lloc de base.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "ES-13",
+      "to": "ES-07",
+      "distinction": "ES-07 acaba el contraatac; ES-13 pot originar-lo amb la seva lectura.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-14",
+      "to": "ES-05",
+      "distinction": "ES-05 s’identifica per acabar després de rebre; ES-14 pel lloc que ocupa a la seqüència.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-14",
+      "to": "ES-06",
+      "distinction": "El caçador d’espais pot obrir una finestra autònoma amb el tall.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "ES-14",
+      "to": "ES-07",
+      "distinction": "ES-07 arriba en transició; ES-14 explota sobretot la continuïtat de l’acció ja iniciada.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-15",
+      "to": "ES-12",
+      "distinction": "ES-12 és sobretot la referència defensiva del perímetre.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "ES-15",
+      "to": "ES-03",
+      "distinction": "ES-03 resol principalment la segona creació.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "ES-15",
+      "to": "BA-07",
+      "distinction": "BA-07 es defineix pel canvi base–escolta; ES-15 pot cobrir més funcions sense canviar de posició principal.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-01",
+      "to": "AL-06",
+      "distinction": "Pot amenaçar profunditat en atac posicional; AL-06 explota sobretot la defensa encara en replegament.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-01",
+      "to": "AL-09",
+      "distinction": "AL-09 trenca l’alineació defensiva sobretot després de rebre.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-01",
+      "to": "ES-06",
+      "distinction": "El caçador busca buits de tota mena; AL-01 prioritza l’esquena de la defensa.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-02",
+      "to": "AL-05",
+      "distinction": "AL-05 busca un duel físic localitzat; AL-02 destaca pels metres que guanya en moviment.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-02",
+      "to": "AL-13",
+      "distinction": "AL-13 prolonga l’acció en espais curts i a les dues cistelles.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-02",
+      "to": "AL-14",
+      "distinction": "AL-14 obre la segona passada sobretot amb canvi de direcció i manipulació de l’ajuda.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-03",
+      "to": "AL-01",
+      "distinction": "AL-01 es defineix per guanyar profunditat; AL-03 per com acaba la jugada.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-03",
+      "to": "AL-12",
+      "distinction": "AL-12 salta primer per assegurar una possessió o una segona oportunitat.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-03",
+      "to": "ES-07",
+      "distinction": "L’executor acaba corrent en transició, amb acabaments tant aeris com a terra.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-04",
+      "to": "ES-01",
+      "distinction": "ES-01 posa l’accent en crear la ruptura amb pilota; AL-04 en sostenir producció per vies diverses des de l’ala.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-04",
+      "to": "AL-14",
+      "distinction": "AL-14 destaca per desbordar i explotar la resposta de la segona ajuda.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AL-04",
+      "to": "AL-15",
+      "distinction": "AL-15 es defineix per donar respostes en funcions múltiples, inclosa la defensa.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-05",
+      "to": "AL-02",
+      "distinction": "AL-02 guanya metres en progressió; AL-05 vol dominar el seu emparellament en un espai concret.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-05",
+      "to": "AL-13",
+      "distinction": "AL-13 absorbeix contacte en rebots, talls i defensa sense necessitat d’aïllament.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-05",
+      "to": "ES-04",
+      "distinction": "ES-04 sol crear separació amb el bot i el canvi de ritme per davant del contacte.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-06",
+      "to": "ES-07",
+      "distinction": "ES-07 destaca per completar el contraatac; AL-06 pot obrir-lo, estirar-lo i fer la passada intermèdia.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-06",
+      "to": "AL-01",
+      "distinction": "AL-01 amenaça l’esquena també amb el rival establert.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-06",
+      "to": "BA-09",
+      "distinction": "BA-09 acostuma a dirigir el contraatac des del primer control.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-07",
+      "to": "AL-01",
+      "distinction": "AL-01 ataca sobretot l’espai profund; AL-07 busca el buit que deixa una acció anterior.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-07",
+      "to": "ES-14",
+      "distinction": "ES-14 arriba a l’acabament en continuació; AL-07 també enllaça amb una passada o un tir en posicions d’ala.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-07",
+      "to": "AL-08",
+      "distinction": "AL-08 pot iniciar la ruptura des del perímetre.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-08",
+      "to": "AL-14",
+      "distinction": "AL-14 crea sobretot després de superar i retenir la segona ajuda; AL-08 pot crear des de la lectura abans del duel.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-08",
+      "to": "ES-03",
+      "distinction": "ES-03 assumeix la segona iniciativa com a escolta; AL-08 genera també a partir dels angles i emparellaments de l’ala.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-08",
+      "to": "BA-02",
+      "distinction": "BA-02 sol concentrar la responsabilitat de passada des del base.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-09",
+      "to": "AL-02",
+      "distinction": "AL-02 progressa sota contacte i al llarg de més espai; AL-09 se centra en travessar la primera línia ràpidament.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-09",
+      "to": "AL-14",
+      "distinction": "AL-14 busca manipular també l’ajuda que arriba després de la superació.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AL-09",
+      "to": "ES-04",
+      "distinction": "ES-04 acostuma a construir el duel des d’una posició més estàtica.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-10",
+      "to": "ES-02",
+      "distinction": "ES-02 es defineix principalment pel tir exterior, allà on aparegui.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-10",
+      "to": "AL-06",
+      "distinction": "AL-06 fa servir la banda sobretot en transició.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-10",
+      "to": "AL-08",
+      "distinction": "AL-08 pren més decisions d’iniciació; AL-10 manté útil el carril lateral.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-11",
+      "to": "ES-12",
+      "distinction": "L’escorta defensiu es defineix principalment per la marca exterior.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-11",
+      "to": "AL-15",
+      "distinction": "L’aler universal destaca per adaptar diversos papers; AL-11 per l’impacte consistent a les dues bandes.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-11",
+      "to": "AL-13",
+      "distinction": "AL-13 obté molt valor del contacte; AL-11 pot aportar amb lectura, espaiat i contenció sense buscar-lo.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-12",
+      "to": "AL-03",
+      "distinction": "AL-03 salta per acabar una possessió; AL-12 per guanyar-la o allargar-la.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-12",
+      "to": "AL-13",
+      "distinction": "AL-13 produeix amb contacte en més accions.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-12",
+      "to": "AL-06",
+      "distinction": "AL-06 aprofita el rebot ja capturat per accelerar el partit.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-13",
+      "to": "AL-05",
+      "distinction": "AL-05 castiga un duel aïllat; AL-13 sosté accions físiques sense pilota i en defensa.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-13",
+      "to": "AL-02",
+      "distinction": "AL-02 es defineix per conduir i guanyar metres.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-13",
+      "to": "AL-12",
+      "distinction": "AL-12 concentra l’aportació distintiva en recuperar o prolongar possessions amb rebot.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-14",
+      "to": "AL-08",
+      "distinction": "AL-08 pot crear amb passada i lectura sense desbordar primer.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-14",
+      "to": "AL-09",
+      "distinction": "AL-09 es defineix per la primera ruptura; AL-14 es defineix també per la resposta a qui arriba després.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AL-14",
+      "to": "ES-01",
+      "distinction": "ES-01 respon a una cadena semblant des del rol d’escolta i amb més pes de l’anotació pròpia.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-15",
+      "to": "AL-11",
+      "distinction": "AL-11 destaca per aportar consistentment als dos costats; AL-15 pel canvi de funció segons la composició del quintet.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AL-15",
+      "to": "AL-08",
+      "distinction": "AL-08 té un nucli de creació exterior específic.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AL-15",
+      "to": "ES-15",
+      "distinction": "ES-15 cobreix funcions comparables des de l’escolta; l’aler pot guanyar més tasques d’ajuda i rebot segons el seu perfil.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-01",
+      "to": "P-04",
+      "distinction": "El pivot de potència ocupa preferentment el centre com a cinc; l’AP-01 pot imposar contacte amb un altre interior a pista.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-01",
+      "to": "AP-11",
+      "distinction": "El connector fixa per facilitar una altra acció.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-02",
+      "to": "AP-05",
+      "distinction": "L’arribador destaca per la segona onada ofensiva; el motor també sosté ajudes i retorns.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-02",
+      "to": "AP-13",
+      "distinction": "La cobertura és més específica i dependent de les assignacions defensives.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-03",
+      "to": "AP-07",
+      "distinction": "El protector prioritza negar la zona sense cedir posició.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-03",
+      "to": "AP-09",
+      "distinction": "L’especialista de rebot recupera sobretot després del tir.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-03",
+      "to": "P-11",
+      "distinction": "El protector de cistella se centra en l’acabament rival.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-04",
+      "to": "P-05",
+      "distinction": "El pivot associatiu connecta des del cinc i habitualment des de més a prop del cèrcol.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-04",
+      "to": "AP-11",
+      "distinction": "El connector accelera passades curtes després del contacte, amb menys responsabilitat d’organitzar la possessió.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-05",
+      "to": "AP-02",
+      "distinction": "El motor suma activitat en més fases; AP-05 es reconeix per l’ordre de les arribades.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-05",
+      "to": "AP-12",
+      "distinction": "AP-12 guanya sobretot per impuls i força en l’acabament.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-05",
+      "to": "AL-07",
+      "distinction": "L’aler arriba des de posicions més exteriors i acostuma a combinar més sortides de perímetre.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-06",
+      "to": "P-07",
+      "distinction": "El cinc finalitzador converteix la continuació en punts més sovint; AP-06 genera i prolonga l’avantatge amb més variants.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-06",
+      "to": "AP-11",
+      "distinction": "El connector pot fixar i descarregar sense necessitat de blocatge directe.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-07",
+      "to": "P-11",
+      "distinction": "El cinc protector és l’última barrera al cèrcol; AP-07 protegeix la zona al seu costat.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-07",
+      "to": "AP-13",
+      "distinction": "El de cobertura resol més tipus d’assignació, també lluny de la pintura.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-07",
+      "to": "AP-03",
+      "distinction": "El recuperador busca la pilota amb més agressivitat.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-08",
+      "to": "AL-04",
+      "distinction": "L’aler anotador total parteix del perímetre i concentra menys possessions contra interiors.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-08",
+      "to": "AP-14",
+      "distinction": "L’interior de llarg abast es defineix per l’espaiat; AP-08 anota en més zones.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-08",
+      "to": "P-08",
+      "distinction": "El cinc de joc d’esquena té el pal baix com a via principal.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-09",
+      "to": "AL-12",
+      "distinction": "L’aler de rebot arriba principalment des de fora.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-09",
+      "to": "P-10",
+      "distinction": "P-10 concentra l’impacte en el tauler ofensiu; AP-09 sosté tots dos rebots.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-09",
+      "to": "AP-03",
+      "distinction": "AP-03 recupera sobretot abans del tir.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-10",
+      "to": "P-09",
+      "distinction": "P-09 fa la mateixa mena de mobilitat assumint el cinc com a paper principal.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-10",
+      "to": "AP-13",
+      "distinction": "AP-13 es defineix més per la lectura de cobertura que pel recorregut d’anada i tornada.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-11",
+      "to": "AP-04",
+      "distinction": "AP-04 organitza i tria accions per al conjunt; AP-11 enllaça després de fixar amb contacte.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-11",
+      "to": "P-06",
+      "distinction": "P-06 descarrega des de la responsabilitat de cinc i sovint sota pressió interior més profunda.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-11",
+      "to": "AP-01",
+      "distinction": "AP-01 pot guanyar posició per produir punts propis de manera més directa.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-12",
+      "to": "AP-05",
+      "distinction": "AP-05 destaca pel moment de la segona onada; AP-12 per l’impuls i el contacte al final.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-12",
+      "to": "P-02",
+      "distinction": "P-02 absorbeix el contacte com a cinc i també amb recepcions estàtiques.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "AP-12",
+      "to": "AP-01",
+      "distinction": "AP-01 guanya posició abans o al començament de l’acció amb més freqüència.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-13",
+      "to": "AP-07",
+      "distinction": "AP-07 se centra en protegir la pintura; AP-13 canvia la tasca dins de l’esquema.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-13",
+      "to": "AP-10",
+      "distinction": "AP-10 aporta mobilitat als dos costats; AP-13 destaca per resoldre la responsabilitat defensiva correcta.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-13",
+      "to": "P-14",
+      "distinction": "P-14 sosté accions de suport des del cinc.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-14",
+      "to": "P-13",
+      "distinction": "P-13 estira el protector principal del rival des del cinc; AP-14 acostuma a obrir el segon defensor interior.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-14",
+      "to": "AP-08",
+      "distinction": "AP-08 construeix volum de punts en més zones.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "AP-14",
+      "to": "ES-02",
+      "distinction": "L’escolta especialitzat estira una marca exterior, amb altres tasques de bloqueig i rebot.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-15",
+      "to": "P-15",
+      "distinction": "P-15 sosté la referència de cinc en contextos diversos; AP-15 canvia sobretot el paper del quatre.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "AP-15",
+      "to": "AP-04",
+      "distinction": "AP-04 té un centre de gravetat en la direcció interior.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "AP-15",
+      "to": "AP-10",
+      "distinction": "AP-10 es defineix per la mobilitat, mentre AP-15 manté valor també quan ha d’aguantar posició.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-01",
+      "to": "P-04",
+      "distinction": "P-04 destaca per desplaçar posició amb força; P-01 per fixar la zona de manera sostinguda.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-01",
+      "to": "P-08",
+      "distinction": "P-08 s’especialitza en com resol d’esquena després de rebre.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-01",
+      "to": "AP-01",
+      "distinction": "El quatre dominador comparteix feina interior amb un cinc.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-02",
+      "to": "P-04",
+      "distinction": "P-04 guanya espai principalment abans d’acabar.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-02",
+      "to": "P-03",
+      "distinction": "P-03 es defineix per la superioritat vertical.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-02",
+      "to": "AP-12",
+      "distinction": "AP-12 sol arribar a l’acció amb impuls des del quatre.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "P-03",
+      "to": "AL-03",
+      "distinction": "L’aler s’activa sovint des de fora o el costat feble; P-03 és una diana vertical central.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-03",
+      "to": "P-11",
+      "distinction": "P-11 es defineix per negar tirs a cistella, també sense saltar.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-03",
+      "to": "P-07",
+      "distinction": "P-07 treu valor de la seqüència de blocatge encara que acabi a peu pla.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-04",
+      "to": "P-02",
+      "distinction": "P-02 converteix el contacte al moment de finalitzar; P-04 guanya espai al llarg del duel.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-04",
+      "to": "AP-01",
+      "distinction": "AP-01 exerceix el domini físic al costat d’un altre cinc.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-04",
+      "to": "P-08",
+      "distinction": "P-08 usa el repertori d’esquena com a primera via, amb força o sense.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-05",
+      "to": "AP-04",
+      "distinction": "L’ala pivot organitzador acostuma a dirigir des del pal alt amb un altre cinc; P-05 manté el paper central del pivot.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "P-05",
+      "to": "P-06",
+      "distinction": "P-06 es defineix per castigar ràpidament l’ajuda després de fixar o continuar.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "P-05",
+      "to": "P-08",
+      "distinction": "P-08 prioritza resoldre d’esquena.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-06",
+      "to": "P-05",
+      "distinction": "P-05 organitza una cadena més àmplia; P-06 destaca pel moment de descarregar un cop fixada l’ajuda.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "P-06",
+      "to": "P-07",
+      "distinction": "P-07 acostuma a acabar la continuació.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-06",
+      "to": "AP-11",
+      "distinction": "L’ala pivot connector treballa més al costat d’un cinc i sovint amb contacte previ.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-07",
+      "to": "AP-06",
+      "distinction": "AP-06 genera avantatge amb blocatge i també amb obertures i passades, habitualment com a segon gran.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-07",
+      "to": "P-06",
+      "distinction": "P-06 aprofita la recepció per donar l’última passada.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-07",
+      "to": "P-03",
+      "distinction": "P-03 arriba a culminar per dalt en més situacions, amb blocatge o sense.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-08",
+      "to": "P-04",
+      "distinction": "P-04 es defineix per guanyar espai amb força en més fases del joc.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-08",
+      "to": "P-01",
+      "distinction": "P-01 fixa la zona encara que no jugui sovint d’esquena.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-08",
+      "to": "AP-08",
+      "distinction": "El quatre anotador alterna més possessions de cara i de tir de mitja distància.",
+      "sameVector": true,
+      "priority": false
+    },
+    {
+      "from": "P-09",
+      "to": "AP-10",
+      "distinction": "AP-10 és un quatre que pot cobrir el cinc per trams; P-09 té aquesta responsabilitat com a punt de partida.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "P-09",
+      "to": "P-12",
+      "distinction": "P-12 treu la major part de l’avantatge en transició.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-09",
+      "to": "P-15",
+      "distinction": "P-15 abasta també accions que depenen d’aguantar espai, protegir i distribuir.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-10",
+      "to": "AP-09",
+      "distinction": "AP-09 es defineix per cobrir els dos rebots des del quatre.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-10",
+      "to": "P-03",
+      "distinction": "P-03 domina captures altes en més contextos; P-10 prioritza preservar l’atac després del tir.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-10",
+      "to": "P-14",
+      "distinction": "P-14 pot cedir la captura per bloquejar i garantir que la pilota quedi al seu equip.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-11",
+      "to": "AP-07",
+      "distinction": "AP-07 protegeix la zona com a segon gran; P-11 té la responsabilitat final de l’anella.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-11",
+      "to": "P-03",
+      "distinction": "P-03 domina en alçada en atac i captura; P-11 redueix qualitat i volum a la cistella rival.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-11",
+      "to": "P-14",
+      "distinction": "P-14 prioritza l’estabilitat col·lectiva i els treballs de suport.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-12",
+      "to": "P-09",
+      "distinction": "P-09 aporta mobilitat també en joc posicional i en cobertures diverses.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-12",
+      "to": "AL-06",
+      "distinction": "L’aler corre sobretot carrils exteriors i pot donar la passada intermèdia.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-12",
+      "to": "P-07",
+      "distinction": "P-07 es defineix pel blocatge i la continuació, normalment en atac organitzat.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-13",
+      "to": "AP-14",
+      "distinction": "AP-14 acostuma a estirar el segon gran mentre un cinc ocupa la zona.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-13",
+      "to": "P-05",
+      "distinction": "P-05 deforma la defensa sobretot amb circulació i passada interior.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-13",
+      "to": "P-09",
+      "distinction": "P-09 obre espais amb mobilitat variada, sense dependència d’amenaça exterior.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-14",
+      "to": "P-11",
+      "distinction": "P-11 assumeix especialment la protecció final del cèrcol.",
+      "sameVector": false,
+      "priority": true
+    },
+    {
+      "from": "P-14",
+      "to": "P-10",
+      "distinction": "P-10 busca activament capturar el rebot ofensiu.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-14",
+      "to": "AP-13",
+      "distinction": "L’ala pivot de cobertura corregeix sobretot des del quatre i més lluny del cèrcol.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-15",
+      "to": "AP-15",
+      "distinction": "AP-15 adapta el paper del quatre sovint amb un altre pivot; P-15 continua sent el cinc principal.",
+      "sameVector": true,
+      "priority": true
+    },
+    {
+      "from": "P-15",
+      "to": "P-01",
+      "distinction": "P-01 té el seu centre en la fixació de zona.",
+      "sameVector": false,
+      "priority": false
+    },
+    {
+      "from": "P-15",
+      "to": "P-09",
+      "distinction": "P-09 es defineix per la mobilitat, mentre P-15 també manté utilitat quan toca aguantar posició.",
+      "sameVector": false,
+      "priority": false
+    }
+  ],
+  "limitations": "Vector equality is not archetype equality; no classifier or empirical validation. All distinctions remain subject to functional evidence."
+}
