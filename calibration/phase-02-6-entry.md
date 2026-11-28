@@ -1,5 +1,5 @@
 # CCS Fase 2.6 — Contrast independent i validació posicional
-2026-11-28 · READY. Protocol preparatori, no proves reals executades.
+2026-11-28 · REVIEW_REQUIRED_WITH_VALIDATION_DEBT. Protocol executat parcialment; no validació empírica completa.
 ## Objectiu
 Comprovar si les regles aprovades F2.1–2.5 produeixen identitats esportives raonables quan s'apliquen a evidències futbolístiques independents, sense ajustar-les a conversions preexistents. [Manifest congelat](phase-02-6-freeze.json) identifica 13 fitxers per blob SHA. Verificar-los abans de cada execució. No canviar regles ni etiquetes per aconseguir coincidències.
 ## Mostra i estrats proposats
@@ -15,3 +15,6 @@ A: 5 camps posicionals explícitament documentats a la llista conservadora DEC-0
 8. Informe final amb casos individuals, limitacions, discrepàncies i deutes; C03 es manté parcial fins contrast suficient. F2.7 consolidarà la matriu si hi ha aprovació explícita; si manca evidència, tancament amb deute només si l'usuari ho aprova. F6 Golden Dataset continua separat; F8 és el recalibratge de les 324 participacions.
 ## Entregables previstos
 Pla de contrast i mostra; expedients REAL amb fonts i evidències, prediccions congelades, comparacions separades, regressions, informe de resultats i registre de revisió. No modificar fitxes ni catàlegs; no calibrar amb conversions antigues. No afirmar independència plena ni precisió empírica si el disseny no ho permet.
+
+## Resultats de l'execució inicial
+[Informe de contrast](PHASE_02_6_CONTRAST.md) · [pla](phase-02-6-plan.json) · [expedients](phase-02-6-real-dossiers.json) · [prediccions](phase-02-6-predictions.json) · [contrast](phase-02-6-contrast.json) · [revisió](phase-02-6-review.json). 13 blobs verificats, 59/59 casos de regressió, 51/51 comprovacions. 25 expedients REAL parcials (5 A, 20 B), 55 observacions, 43/1075 selectors avaluats, 0/25 recomanacions; no precisió calculable. 25 variants sintètiques de cobertura. F2.6-B proposta de contrast dirigit, pendent de decisió. F2.6 no tancada; F2.7 PENDING. C03 parcial. DEC-045 vinculant; no canvi del cànon ni de les fitxes.
