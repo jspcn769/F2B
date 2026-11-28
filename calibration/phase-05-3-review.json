@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "phase": "5.3",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "calibration/phase-05-3-diagnostics.json": "4d3afe9b44c096a887725626b64ef15661d0274b",
+    "calibration/OVR_WEIGHTS.md": "cdbf2fc934e21d2e5d73cd1e01c4f62b61cd6d75",
+    "calibration/phase-05-3-cases.json": "a79f66abe43502303c1899c49130f81da9eced39"
+  },
+  "summary": {
+    "weights": 175,
+    "positions": 5,
+    "capacities": 35,
+    "normalizationBP": 10000,
+    "structuralChecks": "16/16",
+    "arithmeticChecks": "420/420",
+    "overlapGroups": 14,
+    "syntheticProfiles": 8,
+    "casesSpecified": 24,
+    "globalCasesSpecified": 122,
+    "semanticCasesExecuted": 0,
+    "empiricalValidation": false
+  },
+  "decisions": [
+    {
+      "id": "A53-01",
+      "title": "Matriu de 175 pesos i normalització",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A53-02",
+      "title": "Exclusió M2 de l'OVR",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A53-03",
+      "title": "Especialització, redundàncies i política posicional",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A53-04",
+      "title": "Diagnòstics, incertesa i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Normative reconstruction, no empirical fitting; exact display precision not empirical precision",
+    "All positive weights may compress specialist scores; F5.4 alternative models and F6 empirical contrast required",
+    "Diagnostic indices are not OVR; no final transformation, rounding, coverage threshold or extreme gate implemented",
+    "Group-uniform synthetic profiles do not establish equal sporting quality; non-primary indices are hypothetical, not F2 viability claims",
+    "24 semantic scenarios specified, not executed; no new individual reference ratification"
+  ],
+  "exit": "F5.3 REVIEW_REQUIRED; F5.4 PENDING; G06 MISSING until approval of reconstruction; G05/C09 PARTIAL pending M2 approval and POT policy; G07 PARTIAL; 16 debts preserved"
+}
