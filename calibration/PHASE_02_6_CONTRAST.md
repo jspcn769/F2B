@@ -53,3 +53,6 @@ D26-01 CRITICAL_VALIDATION_GAP: cobertura observada 0/25, no estimació d'encert
 4. Sortida F2.6: presentar casos amb evidència suficient i contrast independent, cobertura i denominadors reals, motius de desacord, excepcions i polivalència. No establir percentatge objectiu arbitrari d'encert amb aquesta mostra. Si l'usuari prefereix tancament amb deute, cal aprovació explícita; F2.7 ha de conservar el deute. Recomanació: completar F2.6-B abans de F2.7.
 ## Revisió
 R01 integritat/regressions i protocol de separació; R02 acceptar els resultats de l'execució parcial (no validació empírica); R03 acceptar el diagnòstic i mantenir fórmula congelada; R04 acordar continuació F2.6-B abans de tancar. Tots pendents d'aprovació. F2.6 no tancada; F2.7 PENDING. No s'han modificat conversions, catàlegs, HTML, main, ni DEC-040–057.
+
+## Tancament aprovat · 2026-11-28
+DEC-061–064: contracte de traducció funcional, investigació dirigida i doble canal aprovats; F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY. [Registre de validació](phase-02-6b-review.json) · [sis deutes oberts](phase-02-validation-debt.json) · [contracte F2.7](phase-02-7-entry.md). La validació empírica no està acreditada. Contrast independent F6/F7 abans F8; C03 continua PARTIAL. Cap canvi de fórmules, classificadors, fitxes o catàlegs.
