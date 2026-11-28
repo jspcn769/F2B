@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "phase": "4.7",
+  "version": "1.0",
+  "status": "APPROVED",
+  "date": "2026-11-28",
+  "approval": {
+    "source": "Usuari: completa definitivament la fase 4.7 i tanca la Fase 4; autorització explícita de consolidació, no validació empírica",
+    "scope": "Tancament amb deute i correcció tècnica M1 conforme a la semàntica ratificada; original congelat"
+  },
+  "deliverables": {
+    "ATTRIBUTE_SYSTEM.md": "61499375dbd1537c3e5f2221447e2dd713362551",
+    "phase-04-7-consolidation.json": "5042cd23d605e4d535b4ff89a33ec03a2cdfb8e6",
+    "phase-04-7-attribute-regressions.json": "6ad1925bdb48e9a07d67daa72b9d08514f095806",
+    "phase-04-7-position-regressions.json": "54e2c992f388810d3b0bce4310dd01ea77d92740",
+    "phase-04-7-archetype-regressions.json": "974a786d73dbc1fa6d5835e7f8cd41165ad8bba4",
+    "phase-04-7-f2-f3-regressions.json": "81bacc108084d6e6ae08c6aef0018a11e2ba58bf",
+    "phase-04-7-position-bridge.json": "4365fd07247c148ab65c8aee47b7bf61789fe10a",
+    "phase-04-7-integration.json": "ec280c07cd9beacf2bfa01f6f2b3047489a9cdcc",
+    "phase-04-7-m1-fix.json": "a09b9b3e8b19b17a1f6e9b900ff2d2ef505248b6",
+    "phase-04-7-case-traceability.json": "766fc9751dd6e34c5a81f8f035b90eeb4c74019d",
+    "phase-04-validation-debt.json": "25e63058d61736811d9649267e94b4ae41df5979",
+    "prototype/attribute-assignment-1.0.1.mjs": "27302e45c1b8208904fa884471c60cd4343f214f",
+    "prototype/test-f2-f3-f4-integration.mjs": "a0a9858a05baa362215f30c2c8139c2c108e2982"
+  },
+  "decisions": [
+    {
+      "id": "DEC-117",
+      "title": "Consolidació 36 camps i 175 ancoratges",
+      "status": "APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION"
+    },
+    {
+      "id": "DEC-118",
+      "title": "Regressions, integració i correcció tècnica M1 1.0.1",
+      "status": "APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION"
+    },
+    {
+      "id": "DEC-119",
+      "title": "Traçabilitat i 16 deutes",
+      "status": "APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION"
+    },
+    {
+      "id": "DEC-120",
+      "title": "Tancament F4 amb deute i entrada F5",
+      "status": "APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION"
+    }
+  ],
+  "summary": {
+    "regressions": "1010/1010",
+    "sensitivity": "9/9",
+    "patchRegressions": "215/215",
+    "integrationBefore": "508/567",
+    "integrationAfter": "567/567",
+    "documentaryCases": 325,
+    "partialAnalogues": 190,
+    "documentaryOnly": 135,
+    "independentSemanticExecution": 0,
+    "openDebts": 14,
+    "partialDebts": 2,
+    "nodeCLI": false,
+    "empiricalValidation": false
+  },
+  "exit": "F4.7 CLOSED_WITH_TRACKED_DEBT; F4 CLOSED_WITH_TRACKED_DEBT; F5 READY"
+}
