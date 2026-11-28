@@ -293,3 +293,10 @@ Cinc blobs verificats i preservats; 215/215 proves registrades verificades (no r
 - DEC-119 — Traçabilitat i 16 deutes: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
 - DEC-120 — Tancament F4 amb deute i entrada F5: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
 Autorització explícita: completar definitivament F4.7 i tancar F4. Correcció tècnica M1 1.0.1 adoptada, original preservat. 1010/1010 regressions, 215/215 patch, 567/567 integració corregida, 9/9 sensibilitats. 325 casos inventariats (190 analogies parcials, 135 documentals); 16 deutes (14 OPEN,2 PARTIAL). Node CLI i contrast empíric pendents. F4 CLOSED_WITH_TRACKED_DEBT; F5 READY; no publicació.
+
+## CCS · Fase 5.1 — aprovació explícita 2026-11-28
+- DEC-121 — A51-01 Inventari i autoritat per camp: APPROVED.
+- DEC-122 — A51-02 Contracte conceptual OVR/POT: APPROVED.
+- DEC-123 — A51-03 Temporalitat i disponibilitat: APPROVED.
+- DEC-124 — A51-04 Governança, conflictes i continuïtat: APPROVED.
+Tres blobs verificats i preservats. 648 camps auditats, 13 OVR DEC-016, 0 POT allowlisted, 8 flags sense decisió vinculada; 28 casos especificats no executats. Nivell representatiu temporada-etapa, tres modes de coneixement i disponibilitat sense penalització fixa ratificats conceptualment; implementació F5.4/F5.5/F7 pendent. F5.1 CLOSED; F5.2 READY. No nous ancoratges, pesos, fórmula ni sostre; 16 deutes preservats. No publicació.
