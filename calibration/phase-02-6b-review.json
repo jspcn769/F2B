@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6-B",
+  "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+  "date": "2026-11-28",
+  "scope": "Directed execution complete; independent empirical validation still not complete",
+  "userDecisions": [
+    "DEC-058",
+    "DEC-059",
+    "DEC-060"
+  ],
+  "results": {
+    "count": 9,
+    "assessedBefore": 10,
+    "assessedAfter": 25,
+    "possible": 387,
+    "primaryRecommended": 0,
+    "completeLists": 0,
+    "positiveLeader": 8,
+    "minimumReached": 4,
+    "changedLeaders": 4,
+    "reasonCounts": {
+      "AMBIGUOUS_MARGIN": 9,
+      "INSUFFICIENT_LOWER_BOUND": 5,
+      "EXCEPTIONAL_COMPETITOR": 1
+    },
+    "frozenVerified": 13
+  },
+  "comparison": {
+    "labelled": 8,
+    "beforeLeader": {
+      "matching": 3,
+      "observed": 6
+    },
+    "afterLeader": {
+      "matching": 7,
+      "observed": 7
+    },
+    "primary": {
+      "matching": 0,
+      "observed": 0
+    },
+    "ordered": {
+      "matching": 0,
+      "observed": 0
+    },
+    "coverage": {
+      "recommended": 0,
+      "total": 8
+    },
+    "unlabelled": 1,
+    "independence": "KNOWN_LABELS_DIRECTED_RETROSPECTIVE_NOT_HOLDOUT"
+  },
+  "checks": [
+    {
+      "id": "exact_readback",
+      "pass": true
+    },
+    {
+      "id": "no_new_approved_position_from_model",
+      "pass": true
+    },
+    {
+      "id": "physical_sensitivity_unchanged",
+      "pass": true
+    },
+    {
+      "id": "no_label_input",
+      "pass": true
+    },
+    {
+      "id": "priorities_real_valid_selectors",
+      "pass": true
+    },
+    {
+      "id": "synthetic_mask_behavior",
+      "pass": true
+    }
+  ],
+  "proposals": [
+    {
+      "id": "P26B-01",
+      "title": "Contracte de traducció funcional",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "P26B-02",
+      "title": "Recerca dirigida per rutes i oportunitat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "P26B-03",
+      "title": "Canals expert i certificat, sense confondre senyal i posició",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "P26B-04",
+      "title": "Tancament amb deute explícit o contrast independent addicional",
+      "status": "PENDING_USER_DECISION"
+    }
+  ],
+  "exit": "F2.6 open, F2.7 pending decision; no empirical approval inferred."
+}
