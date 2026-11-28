@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "phase": "2.6",
   "version": "0.1",
-  "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "date": "2026-11-28",
   "scope": "Initial partial real-evidence execution, not completed empirical validation",
   "regressions": {
@@ -111,32 +111,48 @@
     {
       "id": "R01",
       "title": "Integritat i regressions",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "CLOSED_UNDER_DEC_064_WITH_LIMITATIONS",
+      "note": "Administrative closure under explicit debt acceptance, not independent empirical approval"
     },
     {
       "id": "R02",
       "title": "Resultats parcials i limitacions",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "CLOSED_UNDER_DEC_064_WITH_LIMITATIONS",
+      "note": "Administrative closure under explicit debt acceptance, not independent empirical approval"
     },
     {
       "id": "R03",
       "title": "Diagnòstic de cobertura i congelació de fórmula",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "CLOSED_UNDER_DEC_064_WITH_LIMITATIONS",
+      "note": "Administrative closure under explicit debt acceptance, not independent empirical approval"
     },
     {
       "id": "R04",
       "title": "Continuació dirigida F2.6-B abans de F2.7",
-      "status": "AUTHORIZED_AND_EXECUTED_DIRECTED_RETEST"
+      "status": "AUTHORIZED_AND_EXECUTED_DIRECTED_RETEST",
+      "note": "Administrative closure under explicit debt acceptance, not independent empirical approval"
     }
   ],
-  "exit": "F2.6 remains open; F2.7 pending. No empirical approval inferred.",
+  "exit": "F2.6 CLOSED_WITH_TRACKED_DEBT; F2.7 READY.",
   "followup": {
     "file": "phase-02-6b-review.json",
-    "status": "REVIEW_REQUIRED_WITH_VALIDATION_DEBT",
+    "status": "CLOSED_WITH_TRACKED_DEBT",
     "userApprovedPositionFields": [
       "DEC-058",
       "DEC-059",
       "DEC-060"
     ]
+  },
+  "closure": {
+    "date": "2026-11-28",
+    "decisionId": "DEC-064",
+    "approvedCriteria": [
+      "DEC-061",
+      "DEC-062",
+      "DEC-063"
+    ],
+    "debtFile": "phase-02-validation-debt.json",
+    "empiricalValidation": "NOT_ESTABLISHED",
+    "frozenVerified": 13
   }
 }
