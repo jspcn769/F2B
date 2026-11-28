@@ -1,0 +1,3717 @@
+{
+  "phase": "5.3",
+  "source": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+  "execution": "V8 integer-basis-point diagnostic arithmetic; no OVR model",
+  "tests": [
+    {
+      "id": "BA-uniform-0",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "point": 0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-20",
+      "pass": true,
+      "actual": {
+        "lower": 20,
+        "upper": 20,
+        "point": 20,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-50",
+      "pass": true,
+      "actual": {
+        "lower": 50,
+        "upper": 50,
+        "point": 50,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-65",
+      "pass": true,
+      "actual": {
+        "lower": 65,
+        "upper": 65,
+        "point": 65,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-72",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 72,
+        "point": 72,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-77",
+      "pass": true,
+      "actual": {
+        "lower": 77,
+        "upper": 77,
+        "point": 77,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-82",
+      "pass": true,
+      "actual": {
+        "lower": 82,
+        "upper": 82,
+        "point": 82,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-87",
+      "pass": true,
+      "actual": {
+        "lower": 87,
+        "upper": 87,
+        "point": 87,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-92",
+      "pass": true,
+      "actual": {
+        "lower": 92,
+        "upper": 92,
+        "point": 92,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-95",
+      "pass": true,
+      "actual": {
+        "lower": 95,
+        "upper": 95,
+        "point": 95,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-96",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "point": 96,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-uniform-99",
+      "pass": true,
+      "actual": {
+        "lower": 99,
+        "upper": 99,
+        "point": 99,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-sensitivity-S1",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-missing-S1",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "BA-sensitivity-S2",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-missing-S2",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "BA-sensitivity-S3",
+      "pass": true,
+      "actual": 0.48499999999999943
+    },
+    {
+      "id": "BA-missing-S3",
+      "pass": true,
+      "actual": {
+        "lower": 66.605,
+        "upper": 71.4065,
+        "point": null,
+        "coverage": 0.9515
+      }
+    },
+    {
+      "id": "BA-sensitivity-S4",
+      "pass": true,
+      "actual": 0.19400000000000261
+    },
+    {
+      "id": "BA-missing-S4",
+      "pass": true,
+      "actual": {
+        "lower": 68.642,
+        "upper": 70.5626,
+        "point": null,
+        "coverage": 0.9806
+      }
+    },
+    {
+      "id": "BA-sensitivity-S5",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "BA-missing-S5",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "BA-sensitivity-S6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-missing-S6",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "BA-sensitivity-F1",
+      "pass": true,
+      "actual": 0.5829999999999984
+    },
+    {
+      "id": "BA-missing-F1",
+      "pass": true,
+      "actual": {
+        "lower": 65.919,
+        "upper": 71.6907,
+        "point": null,
+        "coverage": 0.9417
+      }
+    },
+    {
+      "id": "BA-sensitivity-F2",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-missing-F2",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "BA-sensitivity-F3",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "BA-missing-F3",
+      "pass": true,
+      "actual": {
+        "lower": 69.657,
+        "upper": 70.1421,
+        "point": null,
+        "coverage": 0.9951
+      }
+    },
+    {
+      "id": "BA-sensitivity-F4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-missing-F4",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "BA-sensitivity-F5",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "BA-missing-F5",
+      "pass": true,
+      "actual": {
+        "lower": 69.832,
+        "upper": 70.0696,
+        "point": null,
+        "coverage": 0.9976
+      }
+    },
+    {
+      "id": "BA-sensitivity-F6",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "BA-missing-F6",
+      "pass": true,
+      "actual": {
+        "lower": 69.832,
+        "upper": 70.0696,
+        "point": null,
+        "coverage": 0.9976
+      }
+    },
+    {
+      "id": "BA-sensitivity-F7",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-missing-F7",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "BA-sensitivity-C1",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "BA-missing-C1",
+      "pass": true,
+      "actual": {
+        "lower": 65.583,
+        "upper": 71.8299,
+        "point": null,
+        "coverage": 0.9369
+      }
+    },
+    {
+      "id": "BA-sensitivity-C2",
+      "pass": true,
+      "actual": 0.6800000000000068
+    },
+    {
+      "id": "BA-missing-C2",
+      "pass": true,
+      "actual": {
+        "lower": 65.24,
+        "upper": 71.972,
+        "point": null,
+        "coverage": 0.932
+      }
+    },
+    {
+      "id": "BA-sensitivity-C3",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-missing-C3",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "BA-sensitivity-C4",
+      "pass": true,
+      "actual": 0.6800000000000068
+    },
+    {
+      "id": "BA-missing-C4",
+      "pass": true,
+      "actual": {
+        "lower": 65.24,
+        "upper": 71.972,
+        "point": null,
+        "coverage": 0.932
+      }
+    },
+    {
+      "id": "BA-sensitivity-C5",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "BA-missing-C5",
+      "pass": true,
+      "actual": {
+        "lower": 65.583,
+        "upper": 71.8299,
+        "point": null,
+        "coverage": 0.9369
+      }
+    },
+    {
+      "id": "BA-sensitivity-C6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-missing-C6",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "BA-sensitivity-D1",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-missing-D1",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "BA-sensitivity-D2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "BA-missing-D2",
+      "pass": true,
+      "actual": {
+        "lower": 66.262,
+        "upper": 71.5486,
+        "point": null,
+        "coverage": 0.9466
+      }
+    },
+    {
+      "id": "BA-sensitivity-D3",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-missing-D3",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "BA-sensitivity-D4",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "BA-missing-D4",
+      "pass": true,
+      "actual": {
+        "lower": 69.657,
+        "upper": 70.1421,
+        "point": null,
+        "coverage": 0.9951
+      }
+    },
+    {
+      "id": "BA-sensitivity-D5",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-missing-D5",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "BA-sensitivity-D6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "BA-missing-D6",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "BA-sensitivity-D7",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-missing-D7",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "BA-sensitivity-R1",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "BA-missing-R1",
+      "pass": true,
+      "actual": {
+        "lower": 69.489,
+        "upper": 70.2117,
+        "point": null,
+        "coverage": 0.9927
+      }
+    },
+    {
+      "id": "BA-sensitivity-R2",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "BA-missing-R2",
+      "pass": true,
+      "actual": {
+        "lower": 69.153,
+        "upper": 70.3509,
+        "point": null,
+        "coverage": 0.9879
+      }
+    },
+    {
+      "id": "BA-sensitivity-A1",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-missing-A1",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "BA-sensitivity-A2",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "BA-missing-A2",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "BA-sensitivity-A3",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "BA-missing-A3",
+      "pass": true,
+      "actual": {
+        "lower": 69.153,
+        "upper": 70.3509,
+        "point": null,
+        "coverage": 0.9879
+      }
+    },
+    {
+      "id": "BA-sensitivity-A4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "BA-missing-A4",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "BA-sensitivity-A5",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "BA-missing-A5",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "BA-sensitivity-A6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "BA-missing-A6",
+      "pass": true,
+      "actual": {
+        "lower": 68.81,
+        "upper": 70.493,
+        "point": null,
+        "coverage": 0.983
+      }
+    },
+    {
+      "id": "BA-sensitivity-M1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "BA-missing-M1",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "BA-M2",
+      "pass": true,
+      "actual": {
+        "lower": 80,
+        "upper": 80,
+        "point": 80,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "BA-unknown",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 99,
+        "point": null,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "ES-uniform-0",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "point": 0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-20",
+      "pass": true,
+      "actual": {
+        "lower": 20,
+        "upper": 20,
+        "point": 20,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-50",
+      "pass": true,
+      "actual": {
+        "lower": 50,
+        "upper": 50,
+        "point": 50,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-65",
+      "pass": true,
+      "actual": {
+        "lower": 65,
+        "upper": 65,
+        "point": 65,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-72",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 72,
+        "point": 72,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-77",
+      "pass": true,
+      "actual": {
+        "lower": 77,
+        "upper": 77,
+        "point": 77,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-82",
+      "pass": true,
+      "actual": {
+        "lower": 82,
+        "upper": 82,
+        "point": 82,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-87",
+      "pass": true,
+      "actual": {
+        "lower": 87,
+        "upper": 87,
+        "point": 87,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-92",
+      "pass": true,
+      "actual": {
+        "lower": 92,
+        "upper": 92,
+        "point": 92,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-95",
+      "pass": true,
+      "actual": {
+        "lower": 95,
+        "upper": 95,
+        "point": 95,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-96",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "point": 96,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-uniform-99",
+      "pass": true,
+      "actual": {
+        "lower": 99,
+        "upper": 99,
+        "point": 99,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-sensitivity-S1",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-missing-S1",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "ES-sensitivity-S2",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-missing-S2",
+      "pass": true,
+      "actual": {
+        "lower": 66.941,
+        "upper": 71.2673,
+        "point": null,
+        "coverage": 0.9563
+      }
+    },
+    {
+      "id": "ES-sensitivity-S3",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "ES-missing-S3",
+      "pass": true,
+      "actual": {
+        "lower": 65.583,
+        "upper": 71.8299,
+        "point": null,
+        "coverage": 0.9369
+      }
+    },
+    {
+      "id": "ES-sensitivity-S4",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "ES-missing-S4",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "ES-sensitivity-S5",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-missing-S5",
+      "pass": true,
+      "actual": {
+        "lower": 66.941,
+        "upper": 71.2673,
+        "point": null,
+        "coverage": 0.9563
+      }
+    },
+    {
+      "id": "ES-sensitivity-S6",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-missing-S6",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "ES-sensitivity-F1",
+      "pass": true,
+      "actual": 0.6310000000000002
+    },
+    {
+      "id": "ES-missing-F1",
+      "pass": true,
+      "actual": {
+        "lower": 65.583,
+        "upper": 71.8299,
+        "point": null,
+        "coverage": 0.9369
+      }
+    },
+    {
+      "id": "ES-sensitivity-F2",
+      "pass": true,
+      "actual": 0.19400000000000261
+    },
+    {
+      "id": "ES-missing-F2",
+      "pass": true,
+      "actual": {
+        "lower": 68.642,
+        "upper": 70.5626,
+        "point": null,
+        "coverage": 0.9806
+      }
+    },
+    {
+      "id": "ES-sensitivity-F3",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "ES-missing-F3",
+      "pass": true,
+      "actual": {
+        "lower": 69.489,
+        "upper": 70.2117,
+        "point": null,
+        "coverage": 0.9927
+      }
+    },
+    {
+      "id": "ES-sensitivity-F4",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "ES-missing-F4",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "ES-sensitivity-F5",
+      "pass": true,
+      "actual": 0.02400000000000091
+    },
+    {
+      "id": "ES-missing-F5",
+      "pass": true,
+      "actual": {
+        "lower": 69.832,
+        "upper": 70.0696,
+        "point": null,
+        "coverage": 0.9976
+      }
+    },
+    {
+      "id": "ES-sensitivity-F6",
+      "pass": true,
+      "actual": 0.049000000000006594
+    },
+    {
+      "id": "ES-missing-F6",
+      "pass": true,
+      "actual": {
+        "lower": 69.657,
+        "upper": 70.1421,
+        "point": null,
+        "coverage": 0.9951
+      }
+    },
+    {
+      "id": "ES-sensitivity-F7",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-missing-F7",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "ES-sensitivity-C1",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-missing-C1",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "ES-sensitivity-C2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "ES-missing-C2",
+      "pass": true,
+      "actual": {
+        "lower": 66.262,
+        "upper": 71.5486,
+        "point": null,
+        "coverage": 0.9466
+      }
+    },
+    {
+      "id": "ES-sensitivity-C3",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-missing-C3",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "ES-sensitivity-C4",
+      "pass": true,
+      "actual": 0.4369999999999976
+    },
+    {
+      "id": "ES-missing-C4",
+      "pass": true,
+      "actual": {
+        "lower": 66.941,
+        "upper": 71.2673,
+        "point": null,
+        "coverage": 0.9563
+      }
+    },
+    {
+      "id": "ES-sensitivity-C5",
+      "pass": true,
+      "actual": 0.3400000000000034
+    },
+    {
+      "id": "ES-missing-C5",
+      "pass": true,
+      "actual": {
+        "lower": 67.62,
+        "upper": 70.986,
+        "point": null,
+        "coverage": 0.966
+      }
+    },
+    {
+      "id": "ES-sensitivity-C6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-C6",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-sensitivity-D1",
+      "pass": true,
+      "actual": 0.12099999999999511
+    },
+    {
+      "id": "ES-missing-D1",
+      "pass": true,
+      "actual": {
+        "lower": 69.153,
+        "upper": 70.3509,
+        "point": null,
+        "coverage": 0.9879
+      }
+    },
+    {
+      "id": "ES-sensitivity-D2",
+      "pass": true,
+      "actual": 0.534000000000006
+    },
+    {
+      "id": "ES-missing-D2",
+      "pass": true,
+      "actual": {
+        "lower": 66.262,
+        "upper": 71.5486,
+        "point": null,
+        "coverage": 0.9466
+      }
+    },
+    {
+      "id": "ES-sensitivity-D3",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-D3",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-sensitivity-D4",
+      "pass": true,
+      "actual": 0.07299999999999329
+    },
+    {
+      "id": "ES-missing-D4",
+      "pass": true,
+      "actual": {
+        "lower": 69.489,
+        "upper": 70.2117,
+        "point": null,
+        "coverage": 0.9927
+      }
+    },
+    {
+      "id": "ES-sensitivity-D5",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-D5",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-sensitivity-D6",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-D6",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-sensitivity-D7",
+      "pass": true,
+      "actual": 0.242999999999995
+    },
+    {
+      "id": "ES-missing-D7",
+      "pass": true,
+      "actual": {
+        "lower": 68.299,
+        "upper": 70.7047,
+        "point": null,
+        "coverage": 0.9757
+      }
+    },
+    {
+      "id": "ES-sensitivity-R1",
+      "pass": true,
+      "actual": 0.0969999999999942
+    },
+    {
+      "id": "ES-missing-R1",
+      "pass": true,
+      "actual": {
+        "lower": 69.321,
+        "upper": 70.2813,
+        "point": null,
+        "coverage": 0.9903
+      }
+    },
+    {
+      "id": "ES-sensitivity-R2",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-missing-R2",
+      "pass": true,
+      "actual": {
+        "lower": 68.978,
+        "upper": 70.4234,
+        "point": null,
+        "coverage": 0.9854
+      }
+    },
+    {
+      "id": "ES-sensitivity-A1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-A1",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-sensitivity-A2",
+      "pass": true,
+      "actual": 0.38800000000000523
+    },
+    {
+      "id": "ES-missing-A2",
+      "pass": true,
+      "actual": {
+        "lower": 67.284,
+        "upper": 71.1252,
+        "point": null,
+        "coverage": 0.9612
+      }
+    },
+    {
+      "id": "ES-sensitivity-A3",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-missing-A3",
+      "pass": true,
+      "actual": {
+        "lower": 68.978,
+        "upper": 70.4234,
+        "point": null,
+        "coverage": 0.9854
+      }
+    },
+    {
+      "id": "ES-sensitivity-A4",
+      "pass": true,
+      "actual": 0.1460000000000008
+    },
+    {
+      "id": "ES-missing-A4",
+      "pass": true,
+      "actual": {
+        "lower": 68.978,
+        "upper": 70.4234,
+        "point": null,
+        "coverage": 0.9854
+      }
+    },
+    {
+      "id": "ES-sensitivity-A5",
+      "pass": true,
+      "actual": 0.2189999999999941
+    },
+    {
+      "id": "ES-missing-A5",
+      "pass": true,
+      "actual": {
+        "lower": 68.467,
+        "upper": 70.6351,
+        "point": null,
+        "coverage": 0.9781
+      }
+    },
+    {
+      "id": "ES-sensitivity-A6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "ES-missing-A6",
+      "pass": true,
+      "actual": {
+        "lower": 68.81,
+        "upper": 70.493,
+        "point": null,
+        "coverage": 0.983
+      }
+    },
+    {
+      "id": "ES-sensitivity-M1",
+      "pass": true,
+      "actual": 0.2909999999999968
+    },
+    {
+      "id": "ES-missing-M1",
+      "pass": true,
+      "actual": {
+        "lower": 67.963,
+        "upper": 70.8439,
+        "point": null,
+        "coverage": 0.9709
+      }
+    },
+    {
+      "id": "ES-M2",
+      "pass": true,
+      "actual": {
+        "lower": 80,
+        "upper": 80,
+        "point": 80,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "ES-unknown",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 99,
+        "point": null,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "AL-uniform-0",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "point": 0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-20",
+      "pass": true,
+      "actual": {
+        "lower": 20,
+        "upper": 20,
+        "point": 20,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-50",
+      "pass": true,
+      "actual": {
+        "lower": 50,
+        "upper": 50,
+        "point": 50,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-65",
+      "pass": true,
+      "actual": {
+        "lower": 65,
+        "upper": 65,
+        "point": 65,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-72",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 72,
+        "point": 72,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-77",
+      "pass": true,
+      "actual": {
+        "lower": 77,
+        "upper": 77,
+        "point": 77,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-82",
+      "pass": true,
+      "actual": {
+        "lower": 82,
+        "upper": 82,
+        "point": 82,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-87",
+      "pass": true,
+      "actual": {
+        "lower": 87,
+        "upper": 87,
+        "point": 87,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-92",
+      "pass": true,
+      "actual": {
+        "lower": 92,
+        "upper": 92,
+        "point": 92,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-95",
+      "pass": true,
+      "actual": {
+        "lower": 95,
+        "upper": 95,
+        "point": 95,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-96",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "point": 96,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-uniform-99",
+      "pass": true,
+      "actual": {
+        "lower": 99,
+        "upper": 99,
+        "point": 99,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-sensitivity-S1",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-missing-S1",
+      "pass": true,
+      "actual": {
+        "lower": 67.375,
+        "upper": 71.0875,
+        "point": null,
+        "coverage": 0.9625
+      }
+    },
+    {
+      "id": "AL-sensitivity-S2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-S2",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-S3",
+      "pass": true,
+      "actual": 0.4680000000000035
+    },
+    {
+      "id": "AL-missing-S3",
+      "pass": true,
+      "actual": {
+        "lower": 66.724,
+        "upper": 71.3572,
+        "point": null,
+        "coverage": 0.9532
+      }
+    },
+    {
+      "id": "AL-sensitivity-S4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-missing-S4",
+      "pass": true,
+      "actual": {
+        "lower": 68.691,
+        "upper": 70.5423,
+        "point": null,
+        "coverage": 0.9813
+      }
+    },
+    {
+      "id": "AL-sensitivity-S5",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-S5",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-S6",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-missing-S6",
+      "pass": true,
+      "actual": {
+        "lower": 68.033,
+        "upper": 70.8149,
+        "point": null,
+        "coverage": 0.9719
+      }
+    },
+    {
+      "id": "AL-sensitivity-F1",
+      "pass": true,
+      "actual": 0.5150000000000006
+    },
+    {
+      "id": "AL-missing-F1",
+      "pass": true,
+      "actual": {
+        "lower": 66.395,
+        "upper": 71.4935,
+        "point": null,
+        "coverage": 0.9485
+      }
+    },
+    {
+      "id": "AL-sensitivity-F2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-F2",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-F3",
+      "pass": true,
+      "actual": 0.14100000000000534
+    },
+    {
+      "id": "AL-missing-F3",
+      "pass": true,
+      "actual": {
+        "lower": 69.013,
+        "upper": 70.4089,
+        "point": null,
+        "coverage": 0.9859
+      }
+    },
+    {
+      "id": "AL-sensitivity-F4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-missing-F4",
+      "pass": true,
+      "actual": {
+        "lower": 68.691,
+        "upper": 70.5423,
+        "point": null,
+        "coverage": 0.9813
+      }
+    },
+    {
+      "id": "AL-sensitivity-F5",
+      "pass": true,
+      "actual": 0.06999999999999318
+    },
+    {
+      "id": "AL-missing-F5",
+      "pass": true,
+      "actual": {
+        "lower": 69.51,
+        "upper": 70.203,
+        "point": null,
+        "coverage": 0.993
+      }
+    },
+    {
+      "id": "AL-sensitivity-F6",
+      "pass": true,
+      "actual": 0.09399999999999409
+    },
+    {
+      "id": "AL-missing-F6",
+      "pass": true,
+      "actual": {
+        "lower": 69.342,
+        "upper": 70.2726,
+        "point": null,
+        "coverage": 0.9906
+      }
+    },
+    {
+      "id": "AL-sensitivity-F7",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-F7",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-C1",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-C1",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-C2",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-missing-C2",
+      "pass": true,
+      "actual": {
+        "lower": 67.375,
+        "upper": 71.0875,
+        "point": null,
+        "coverage": 0.9625
+      }
+    },
+    {
+      "id": "AL-sensitivity-C3",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-missing-C3",
+      "pass": true,
+      "actual": {
+        "lower": 67.375,
+        "upper": 71.0875,
+        "point": null,
+        "coverage": 0.9625
+      }
+    },
+    {
+      "id": "AL-sensitivity-C4",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-C4",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-C5",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-missing-C5",
+      "pass": true,
+      "actual": {
+        "lower": 68.033,
+        "upper": 70.8149,
+        "point": null,
+        "coverage": 0.9719
+      }
+    },
+    {
+      "id": "AL-sensitivity-C6",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-C6",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-D1",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-D1",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-D2",
+      "pass": true,
+      "actual": 0.4680000000000035
+    },
+    {
+      "id": "AL-missing-D2",
+      "pass": true,
+      "actual": {
+        "lower": 66.724,
+        "upper": 71.3572,
+        "point": null,
+        "coverage": 0.9532
+      }
+    },
+    {
+      "id": "AL-sensitivity-D3",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-D3",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-D4",
+      "pass": true,
+      "actual": 0.1869999999999976
+    },
+    {
+      "id": "AL-missing-D4",
+      "pass": true,
+      "actual": {
+        "lower": 68.691,
+        "upper": 70.5423,
+        "point": null,
+        "coverage": 0.9813
+      }
+    },
+    {
+      "id": "AL-sensitivity-D5",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-missing-D5",
+      "pass": true,
+      "actual": {
+        "lower": 68.033,
+        "upper": 70.8149,
+        "point": null,
+        "coverage": 0.9719
+      }
+    },
+    {
+      "id": "AL-sensitivity-D6",
+      "pass": true,
+      "actual": 0.375
+    },
+    {
+      "id": "AL-missing-D6",
+      "pass": true,
+      "actual": {
+        "lower": 67.375,
+        "upper": 71.0875,
+        "point": null,
+        "coverage": 0.9625
+      }
+    },
+    {
+      "id": "AL-sensitivity-D7",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-D7",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-R1",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-R1",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-R2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-R2",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-A1",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-A1",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-A2",
+      "pass": true,
+      "actual": 0.32800000000000296
+    },
+    {
+      "id": "AL-missing-A2",
+      "pass": true,
+      "actual": {
+        "lower": 67.704,
+        "upper": 70.9512,
+        "point": null,
+        "coverage": 0.9672
+      }
+    },
+    {
+      "id": "AL-sensitivity-A3",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-A3",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-A4",
+      "pass": true,
+      "actual": 0.23399999999999466
+    },
+    {
+      "id": "AL-missing-A4",
+      "pass": true,
+      "actual": {
+        "lower": 68.362,
+        "upper": 70.6786,
+        "point": null,
+        "coverage": 0.9766
+      }
+    },
+    {
+      "id": "AL-sensitivity-A5",
+      "pass": true,
+      "actual": 0.21099999999999852
+    },
+    {
+      "id": "AL-missing-A5",
+      "pass": true,
+      "actual": {
+        "lower": 68.523,
+        "upper": 70.6119,
+        "point": null,
+        "coverage": 0.9789
+      }
+    },
+    {
+      "id": "AL-sensitivity-A6",
+      "pass": true,
+      "actual": 0.16400000000000148
+    },
+    {
+      "id": "AL-missing-A6",
+      "pass": true,
+      "actual": {
+        "lower": 68.852,
+        "upper": 70.4756,
+        "point": null,
+        "coverage": 0.9836
+      }
+    },
+    {
+      "id": "AL-sensitivity-M1",
+      "pass": true,
+      "actual": 0.2810000000000059
+    },
+    {
+      "id": "AL-missing-M1",
+      "pass": true,
+      "actual": {
+        "lower": 68.033,
+        "upper": 70.8149,
+        "point": null,
+        "coverage": 0.9719
+      }
+    },
+    {
+      "id": "AL-M2",
+      "pass": true,
+      "actual": {
+        "lower": 80,
+        "upper": 80,
+        "point": 80,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AL-unknown",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 99,
+        "point": null,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "AP-uniform-0",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "point": 0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-20",
+      "pass": true,
+      "actual": {
+        "lower": 20,
+        "upper": 20,
+        "point": 20,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-50",
+      "pass": true,
+      "actual": {
+        "lower": 50,
+        "upper": 50,
+        "point": 50,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-65",
+      "pass": true,
+      "actual": {
+        "lower": 65,
+        "upper": 65,
+        "point": 65,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-72",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 72,
+        "point": 72,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-77",
+      "pass": true,
+      "actual": {
+        "lower": 77,
+        "upper": 77,
+        "point": 77,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-82",
+      "pass": true,
+      "actual": {
+        "lower": 82,
+        "upper": 82,
+        "point": 82,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-87",
+      "pass": true,
+      "actual": {
+        "lower": 87,
+        "upper": 87,
+        "point": 87,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-92",
+      "pass": true,
+      "actual": {
+        "lower": 92,
+        "upper": 92,
+        "point": 92,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-95",
+      "pass": true,
+      "actual": {
+        "lower": 95,
+        "upper": 95,
+        "point": 95,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-96",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "point": 96,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-uniform-99",
+      "pass": true,
+      "actual": {
+        "lower": 99,
+        "upper": 99,
+        "point": 99,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-sensitivity-S1",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-missing-S1",
+      "pass": true,
+      "actual": {
+        "lower": 67.032,
+        "upper": 71.2296,
+        "point": null,
+        "coverage": 0.9576
+      }
+    },
+    {
+      "id": "AP-sensitivity-S2",
+      "pass": true,
+      "actual": 0.2120000000000033
+    },
+    {
+      "id": "AP-missing-S2",
+      "pass": true,
+      "actual": {
+        "lower": 68.516,
+        "upper": 70.6148,
+        "point": null,
+        "coverage": 0.9788
+      }
+    },
+    {
+      "id": "AP-sensitivity-S3",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-S3",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-S4",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-missing-S4",
+      "pass": true,
+      "actual": {
+        "lower": 68.81,
+        "upper": 70.493,
+        "point": null,
+        "coverage": 0.983
+      }
+    },
+    {
+      "id": "AP-sensitivity-S5",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-S5",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-S6",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-S6",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-F1",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-F1",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-F2",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-F2",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-F3",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-F3",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-F4",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-missing-F4",
+      "pass": true,
+      "actual": {
+        "lower": 67.032,
+        "upper": 71.2296,
+        "point": null,
+        "coverage": 0.9576
+      }
+    },
+    {
+      "id": "AP-sensitivity-F5",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-missing-F5",
+      "pass": true,
+      "actual": {
+        "lower": 68.81,
+        "upper": 70.493,
+        "point": null,
+        "coverage": 0.983
+      }
+    },
+    {
+      "id": "AP-sensitivity-F6",
+      "pass": true,
+      "actual": 0.1700000000000017
+    },
+    {
+      "id": "AP-missing-F6",
+      "pass": true,
+      "actual": {
+        "lower": 68.81,
+        "upper": 70.493,
+        "point": null,
+        "coverage": 0.983
+      }
+    },
+    {
+      "id": "AP-sensitivity-F7",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-missing-F7",
+      "pass": true,
+      "actual": {
+        "lower": 67.627,
+        "upper": 70.9831,
+        "point": null,
+        "coverage": 0.9661
+      }
+    },
+    {
+      "id": "AP-sensitivity-C1",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-C1",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-C2",
+      "pass": true,
+      "actual": 0.2120000000000033
+    },
+    {
+      "id": "AP-missing-C2",
+      "pass": true,
+      "actual": {
+        "lower": 68.516,
+        "upper": 70.6148,
+        "point": null,
+        "coverage": 0.9788
+      }
+    },
+    {
+      "id": "AP-sensitivity-C3",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-missing-C3",
+      "pass": true,
+      "actual": {
+        "lower": 68.817,
+        "upper": 70.4901,
+        "point": null,
+        "coverage": 0.9831
+      }
+    },
+    {
+      "id": "AP-sensitivity-C4",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-missing-C4",
+      "pass": true,
+      "actual": {
+        "lower": 67.627,
+        "upper": 70.9831,
+        "point": null,
+        "coverage": 0.9661
+      }
+    },
+    {
+      "id": "AP-sensitivity-C5",
+      "pass": true,
+      "actual": 0.29699999999999704
+    },
+    {
+      "id": "AP-missing-C5",
+      "pass": true,
+      "actual": {
+        "lower": 67.921,
+        "upper": 70.8613,
+        "point": null,
+        "coverage": 0.9703
+      }
+    },
+    {
+      "id": "AP-sensitivity-C6",
+      "pass": true,
+      "actual": 0.3810000000000002
+    },
+    {
+      "id": "AP-missing-C6",
+      "pass": true,
+      "actual": {
+        "lower": 67.333,
+        "upper": 71.1049,
+        "point": null,
+        "coverage": 0.9619
+      }
+    },
+    {
+      "id": "AP-sensitivity-D1",
+      "pass": true,
+      "actual": 0.465999999999994
+    },
+    {
+      "id": "AP-missing-D1",
+      "pass": true,
+      "actual": {
+        "lower": 66.738,
+        "upper": 71.3514,
+        "point": null,
+        "coverage": 0.9534
+      }
+    },
+    {
+      "id": "AP-sensitivity-D2",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-D2",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-D3",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-missing-D3",
+      "pass": true,
+      "actual": {
+        "lower": 68.817,
+        "upper": 70.4901,
+        "point": null,
+        "coverage": 0.9831
+      }
+    },
+    {
+      "id": "AP-sensitivity-D4",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-missing-D4",
+      "pass": true,
+      "actual": {
+        "lower": 67.627,
+        "upper": 70.9831,
+        "point": null,
+        "coverage": 0.9661
+      }
+    },
+    {
+      "id": "AP-sensitivity-D5",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-D5",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-D6",
+      "pass": true,
+      "actual": 0.4240000000000066
+    },
+    {
+      "id": "AP-missing-D6",
+      "pass": true,
+      "actual": {
+        "lower": 67.032,
+        "upper": 71.2296,
+        "point": null,
+        "coverage": 0.9576
+      }
+    },
+    {
+      "id": "AP-sensitivity-D7",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-D7",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-R1",
+      "pass": true,
+      "actual": 0.3810000000000002
+    },
+    {
+      "id": "AP-missing-R1",
+      "pass": true,
+      "actual": {
+        "lower": 67.333,
+        "upper": 71.1049,
+        "point": null,
+        "coverage": 0.9619
+      }
+    },
+    {
+      "id": "AP-sensitivity-R2",
+      "pass": true,
+      "actual": 0.5510000000000019
+    },
+    {
+      "id": "AP-missing-R2",
+      "pass": true,
+      "actual": {
+        "lower": 66.143,
+        "upper": 71.5979,
+        "point": null,
+        "coverage": 0.9449
+      }
+    },
+    {
+      "id": "AP-sensitivity-A1",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-missing-A1",
+      "pass": true,
+      "actual": {
+        "lower": 68.817,
+        "upper": 70.4901,
+        "point": null,
+        "coverage": 0.9831
+      }
+    },
+    {
+      "id": "AP-sensitivity-A2",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-A2",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-A3",
+      "pass": true,
+      "actual": 0.33899999999999864
+    },
+    {
+      "id": "AP-missing-A3",
+      "pass": true,
+      "actual": {
+        "lower": 67.627,
+        "upper": 70.9831,
+        "point": null,
+        "coverage": 0.9661
+      }
+    },
+    {
+      "id": "AP-sensitivity-A4",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-A4",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-sensitivity-A5",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-missing-A5",
+      "pass": true,
+      "actual": {
+        "lower": 68.817,
+        "upper": 70.4901,
+        "point": null,
+        "coverage": 0.9831
+      }
+    },
+    {
+      "id": "AP-sensitivity-A6",
+      "pass": true,
+      "actual": 0.16899999999999693
+    },
+    {
+      "id": "AP-missing-A6",
+      "pass": true,
+      "actual": {
+        "lower": 68.817,
+        "upper": 70.4901,
+        "point": null,
+        "coverage": 0.9831
+      }
+    },
+    {
+      "id": "AP-sensitivity-M1",
+      "pass": true,
+      "actual": 0.2540000000000049
+    },
+    {
+      "id": "AP-missing-M1",
+      "pass": true,
+      "actual": {
+        "lower": 68.222,
+        "upper": 70.7366,
+        "point": null,
+        "coverage": 0.9746
+      }
+    },
+    {
+      "id": "AP-M2",
+      "pass": true,
+      "actual": {
+        "lower": 80,
+        "upper": 80,
+        "point": 80,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "AP-unknown",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 99,
+        "point": null,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "P-uniform-0",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 0,
+        "point": 0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-20",
+      "pass": true,
+      "actual": {
+        "lower": 20,
+        "upper": 20,
+        "point": 20,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-50",
+      "pass": true,
+      "actual": {
+        "lower": 50,
+        "upper": 50,
+        "point": 50,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-65",
+      "pass": true,
+      "actual": {
+        "lower": 65,
+        "upper": 65,
+        "point": 65,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-72",
+      "pass": true,
+      "actual": {
+        "lower": 72,
+        "upper": 72,
+        "point": 72,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-77",
+      "pass": true,
+      "actual": {
+        "lower": 77,
+        "upper": 77,
+        "point": 77,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-82",
+      "pass": true,
+      "actual": {
+        "lower": 82,
+        "upper": 82,
+        "point": 82,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-87",
+      "pass": true,
+      "actual": {
+        "lower": 87,
+        "upper": 87,
+        "point": 87,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-92",
+      "pass": true,
+      "actual": {
+        "lower": 92,
+        "upper": 92,
+        "point": 92,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-95",
+      "pass": true,
+      "actual": {
+        "lower": 95,
+        "upper": 95,
+        "point": 95,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-96",
+      "pass": true,
+      "actual": {
+        "lower": 96,
+        "upper": 96,
+        "point": 96,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-uniform-99",
+      "pass": true,
+      "actual": {
+        "lower": 99,
+        "upper": 99,
+        "point": 99,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-sensitivity-S1",
+      "pass": true,
+      "actual": 0.570999999999998
+    },
+    {
+      "id": "P-missing-S1",
+      "pass": true,
+      "actual": {
+        "lower": 66.003,
+        "upper": 71.6559,
+        "point": null,
+        "coverage": 0.9429
+      }
+    },
+    {
+      "id": "P-sensitivity-S2",
+      "pass": true,
+      "actual": 0.12300000000000466
+    },
+    {
+      "id": "P-missing-S2",
+      "pass": true,
+      "actual": {
+        "lower": 69.139,
+        "upper": 70.3567,
+        "point": null,
+        "coverage": 0.9877
+      }
+    },
+    {
+      "id": "P-sensitivity-S3",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-missing-S3",
+      "pass": true,
+      "actual": {
+        "lower": 69.146,
+        "upper": 70.3538,
+        "point": null,
+        "coverage": 0.9878
+      }
+    },
+    {
+      "id": "P-sensitivity-S4",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-missing-S4",
+      "pass": true,
+      "actual": {
+        "lower": 68.859,
+        "upper": 70.4727,
+        "point": null,
+        "coverage": 0.9837
+      }
+    },
+    {
+      "id": "P-sensitivity-S5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-S5",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-S6",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-S6",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-F1",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-missing-F1",
+      "pass": true,
+      "actual": {
+        "lower": 68.859,
+        "upper": 70.4727,
+        "point": null,
+        "coverage": 0.9837
+      }
+    },
+    {
+      "id": "P-sensitivity-F2",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-missing-F2",
+      "pass": true,
+      "actual": {
+        "lower": 67.998,
+        "upper": 70.8294,
+        "point": null,
+        "coverage": 0.9714
+      }
+    },
+    {
+      "id": "P-sensitivity-F3",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-missing-F3",
+      "pass": true,
+      "actual": {
+        "lower": 67.144,
+        "upper": 71.1832,
+        "point": null,
+        "coverage": 0.9592
+      }
+    },
+    {
+      "id": "P-sensitivity-F4",
+      "pass": true,
+      "actual": 0.5310000000000059
+    },
+    {
+      "id": "P-missing-F4",
+      "pass": true,
+      "actual": {
+        "lower": 66.283,
+        "upper": 71.5399,
+        "point": null,
+        "coverage": 0.9469
+      }
+    },
+    {
+      "id": "P-sensitivity-F5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-F5",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-F6",
+      "pass": true,
+      "actual": 0.20399999999999352
+    },
+    {
+      "id": "P-missing-F6",
+      "pass": true,
+      "actual": {
+        "lower": 68.572,
+        "upper": 70.5916,
+        "point": null,
+        "coverage": 0.9796
+      }
+    },
+    {
+      "id": "P-sensitivity-F7",
+      "pass": true,
+      "actual": 0.3269999999999982
+    },
+    {
+      "id": "P-missing-F7",
+      "pass": true,
+      "actual": {
+        "lower": 67.711,
+        "upper": 70.9483,
+        "point": null,
+        "coverage": 0.9673
+      }
+    },
+    {
+      "id": "P-sensitivity-C1",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-C1",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-C2",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-missing-C2",
+      "pass": true,
+      "actual": {
+        "lower": 68.859,
+        "upper": 70.4727,
+        "point": null,
+        "coverage": 0.9837
+      }
+    },
+    {
+      "id": "P-sensitivity-C3",
+      "pass": true,
+      "actual": 0.08199999999999363
+    },
+    {
+      "id": "P-missing-C3",
+      "pass": true,
+      "actual": {
+        "lower": 69.426,
+        "upper": 70.2378,
+        "point": null,
+        "coverage": 0.9918
+      }
+    },
+    {
+      "id": "P-sensitivity-C4",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-missing-C4",
+      "pass": true,
+      "actual": {
+        "lower": 67.998,
+        "upper": 70.8294,
+        "point": null,
+        "coverage": 0.9714
+      }
+    },
+    {
+      "id": "P-sensitivity-C5",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-C5",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-C6",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-missing-C6",
+      "pass": true,
+      "actual": {
+        "lower": 67.144,
+        "upper": 71.1832,
+        "point": null,
+        "coverage": 0.9592
+      }
+    },
+    {
+      "id": "P-sensitivity-D1",
+      "pass": true,
+      "actual": 0.6119999999999948
+    },
+    {
+      "id": "P-missing-D1",
+      "pass": true,
+      "actual": {
+        "lower": 65.716,
+        "upper": 71.7748,
+        "point": null,
+        "coverage": 0.9388
+      }
+    },
+    {
+      "id": "P-sensitivity-D2",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-missing-D2",
+      "pass": true,
+      "actual": {
+        "lower": 69.146,
+        "upper": 70.3538,
+        "point": null,
+        "coverage": 0.9878
+      }
+    },
+    {
+      "id": "P-sensitivity-D3",
+      "pass": true,
+      "actual": 0.12199999999999989
+    },
+    {
+      "id": "P-missing-D3",
+      "pass": true,
+      "actual": {
+        "lower": 69.146,
+        "upper": 70.3538,
+        "point": null,
+        "coverage": 0.9878
+      }
+    },
+    {
+      "id": "P-sensitivity-D4",
+      "pass": true,
+      "actual": 0.44899999999999807
+    },
+    {
+      "id": "P-missing-D4",
+      "pass": true,
+      "actual": {
+        "lower": 66.857,
+        "upper": 71.3021,
+        "point": null,
+        "coverage": 0.9551
+      }
+    },
+    {
+      "id": "P-sensitivity-D5",
+      "pass": true,
+      "actual": 0.20399999999999352
+    },
+    {
+      "id": "P-missing-D5",
+      "pass": true,
+      "actual": {
+        "lower": 68.572,
+        "upper": 70.5916,
+        "point": null,
+        "coverage": 0.9796
+      }
+    },
+    {
+      "id": "P-sensitivity-D6",
+      "pass": true,
+      "actual": 0.44899999999999807
+    },
+    {
+      "id": "P-missing-D6",
+      "pass": true,
+      "actual": {
+        "lower": 66.857,
+        "upper": 71.3021,
+        "point": null,
+        "coverage": 0.9551
+      }
+    },
+    {
+      "id": "P-sensitivity-D7",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-D7",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-sensitivity-R1",
+      "pass": true,
+      "actual": 0.5310000000000059
+    },
+    {
+      "id": "P-missing-R1",
+      "pass": true,
+      "actual": {
+        "lower": 66.283,
+        "upper": 71.5399,
+        "point": null,
+        "coverage": 0.9469
+      }
+    },
+    {
+      "id": "P-sensitivity-R2",
+      "pass": true,
+      "actual": 0.6940000000000026
+    },
+    {
+      "id": "P-missing-R2",
+      "pass": true,
+      "actual": {
+        "lower": 65.142,
+        "upper": 72.0126,
+        "point": null,
+        "coverage": 0.9306
+      }
+    },
+    {
+      "id": "P-sensitivity-A1",
+      "pass": true,
+      "actual": 0.10200000000000387
+    },
+    {
+      "id": "P-missing-A1",
+      "pass": true,
+      "actual": {
+        "lower": 69.286,
+        "upper": 70.2958,
+        "point": null,
+        "coverage": 0.9898
+      }
+    },
+    {
+      "id": "P-sensitivity-A2",
+      "pass": true,
+      "actual": 0.14300000000000068
+    },
+    {
+      "id": "P-missing-A2",
+      "pass": true,
+      "actual": {
+        "lower": 68.999,
+        "upper": 70.4147,
+        "point": null,
+        "coverage": 0.9857
+      }
+    },
+    {
+      "id": "P-sensitivity-A3",
+      "pass": true,
+      "actual": 0.40800000000000125
+    },
+    {
+      "id": "P-missing-A3",
+      "pass": true,
+      "actual": {
+        "lower": 67.144,
+        "upper": 71.1832,
+        "point": null,
+        "coverage": 0.9592
+      }
+    },
+    {
+      "id": "P-sensitivity-A4",
+      "pass": true,
+      "actual": 0.28600000000000136
+    },
+    {
+      "id": "P-missing-A4",
+      "pass": true,
+      "actual": {
+        "lower": 67.998,
+        "upper": 70.8294,
+        "point": null,
+        "coverage": 0.9714
+      }
+    },
+    {
+      "id": "P-sensitivity-A5",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-missing-A5",
+      "pass": true,
+      "actual": {
+        "lower": 68.859,
+        "upper": 70.4727,
+        "point": null,
+        "coverage": 0.9837
+      }
+    },
+    {
+      "id": "P-sensitivity-A6",
+      "pass": true,
+      "actual": 0.1629999999999967
+    },
+    {
+      "id": "P-missing-A6",
+      "pass": true,
+      "actual": {
+        "lower": 68.859,
+        "upper": 70.4727,
+        "point": null,
+        "coverage": 0.9837
+      }
+    },
+    {
+      "id": "P-sensitivity-M1",
+      "pass": true,
+      "actual": 0.24500000000000455
+    },
+    {
+      "id": "P-missing-M1",
+      "pass": true,
+      "actual": {
+        "lower": 68.285,
+        "upper": 70.7105,
+        "point": null,
+        "coverage": 0.9755
+      }
+    },
+    {
+      "id": "P-M2",
+      "pass": true,
+      "actual": {
+        "lower": 80,
+        "upper": 80,
+        "point": 80,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "P-unknown",
+      "pass": true,
+      "actual": {
+        "lower": 0,
+        "upper": 99,
+        "point": null,
+        "coverage": 0
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "BA-director",
+      "primary": "BA",
+      "groups": {
+        "C": 95,
+        "S": 84,
+        "F": 68,
+        "D": 80,
+        "R": 40,
+        "A": 82,
+        "M": 92
+      },
+      "indices": {
+        "BA": 84.157,
+        "ES": 82.4402,
+        "AL": 80.2027,
+        "AP": 77.6417,
+        "P": 75.7813
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "BA-defensor",
+      "primary": "BA",
+      "groups": {
+        "C": 82,
+        "S": 66,
+        "F": 68,
+        "D": 96,
+        "R": 50,
+        "A": 94,
+        "M": 87
+      },
+      "indices": {
+        "BA": 80.8855,
+        "ES": 79.6583,
+        "AL": 79.4837,
+        "AP": 78.4242,
+        "P": 77.4247
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "ES-anotador",
+      "primary": "ES",
+      "groups": {
+        "C": 83,
+        "S": 96,
+        "F": 94,
+        "D": 66,
+        "R": 45,
+        "A": 91,
+        "M": 82
+      },
+      "indices": {
+        "BA": 83.9116,
+        "ES": 84.7587,
+        "AL": 82.9998,
+        "AP": 81.1319,
+        "P": 79.8775
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "ES-defensor",
+      "primary": "ES",
+      "groups": {
+        "C": 75,
+        "S": 70,
+        "F": 68,
+        "D": 97,
+        "R": 57,
+        "A": 94,
+        "M": 88
+      },
+      "indices": {
+        "BA": 79.6999,
+        "ES": 79.3485,
+        "AL": 79.4828,
+        "AP": 78.7759,
+        "P": 78.1143
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "AL-bidireccional",
+      "primary": "AL",
+      "groups": {
+        "C": 83,
+        "S": 88,
+        "F": 90,
+        "D": 91,
+        "R": 76,
+        "A": 92,
+        "M": 85
+      },
+      "indices": {
+        "BA": 87.3202,
+        "ES": 87.8205,
+        "AL": 87.7699,
+        "AP": 87.5463,
+        "P": 87.3417
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "AP-connector",
+      "primary": "AP",
+      "groups": {
+        "C": 94,
+        "S": 72,
+        "F": 79,
+        "D": 90,
+        "R": 87,
+        "A": 83,
+        "M": 90
+      },
+      "indices": {
+        "BA": 85.6039,
+        "ES": 83.9543,
+        "AL": 84.2182,
+        "AP": 84.3574,
+        "P": 84.294
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "P-interior",
+      "primary": "P",
+      "groups": {
+        "C": 68,
+        "S": 60,
+        "F": 96,
+        "D": 96,
+        "R": 97,
+        "A": 88,
+        "M": 85
+      },
+      "indices": {
+        "BA": 78.4565,
+        "ES": 79.217,
+        "AL": 81.8247,
+        "AP": 84.185,
+        "P": 85.5514
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    },
+    {
+      "id": "P-anotador",
+      "primary": "P",
+      "groups": {
+        "C": 72,
+        "S": 80,
+        "F": 97,
+        "D": 65,
+        "R": 84,
+        "A": 87,
+        "M": 80
+      },
+      "indices": {
+        "BA": 77.5324,
+        "ES": 78.856,
+        "AL": 79.4697,
+        "AP": 80.1144,
+        "P": 80.6066
+      },
+      "status": "SYNTHETIC_DIAGNOSTIC_NOT_OVR"
+    }
+  ],
+  "overlap": [
+    {
+      "codes": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "combinedBP": {
+        "BA": 1942,
+        "ES": 1165,
+        "AL": 937,
+        "AP": 933,
+        "P": 776
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "C2",
+        "C3",
+        "C6"
+      ],
+      "combinedBP": {
+        "BA": 1360,
+        "ES": 1213,
+        "AL": 1078,
+        "AP": 762,
+        "P": 653
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "A1",
+        "C3"
+      ],
+      "combinedBP": {
+        "BA": 583,
+        "ES": 679,
+        "AL": 703,
+        "AP": 338,
+        "P": 184
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "A2",
+        "C2",
+        "D2"
+      ],
+      "combinedBP": {
+        "BA": 1602,
+        "ES": 1456,
+        "AL": 1171,
+        "AP": 720,
+        "P": 428
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "A3",
+        "F4",
+        "D1",
+        "R1",
+        "R2"
+      ],
+      "combinedBP": {
+        "BA": 509,
+        "ES": 607,
+        "AL": 1217,
+        "AP": 2161,
+        "P": 2776
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "A4",
+        "F2",
+        "F3",
+        "D4",
+        "R1",
+        "R2"
+      ],
+      "combinedBP": {
+        "BA": 486,
+        "ES": 729,
+        "AL": 1452,
+        "AP": 2119,
+        "P": 2654
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "S1",
+        "F1",
+        "F5"
+      ],
+      "combinedBP": {
+        "BA": 850,
+        "ES": 995,
+        "AL": 960,
+        "AP": 891,
+        "P": 979
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "S2",
+        "F6"
+      ],
+      "combinedBP": {
+        "BA": 364,
+        "ES": 486,
+        "AL": 422,
+        "AP": 382,
+        "P": 327
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "S4",
+        "F7"
+      ],
+      "combinedBP": {
+        "BA": 485,
+        "ES": 631,
+        "AL": 515,
+        "AP": 509,
+        "P": 490
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "S5",
+        "C4"
+      ],
+      "combinedBP": {
+        "BA": 1068,
+        "ES": 874,
+        "AL": 656,
+        "AP": 593,
+        "P": 531
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "S6",
+        "D7",
+        "A5",
+        "A6"
+      ],
+      "combinedBP": {
+        "BA": 947,
+        "ES": 972,
+        "AL": 890,
+        "AP": 846,
+        "P": 816
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "D1",
+        "D4",
+        "D6"
+      ],
+      "combinedBP": {
+        "BA": 486,
+        "ES": 485,
+        "AL": 796,
+        "AP": 1229,
+        "P": 1510
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "D3",
+        "D5"
+      ],
+      "combinedBP": {
+        "BA": 582,
+        "ES": 582,
+        "AL": 515,
+        "AP": 423,
+        "P": 326
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    },
+    {
+      "codes": [
+        "M1",
+        "C4",
+        "D6",
+        "A6"
+      ],
+      "combinedBP": {
+        "BA": 1481,
+        "ES": 1189,
+        "AL": 1148,
+        "AP": 1186,
+        "P": 1143
+      },
+      "disposition": "Distinct constructs per F4; combined exposure diagnostic, not empirical covariance; review joint evidence and sensitivity F5.4/F6"
+    }
+  ],
+  "limitations": "Synthetic group-uniform inputs, no evidence of empirical accuracy; no specialist equality assertion; weights fixed candidate; combined exposures overlap each other."
+}
