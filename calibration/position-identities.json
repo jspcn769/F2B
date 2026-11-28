@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
+  "version": "1.0",
   "phase": "2.1",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "sources": [
     "UNIVERSAL_PRINCIPLES.md v1.0",
     "DEC-004",
@@ -453,7 +453,7 @@
       "overlap": "Assistències, tir i conducció",
       "question": "Qui sosté la gestió quan l'atac es reinicia? La creació serveix principalment dirigir o executar avantatge?",
       "examples": "Xavi BA / Messi ES; Iniesta BA/ES",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B02",
@@ -465,7 +465,7 @@
       "overlap": "Visió, passada, creació amb pilota",
       "question": "La direcció és estructural o sorgeix d'atacar des d'ala? Pot sostenir primera línia?",
       "examples": "Nico Paz AL/BA/ES (històric)",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B03",
@@ -477,7 +477,7 @@
       "overlap": "Organització, recuperació i lectura",
       "question": "On i com genera equilibri? Pot sostenir responsabilitat exterior o interior?",
       "examples": "Albelda AP; Rego AP/BA (històric)",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B04",
@@ -489,7 +489,7 @@
       "overlap": "Passada, bloqueig directe, lectura",
       "question": "És organitzador exterior o hub interior? No confondre assistències amb BA.",
       "examples": "Xavi BA / Guðjohnsen P/AP",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B05",
@@ -501,7 +501,7 @@
       "overlap": "Regat, tir, penetració, transició",
       "question": "Com genera avantatge: desequilibri exterior/recepció o atac d'ala amb profunditat, cobertura i contacte?",
       "examples": "Pablo Hernández ES/AL / Joaquín AL/ES; Robben AL/ES",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B06",
@@ -513,7 +513,7 @@
       "overlap": "Anotació, pressió, contacte",
       "question": "Les disputes i connexions interiors són sostenibles i centrals o complementàries?",
       "examples": "Messi ES / Baraja AP",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B07",
@@ -525,7 +525,7 @@
       "overlap": "Finalització, anotació, desmarcatges",
       "question": "Com i on fixa o supera defensors? No convertir qualsevol golejador en P.",
       "examples": "Eto’o ES/AL / Morientes P",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B08",
@@ -537,7 +537,7 @@
       "overlap": "Potència, rebot, mobilitat, transició",
       "question": "Responsabilitat interior estructural o auxiliar? Capacitat de contacte no és suficient.",
       "examples": "Henry AL/AP / Touré AP/P",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B09",
@@ -549,7 +549,7 @@
       "overlap": "Mobilitat, finalització, joc aeri",
       "question": "És referència central o atacant que entra a zona?",
       "examples": "Higuaín P/AL/AP; Robben AL/ES",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     },
     {
       "id": "B10",
@@ -561,7 +561,7 @@
       "overlap": "Contacte, rebot, bloqueig, protecció",
       "question": "Pot sostenir funció de referència interior com a identitat natural o és principalment connexió/cobertura?",
       "examples": "Touré AP/P / Guðjohnsen P/AP; Maduro AP/P",
-      "status": "DRAFT"
+      "status": "APPROVED_DESCRIPTIVE"
     }
   ],
   "dimensions": [
@@ -569,70 +569,70 @@
       "id": "D01",
       "name": "Direcció i iniciació",
       "evidence": "Recepció de sortida, gestió sota pressió, reinici, responsabilitat de ritme; no només assistències.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D02",
       "name": "Desequilibri i creació individual",
       "evidence": "Regat, acceleració, canvis de ritme, atac de defensor, generació d'espai per tirar o passar.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D03",
       "name": "Execució i joc sense pilota",
       "evidence": "Desmarcatges, recepció, finalització, oportunisme, continuació; no gols com a equivalent de tir.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D04",
       "name": "Profunditat i amplitud d'ala",
       "evidence": "Amplitud, conducció llarga, atac d'espais, transició, cobertura de zones.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D05",
       "name": "Contacte i connexió interior",
       "evidence": "Protecció, duels, suport central, descàrrega, cobertura i treball de segona línia.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D06",
       "name": "Referència interior",
       "evidence": "Fixació, ocupació central, joc d'esquena o finalització en moviment, responsabilitat interior defensiva.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D07",
       "name": "Defensa exterior",
       "evidence": "Contenció, pressió, lectura, mobilitat lateral, intercepcions.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D08",
       "name": "Defensa interior i rebot",
       "evidence": "Contacte, cobertura, disputa aèria, anticipació; no inferir rebot/tap de talla sola.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D09",
       "name": "Mobilitat i físic contextual",
       "evidence": "Força, agilitat, acceleració, equilibri, resistència, coordinació; evidència específica.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     },
     {
       "id": "D10",
       "name": "Decisió i adaptació",
       "evidence": "Lectura, selecció d'accions, regularitat i responsabilitats; distingir ús puntual i sostenible.",
-      "status": "DRAFT",
+      "status": "APPROVED_DESCRIPTIVE",
       "note": "Dimensions descriptives; no escala ni ponderació fins F2.3–2.4."
     }
   ],
@@ -669,5 +669,10 @@
     "Families are descriptive clusters, not new archetypes",
     "No new player classifications or approval",
     "No simulation tests executed"
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "decisionId": "DEC-040",
+    "source": "Explicit user approval of phase 2.1"
+  }
 }
