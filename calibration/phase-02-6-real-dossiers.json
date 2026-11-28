@@ -93,7 +93,9 @@
           "confidence": "MEDIUM",
           "role": 1,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Assistència no acredita recepció i finalització pròpia."
         }
       ],
       "assessments": [
@@ -130,23 +132,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I10@EXEC",
-          "role": 1,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "A01:E3",
-              "groupId": "A01:SRC3",
-              "primaryKey": "I10@EXEC",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -154,6 +139,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Assistència no acredita recepció i finalització pròpia.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -219,7 +211,9 @@
           "confidence": "MEDIUM",
           "role": 3,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "RTVE descriu estil general; manca mecanisme individual de creació en aquesta observació."
         }
       ],
       "assessments": [
@@ -239,23 +233,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I04@INIT",
-          "role": 3,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "A02:E2",
-              "groupId": "A02:SRC2",
-              "primaryKey": "I04@INIT",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -263,6 +240,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I04@INIT",
+          "reason": "RTVE descriu estil general; manca mecanisme individual de creació en aquesta observació.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -304,33 +288,24 @@
           "confidence": "MEDIUM",
           "role": 1,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Remat central puntual sense context EXEC documentat."
         }
       ],
-      "assessments": [
-        {
-          "key": "I10@EXEC",
-          "role": 1,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "A03:E1",
-              "groupId": "A03:SRC1",
-              "primaryKey": "I10@EXEC",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
-        }
-      ],
+      "assessments": [],
       "limitations": [
         "Not exhaustive observation sample; all unassessed selectors unknown",
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Remat central puntual sense context EXEC documentat.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -372,7 +347,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Alineació i gols no acrediten mecanisme de referència central sostinguda."
         },
         {
           "id": "A04:E2",
@@ -396,40 +373,24 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Alineació i gols no acrediten mecanisme de referència central sostinguda."
         }
       ],
-      "assessments": [
-        {
-          "key": "I22@CENTRAL_REF",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "A04:E1",
-              "groupId": "A04:SRC1",
-              "primaryKey": "I22@CENTRAL_REF",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            },
-            {
-              "id": "A04:E2",
-              "groupId": "A04:SRC2",
-              "primaryKey": "I22@CENTRAL_REF",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
-        }
-      ],
+      "assessments": [],
       "limitations": [
         "Not exhaustive observation sample; all unassessed selectors unknown",
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I22@CENTRAL_REF",
+          "reason": "Alineació i gols no acrediten mecanisme de referència central sostinguda.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -539,7 +500,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B01",
@@ -648,7 +610,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B02",
@@ -713,7 +676,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Doble pivot descriu estructura col·lectiva, no prou evidència individual de connexió interior."
         }
       ],
       "assessments": [
@@ -733,23 +698,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I18@SUPPORT",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "B02:E2",
-              "groupId": "B02:SRC1",
-              "primaryKey": "I18@SUPPORT",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -757,6 +705,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I18@SUPPORT",
+          "reason": "Doble pivot descriu estructura col·lectiva, no prou evidència individual de connexió interior.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -829,7 +784,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Rotació del pivot no acredita regulació del ritme."
         }
       ],
       "assessments": [
@@ -849,23 +806,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I03@INIT",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "B03:E2",
-              "groupId": "B03:SRC2",
-              "primaryKey": "I03@INIT",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -873,6 +813,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I03@INIT",
+          "reason": "Rotació del pivot no acredita regulació del ritme.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -982,7 +929,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B05",
@@ -1132,7 +1080,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B06",
@@ -1241,7 +1190,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B07",
@@ -1350,7 +1300,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B08",
@@ -1415,7 +1366,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Control i passada no acrediten finalització ni context EXEC diferenciat."
         }
       ],
       "assessments": [
@@ -1435,23 +1388,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I10@EXEC",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "B08:E2",
-              "groupId": "B08:SRC1",
-              "primaryKey": "I10@EXEC",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -1459,6 +1395,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I10@EXEC",
+          "reason": "Control i passada no acrediten finalització ni context EXEC diferenciat.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -1568,7 +1511,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B10",
@@ -1718,7 +1662,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B11",
@@ -1834,7 +1779,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B12",
@@ -1899,7 +1845,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Amenaces i centrada no acrediten directament superació en duel."
         }
       ],
       "assessments": [
@@ -1919,23 +1867,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I05@WIDE",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "B12:E2",
-              "groupId": "B12:SRC2",
-              "primaryKey": "I05@WIDE",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -1943,6 +1874,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I05@WIDE",
+          "reason": "Amenaces i centrada no acrediten directament superació en duel.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -2052,7 +1990,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B14",
@@ -2202,7 +2141,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B15",
@@ -2318,7 +2258,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B16",
@@ -2383,7 +2324,9 @@
           "confidence": "MEDIUM",
           "role": 2,
           "episodeId": null,
-          "opportunity": "UNKNOWN"
+          "opportunity": "UNKNOWN",
+          "scoringStatus": "EXCLUDED",
+          "scoringReason": "Posició de migcampista no acredita connexió central."
         }
       ],
       "assessments": [
@@ -2403,23 +2346,6 @@
               "opportunity": "UNKNOWN"
             }
           ]
-        },
-        {
-          "key": "I18@SUPPORT",
-          "role": 2,
-          "confidence": "MEDIUM",
-          "capacity": null,
-          "execution": null,
-          "preference": "UNKNOWN",
-          "evidence": [
-            {
-              "id": "B16:E2",
-              "groupId": "B16:SRC2",
-              "primaryKey": "I18@SUPPORT",
-              "episodeId": null,
-              "opportunity": "UNKNOWN"
-            }
-          ]
         }
       ],
       "limitations": [
@@ -2427,6 +2353,13 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
+      ],
+      "preExecutionQualityGate": [
+        {
+          "key": "I18@SUPPORT",
+          "reason": "Posició de migcampista no acredita connexió central.",
+          "status": "EXCLUDED_FROM_SCORING"
+        }
       ]
     },
     {
@@ -2560,7 +2493,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B18",
@@ -2669,7 +2603,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B19",
@@ -2761,7 +2696,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     },
     {
       "id": "B20",
@@ -2911,7 +2847,8 @@
         "Source article group is conservative, not verified independent action-level group",
         "No independent opportunity/capacity/execution/episode certification",
         "Context mapping and centrality are provisional judgments; no raw match video independently reviewed"
-      ]
+      ],
+      "preExecutionQualityGate": []
     }
   ],
   "limitations": [
@@ -2919,5 +2856,10 @@
     "Only explicit positive mechanisms coded. Single-source reports grouped by source, not fabricated independent episodes.",
     "All capacities and execution left null. Height retrospective and conflicting values retained as intervals; mass not independently verified for season.",
     "Some reports describe opening-stage or retrospective patterns, not full season. No claim of independent evaluator or gold labels."
-  ]
+  ],
+  "preExecutionRevision": {
+    "date": "2026-11-28",
+    "reason": "Reject proxy-only contextual mappings before any scoring; retain initial observations and prior Git commit. No predicted results or approved labels consulted for these edits.",
+    "removedSelectors": 9
+  }
 }
