@@ -307,3 +307,10 @@ Tres blobs verificats i preservats. 648 camps auditats, 13 OVR DEC-016, 0 POT al
 - DEC-127 — A52-03 50 ancoratges sintètics i comparabilitat: APPROVED.
 - DEC-128 — A52-04 Autoritat, casos i continuïtat: APPROVED.
 Tres blobs verificats i preservats. Domini OVR 0–97, 0–96 ordinari, 97 reservat amb ratificació específica, 98/99 exclosos; 10 bandes i 50 ancoratges normatius. 13 OVR aprovats previs, 0 POT allowlisted; cap ratificació individual opcional en aquesta aprovació. 100/100 controls de domini, 70 casos nous especificats no executats. C04 resolt normativament, G07 PARTIAL fins POT F5.5. F5.2 CLOSED; F5.3 READY. 16 deutes preservats; no publicació.
+
+## CCS · Fase 5.3 — aprovació explícita 2026-11-28
+- DEC-129 — A53-01 Matriu de 175 pesos i normalització: APPROVED.
+- DEC-130 — A53-02 Exclusió M2 de l'OVR: APPROVED.
+- DEC-131 — A53-03 Especialització, redundàncies i política posicional: APPROVED.
+- DEC-132 — A53-04 Diagnòstics, incertesa i continuïtat: APPROVED.
+Quatre blobs verificats i preservats. 175 pesos, cinc vectors 10.000 BP, M2 exclòs OVR; posició principal F2, secundàries diagnòstiques. 420/420 aritmètiques, 24 casos semàntics especificats. G06 reconstrucció normativa resolta, G05/C09 PARTIAL fins POT. F5.3 CLOSED_WITH_TRACKED_DEBT; F5.4 READY. No validació empírica ni publicació.
