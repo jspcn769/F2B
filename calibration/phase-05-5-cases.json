@@ -1,0 +1,159 @@
+{
+  "phase": "5.5",
+  "sources": {
+    "engine": "1bf95fb1079a70bd3a48065f11550f774f4b7c26",
+    "config": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "results": "d76aa35b63af3778a1d004b7de1d3599138574de"
+  },
+  "cases": [
+    {
+      "id": "R55-Youth",
+      "scenario": "Jove amb OVR 70, sense evidència de desenvolupament",
+      "expected": "POT desconegut, interval 70–96, no increment per edat",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Late",
+      "scenario": "Maduració tardana amb canvi funcional acreditat",
+      "expected": "Admetre progressió sense límit d'edat fix",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Decline",
+      "scenario": "Veterà OVR 85, pic passat 94, escenaris futurs <=85",
+      "expected": "POT 85 si trajectòries suficients; pic passat separat",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-NoDeclineEvidence",
+      "scenario": "Veterà sense projecció documentada",
+      "expected": "No fixar POT=OVR per edat",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-EarlyPeak",
+      "scenario": "Jove amb deteriorament funcional sostingut",
+      "expected": "POT inclou nivell actual, no increment obligatori",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Opportunity",
+      "scenario": "Canvi de minuts sense canvi de capacitat",
+      "expected": "No bonus automàtic de POT",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Injury",
+      "scenario": "Lesió i incertesa de recuperació",
+      "expected": "Escenaris condicionats, no descompte fix",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Technical",
+      "scenario": "Millora tècnica i rol nou",
+      "expected": "Justificar mecanisme, no arquetip bonus",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Physical",
+      "scenario": "Declivi físic compensat per tècnica",
+      "expected": "Projectar capacitats diferenciades, no corba rígida",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Hindsight",
+      "scenario": "Carrera posterior disponible",
+      "expected": "Retrospectiu explícit; no confondre amb predicció",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Leak",
+      "scenario": "Font posterior al cutoff prospectiu",
+      "expected": "Rebutjar",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Horizon",
+      "scenario": "Pic més enllà de 10 anys",
+      "expected": "No incloure ara; reavaluar posteriorment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Retirement",
+      "scenario": "Final de carrera acreditat",
+      "expected": "Escurçar horitzó amb evidència",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-CareerPeak",
+      "scenario": "Pic passat superior a projecció",
+      "expected": "No usar com sòl",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-M2",
+      "scenario": "M2 i POT llegats discrepants",
+      "expected": "Preservar ambdós, registrar conflicte, no migrar automàticament",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Alias",
+      "scenario": "POT canvia amb ratificació",
+      "expected": "M2 derivat reflecteix POT canònic; no editar M2 independentment",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Authority",
+      "scenario": "POT ratificat inferior OVR nou",
+      "expected": "Preservar i registrar conflicte, no corregir silenciosament",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Historic",
+      "scenario": "POT 95 sense contrast extraordinari",
+      "expected": "Abstenir-se de punt",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Reserved",
+      "scenario": "POT 97",
+      "expected": "Només ratificació extraordinària específica",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Unknown",
+      "scenario": "OVR sense punt",
+      "expected": "No POT puntual computacional",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Scenarios",
+      "scenario": "Escenaris incomplets",
+      "expected": "No inferir nivell actual com sostre",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Order",
+      "scenario": "Pics conservador > referència",
+      "expected": "Revisió",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Evidence",
+      "scenario": "Mateixa font reetiquetada",
+      "expected": "No independència fictícia",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    },
+    {
+      "id": "R55-Expert",
+      "scenario": "Expert discrepa del model",
+      "expected": "No mitjana automàtica",
+      "status": "SPECIFIED_NOT_EXECUTED"
+    }
+  ],
+  "checks": {
+    "count": true,
+    "unique": true,
+    "documentary": true
+  }
+}
