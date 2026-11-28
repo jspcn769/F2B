@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.5",
+  "version": "1.0",
+  "status": "APPROVED",
+  "date": "2026-11-28",
+  "source": "Explicit user validation in ChatGPT: V01–V04 all approved, no observations",
+  "observations": null,
+  "groups": [
+    {
+      "id": "V01",
+      "title": "Identitat i sostenibilitat",
+      "scope": "Posició principal, alternativa sostenible, ús situacional, mínims de capacitat i execució, evidència contextual.",
+      "status": "APPROVED",
+      "decisionId": "DEC-054",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "V02",
+      "title": "Llindars i independència",
+      "scope": "Secundària 60/40, terciària 65/35, grups i episodis, ordre robust, ratificació de tercera.",
+      "status": "APPROVED",
+      "decisionId": "DEC-055",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "V03",
+      "title": "Combinacions i excepcions",
+      "scope": "10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa.",
+      "status": "APPROVED",
+      "decisionId": "DEC-056",
+      "approvedAt": "2026-11-28"
+    },
+    {
+      "id": "V04",
+      "title": "Prototip i proves",
+      "scope": "Contracte de sortida, proves sintètiques, sensibilitat i limitacions.",
+      "status": "APPROVED",
+      "decisionId": "DEC-057",
+      "approvedAt": "2026-11-28"
+    }
+  ],
+  "scope": "Approved versatility methodology and prototype, not empirical accuracy or individual position assignments",
+  "tests": {
+    "cases": 31,
+    "passed": 31,
+    "properties": 28,
+    "propertyPassed": 28,
+    "statusCounts": {
+      "SPECIALIST_CANDIDATE": 3,
+      "DUAL_CANDIDATE": 8,
+      "REVIEW_REQUIRED": 19,
+      "EXCLUDED": 1
+    },
+    "positionCount": {
+      "0": 5,
+      "1": 13,
+      "2": 11,
+      "3": 2
+    },
+    "sensitivitySame": 267,
+    "sensitivityTotal": 279,
+    "readbackVerified": true,
+    "unchangedScoringBlob": "4ebe3687d291e3369a02f241c2517097ea3beb41"
+  },
+  "limitations": [
+    "Synthetic design hypotheses, not independent validation",
+    "Conservative greedy reservation between positions; no exhaustive global evidence allocation",
+    "Upstream evidence verification pending",
+    "Node runner not executed in checkout",
+    "Relative gap thresholds redundant with absolute minima on the approved bounded scale"
+  ],
+  "referencePolicy": "DEC-045",
+  "closure": "CLOSED; F2.6 READY"
+}
