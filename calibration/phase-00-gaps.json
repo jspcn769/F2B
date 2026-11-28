@@ -56,9 +56,10 @@
     },
     {
       "id": "G08",
-      "status": "MISSING",
+      "status": "PARTIAL",
       "description": "Traducció funcional completa",
-      "targetPhase": 4
+      "targetPhase": 4,
+      "disposition": "DEC-113–116: contracte i consumidor executable de comparacions humanes aprovats; verificació de fonts, traducció empírica i integració F7 pendents."
     },
     {
       "id": "G09",
