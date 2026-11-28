@@ -7,7 +7,7 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 1 | Principis universals | CLOSED | Regles i precedències aprovades |
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
 | 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
-| 4 | 36 atributs | READY | Definicions, escales i traducció funcional aprovades |
+| 4 | 36 atributs | IN_PROGRESS | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
 | 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
@@ -95,3 +95,6 @@ DEC-085–088, G02 resolt per reconstrucció ratificada; F3.5 CLOSED.
 
 ## F3.7 · Tancament definitiu aprovat 2026-11-28
 DEC-090–093, A37-01–04 aprovats sense observacions; onze blobs verificats i preservats. [Revisió aprovada](phase-03-7-review.json) · [Deutes](phase-03-validation-debt.json) · [Entrada F4](phase-04-entry.md). F3.7 CLOSED; F3 CLOSED_WITH_TRACKED_DEBT; F4 READY. Nou deutes OPEN, D36-03 PARTIAL (Node CLI pendent), C03 PARTIAL. No validació empírica ni autorització de publicació; F8 subjecte a F6/F7 i resolució o acceptació explícita dels residuals. F4 preparada en set subfases, no executada.
+
+## F4.1 · Inventari i contracte universal 1.0-RC1 — REVIEW_REQUIRED
+[Inventari](phase-04-1-inventory.json) · [Contracte](ATTRIBUTE_CONTRACT.md) · [Casos](phase-04-1-cases.json) · [Revisió](phase-04-1-review.json). 36 codis preservats, 718 dependències, 35 elegibles, 6 indicacions històriques específiques, 12/12 controls estructurals, 24 casos especificats no executats. A41-01–04 pendents. M2 separació semàntica candidata, exclusió OVR F5; G05 CONFLICT, C09 PARTIAL, G08 MISSING. F4 IN_PROGRESS; F4.2 PENDING. No valoracions, ancoratges, canvis de catàleg ni publicació.
