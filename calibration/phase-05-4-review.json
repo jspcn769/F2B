@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "phase": "5.4",
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "date": "2026-11-28",
   "deliverables": {
     "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
@@ -24,22 +24,30 @@
     {
       "id": "A54-01",
       "title": "Transformació OVR candidata per trams",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-133",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A54-02",
       "title": "Incertesa, cobertura i extrems",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-134",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A54-03",
       "title": "Prototip, autoritat i doble canal preliminar",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-135",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "A54-04",
       "title": "Proves, limitacions i continuïtat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-136",
+      "approvedAt": "2026-11-28"
     }
   ],
   "limitations": [
@@ -49,5 +57,17 @@
     "All 35 admissible points required; possible low coverage and specialist compression",
     "Node CLI not executed; no semantic case coverage certification"
   ],
-  "exit": "F5.4 REVIEW_REQUIRED; F5.5 PENDING; 16 debts preserved; new OVR debts to consolidate F5.7"
+  "exit": "F5.4 CLOSED_WITH_TRACKED_DEBT; F5.5 READY",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "A54-01–04 aprovats explícitament",
+    "verifiedPins": {
+      "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+      "calibration/prototype/ovr-assignment.mjs": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+      "calibration/prototype/test-ovr-assignment.mjs": "2a0fd8f3c98ef3845c32e1a53a6296823a07eecc",
+      "calibration/phase-05-4-results.json": "07395454c1e82e3e8729cd874d8487d2f977ca1f",
+      "calibration/OVR_ENGINE.md": "344ee74b3d5d110fad787b25b601cb524310a41c"
+    },
+    "scope": "Motor candidat normatiu, incertesa, extrems, autoritat preliminar i proves; no calibratge empíric ni publicació"
+  }
 }
