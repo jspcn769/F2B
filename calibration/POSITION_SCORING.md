@@ -34,9 +34,24 @@ F2.2 preval. P X sense puntuació ajustada, conservar diagnòstic funcional per 
 ## Decisió candidata
 Recomanar PRIMARY_CANDIDATE només si elegible, alçada sense incertesa de grau, sense errors/contradiccions, límit inferior líder >=65, marge robust >=8 (límit inferior líder menys màxim límit superior rival), grau N/V, sense capacitat 0 al nucli guanyador i sense conflicte funcional material amb X o competidor E/R. X fort si límit funcional inferior >=65 i no més de 8 punts sota líder ajustat; competidor E/R fort si límit funcional inferior >=65 i no més de 8 sota líder funcional. Qualsevol altre cas REVIEW_REQUIRED. EXCLUDED si no elegible. No publicar fitxes ni assignar secundàries.
 ## Prototip i proves
-[prototype/position-scoring.mjs](prototype/position-scoring.mjs) exporta scorePosition(profile,config,physical); [prototype/test-position-scoring.mjs](prototype/test-position-scoring.mjs) executa fixtures amb Node. Mateixa funció executada durant F2.4 en JavaScript; runner Node registrat però no executat en un checkout local. [phase-02-4-cases.json](phase-02-4-cases.json) conté 19 casos codificats a partir de les hipòtesis sintètiques F2.3 i 9 fixtures de propietats. S17 es comprova com a invariant de grup/duplicat, no classificació. Els casos complets introdueixen absències explícites hipotètiques, no imputacions a perfils reals. Casos parcials preserven null. [phase-02-4-results.json](phase-02-4-results.json): 19/19 hipòtesis, 14/15 invariants, sensibilitat 9 combinacions. Aquests resultats no són precisió empírica. C03 continua parcial, contrast F2.6. 
+[prototype/position-scoring.mjs](prototype/position-scoring.mjs) exporta scorePosition(profile,config,physical); [prototype/test-position-scoring.mjs](prototype/test-position-scoring.mjs) executa fixtures amb Node. Mateixa funció executada durant F2.4 en JavaScript; runner Node registrat però no executat en un checkout local. [phase-02-4-cases.json](phase-02-4-cases.json) conté 28 casos sintètics: 19 derivats de les hipòtesis F2.3 i 9 nous casos híbrids i fronterers; 9 fixtures complementaris conservats. S17 es comprova com a invariant de grup/duplicat, no classificació. Els casos complets introdueixen absències explícites hipotètiques, no imputacions a perfils reals. Casos parcials preserven null. [phase-02-4-results.json](phase-02-4-results.json): 28/28 hipòtesis, 23/23 invariants, sensibilitat 9 combinacions. Aquests resultats no són precisió empírica. C03 continua parcial, contrast F2.6. 
 ## Validació
 - Q01: Escala i centralitat — 0–100, mapping ordinal i separació de qualitat/confiança.
 - Q02: Agregació de rutes i context — 75/25, max de parells independents, max de rutes i contextos.
 - Q03: Viabilitat i incertesa — Penalitzacions, intervals, llindar 65, marge 8, revisió i abstenció.
 - Q04: Prototip i proves — Contracte de sortida, proves sintètiques, sensibilitat i límits.
+
+## Resultat final i límits de RC1
+{
+  "cases": 28,
+  "passed": 28,
+  "primary": 15,
+  "review": 13,
+  "properties": 23,
+  "propertyPassed": 23,
+  "sensitivityCombinations": 9,
+  "sensitivitySame": 249,
+  "sensitivityTotal": 252,
+  "readbackVerified": true
+}
+La primera prova quality_invariance comparava també metadades de capacitat; s'ha corregit la projecció per comparar puntuacions i recomanació, i el resultat final passa. Es manté rastre a results.json. Els casos sense cap suport inferior no mostren candidat líder. Sensibilitat: T22 canvia de revisió a BA amb pes nucli 70%, marge de 9 en lloc de 7,5; 249/252 resultats coincideixen amb baseline (no és precisió estadística). No s'han triat pesos per maximitzar encert en casos antics. La fórmula depèn de l'avaluació i etiquetatge de context previs: no converteix dades futbolístiques brutes automàticament. La cobertura, fiabilitat de fonts i sostenibilitat real s'han de validar F2.5–F2.7 i F7. El codi i funció de proves s'han tornat a llegir de GitHub i executat en aïllat JavaScript amb coincidència exacta; el runner Node complet no s'ha executat en checkout. Comanda reproduïble: node calibration/prototype/test-position-scoring.mjs.
