@@ -1,0 +1,649 @@
+{
+  "uniqueCases": 25,
+  "versions": 34,
+  "rows": [
+    {
+      "caseId": "A01",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 0,
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-009"
+      ],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+        "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A02",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 1,
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-001"
+      ],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/xavi/profil/spieler/7607",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+        "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A03",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 2,
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-007"
+      ],
+      "observations": 1,
+      "sourceUrls": [
+        "https://www.skysports.com/football/player/1262/eidur-gudjohnsen",
+        "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A04",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 3,
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "team": "Real Madrid",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-GONZALO-HIGUAIN"
+      ],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153",
+        "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+        "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A05",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 4,
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "team": "Real Madrid",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-ARJEN-ROBBEN"
+      ],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360",
+        "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+        "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B01",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 5,
+      "name": "Jorginho",
+      "season": "2020/21",
+      "team": "Itàlia · Euro 2020 (juny-juliol 2021)",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.es/jorginho/profil/spieler/102017",
+        "https://learning.coachesvoice.com/cv/belgium-1-italy-2-euro-2020-tactical-analysis/",
+        "https://learning.coachesvoice.com/cv/italy-2-austria-1-euro-2020-round-of-16-tactical-analysis/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B02",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 6,
+      "name": "Rodri",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-RODRIGO-SUAREZ-PENA"
+      ],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
+        "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B03",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 7,
+      "name": "Toni Kroos",
+      "season": "2021/22",
+      "team": "Real Madrid",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/toni-kroos/profil/spieler/31909",
+        "https://sport.com.info/athletes/toni-kroos/",
+        "https://learning.coachesvoice.com/cv/real-madrid-2-inter-milan-0-champions-league-tactical-analysis/",
+        "https://learning.coachesvoice.com/cv/liverpool-real-madrid-champions-league-final-tactical-analysis/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B04",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 8,
+      "name": "Marco Verratti",
+      "season": "2020/21",
+      "team": "Itàlia · Euro 2020 (juny-juliol 2021)",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://as.com/resultados/ficha/deportista/verratti/20180/",
+        "https://learning.coachesvoice.com/cv/belgium-1-italy-2-euro-2020-tactical-analysis/",
+        "https://learning.coachesvoice.com/cv/italy-2-austria-1-euro-2020-round-of-16-tactical-analysis/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B05",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 9,
+      "name": "Mohamed Salah",
+      "season": "2021/22",
+      "team": "Liverpool · inici de curs",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.transfermarkt.co.uk/mohamed-salah/profil/spieler/148455",
+        "https://learning.coachesvoice.com/cv/mo-salah-liverpool-sadio-mane-roberto-firmino/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B06",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 10,
+      "name": "Bukayo Saka",
+      "season": "2021/22",
+      "team": "Arsenal · perfil publicat a inici de curs",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.sofascore.com/es/football/player/bukayo-saka/934235",
+        "https://learning.coachesvoice.com/cv/bukayo-saka-arsenal-emile-smith-rowe/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B07",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 11,
+      "name": "Paulo Dybala",
+      "season": "2020/21",
+      "team": "Juventus · etapa Pirlo",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.uefa.com/uefachampionsleague/clubs/players/250086333/",
+        "https://learning.coachesvoice.com/paolo-dybala-juventus-manchester-united-ronaldo/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B08",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 12,
+      "name": "Phil Foden",
+      "season": "2020/21",
+      "team": "Manchester City",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.laliga.com/en-ES/player/phil-foden",
+        "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B09",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 13,
+      "name": "Vinícius Júnior",
+      "season": "2021/22",
+      "team": "Real Madrid · perfil publicat agost 2021 (base retrospectiva)",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.laliga.com/en-ES/player/vini-jr",
+        "https://learning.coachesvoice.com/cv/vinicius-junior-real-madrid-neymar-hazard/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B10",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 14,
+      "name": "Rafael Leão",
+      "season": "2021/22",
+      "team": "AC Milan",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.transfermarkt.es/rafael-leao/profil/spieler/357164",
+        "https://es.coachesvoice.com/cv/rafael-leao-milan-pioli/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B11",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 15,
+      "name": "Luis Díaz",
+      "season": "2021/22",
+      "team": "FC Porto · fins gener 2022",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/luis-diaz/profil/spieler/480692",
+        "https://fcbayern.com/en/teams/first-team/luis-diaz",
+        "https://es.coachesvoice.com/cv/luis-diaz-liverpool-porto-asi-juega/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B12",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 16,
+      "name": "Jérémy Doku",
+      "season": "2023/24",
+      "team": "Manchester City",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.laliga.com/en-GB/player/jeremy-doku",
+        "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+        "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B13",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 17,
+      "name": "Declan Rice",
+      "season": "2020/21",
+      "team": "West Ham",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.laliga.com/en-GB/player/declan-rice",
+        "https://learning.coachesvoice.com/cv/declan-rice-west-ham-england/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B14",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 18,
+      "name": "Aurélien Tchouaméni",
+      "season": "2021/22",
+      "team": "AS Monaco",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
+        "https://learning.coachesvoice.com/cv/aurelien-tchouameni-monaco-france/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B15",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 19,
+      "name": "Federico Valverde",
+      "season": "2019/20",
+      "team": "Real Madrid · etapa Zidane",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
+        "https://uk.sports.yahoo.com/football/teams/real-madrid/players/",
+        "https://learning.coachesvoice.com/la-liga-federico-valverde-real-madrid-zinedine-zidane/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B16",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 20,
+      "name": "Joelinton",
+      "season": "2022/23",
+      "team": "Newcastle United",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.newcastleunited.com/en/teams/mens-team/joelinton",
+        "https://learning.coachesvoice.com/cv/newcastle-eddie-howe-tactics-2022-23/",
+        "https://learning.coachesvoice.com/cv/manchester-united-newcastle-erik-ten-hag-league-cup-final-2022-23-tactics/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B17",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 21,
+      "name": "Erling Haaland",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.sofascore.com/football/player/erling-haaland/839956",
+        "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B18",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 22,
+      "name": "Harry Kane",
+      "season": "2020/21",
+      "team": "Tottenham Hotspur",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.uefa.com/uefachampionsleague/clubs/players/250016833--harry-kane/",
+        "https://learning.coachesvoice.com/cv/harry-kane-tottenham-manchester-city-nuno/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B19",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 23,
+      "name": "Olivier Giroud",
+      "season": "2022/23",
+      "team": "AC Milan",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 2,
+      "sourceUrls": [
+        "https://www.uefa.com/uefachampionsleague/clubs/players/250020851/",
+        "https://learning.coachesvoice.com/cv/stefano-pioli-ac-milan-coach-watch/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B20",
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "index": 24,
+      "name": "Victor Osimhen",
+      "season": "2022/23",
+      "team": "Napoli",
+      "status": "PARTIAL_REAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 3,
+      "sourceUrls": [
+        "https://www.transfermarkt.es/victor-osimhen/profil/spieler/401923",
+        "https://learning.coachesvoice.com/cv/victor-osimhen-napoli-scout-report/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A01",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 0,
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-009"
+      ],
+      "observations": 7,
+      "sourceUrls": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+        "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+        "https://www.uefa.com/news-media/news/0220-0e9b167587c2-9a1afcb18f2f-1000--in-focus-messi-s-changing-role/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A02",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 1,
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-001"
+      ],
+      "observations": 7,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/xavi/profil/spieler/7607",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+        "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+        "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+        "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A03",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 2,
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-FCB-2008-09-007"
+      ],
+      "observations": 4,
+      "sourceUrls": [
+        "https://www.skysports.com/football/player/1262/eidur-gudjohnsen",
+        "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+        "https://www.uefa.com/news-media/news/01d5-0f85a45ee504-43bc73dbae9e-1000--barca-stride-on-silva-inspires-valencia/",
+        "https://www.publico.es/actualidad/guardiola-situa-henry-sustituto-iniesta-recupera-gudjohnsen.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A04",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 3,
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "team": "Real Madrid",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-GONZALO-HIGUAIN"
+      ],
+      "observations": 5,
+      "sourceUrls": [
+        "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153",
+        "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+        "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html",
+        "https://elpais.com/diario/2008/11/09/deportes/1226185202_850215.html",
+        "https://elpais.com/diario/2009/07/18/deportes/1247868001_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "A05",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 4,
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "team": "Real Madrid",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-ARJEN-ROBBEN"
+      ],
+      "observations": 4,
+      "sourceUrls": [
+        "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360",
+        "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+        "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+        "https://www.uefa.com/news-media/news/01d5-0f85a483265f-92eba9ee953e-1000--robben-gets-madrid-on-the-move/",
+        "https://elpais.com/diario/2009/03/02/deportes/1235948406_850215.html"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B02",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 5,
+      "name": "Rodri",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [
+        "PLY-RODRIGO-SUAREZ-PENA"
+      ],
+      "observations": 10,
+      "sourceUrls": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
+        "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+        "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+        "https://www.premierleague.com/en/news/3121780",
+        "https://www.uefa.com/uefachampionsleague/news/0282-183fa8a707c0-4056c043e3d1-1000--in-the-zone-man-city-1-0-inter-performance-analysis/",
+        "https://www.premierleague.com/en/news/3450189"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B08",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 6,
+      "name": "Phil Foden",
+      "season": "2020/21",
+      "team": "Manchester City",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 9,
+      "sourceUrls": [
+        "https://www.laliga.com/en-ES/player/phil-foden",
+        "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+        "https://www.premierleague.com/en/news/2152505",
+        "https://beta.mancity.com/news/mens/phil-foden-manchester-city-season-statistics-63759180"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B12",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 7,
+      "name": "Jérémy Doku",
+      "season": "2023/24",
+      "team": "Manchester City",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 7,
+      "sourceUrls": [
+        "https://www.laliga.com/en-GB/player/jeremy-doku",
+        "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+        "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/",
+        "https://theanalyst.com/articles/jeremy-doku-changed-pep-guardiola",
+        "https://www.premierleague.com/es/news/4025758",
+        "https://live.mancity.com/news/mens/city-player-stats-2023-24-haaland-rodrigo-foden-63852998",
+        "https://totalfootballanalysis.com/article/jeremy-doku-at-manchester-city-2023-24-scout-report-tactical-analysis"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    },
+    {
+      "caseId": "B17",
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "index": 8,
+      "name": "Erling Haaland",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "status": "DIRECTED_PARTIAL_DOSSIER",
+      "playerIdCandidates": [],
+      "observations": 6,
+      "sourceUrls": [
+        "https://www.sofascore.com/football/player/erling-haaland/839956",
+        "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+        "https://www.uefa.com/uefachampionsleague/news/027f-178e8314b364-2bccc56c6e59-1000--in-the-zone-city-shine-in-all-areas/",
+        "https://www.uefa.com/uefachampionsleague/news/0282-1839121e5648-4e3e6286e1b8-1000--tactical-talking-points/"
+      ],
+      "holdout": "KNOWN_PRIOR_CONTRAST",
+      "selection": "UNSELECTED"
+    }
+  ],
+  "notes": "F2.6 and F2.6b versions not separate independent cases; prior known contrast, no holdout."
+}

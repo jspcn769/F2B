@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "phase": "6.1",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-29",
+  "summary": {
+    "pilot": {
+      "memberships": 324,
+      "uniquePlayers": 323,
+      "teams": 20,
+      "fields": 12960,
+      "fieldStates": {
+        "APPROVED_FIELD": 18,
+        "AUDIT_ONLY": 12921,
+        "REVIEWED_NOT_RATIFIED": 21
+      },
+      "flags": 39,
+      "flagSummary": {
+        "positions:APPROVED_FIELD": 5,
+        "ovr:REVIEWED_NOT_RATIFIED": 4,
+        "pot:REVIEWED_NOT_RATIFIED": 4,
+        "positions:REVIEWED_NOT_RATIFIED": 13,
+        "ovr:APPROVED_FIELD": 13
+      },
+      "approvedPositions": 5,
+      "approvedOVR": 13,
+      "approvedPOT": 0,
+      "flagOnly": 21,
+      "partialPositionMarkers": 9,
+      "stageDatesMissing": 324,
+      "duplicateGroups": [
+        {
+          "playerId": "PLY-NIKOLA-ZIGIC",
+          "memberships": [
+            "PS-ESP-PRI-2008-09-VAL-016",
+            "PS-ESP-PRI-2008-09-RAC-012"
+          ],
+          "disposition": "SAME_PLAYER_KEEP_SEPARATE_MEMBERSHIPS_GROUP_SPLIT"
+        }
+      ],
+      "footballRoles": {
+        "FORWARD": 116,
+        "MIDFIELDER": 208
+      },
+      "eligibility": {
+        "ELIGIBLE": 316,
+        "REVIEW": 8
+      },
+      "legacyPrimary": {
+        "ES": 100,
+        "BA": 67,
+        "AL": 57,
+        "AP": 65,
+        "P": 35
+      },
+      "legacyOVR": {
+        "90+": 4,
+        "85–89": 26,
+        "80–84": 79,
+        "75–79": 117,
+        "70–74": 65,
+        "<70": 33
+      },
+      "issues": {
+        "NAME_VARIANT_REVIEW": 2,
+        "ELIGIBILITY_REVIEW": 8,
+        "P_EXCEPTION_REVIEW": 3,
+        "HISTORICAL_EXCEL_VARIANCE": 15,
+        "SOURCE_ID_UNRESOLVED": 324
+      },
+      "sourceLinkUnresolved": 324,
+      "stageStartMissing": 323,
+      "stageEndMissing": 321
+    },
+    "supplemental": 3,
+    "inter": 17,
+    "interApprovalMarkers": 3,
+    "interWorkbookMatches": 17,
+    "historyFields": 90,
+    "historyCases": 44,
+    "dossierVersions": 34,
+    "dossierUniqueCases": 25,
+    "excelRows": 28,
+    "excelMatched": 28,
+    "excelDifferences": 15,
+    "lab": 20,
+    "sources": 198,
+    "uniqueUrls": 166,
+    "candidateRecords": 463,
+    "selected": 0,
+    "holdoutCleared": 0,
+    "issues": 355,
+    "debts": 24,
+    "documentaryCases": 146,
+    "recoveredHistoricalCases": 27,
+    "recoveredHistoricalFieldRecords": 57,
+    "candidateByOrigin": {
+      "PILOT": 324,
+      "F26": 25,
+      "INTER": 17,
+      "HREF": 11,
+      "HSEA": 31,
+      "HPOS": 2,
+      "LAB": 20,
+      "FRAMEWORK": 6,
+      "H02-REC": 27
+    },
+    "staticChecks": 27,
+    "passed": 27,
+    "approvedPilot": 18,
+    "approvedCase": 3,
+    "newIndividualApprovals": 0,
+    "empiricalValidation": false
+  },
+  "deliverables": {
+    "calibration/GOLDEN_DATASET_INVENTORY.md": "51f6c39c0b7a10f468e0415796ebe31d2eb401d7",
+    "calibration/golden-dataset/debt-map/f61-inventory.json": "85df648ef0ecd94c89484700567d7ea72fff1abd",
+    "calibration/golden-dataset/inventory/field-authority.json": "88dc63512861dbe08548e0667f308390073eebe6",
+    "calibration/golden-dataset/inventory/historical-references.json": "8269c71ed26f2f9dab3e3c9e0c74bc124433d14d",
+    "calibration/golden-dataset/inventory/pilot-memberships.jsonl": "a08b49d9677e89ea44cb1e24f36be80ae7690d21",
+    "calibration/golden-dataset/inventory/prior-dossiers.json": "3edbd916e1c80630068577641f0f89bf7d5b642b",
+    "calibration/golden-dataset/inventory/reconciliation-register.json": "9292c78b955a783482e0a53d9ef4ac8dc36da923",
+    "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037",
+    "calibration/golden-dataset/sources/source-inventory.json": "fcd35f1b80fff9424b20dbe0ed2c39fcfc482102",
+    "calibration/phase-06-1-inventory.json": "b4ac886dff3dc26f23c922125d18fca031db6bae"
+  },
+  "decisions": [
+    {
+      "id": "A61-01",
+      "title": "Inventari del pilot, reconciliació d'identitats i camps",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A61-02",
+      "title": "Autoritat, correccions, flags i quarantena",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A61-03",
+      "title": "Recuperació històrica, fonts i incidències",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A61-04",
+      "title": "Marc mostral candidat, deutes i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "No independent football evidence verification; URL records not rechecked live",
+    "8 eligibility reviews, 3 physical exceptions, stage dates and identity aliases unresolved",
+    "Inter 3 APPROVED flags need exact scoped decision; 9 partial position records do not imply whole list approval",
+    "Older v0.5 compressed payload not decoded; historic files/conversations/branches not exhaustively recovered",
+    "Candidate rows overlap and are not unique player count or sample",
+    "No Node CLI or empirical validation; no new labels"
+  ],
+  "exit": "F6.1 REVIEW_REQUIRED; F6.2 NOT_STARTED; 24 debts retained; no publication"
+}

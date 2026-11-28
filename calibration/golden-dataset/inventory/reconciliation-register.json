@@ -1,0 +1,3388 @@
+{
+  "issues": [
+    {
+      "code": "NAME_VARIANT_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-FCB-004",
+      "details": {
+        "playerId": "PLY-FCB-2008-09-004",
+        "name": "Aleksandr Hleb",
+        "canonicalName": "Alexander Hleb",
+        "canonicalDisplayName": "Hleb",
+        "disposition": "IDs match; alias candidate, not auto-merge"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "NAME_VARIANT_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-RMA-011",
+      "details": {
+        "playerId": "PLY-DANIEL-PAREJO",
+        "name": "Dani Parejo",
+        "canonicalName": "Daniel Parejo",
+        "canonicalDisplayName": "Parejo",
+        "disposition": "IDs match; alias candidate, not auto-merge"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-SEV-001",
+      "details": {
+        "playerId": "PLY-ADRIANO-CORREIA",
+        "name": "Adriano Correia"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "P_EXCEPTION_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-VIL-009",
+      "details": {
+        "playerId": "PLY-GUILLERMO-FRANCO",
+        "name": "Guillermo Franco"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-MAL-023",
+      "details": {
+        "playerId": "PLY-IGNACIO-PEREZ-SANTAMARIA",
+        "name": "Ignacio Pérez Santamaría"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "P_EXCEPTION_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-MLL-021",
+      "details": {
+        "playerId": "PLY-ARITZ-ADURIZ-ZUBELDIA",
+        "name": "Aritz Aduriz Zubeldia"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-RAC-018",
+      "details": {
+        "playerId": "PLY-JUAN-VALERA-ESPIN",
+        "name": "Juan Valera Espín"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-OSA-031",
+      "details": {
+        "playerId": "PLY-OIER-SANJURJO-MATE",
+        "name": "Oier Sanjurjo Maté"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-VAD-008",
+      "details": {
+        "playerId": "PLY-JAVIER-BARAJA-VEGAS",
+        "name": "Javier Baraja Vegas"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-BET-017-MB",
+      "details": {
+        "playerId": "PLY-MARKO-BABIC",
+        "name": "Marko Babić"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-BET-012",
+      "details": {
+        "playerId": "PLY-DAMIA-ABELLA-PEREZ",
+        "name": "Damià Abella Pérez"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "P_EXCEPTION_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-NUM-012",
+      "details": {
+        "playerId": "PLY-ASIER-GOIRIA-ETXEBARRIA",
+        "name": "Asier Goiria Etxebarria"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "ELIGIBILITY_REVIEW",
+      "scope": "PS-ESP-PRI-2008-09-REC-004",
+      "details": {
+        "playerId": "PLY-CESAR-ARZO-AMPOSTA",
+        "name": "César Arzo Amposta"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "INTER_APPROVAL_PROVENANCE",
+      "scope": "PLY-WESLEY-SNEIJDER",
+      "details": {
+        "name": "Wesley Sneijder",
+        "value": 89,
+        "season": "2009/10"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "INTER_APPROVAL_PROVENANCE",
+      "scope": "PLY-DIEGO-MILITO",
+      "details": {
+        "name": "Diego Milito",
+        "value": 88,
+        "season": "2009/10"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "INTER_APPROVAL_PROVENANCE",
+      "scope": "PLY-ESTEBAN-CAMBIASSO",
+      "details": {
+        "name": "Esteban Cambiasso",
+        "value": 86,
+        "season": "2009/10"
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-FCB-003",
+      "details": {
+        "diff": [
+          "ovr",
+          "pot"
+        ],
+        "name": "Seydou Keita",
+        "oldOVR": 81
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-FCB-007",
+      "details": {
+        "diff": [
+          "ovr",
+          "pot",
+          "positions"
+        ],
+        "name": "Eiður Guðjohnsen",
+        "oldOVR": 79
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-FCB-004",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Aleksandr Hleb",
+        "oldOVR": 78
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-FCB-010",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Bojan Krkić",
+        "oldOVR": 76
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-FCB-012",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Pedro Rodríguez",
+        "oldOVR": 73
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-004",
+      "details": {
+        "diff": [
+          "positions"
+        ],
+        "name": "Arjen Robben",
+        "oldOVR": 87
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-014",
+      "details": {
+        "diff": [
+          "positions"
+        ],
+        "name": "Gonzalo Higuaín",
+        "oldOVR": 87
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-017",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Ruud van Nistelrooy",
+        "oldOVR": 87
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-015",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Klaas-Jan Huntelaar",
+        "oldOVR": 85
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-003",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Wesley Sneijder",
+        "oldOVR": 84
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-001",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Lassana Diarra",
+        "oldOVR": 84
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-016",
+      "details": {
+        "diff": [
+          "ovr",
+          "pot"
+        ],
+        "name": "Javier Saviola",
+        "oldOVR": 78
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-008",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Javi García",
+        "oldOVR": 75
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-011",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Dani Parejo",
+        "oldOVR": 70
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "HISTORICAL_EXCEL_VARIANCE",
+      "scope": "PS-ESP-PRI-2008-09-RMA-012",
+      "details": {
+        "diff": [
+          "ovr"
+        ],
+        "name": "Julien Faubert",
+        "oldOVR": 69
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-FCB-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-013",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RMA-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-013",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAL-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-013",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SEV-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATM-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-001",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-013",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VIL-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-023-XISCO",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-036",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-DEP-037",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MAL-025",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-MLL-028",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-024-JS",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-028",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ESP-031",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ALM-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-007-JL",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-028",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-032",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-035",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-036",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-039",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-RAC-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-002",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-026",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-ATH-041",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-005",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-005-XM",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-031",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-032",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-OSA-035",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-026",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-VAD-028",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-010-DL",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-SPO-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-011-SOU",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-022",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-GET-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-017-MB",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-020",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-025",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-032",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-033",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-037",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-BET-025-RS",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-003",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-006",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-009-RP",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-016",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-021-AA",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-026",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-028",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-NUM-029",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-004",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-007",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-008",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-009",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-010",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-011",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-012",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-012-JOS",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-014",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-015",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-017",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-018",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-019",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-021",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-023",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-024",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-026",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    },
+    {
+      "code": "SOURCE_ID_UNRESOLVED",
+      "scope": "PS-ESP-PRI-2008-09-REC-027",
+      "status": "REVIEW_REQUIRED",
+      "details": {
+        "profileSourceRegistered": false,
+        "membershipSourceRegistered": true
+      }
+    }
+  ],
+  "duplicateGroups": [
+    {
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "memberships": [
+        "PS-ESP-PRI-2008-09-VAL-016",
+        "PS-ESP-PRI-2008-09-RAC-012"
+      ],
+      "disposition": "SAME_PLAYER_KEEP_SEPARATE_MEMBERSHIPS_GROUP_SPLIT"
+    }
+  ],
+  "stageDateCompleteness": {
+    "anyMissing": 324,
+    "startMissing": 323,
+    "endMissing": 321
+  },
+  "partialPositionMarkers": [
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-001",
+      "playerId": "PLY-HEDWIGES-MADURO",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP",
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-002",
+      "playerId": "PLY-DAVID-ALBELDA",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-003",
+      "playerId": "PLY-RUBEN-BARAJA",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-005",
+      "playerId": "PLY-JOAQUIN-SANCHEZ",
+      "position": "AL",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AL",
+        "ES"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-007",
+      "playerId": "PLY-PABLO-HERNANDEZ",
+      "position": "ES",
+      "status": "APPROVED",
+      "currentPositions": [
+        "ES",
+        "AL"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-009",
+      "playerId": "PLY-EDU-GASPAR",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP",
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-013",
+      "playerId": "PLY-FERNANDO-MORIENTES",
+      "position": "P",
+      "status": "APPROVED",
+      "currentPositions": [
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-014",
+      "playerId": "PLY-MIGUEL-ANGEL-ANGULO",
+      "position": "AL",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AL",
+        "ES"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-016",
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "position": "P",
+      "status": "APPROVED",
+      "currentPositions": [
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    }
+  ],
+  "policy": "Keep identity links, preserve raw sources; no silent edits; unknown stages and name alias candidates deferred. Historical Excel variance reflects versions, not automatically a factual conflict."
+}

@@ -1,0 +1,45 @@
+{
+  "status": "INVENTORY_ONLY",
+  "source": "calibration/phase-05-validation-debt.json",
+  "count": 24,
+  "note": "No debt resolved; 8 residual workstreams overlap with 16 inherited debts. F6.2 expands sampling and case mapping; F6.3–7 provide evidence.",
+  "priorityLinks": [
+    {
+      "ids": [
+        "D26-01",
+        "D26-03",
+        "D36-01",
+        "D46-01",
+        "D57-01"
+      ],
+      "finding": "Known labels not holdout; no empirical coverage yet",
+      "next": "F6.2/F6.6"
+    },
+    {
+      "ids": [
+        "D26-05",
+        "D57-06",
+        "D46-05"
+      ],
+      "finding": "8 eligibility reviews, 3 P physical exceptions, missing stage dates",
+      "next": "F6.3"
+    },
+    {
+      "ids": [
+        "D46-04",
+        "D36-04",
+        "D57-03"
+      ],
+      "finding": "21 approved field references scoped; partial and Inter markers quarantined",
+      "next": "F6.3/F6.4"
+    },
+    {
+      "ids": [
+        "D57-04",
+        "D46-02"
+      ],
+      "finding": "146 F5 documentary cases retained; previous F2 dossiers reused only as prior evidence",
+      "next": "F6.2/F6.6"
+    }
+  ]
+}

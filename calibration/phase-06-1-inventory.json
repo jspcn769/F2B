@@ -1,0 +1,297 @@
+{
+  "phase": "6.1",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "summary": {
+    "pilot": {
+      "memberships": 324,
+      "uniquePlayers": 323,
+      "teams": 20,
+      "fields": 12960,
+      "fieldStates": {
+        "APPROVED_FIELD": 18,
+        "AUDIT_ONLY": 12921,
+        "REVIEWED_NOT_RATIFIED": 21
+      },
+      "flags": 39,
+      "flagSummary": {
+        "positions:APPROVED_FIELD": 5,
+        "ovr:REVIEWED_NOT_RATIFIED": 4,
+        "pot:REVIEWED_NOT_RATIFIED": 4,
+        "positions:REVIEWED_NOT_RATIFIED": 13,
+        "ovr:APPROVED_FIELD": 13
+      },
+      "approvedPositions": 5,
+      "approvedOVR": 13,
+      "approvedPOT": 0,
+      "flagOnly": 21,
+      "partialPositionMarkers": 9,
+      "stageDatesMissing": 324,
+      "duplicateGroups": [
+        {
+          "playerId": "PLY-NIKOLA-ZIGIC",
+          "memberships": [
+            "PS-ESP-PRI-2008-09-VAL-016",
+            "PS-ESP-PRI-2008-09-RAC-012"
+          ],
+          "disposition": "SAME_PLAYER_KEEP_SEPARATE_MEMBERSHIPS_GROUP_SPLIT"
+        }
+      ],
+      "footballRoles": {
+        "FORWARD": 116,
+        "MIDFIELDER": 208
+      },
+      "eligibility": {
+        "ELIGIBLE": 316,
+        "REVIEW": 8
+      },
+      "legacyPrimary": {
+        "ES": 100,
+        "BA": 67,
+        "AL": 57,
+        "AP": 65,
+        "P": 35
+      },
+      "legacyOVR": {
+        "90+": 4,
+        "85–89": 26,
+        "80–84": 79,
+        "75–79": 117,
+        "70–74": 65,
+        "<70": 33
+      },
+      "issues": {
+        "NAME_VARIANT_REVIEW": 2,
+        "ELIGIBILITY_REVIEW": 8,
+        "P_EXCEPTION_REVIEW": 3,
+        "HISTORICAL_EXCEL_VARIANCE": 15,
+        "SOURCE_ID_UNRESOLVED": 324
+      },
+      "sourceLinkUnresolved": 324,
+      "stageStartMissing": 323,
+      "stageEndMissing": 321
+    },
+    "supplemental": 3,
+    "inter": 17,
+    "interApprovalMarkers": 3,
+    "interWorkbookMatches": 17,
+    "historyFields": 90,
+    "historyCases": 44,
+    "dossierVersions": 34,
+    "dossierUniqueCases": 25,
+    "excelRows": 28,
+    "excelMatched": 28,
+    "excelDifferences": 15,
+    "lab": 20,
+    "sources": 198,
+    "uniqueUrls": 166,
+    "candidateRecords": 463,
+    "selected": 0,
+    "holdoutCleared": 0,
+    "issues": 355,
+    "debts": 24,
+    "documentaryCases": 146,
+    "recoveredHistoricalCases": 27,
+    "recoveredHistoricalFieldRecords": 57,
+    "candidateByOrigin": {
+      "PILOT": 324,
+      "F26": 25,
+      "INTER": 17,
+      "HREF": 11,
+      "HSEA": 31,
+      "HPOS": 2,
+      "LAB": 20,
+      "FRAMEWORK": 6,
+      "H02-REC": 27
+    }
+  },
+  "checks": [
+    {
+      "id": "membership_bijection",
+      "pass": true,
+      "actual": 324
+    },
+    {
+      "id": "players",
+      "pass": true,
+      "actual": 323
+    },
+    {
+      "id": "all_fields",
+      "pass": true,
+      "actual": 12960
+    },
+    {
+      "id": "authority_exact",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "all_flags_reconciled",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "id": "corrections_16",
+      "pass": true,
+      "actual": 16
+    },
+    {
+      "id": "supplemental_3",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "no_pot_approval",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "id": "no_new_labels",
+      "pass": true,
+      "actual": 18
+    },
+    {
+      "id": "inter_workbook",
+      "pass": true,
+      "actual": 17
+    },
+    {
+      "id": "excel_28",
+      "pass": true,
+      "actual": 28
+    },
+    {
+      "id": "lab_20",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "id": "dossiers_versions",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "id": "no_holdout",
+      "pass": true,
+      "actual": 436
+    },
+    {
+      "id": "debt_case_trace",
+      "pass": true,
+      "actual": [
+        24,
+        146
+      ]
+    },
+    {
+      "id": "ordered_position_encoding",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "id": "unique_candidate_record_keys",
+      "pass": true,
+      "actual": 436
+    },
+    {
+      "id": "exact_inter_and_excel_records",
+      "pass": true,
+      "actual": [
+        28,
+        17
+      ]
+    },
+    {
+      "id": "status_totals",
+      "pass": true,
+      "actual": {
+        "APPROVED_FIELD": 18,
+        "AUDIT_ONLY": 12921,
+        "REVIEWED_NOT_RATIFIED": 21
+      }
+    },
+    {
+      "id": "m2_preserved_no_approval",
+      "pass": true,
+      "actual": 324
+    },
+    {
+      "id": "known_reference_exclusion",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "id": "source_registry",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "recovered_H02_27",
+      "pass": true,
+      "actual": 27
+    },
+    {
+      "id": "source_group_counts",
+      "pass": true,
+      "actual": 166
+    },
+    {
+      "id": "candidate_unique_after_recovery",
+      "pass": true,
+      "actual": 463
+    },
+    {
+      "id": "library_original_recovery",
+      "pass": true,
+      "actual": 8
+    },
+    {
+      "id": "no_implicit_field_upgrade",
+      "pass": true,
+      "actual": 21
+    }
+  ],
+  "initialRun": {
+    "failed": [
+      {
+        "id": "authority_exact",
+        "pass": true,
+        "actual": 18
+      },
+      {
+        "id": "corrections_16",
+        "pass": true,
+        "actual": 16
+      },
+      {
+        "id": "no_new_labels",
+        "pass": true,
+        "actual": 18
+      }
+    ],
+    "cause": "Position corrections use slash-delimited ordered strings while allowlist and profiles use arrays. Verified actual profile, identity, season, decision, source match and ordered normalization; no source change.",
+    "correctionCount": 3
+  },
+  "sourcePins": {
+    "data/seasons/laliga/2008-09/conversions.json": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+    "data/seasons/laliga/2008-09/pilot-base.json": "17e9b2dcc642a28094ffb5d90329f70b2e373af3",
+    "calibration/confirmed-field-baseline.json": "1fd368e61d1a1f82d7db565047e7e40ea6ce4d4a",
+    "calibration/phase-00-correction-audit.json": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+    "calibration/historical-cases.json": "cdd1c326c147380e9eda8688714dabec87a3d1f2",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/phase-02-6-real-dossiers.json": "4bf0faa233a49f9d74fae882daf062204386f215",
+    "calibration/phase-02-6b-dossiers.json": "8731bc710dec35dc8ce6dfc4c2bc1477ae0dc058",
+    "calibration/phase-02-6b-user-labels.json": "79d222452d97d49cc62781628a5494d51c31788b",
+    "data/seasons/italy/2009-10/inter.json": "90d31acf40ffbe3e5f19df1bd5e87541fecf3cd7",
+    "calibration/phase-05-1-inventory.json": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "data/catalog/archetypes.json": "6371d18257a4732ec99492abc1faa283f015a789",
+    "calibration/phase-05-validation-debt.json": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf",
+    "calibration/phase-05-7-case-traceability.json": "092fa5c75ee9a36b3b8c4380f5652459ca570499",
+    "governance/DECISION_LOG.md": "4cad0ffabb22ef1cdba1aaf34bbc67276fcb6e40"
+  },
+  "notes": [
+    "Pilot conversion field audit: positions/archetype/OVR/POT + 36 attributes per membership = 40, 12960 total. Field values retained in source; JSONL stores field status and exact source pointer. No individual approvals added. Candidate records are source-stage rows, not distinct players or selected sample."
+  ]
+}

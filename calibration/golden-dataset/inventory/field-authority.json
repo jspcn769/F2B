@@ -1,0 +1,1578 @@
+{
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "policy": "DEC-045",
+  "pilot": [
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false,
+      "reconciliation": "Ordered slash-delimited string from correction audit normalized to array; same values/order; source unchanged"
+    },
+    {
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false,
+      "reconciliation": "Ordered slash-delimited string from correction audit normalized to array; same values/order; source unchanged"
+    },
+    {
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false,
+      "reconciliation": "Ordered slash-delimited string from correction audit normalized to array; same values/order; source unchanged"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "decisionId": "DEC-009",
+      "source": "governance/DECISION_LOG.md",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA"
+      ],
+      "decisionId": "DEC-013",
+      "source": "governance/DECISION_LOG.md",
+      "scope": "EXACT_MEMBERSHIP",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "knownBeforeHoldout": true,
+      "holdoutEligible": false
+    }
+  ],
+  "supplemental": [
+    {
+      "caseId": "B02",
+      "name": "Rodri",
+      "season": "2022/23",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "decisionId": "DEC-058",
+      "status": "APPROVED_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": "sobretot pel físic que té, entre d'altres motius",
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "BA"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST",
+      "verified": true,
+      "scope": "CASE_ID_ONLY",
+      "holdoutEligible": false
+    },
+    {
+      "caseId": "B08",
+      "name": "Phil Foden",
+      "season": "2020/21",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "ES",
+        "BA"
+      ],
+      "decisionId": "DEC-059",
+      "status": "APPROVED_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": null,
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "AL"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST",
+      "verified": true,
+      "scope": "CASE_ID_ONLY",
+      "holdoutEligible": false
+    },
+    {
+      "caseId": "B12",
+      "name": "Jérémy Doku",
+      "season": "2023/24",
+      "team": "Manchester City",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "decisionId": "DEC-060",
+      "status": "APPROVED_FIELD",
+      "source": "Explicit user correction in ChatGPT 2026-11-28",
+      "rationale": null,
+      "playerId": null,
+      "membershipId": null,
+      "linkStatus": "CASE_ID_VERIFIED_CANONICAL_ENTITY_LINK_PENDING",
+      "previousExploratory": [
+        "AL"
+      ],
+      "independence": "USER_LABEL_AFTER_INITIAL_PREDICTION; KNOWN_BEFORE_DIRECTED_RETEST",
+      "verified": true,
+      "scope": "CASE_ID_ONLY",
+      "holdoutEligible": false
+    }
+  ],
+  "flags": [
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "ES"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-009",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 92,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 92,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 96,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 96,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA"
+      ],
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "BA"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-013",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 90,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 91,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 91,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES",
+        "AL"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "ES",
+        "AL"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 90,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 90,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 90,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-011",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-011",
+      "name": "Thierry Henry",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "AP"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AL",
+        "AP"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA",
+        "ES"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "BA",
+        "ES"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 88,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 88,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 92,
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 92,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-005",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-005",
+      "name": "Yaya Touré",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AP",
+        "P"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 83,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AP"
+      ],
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "P",
+        "AP"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-015",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 81,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 81,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 79,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 77,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "name": "Arjen Robben",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AL",
+        "ES"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-015",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "name": "Gonzalo Higuaín",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-015",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 85,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 84,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 85,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 82,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 81,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 78,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 76,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "status": "APPROVED_FIELD",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": 74,
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": "DEC-016",
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-HEDWIGES-MADURO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-001",
+      "name": "Hedwiges Maduro",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AP",
+        "P"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-DAVID-ALBELDA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-002",
+      "name": "David Albelda",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AP"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-RUBEN-BARAJA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-003",
+      "name": "Rubén Baraja",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AP"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-JOAQUIN-SANCHEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-005",
+      "name": "Joaquín Sánchez",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AL",
+        "ES"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-PABLO-HERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-007",
+      "name": "Pablo Hernández",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES",
+        "AL"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "ES",
+        "AL"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-EDU-GASPAR",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-009",
+      "name": "Edu Gaspar",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AP",
+        "P"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-FERNANDO-MORIENTES",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-013",
+      "name": "Fernando Morientes",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "P"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-MIGUEL-ANGEL-ANGULO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-014",
+      "name": "Miguel Ángel Angulo",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "AL",
+        "ES"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    },
+    {
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-016",
+      "name": "Nikola Žigić",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P"
+      ],
+      "status": "REVIEWED_NOT_RATIFIED",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null,
+      "actual": [
+        "P"
+      ],
+      "flagStillPresent": true,
+      "valueMatches": true,
+      "authority": null,
+      "holdoutEligible": false
+    }
+  ],
+  "partialPositionMarkers": [
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-001",
+      "playerId": "PLY-HEDWIGES-MADURO",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP",
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-002",
+      "playerId": "PLY-DAVID-ALBELDA",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-003",
+      "playerId": "PLY-RUBEN-BARAJA",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-005",
+      "playerId": "PLY-JOAQUIN-SANCHEZ",
+      "position": "AL",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AL",
+        "ES"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-007",
+      "playerId": "PLY-PABLO-HERNANDEZ",
+      "position": "ES",
+      "status": "APPROVED",
+      "currentPositions": [
+        "ES",
+        "AL"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-009",
+      "playerId": "PLY-EDU-GASPAR",
+      "position": "AP",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AP",
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-013",
+      "playerId": "PLY-FERNANDO-MORIENTES",
+      "position": "P",
+      "status": "APPROVED",
+      "currentPositions": [
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-014",
+      "playerId": "PLY-MIGUEL-ANGEL-ANGULO",
+      "position": "AL",
+      "status": "APPROVED",
+      "currentPositions": [
+        "AL",
+        "ES"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-016",
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "position": "P",
+      "status": "APPROVED",
+      "currentPositions": [
+        "P"
+      ],
+      "verifiedMembership": true,
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Partial field flags not full ordered-list approval; explicit scoped decision required"
+    }
+  ],
+  "inter": [
+    {
+      "name": "Wesley Sneijder",
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "season": "2009/10",
+      "team": "INT",
+      "source": {
+        "path": "data/seasons/italy/2009-10/inter.json",
+        "index": 0
+      },
+      "existingPilotPlayer": true,
+      "ovr": 89,
+      "originalStatus": "APPROVED",
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Explicit status and workbook match; no scoped DEC in canonical policy; recover exact decision before extension",
+      "workbookMatch": true,
+      "holdoutEligible": false
+    },
+    {
+      "name": "Diego Milito",
+      "playerId": "PLY-DIEGO-MILITO",
+      "season": "2009/10",
+      "team": "INT",
+      "source": {
+        "path": "data/seasons/italy/2009-10/inter.json",
+        "index": 1
+      },
+      "existingPilotPlayer": false,
+      "ovr": 88,
+      "originalStatus": "APPROVED",
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Explicit status and workbook match; no scoped DEC in canonical policy; recover exact decision before extension",
+      "workbookMatch": true,
+      "holdoutEligible": false
+    },
+    {
+      "name": "Esteban Cambiasso",
+      "playerId": "PLY-ESTEBAN-CAMBIASSO",
+      "season": "2009/10",
+      "team": "INT",
+      "source": {
+        "path": "data/seasons/italy/2009-10/inter.json",
+        "index": 3
+      },
+      "existingPilotPlayer": false,
+      "ovr": 86,
+      "originalStatus": "APPROVED",
+      "authorityStatus": "REVIEWED_NOT_RATIFIED",
+      "reason": "Explicit status and workbook match; no scoped DEC in canonical policy; recover exact decision before extension",
+      "workbookMatch": true,
+      "holdoutEligible": false
+    }
+  ],
+  "corrections": [
+    {
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 76,
+      "after": 79,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "playerId": "PLY-FCB-2008-09-010",
+      "actual": 79,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Bojan Krkić"
+      ]
+    },
+    {
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 73,
+      "after": 77,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "playerId": "PLY-FCB-2008-09-012",
+      "actual": 77,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Pedro Rodríguez"
+      ]
+    },
+    {
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "playerId": "PLY-FCB-2008-09-004",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Aleksandr Hleb"
+      ]
+    },
+    {
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 81,
+      "after": 83,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "playerId": "PLY-FCB-2008-09-003",
+      "actual": 83,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Seydou Keita"
+      ]
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 79,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "playerId": "PLY-FCB-2008-09-007",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Eiður Guðjohnsen"
+      ]
+    },
+    {
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "actual": 85,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Wesley Sneijder"
+      ]
+    },
+    {
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 87,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "actual": 85,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Ruud van Nistelrooy"
+      ]
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 85,
+      "after": 84,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "actual": 84,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Klaas-Jan Huntelaar"
+      ]
+    },
+    {
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 82,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "playerId": "PLY-LASSANA-DIARRA",
+      "actual": 82,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Lassana Diarra"
+      ]
+    },
+    {
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Javier Saviola"
+      ]
+    },
+    {
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 75,
+      "after": 78,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "actual": 78,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Javi García"
+      ]
+    },
+    {
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 70,
+      "after": 76,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "playerId": "PLY-DANIEL-PAREJO",
+      "actual": 76,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Dani Parejo"
+      ]
+    },
+    {
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 69,
+      "after": 74,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "actual": 74,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Julien Faubert"
+      ]
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AP/AL",
+      "after": "P/AP",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "playerId": "PLY-FCB-2008-09-007",
+      "actual": "P/AP",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Eiður Guðjohnsen"
+      ]
+    },
+    {
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AL/ES",
+      "after": "P/AL/AP",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "actual": "P/AL/AP",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Gonzalo Higuaín"
+      ]
+    },
+    {
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "ES/AL",
+      "after": "AL/ES",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "actual": "AL/ES",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Arjen Robben"
+      ]
+    }
+  ],
+  "notes": [
+    "Original authority not expanded; 18 pilot scoped fields and 3 case-scoped fields. Nine partial position markers kept separate, no whole-list authority. Inter 3 APPROVED markers require scoped DEC provenance; not new ratification."
+  ]
+}

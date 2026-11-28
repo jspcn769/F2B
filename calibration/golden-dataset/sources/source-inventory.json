@@ -1,0 +1,4078 @@
+{
+  "sourceRecords": [
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VAL",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/valencia.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · València 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SEV",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/sevilla.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Sevilla 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ATM",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/amadrid.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Atlètic de Madrid 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VIL",
+      "url": "https://www.statscrew.com/worldfootball/roster/t-VILCF051/y-2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatsCrew · Vila-real 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VIL-METRIC",
+      "url": "https://futebol365.pt/equipa/930/plantel/?edition=2008&gender=male&modality=football&step=principal",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Futebol 365 · Vila-real 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VIL-ALTIDORE",
+      "url": "https://www.statmuse.com/fc/club/villarreal-162/roster/2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatMuse · Vila-real 2008/09",
+      "status": "REVIEWED",
+      "scope": "Referència biogràfica i física per a les conversions 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-UEFA-ZIGIC-LOAN-0809",
+      "url": "https://www.uefa.com/news-media/news/01d4-0f85c2aae682-35532eee6b50-1000--zigic-heads-back-to-racing-on-loan/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "UEFA · Cessió de Žigić al Racing",
+      "status": "REVIEWED",
+      "scope": "Data i destí de la cessió durant la temporada.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-DJ-ALTIDORE-LOAN-0809",
+      "url": "https://www.diariodejerez.es/xerezcd/Villarreal-cede-Xerez-Jozy-Altidore_0_227977425.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Diario de Jerez · Cessió d’Altidore al Xerez",
+      "status": "REVIEWED",
+      "scope": "Data i destí de la cessió durant la temporada.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FOOTBALLSQUADS-DEP-0809",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/lacoruna.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Deportivo 2008/09",
+      "status": "REVIEWED",
+      "scope": "Alçada, pes i referència biogràfica.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-STATMUSE-MAL-0809",
+      "url": "https://www.statmuse.com/fc/club/m%C3%A1laga-cf-170/roster/2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatMuse · Málaga 2008/09",
+      "status": "REVIEWED",
+      "scope": "Alçada, pes i referència biogràfica.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FOOTBALLSQUADS-MLL-0809",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/mallorca.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Mallorca 2008/09",
+      "status": "REVIEWED",
+      "scope": "Alçada, pes i referència biogràfica.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-RCDEPORTIVO-0809",
+      "url": "https://www.rcdeportivo.es/es/protagonistas-plantillas-historicas",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "RC Deportivo · Plantilla històrica 2008/09",
+      "status": "REVIEWED",
+      "scope": "Cens de primer equip, classificació futbolística i baixa de Xisco.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-MALAGACF-0809",
+      "url": "https://www.malagacf.com/temporada-2008-2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Málaga CF · Temporada 2008/09",
+      "status": "REVIEWED",
+      "scope": "Cens de primer equip i cessions d’Adrián i Lolo.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-MALAGACF-LAST-SQUAD-0809",
+      "url": "https://www.malagacf.com/noticias/ultima-lista-de-convocados-200809",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Málaga CF · Darrera convocatòria 2008/09",
+      "status": "REVIEWED",
+      "scope": "Presència dels jugadors de rotació al primer equip.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-BDFUTBOL-VARELA",
+      "url": "https://www.bdfutbol.com/j/j776.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Fernando Varela",
+      "status": "REVIEWED",
+      "scope": "Trajectòria i participació de Fernando Varela.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-BDFUTBOL-LASSAD",
+      "url": "https://www.bdfutbol.com/es/j/j8480.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Lassad",
+      "status": "REVIEWED",
+      "scope": "Data de naixement i trajectòria del filial al primer equip.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-AFE-CHIRRI",
+      "url": "https://afe-futbol.com/deportivo/chirri-monje-sesiones-afe-31/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "AFE · Chirri Monje",
+      "status": "REVIEWED",
+      "scope": "Nom, naixement i rol d’extrem.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-RTVE-XISCO-0809",
+      "url": "https://www.rtve.es/deportes/20080902/xisco-ficha-por-el-newcastle-y-deja-el-deportivo/149031.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "RTVE · Traspàs de Xisco al Newcastle",
+      "status": "REVIEWED",
+      "scope": "Baixa de Xisco a començaments de setembre.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-AS-OMAR-BRAVO-0809",
+      "url": "https://as.com/futbol/2009/02/27/mas_futbol/1235689229_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "AS · Omar Bravo marxa al Tigres",
+      "status": "REVIEWED",
+      "scope": "Notícia de la sortida del Deportivo el 27 de febrer de 2009.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-MALAGACF-ADRIANO-0809",
+      "url": "https://www.malagacf.com/noticias/adriano-ferreira-ya-en-malaga",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Málaga CF · Arribada d’Adriano Ferreira",
+      "status": "REVIEWED",
+      "scope": "Incorporació d’Adriano Ferreira al mercat de gener.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-ZEROZERO-SALVA",
+      "url": "https://www.zerozero.pt/jogador/salva/905?search=1",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Zerozero · Salva Ballesta",
+      "status": "REVIEWED",
+      "scope": "Fitxa física de Salva Ballesta.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-STATSCREW-MAL-0809",
+      "url": "https://www.statscrew.com/worldfootball/roster/t-MALCF353/y-2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatsCrew · Málaga 2008/09",
+      "status": "REVIEWED",
+      "scope": "Fitxa de temporada amb mesures de Nacho en unitats imperials, arrodonides a cm i kg.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-STATMUSE-MLL-ADURIZ-0809",
+      "url": "https://www.statmuse.com/fc/club/2008-09-rcd-mallorca-154/roster/2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatMuse · Mallorca 2008/09",
+      "status": "REVIEWED",
+      "scope": "Alçada i pes d’Aduriz amb el Mallorca.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-SKY-JORDI-LOPEZ-0809",
+      "url": "https://www.skysports.com/football/news/4935065/qpr-snap-up-spaniard",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Sky Sports · Jordi López i el QPR",
+      "status": "REVIEWED",
+      "scope": "Confirma que Jordi López va quedar lliure al desembre i va fitxar pel QPR al febrer.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ESP",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/espanyol.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Espanyol 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i referència biogràfica dels jugadors del curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ALM",
+      "url": "https://www.statmuse.com/fc/club/ud-almer%C3%ADa-159/roster/2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatMuse · Almeria 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i referència biogràfica dels jugadors del curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-RAC",
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/racing.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Racing de Santander 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i referència biogràfica dels jugadors del curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ATH",
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/abilbao.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Athletic Club 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i referència biogràfica dels jugadors del curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-AS-SOLARI-0809",
+      "url": "https://as.com/futbol/2008/07/09/mas_futbol/1215554421_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "AS · Presentació d’Esteban Solari",
+      "status": "REVIEWED",
+      "scope": "Alçada i pes comunicats a la presentació de juliol de 2008.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-STATSCREW-ALM-0809",
+      "url": "https://www.statscrew.com/worldfootball/roster/t-UDAAL508/y-2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatsCrew · Almeria 2008/09",
+      "status": "REVIEWED",
+      "scope": "Complement físic. Les mesures imperials s’arrodoneixen a cm i kg.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-ATHLETIC-0809",
+      "url": "https://www.athletic-club.eus/equipos/athletic-club/2008-09/plantilla/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Athletic Club · Plantilla 2008/09",
+      "status": "REVIEWED",
+      "scope": "Identitats del primer equip, posicions i entrenador.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-UEFA-TONI-MORAL-0809",
+      "url": "https://www.uefa.com/uefaeuropaleague/news/01d4-0e70a2ac1044-275ba4ea0d4a-1000--moral-to-join-racing-in-january/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "UEFA · Toni Moral al Racing",
+      "status": "REVIEWED",
+      "scope": "Incorporació hivernal de Toni Moral.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-ARAGON-JORGE-LOPEZ-0809",
+      "url": "https://www.aragondigital.es/articulo/deportes/plantilla-zaragocista-queda-cerrada-cesion-luccin-racing/20080902131300621900.amp.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Aragón Digital · Jorge López i Luccin",
+      "status": "REVIEWED",
+      "scope": "Sortida de Jorge López al Zaragoza i arribada de Luccin al Racing.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-OSA",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/osasuna.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Osasuna 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i dades biogràfiques de la plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VAD",
+      "url": "https://www.eurofotbal.cz/kluby/spanelsko/real-valladolid/soupiska/2008-2009/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Eurofotbal · Valladolid 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i dades biogràfiques de la plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SPO",
+      "url": "https://www.statmuse.com/fc/club/sporting-de-gij%C3%B3n-172/roster/2009",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "StatMuse · Sporting de Gijón 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i dades biogràfiques de la plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-GET",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/getafe.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Getafe 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic i dades biogràfiques de la plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-GOITOM",
+      "url": "https://www.realvalladolid.es/noticias/goitom-quinto-refuerzo",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Real Valladolid · Presentació de Goitom",
+      "status": "REVIEWED",
+      "scope": "Alçada i pes comunicats pel club el 2008 i nacionalitat registrada a la presentació.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-OLDONI",
+      "url": "https://fbref.com/en/players/079b5ab6/Pedro-Oldoni",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FBref · Pedro Oldoni",
+      "status": "REVIEWED",
+      "scope": "Alçada, pes i data de naixement de Pedro Oldoni.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SESMA",
+      "url": "https://www.bdfutbol.com/es/p/j1317.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Jonathan Sesma",
+      "status": "REVIEWED",
+      "scope": "Mesures de Jonathan Sesma.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-KIKE",
+      "url": "https://www.bdfutbol.com/es/j/j4060.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Kike López",
+      "status": "REVIEWED",
+      "scope": "Mesures i demarcacions de Kike López.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ARIDANE",
+      "url": "https://www.bdfutbol.com/es/j/j100288.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Aridane",
+      "status": "REVIEWED",
+      "scope": "Mesures i identitat d’Aridane.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BARAJA",
+      "url": "https://www.realvalladolid.es/noticias/javi-baraja-renueva-hasta-el-2011",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Real Valladolid · Javi Baraja",
+      "status": "REVIEWED",
+      "scope": "Documenta la classificació de Baraja com a defensa en el moment de la renovació de 2008.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BORJA",
+      "url": "https://as.com/futbol/2008/09/18/mas_futbol/1221719228_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "AS · El mig del camp de Mendilibar",
+      "status": "REVIEWED",
+      "scope": "Confirma Borja, Álvaro Rubio i Vivar Dorado com a migcampistes d’inici de curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-MICHEL",
+      "url": "https://www.rtve.es/deportes/20110530/getafe-decide-no-renovar-a-michel/435633.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "RTVE · Relleu a la banqueta del Getafe",
+      "status": "REVIEWED",
+      "scope": "Confirma que Míchel va substituir Víctor Muñoz quan faltaven cinc jornades.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SOUSA",
+      "url": "https://fbref.com/en/players/292a8dbe/matchlogs/2008-2009/summary/David-Sousa-Match-Logs",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FBref · David Sousa 2008/09",
+      "status": "REVIEWED",
+      "scope": "Confirma convocatòries amb el Getafe i les mesures de Sousa.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-OSA-MARKET",
+      "url": "https://www.transfermarkt.es/ca-osasuna/startseite/verein/331/saison_id/2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Transfermarkt · Osasuna 2008/09",
+      "status": "REVIEWED",
+      "scope": "Cessió d’Antonio Hidalgo des del Zaragoza i sortida cedida de Margairaz.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SUNNY",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Valencia_CF_season",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "València 2008/09 · Moviments de plantilla",
+      "status": "REVIEWED",
+      "scope": "Cessió de Sunny a l’Osasuna documentada al registre de moviments.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BET",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/betis.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Betis 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic, nacionalitat de referència, identitat i moviments de plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-NUM",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/numancia.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Numància 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic, nacionalitat de referència, identitat i moviments de plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-REC",
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/recreat.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Recreativo de Huelva 2008/09",
+      "status": "REVIEWED",
+      "scope": "Físic, nacionalitat de referència, identitat i moviments de plantilla.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BET-HISTORY",
+      "url": "https://www.manquepierda.com/historiarealbetis/la-temporada-2008-09/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Historia Bética · Curs 2008/09",
+      "status": "REVIEWED",
+      "scope": "Moviments del primer equip i incorporacions des del filial.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-SOBIS",
+      "url": "https://es.besoccer.com/jugador/fichajes/rafael-sobis-7571",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BeSoccer · Fitxatges de Rafael Sóbis",
+      "status": "REVIEWED",
+      "scope": "Registra el traspàs a l’Al-Jazira el 2 de setembre de 2008.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BET-ROLES",
+      "url": "https://www.bdfutbol.com/es/t/t2008-098.html?t=lista",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Posicions del Betis 2008/09",
+      "status": "REVIEWED",
+      "scope": "Classificació de Damià amb els migcampistes del curs.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-BABIC",
+      "url": "https://www.bdfutbol.com/es/p/p.php?id=25204",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Betis–Recreativo, jornada 1",
+      "status": "REVIEWED",
+      "scope": "Registra Babić i Arzu en l’alineació inicial del Betis a la primera jornada.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ANTON",
+      "url": "https://www.realvalladolid.es/noticias/alvaro-anton-se-rompe",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Real Valladolid · Álvaro Antón",
+      "status": "REVIEWED",
+      "scope": "Confirma la cessió al Numància i l’absència per lesió des del novembre.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-VAZQUEZ",
+      "url": "https://www.bdfutbol.com/es/j/j256.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Jesús Vázquez",
+      "status": "REVIEWED",
+      "scope": "Confirma la data de naixement, l’alçada i el pes d’Antonio Jesús Vázquez Muñoz.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-ARZO",
+      "url": "https://www.transfermarkt.es/recreativo-de-huelva/kader/verein/2867/saison_id/2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Transfermarkt · Recreativo 2008/09",
+      "status": "REVIEWED",
+      "scope": "Contrast de la classificació defensiva de César Arzo.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-F2B-0809-JOS",
+      "url": "https://www.bdfutbol.com/es/j/j5596.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Joselito",
+      "status": "REVIEWED",
+      "scope": "Nom i data de naixement. El físic de la conversió correspon a FootballSquads 2008/09.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-MARKET-BDF-0809",
+      "url": "https://www.bdfutbol.com/es/t/t2008-091.html?t=altas",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Altes i baixes del Barcelona 2008/09",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-CROSAS-UEFA-0809",
+      "url": "https://www.uefa.com/uefachampionsleague/news/01d0-0e6f9a009029-67249d6f415c-1000--barca-s-crosas-wends-his-way-to-celtic/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "UEFA · Marc Crosas al Celtic",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-HENRIQUE-UEFA-0809",
+      "url": "https://www.uefa.com/uefachampionsleague/news/01cf-0e6f8013c310-f9cdf50a11b7-1000--henrique-in-and-out-at-barca/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "UEFA · Henrique i Oleguer",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-PEDRO-0809",
+      "url": "https://www.fcbarcelona.com/en/news/1059678/five-years-since-pedros-debut-with-the-first-team/amp",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FC Barcelona · Debut i integració de Pedro",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-GUARDIOLA-HISTORY",
+      "url": "https://www.fcbarcelona.com/en/guardiolas-barcelona",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FC Barcelona · El Barça de Pep Guardiola",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/conversions.json",
+      "id": "SRC-FCB-MARKET-TM-0809",
+      "url": "https://www.transfermarkt.es/fc-barcelona/transfers/verein/131/saison_id/2008",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Transfermarkt · Mercat del Barcelona 2008/09",
+      "status": "REVIEWED",
+      "scope": null,
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-LALIGA-0809",
+      "url": "https://www.bdfutbol.com/es/t/t2008-09.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Primera División 2008-09",
+      "status": "REFERENCE_ONLY",
+      "scope": "Consulta de referència per verificar els emparellaments de les 38 jornades i l’ordre local/visitant del calendari original.",
+      "accessedOn": "2026-11-22"
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-FCB",
+      "url": "https://www.bdfutbol.com/es/t/t2008-091.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — FC Barcelona 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-RMA",
+      "url": "https://www.bdfutbol.com/es/t/t2008-092.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Real Madrid CF 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-SEV",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0933.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Sevilla FC 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-ATM",
+      "url": "https://www.bdfutbol.com/es/t/t2008-097.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Atlético de Madrid 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-VIL",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0938.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Villarreal CF 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-VAL",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0936.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol — Valencia CF 2008/09",
+      "status": "REVIEWED",
+      "scope": "Verificació de membres del primer equip, grup de posició i casos de promoció/alta/baixa. No s’importen estadístiques de futbol ni dades individuals de rendiment.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-REALMADRID-ANNUAL-REPORT-0809",
+      "url": "https://www.realmadrid.com/StaticFiles/RealMadrid/img/pdf/InformeRm08_09.pdf",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "Real Madrid — Informe anual 2008/09 · Plantilla del primer equip",
+      "status": "REVIEWED",
+      "scope": "Contrast de la pertinença de jugadors a la plantilla oficial del primer equip, especialment per als casos de promoció. No s’importen dades estadístiques ni continguts del document.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-FCB-OFFICIAL-MEMORIA-0809",
+      "url": "https://media2.fcbarcelona.com/media/asset_publics/resources/000/001/977/original/memoria_club_08-09_CAT.v1312908302.pdf",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FC Barcelona — Memòria del club 2008/09 (plantilla oficial)",
+      "status": "REVIEWED",
+      "scope": "Contrast de la denominació de la plantilla i classificació dels rols. Es documenta Víctor Sánchez com a Defensa/Medio i per això no es carrega com a elegible F2B.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-AS-TOM-DEMUL-LOAN-2009",
+      "url": "https://as.com/futbol/2009/01/15/mas_futbol/1231974018_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "AS — Tom de Mul se marcha cedido al Genk",
+      "status": "REVIEWED",
+      "scope": "Verificació de la cessió de Tom de Mul al KRC Genk el 15/01/2009 i de la seva baixa a mitja temporada.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-FOOTBALLSQUADS-RMA-BIO-0809",
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/rmadrid.htm",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "FootballSquads · Real Madrid 2008/09",
+      "status": "REFERENCE_ONLY",
+      "scope": "Data de naixement de les setze fitxes del Madrid incloses al pilot.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-DEP",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0913.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Deportivo de La Coruña 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals, promocions i participació amb el primer equip.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-MAL",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0923.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Málaga 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i participació amb el primer equip.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-MLL",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0924.html?t=plantilla",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Mallorca 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i grup de posició.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-ESP",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0914.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Espanyol 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-ALM",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0943.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Almeria 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-RAC",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0929.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Racing de Santander 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-ATH",
+      "url": "https://www.bdfutbol.com/es/t/t2008-096.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Athletic Club 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-OSA",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0927.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Osasuna 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes al primer equip de Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-VAD",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0937.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Valladolid 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes al primer equip de Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-SPO",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0934.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Sporting de Gijón 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes al primer equip de Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-GET",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0916.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Getafe 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes al primer equip de Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-BET",
+      "url": "https://www.bdfutbol.com/es/t/t2008-098.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Betis 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-NUM",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0926.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Numància 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+      "id": "SRC-BDFUTBOL-REC",
+      "url": "https://www.bdfutbol.com/es/t/t2008-0931.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "name": "BDFutbol · Recreativo de Huelva 2008/09",
+      "status": "REVIEWED",
+      "scope": "Plantilla, dorsals i etapes dels entrenadors a Primera Divisió.",
+      "accessedOn": null
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A01:height",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A01:SRC1",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "dribbling, 2008/09"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A01:SRC2",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat del canvi de rol, 2 maig 2009 i tendència prèvia"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A01:SRC3",
+      "url": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 setembre 2008, relat primer temps"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A02:height",
+      "url": "https://www.transfermarkt.com/xavi/profil/spieler/7607",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A02:SRC1",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat de les rotacions Xavi/Iniesta, línies 49–55"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A02:SRC2",
+      "url": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, caracterització prèvia de la temporada"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A03:height",
+      "url": "https://www.skysports.com/football/player/1262/eidur-gudjohnsen",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A03:SRC1",
+      "url": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 setembre 2008, gol del minut 80"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A04:height",
+      "url": "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A04:SRC1",
+      "url": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, alineació"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A04:SRC2",
+      "url": "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, balanç de la temporada"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A05:height",
+      "url": "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A05:SRC1",
+      "url": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, caracterització del joc del Madrid"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "A05:SRC2",
+      "url": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, alineació"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B01:height",
+      "url": "https://www.transfermarkt.es/jorginho/profil/spieler/102017",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B01:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/belgium-1-italy-2-euro-2020-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 juliol 2021, Bèlgica-Itàlia"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B01:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/italy-2-austria-1-euro-2020-round-of-16-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "26 juny 2021, Itàlia-Àustria"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B02:height",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B02:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat estructura de sortida 2022/23"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B03:height",
+      "url": "https://www.transfermarkt.com/toni-kroos/profil/spieler/31909",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B03:height",
+      "url": "https://sport.com.info/athletes/toni-kroos/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B03:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/real-madrid-2-inter-milan-0-champions-league-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "7 desembre 2021, sortida madridista"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B03:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/liverpool-real-madrid-champions-league-final-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "28 maig 2022, rotacions del pivot"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B04:height",
+      "url": "https://as.com/resultados/ficha/deportista/verratti/20180/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B04:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/belgium-1-italy-2-euro-2020-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 juliol 2021, Bèlgica-Itàlia"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B04:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/italy-2-austria-1-euro-2020-round-of-16-tactical-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "26 juny 2021, Itàlia-Àustria"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B05:height",
+      "url": "https://www.transfermarkt.co.uk/mohamed-salah/profil/spieler/148455",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B05:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/mo-salah-liverpool-sadio-mane-roberto-firmino/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "14 octubre 2021, anàlisi tècnica"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B06:height",
+      "url": "https://www.sofascore.com/es/football/player/bukayo-saka/934235",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B06:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/bukayo-saka-arsenal-emile-smith-rowe/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "anàlisi tècnica"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B07:height",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250086333/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B07:SRC1",
+      "url": "https://learning.coachesvoice.com/paolo-dybala-juventus-manchester-united-ronaldo/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "anàlisi tècnica"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B08:height",
+      "url": "https://www.laliga.com/en-ES/player/phil-foden",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B08:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "role at Manchester City, 2020/21"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B09:height",
+      "url": "https://www.laliga.com/en-ES/player/vini-jr",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B09:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/vinicius-junior-real-madrid-neymar-hazard/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "26 agost 2021, moviment"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B10:height",
+      "url": "https://www.transfermarkt.es/rafael-leao/profil/spieler/357164",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B10:SRC1",
+      "url": "https://es.coachesvoice.com/cv/rafael-leao-milan-pioli/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 agost 2022, anàlisi temporada 2021/22"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B11:height",
+      "url": "https://www.transfermarkt.com/luis-diaz/profil/spieler/480692",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B11:height",
+      "url": "https://fcbayern.com/en/teams/first-team/luis-diaz",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B11:SRC1",
+      "url": "https://es.coachesvoice.com/cv/luis-diaz-liverpool-porto-asi-juega/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat rol al Porto"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B12:height",
+      "url": "https://www.laliga.com/en-GB/player/jeremy-doku",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B12:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "3 desembre 2023"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B12:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "17 abril 2024"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B13:height",
+      "url": "https://www.laliga.com/en-GB/player/declan-rice",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B13:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/declan-rice-west-ham-england/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "anàlisi de 2020/21"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B14:height",
+      "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B14:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/aurelien-tchouameni-monaco-france/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "30 març 2022, pivot compartit"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B15:height",
+      "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B15:height",
+      "url": "https://uk.sports.yahoo.com/football/teams/real-madrid/players/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B15:SRC1",
+      "url": "https://learning.coachesvoice.com/la-liga-federico-valverde-real-madrid-zinedine-zidane/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "anàlisi defensiva"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B16:height",
+      "url": "https://www.newcastleunited.com/en/teams/mens-team/joelinton",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B16:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/newcastle-eddie-howe-tactics-2022-23/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "17 gener 2023, atac"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B16:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/manchester-united-newcastle-erik-ten-hag-league-cup-final-2022-23-tactics/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "26 febrer 2023, final League Cup"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B17:height",
+      "url": "https://www.sofascore.com/football/player/erling-haaland/839956",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B17:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat Erling Haaland, recepció directa"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B18:height",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250016833--harry-kane/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B18:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/harry-kane-tottenham-manchester-city-nuno/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "rol a Tottenham 2020/21"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B19:height",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250020851/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B19:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/stefano-pioli-ac-milan-coach-watch/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat build-up options, 2022/23"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B20:height",
+      "url": "https://www.transfermarkt.es/victor-osimhen/profil/spieler/401923",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6-real-dossiers.json",
+      "id": "B20:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/victor-osimhen-napoli-scout-report/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat lone centre-forward"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A01:height",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A01:SRC1",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "dribbling, 2008/09"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A01:SRC2",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat del canvi de rol, 2 maig 2009 i tendència prèvia"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A01:SRC3",
+      "url": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 setembre 2008, relat primer temps"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A01:B-SRC4",
+      "url": "https://www.uefa.com/news-media/news/0220-0e9b167587c2-9a1afcb18f2f-1000--in-focus-messi-s-changing-role/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2008/09 role change"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A02:height",
+      "url": "https://www.transfermarkt.com/xavi/profil/spieler/7607",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A02:SRC1",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat de les rotacions Xavi/Iniesta, línies 49–55"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A02:SRC2",
+      "url": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, caracterització prèvia de la temporada"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A02:B-SRC3",
+      "url": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "28 May 2009, observer"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A02:B-SRC4",
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 May 2009"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A03:height",
+      "url": "https://www.skysports.com/football/player/1262/eidur-gudjohnsen",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A03:SRC1",
+      "url": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 setembre 2008, gol del minut 80"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A03:B-SRC2",
+      "url": "https://www.uefa.com/news-media/news/01d5-0f85a45ee504-43bc73dbae9e-1000--barca-stride-on-silva-inspires-valencia/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "3 Jan 2009 Mallorca"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A03:B-SRC3",
+      "url": "https://www.publico.es/actualidad/guardiola-situa-henry-sustituto-iniesta-recupera-gudjohnsen.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "8 Nov 2008 selection"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A04:height",
+      "url": "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A04:SRC1",
+      "url": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, alineació"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A04:SRC2",
+      "url": "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, balanç de la temporada"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A04:B-SRC3",
+      "url": "https://elpais.com/diario/2008/11/09/deportes/1226185202_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "8 Nov 2008 Málaga"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A04:B-SRC4",
+      "url": "https://elpais.com/diario/2009/07/18/deportes/1247868001_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "18 Jul 2009 retrospective"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A05:height",
+      "url": "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A05:SRC1",
+      "url": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, caracterització del joc del Madrid"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A05:SRC2",
+      "url": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 maig 2009, alineació"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A05:B-SRC3",
+      "url": "https://www.uefa.com/news-media/news/01d5-0f85a483265f-92eba9ee953e-1000--robben-gets-madrid-on-the-move/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "4 Jan 2009 Villarreal"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "A05:B-SRC4",
+      "url": "https://elpais.com/diario/2009/03/02/deportes/1235948406_850215.html",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2 Mar 2009"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:height",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat estructura de sortida 2022/23"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:B-SRC2",
+      "url": "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2022/23 season review"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:B-SRC3",
+      "url": "https://www.premierleague.com/en/news/3121780",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2022/23 comparison"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:B-SRC4",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0282-183fa8a707c0-4056c043e3d1-1000--in-the-zone-man-city-1-0-inter-performance-analysis/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "10 Jun 2023, formation and progression"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B02:B-SRC5",
+      "url": "https://www.premierleague.com/en/news/3450189",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2022/23 tactical changes"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B08:height",
+      "url": "https://www.laliga.com/en-ES/player/phil-foden",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B08:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "role at Manchester City, 2020/21"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B08:B-SRC2",
+      "url": "https://www.premierleague.com/en/news/2152505",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "29 May 2021"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B08:B-SRC3",
+      "url": "https://beta.mancity.com/news/mens/phil-foden-manchester-city-season-statistics-63759180",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2020/21 review"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:height",
+      "url": "https://www.laliga.com/en-GB/player/jeremy-doku",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "3 desembre 2023"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:SRC2",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "17 abril 2024"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:B-SRC3",
+      "url": "https://theanalyst.com/articles/jeremy-doku-changed-pep-guardiola",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "early 2023/24 take-ons"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:B-SRC4",
+      "url": "https://www.premierleague.com/es/news/4025758",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "24 May 2024 ranking"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:B-SRC5",
+      "url": "https://live.mancity.com/news/mens/city-player-stats-2023-24-haaland-rodrigo-foden-63852998",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2023/24 all competitions review"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B12:B-SRC6",
+      "url": "https://totalfootballanalysis.com/article/jeremy-doku-at-manchester-city-2023-24-scout-report-tactical-analysis",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "ball progression / half-spaces"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B17:height",
+      "url": "https://www.sofascore.com/football/player/erling-haaland/839956",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "PHYSICAL_REFERENCE"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B17:SRC1",
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "apartat Erling Haaland, recepció directa"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B17:B-SRC2",
+      "url": "https://www.uefa.com/uefachampionsleague/news/027f-178e8314b364-2bccc56c6e59-1000--in-the-zone-city-shine-in-all-areas/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "14 Mar 2023 Leipzig"
+    },
+    {
+      "origin": "calibration/phase-02-6b-dossiers.json",
+      "id": "B17:B-SRC3",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0282-1839121e5648-4e3e6286e1b8-1000--tactical-talking-points/",
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "kind": "FUNCTIONAL_REFERENCE",
+      "locator": "2022/23 tactical review"
+    }
+  ],
+  "uniqueUrlGroups": [
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/valencia.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VAL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/sevilla.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SEV"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/amadrid.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ATM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statscrew.com/worldfootball/roster/t-VILCF051/y-2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VIL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://futebol365.pt/equipa/930/plantel/?edition=2008&gender=male&modality=football&step=principal",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VIL-METRIC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statmuse.com/fc/club/villarreal-162/roster/2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VIL-ALTIDORE"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/news-media/news/01d4-0f85c2aae682-35532eee6b50-1000--zigic-heads-back-to-racing-on-loan/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-UEFA-ZIGIC-LOAN-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.diariodejerez.es/xerezcd/Villarreal-cede-Xerez-Jozy-Altidore_0_227977425.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-DJ-ALTIDORE-LOAN-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/lacoruna.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FOOTBALLSQUADS-DEP-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statmuse.com/fc/club/m%C3%A1laga-cf-170/roster/2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-STATMUSE-MAL-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/mallorca.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FOOTBALLSQUADS-MLL-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.rcdeportivo.es/es/protagonistas-plantillas-historicas",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-RCDEPORTIVO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.malagacf.com/temporada-2008-2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-MALAGACF-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.malagacf.com/noticias/ultima-lista-de-convocados-200809",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-MALAGACF-LAST-SQUAD-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/j/j776.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-BDFUTBOL-VARELA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/j/j8480.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-BDFUTBOL-LASSAD"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://afe-futbol.com/deportivo/chirri-monje-sesiones-afe-31/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-AFE-CHIRRI"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.rtve.es/deportes/20080902/xisco-ficha-por-el-newcastle-y-deja-el-deportivo/149031.shtml",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-RTVE-XISCO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://as.com/futbol/2009/02/27/mas_futbol/1235689229_850215.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-AS-OMAR-BRAVO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.malagacf.com/noticias/adriano-ferreira-ya-en-malaga",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-MALAGACF-ADRIANO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.zerozero.pt/jogador/salva/905?search=1",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-ZEROZERO-SALVA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statscrew.com/worldfootball/roster/t-MALCF353/y-2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-STATSCREW-MAL-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statmuse.com/fc/club/2008-09-rcd-mallorca-154/roster/2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-STATMUSE-MLL-ADURIZ-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/4935065/qpr-snap-up-spaniard",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-SKY-JORDI-LOPEZ-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/espanyol.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ESP"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statmuse.com/fc/club/ud-almer%C3%ADa-159/roster/2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ALM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/racing.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-RAC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/abilbao.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ATH"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://as.com/futbol/2008/07/09/mas_futbol/1215554421_850215.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-AS-SOLARI-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statscrew.com/worldfootball/roster/t-UDAAL508/y-2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-STATSCREW-ALM-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.athletic-club.eus/equipos/athletic-club/2008-09/plantilla/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-ATHLETIC-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefaeuropaleague/news/01d4-0e70a2ac1044-275ba4ea0d4a-1000--moral-to-join-racing-in-january/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-UEFA-TONI-MORAL-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.aragondigital.es/articulo/deportes/plantilla-zaragocista-queda-cerrada-cesion-luccin-racing/20080902131300621900.amp.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-ARAGON-JORGE-LOPEZ-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/osasuna.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-OSA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.eurofotbal.cz/kluby/spanelsko/real-valladolid/soupiska/2008-2009/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VAD"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.statmuse.com/fc/club/sporting-de-gij%C3%B3n-172/roster/2009",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SPO"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/getafe.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-GET"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realvalladolid.es/noticias/goitom-quinto-refuerzo",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-GOITOM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://fbref.com/en/players/079b5ab6/Pedro-Oldoni",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-OLDONI"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/p/j1317.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SESMA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/j/j4060.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-KIKE"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/j/j100288.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ARIDANE"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realvalladolid.es/noticias/javi-baraja-renueva-hasta-el-2011",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BARAJA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://as.com/futbol/2008/09/18/mas_futbol/1221719228_850215.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BORJA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.rtve.es/deportes/20110530/getafe-decide-no-renovar-a-michel/435633.shtml",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-MICHEL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://fbref.com/en/players/292a8dbe/matchlogs/2008-2009/summary/David-Sousa-Match-Logs",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SOUSA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/ca-osasuna/startseite/verein/331/saison_id/2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-OSA-MARKET"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Valencia_CF_season",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SUNNY"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/betis.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BET"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/numancia.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-NUM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.footballsquads.co.uk/spain/2008-2009/laliga/recreat.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-REC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.manquepierda.com/historiarealbetis/la-temporada-2008-09/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BET-HISTORY"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://es.besoccer.com/jugador/fichajes/rafael-sobis-7571",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-SOBIS"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-098.html?t=lista",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BET-ROLES"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/p/p.php?id=25204",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-BABIC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realvalladolid.es/noticias/alvaro-anton-se-rompe",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ANTON"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/j/j256.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-VAZQUEZ"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/recreativo-de-huelva/kader/verein/2867/saison_id/2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-ARZO"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/j/j5596.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-F2B-0809-JOS"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-091.html?t=altas",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-MARKET-BDF-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/01d0-0e6f9a009029-67249d6f415c-1000--barca-s-crosas-wends-his-way-to-celtic/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-CROSAS-UEFA-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/01cf-0e6f8013c310-f9cdf50a11b7-1000--henrique-in-and-out-at-barca/",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-HENRIQUE-UEFA-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.fcbarcelona.com/en/news/1059678/five-years-since-pedros-debut-with-the-first-team/amp",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-PEDRO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.fcbarcelona.com/en/guardiolas-barcelona",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-GUARDIOLA-HISTORY"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/fc-barcelona/transfers/verein/131/saison_id/2008",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/conversions.json",
+          "id": "SRC-FCB-MARKET-TM-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-09.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-LALIGA-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-091.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-FCB"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-092.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-RMA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0933.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-SEV"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-097.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-ATM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0938.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-VIL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0936.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-VAL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realmadrid.com/StaticFiles/RealMadrid/img/pdf/InformeRm08_09.pdf",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-REALMADRID-ANNUAL-REPORT-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://media2.fcbarcelona.com/media/asset_publics/resources/000/001/977/original/memoria_club_08-09_CAT.v1312908302.pdf",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-FCB-OFFICIAL-MEMORIA-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://as.com/futbol/2009/01/15/mas_futbol/1231974018_850215.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-AS-TOM-DEMUL-LOAN-2009"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://footballsquads.co.uk/spain/2008-2009/laliga/rmadrid.htm",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-FOOTBALLSQUADS-RMA-BIO-0809"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0913.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-DEP"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0923.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-MAL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0924.html?t=plantilla",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-MLL"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0914.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-ESP"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0943.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-ALM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0929.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-RAC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-096.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-ATH"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0927.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-OSA"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0937.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-VAD"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0934.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-SPO"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0916.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-GET"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-098.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-BET"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0926.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-NUM"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.bdfutbol.com/es/t/t2008-0931.html",
+      "refs": [
+        {
+          "origin": "data/seasons/laliga/2008-09/pilot-base.json",
+          "id": "SRC-BDFUTBOL-REC"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-andres-messi",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A01:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A01:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-data-biography-analysis-the-guardiola-era-2008-09-to-2011-12/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A01:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A01:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A02:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A01:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A02:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A01:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A02:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/deportes/2008/09/24/actualidad/1222240922_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A01:SRC3"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A03:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A01:SRC3"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A03:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.com/xavi/profil/spieler/7607",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A02:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A02:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.rtve.es/deportes/20090502/la-efectividad-madridista-ante-la-fantasia-azulgrana/273686.shtml",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A02:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A05:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A02:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A05:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.skysports.com/football/player/1262/eidur-gudjohnsen",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A03:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A03:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/gonzalo-higuain/profil/spieler/39153",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A04:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A04:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/deportes/2009/05/02/actualidad/1241248917_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A04:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A05:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A04:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A05:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/diario/2009/05/02/deportes/1241215204_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A04:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A04:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.com/arjen-robben/profil/spieler/4360",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "A05:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A05:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/jorginho/profil/spieler/102017",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B01:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/belgium-1-italy-2-euro-2020-tactical-analysis/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B01:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B04:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/italy-2-austria-1-euro-2020-round-of-16-tactical-analysis/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B01:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B04:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B02:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-pep-guardiola-treble-tactics-haaland/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B02:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B17:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B17:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.com/toni-kroos/profil/spieler/31909",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B03:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://sport.com.info/athletes/toni-kroos/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B03:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/real-madrid-2-inter-milan-0-champions-league-tactical-analysis/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B03:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/liverpool-real-madrid-champions-league-final-tactical-analysis/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B03:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://as.com/resultados/ficha/deportista/verratti/20180/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B04:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.co.uk/mohamed-salah/profil/spieler/148455",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B05:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/mo-salah-liverpool-sadio-mane-roberto-firmino/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B05:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.sofascore.com/es/football/player/bukayo-saka/934235",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B06:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/bukayo-saka-arsenal-emile-smith-rowe/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B06:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250086333/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B07:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/paolo-dybala-juventus-manchester-united-ronaldo/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B07:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.laliga.com/en-ES/player/phil-foden",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B08:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B08:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/phil-foden-manchester-city-pep-guardiola/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B08:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B08:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.laliga.com/en-ES/player/vini-jr",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B09:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/vinicius-junior-real-madrid-neymar-hazard/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B09:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/rafael-leao/profil/spieler/357164",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B10:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://es.coachesvoice.com/cv/rafael-leao-milan-pioli/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B10:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.com/luis-diaz/profil/spieler/480692",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B11:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://fcbayern.com/en/teams/first-team/luis-diaz",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B11:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://es.coachesvoice.com/cv/luis-diaz-liverpool-porto-asi-juega/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B11:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.laliga.com/en-GB/player/jeremy-doku",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B12:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-3-tottenham-3-december-2023-tactics/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B12:SRC1"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/manchester-city-real-madrid-ucl-tactics-2024/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B12:SRC2"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.laliga.com/en-GB/player/declan-rice",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B13:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/declan-rice-west-ham-england/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B13:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B14:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/aurelien-tchouameni-monaco-france/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B14:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B15:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://uk.sports.yahoo.com/football/teams/real-madrid/players/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B15:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/la-liga-federico-valverde-real-madrid-zinedine-zidane/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B15:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.newcastleunited.com/en/teams/mens-team/joelinton",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B16:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/newcastle-eddie-howe-tactics-2022-23/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B16:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/manchester-united-newcastle-erik-ten-hag-league-cup-final-2022-23-tactics/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B16:SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.sofascore.com/football/player/erling-haaland/839956",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B17:height"
+        },
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B17:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250016833--harry-kane/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B18:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/harry-kane-tottenham-manchester-city-nuno/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B18:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250020851/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B19:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/stefano-pioli-ac-milan-coach-watch/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B19:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.transfermarkt.es/victor-osimhen/profil/spieler/401923",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B20:height"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://learning.coachesvoice.com/cv/victor-osimhen-napoli-scout-report/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6-real-dossiers.json",
+          "id": "B20:SRC1"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/news-media/news/0220-0e9b167587c2-9a1afcb18f2f-1000--in-focus-messi-s-changing-role/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A01:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72412cdde1-039716e06892-1000--imperious-xavi-runs-the-show-in-rome/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A02:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/news-media/news/01d5-0f85a45ee504-43bc73dbae9e-1000--barca-stride-on-silva-inspires-valencia/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A03:B-SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.publico.es/actualidad/guardiola-situa-henry-sustituto-iniesta-recupera-gudjohnsen.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A03:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/diario/2008/11/09/deportes/1226185202_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A04:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/diario/2009/07/18/deportes/1247868001_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A04:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/news-media/news/01d5-0f85a483265f-92eba9ee953e-1000--robben-gets-madrid-on-the-move/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A05:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://elpais.com/diario/2009/03/02/deportes/1235948406_850215.html",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "A05:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://live.mancity.com/news/mens/rodrigo-end-of-season-review-63823382",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:B-SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.premierleague.com/en/news/3121780",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/0282-183fa8a707c0-4056c043e3d1-1000--in-the-zone-man-city-1-0-inter-performance-analysis/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.premierleague.com/en/news/3450189",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B02:B-SRC5"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.premierleague.com/en/news/2152505",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B08:B-SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://beta.mancity.com/news/mens/phil-foden-manchester-city-season-statistics-63759180",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B08:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://theanalyst.com/articles/jeremy-doku-changed-pep-guardiola",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.premierleague.com/es/news/4025758",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:B-SRC4"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://live.mancity.com/news/mens/city-player-stats-2023-24-haaland-rodrigo-foden-63852998",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:B-SRC5"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://totalfootballanalysis.com/article/jeremy-doku-at-manchester-city-2023-24-scout-report-tactical-analysis",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B12:B-SRC6"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/027f-178e8314b364-2bccc56c6e59-1000--in-the-zone-city-shine-in-all-areas/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B17:B-SRC2"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/0282-1839121e5648-4e3e6286e1b8-1000--tactical-talking-points/",
+      "refs": [
+        {
+          "origin": "calibration/phase-02-6b-dossiers.json",
+          "id": "B17:B-SRC3"
+        }
+      ],
+      "availability": "REGISTERED_NOT_RECHECKED",
+      "independence": "UNVERIFIED; same URL never count twice"
+    }
+  ],
+  "librarySources": [
+    {
+      "ref": "libfile_8bb5a2837cc48191a7d2a17b93324cac",
+      "name": "F2B_Barca_Real_Madrid_2008-09.xlsx",
+      "version": null,
+      "lines": [
+        1,
+        167,
+        167
+      ],
+      "warnings": [],
+      "inspection": "TEXT_READ_AND_RELEVANT_ROWS_EXTRACTED"
+    },
+    {
+      "ref": "libfile_5c2494580c448191a2b1aeea1b52ea75",
+      "name": "F2B_LAB_v1_0.html",
+      "version": null,
+      "lines": [
+        1,
+        13,
+        13
+      ],
+      "warnings": [],
+      "inspection": "TEXT_READ_AND_RELEVANT_ROWS_EXTRACTED"
+    },
+    {
+      "ref": "libfile_c101ccfa51688191934ba365024278ac",
+      "name": "F2B_Inter_2009-10.xlsx",
+      "version": "1",
+      "lines": [
+        1,
+        84,
+        84
+      ],
+      "warnings": [],
+      "inspection": "TEXT_READ_AND_RELEVANT_ROWS_EXTRACTED"
+    },
+    {
+      "ref": "libfile_76ee1b6808a481918230a8fa87e5a687",
+      "name": "F2B_Registre_Projecte.md",
+      "version": null,
+      "lines": [
+        1,
+        95,
+        95
+      ],
+      "warnings": [],
+      "inspection": "TEXT_READ_AND_RELEVANT_ROWS_EXTRACTED"
+    },
+    {
+      "ref": "libfile_c665b062f3208191a241d43d61318d25",
+      "name": "Se ha pegado el markdown(1).md",
+      "version": null,
+      "lines": [
+        1,
+        40,
+        1549
+      ],
+      "warnings": [],
+      "inspection": "TEXT_INSPECTED_NO_FULL_STRUCTURAL_IMPORT"
+    },
+    {
+      "ref": "libfile_14359463749c8191915b60255b35e874",
+      "name": "Texto pegado.txt",
+      "version": null,
+      "lines": [
+        1,
+        40,
+        520
+      ],
+      "warnings": [],
+      "inspection": "TEXT_INSPECTED_NO_FULL_STRUCTURAL_IMPORT"
+    },
+    {
+      "ref": "libfile_7659558e3b8c8191bf72d12a6cefb2e9",
+      "name": "Texto pegado(5).txt",
+      "version": null,
+      "lines": [
+        1,
+        40,
+        1792
+      ],
+      "warnings": [],
+      "inspection": "TEXT_INSPECTED_NO_FULL_STRUCTURAL_IMPORT"
+    },
+    {
+      "ref": "libfile_5bb12522546081919ef26aae03368e6d",
+      "name": "F2B-Primera-Divisio-2008-09-6-clubs-v0.5.html",
+      "version": null,
+      "lines": [
+        1,
+        8,
+        614
+      ],
+      "warnings": [],
+      "inspection": "TEXT_INSPECTED_NO_FULL_STRUCTURAL_IMPORT"
+    }
+  ],
+  "libraryInspection": {
+    "first": [
+      {
+        "ref": "libfile_c665b062f3208191a241d43d61318d25",
+        "name": "Se ha pegado el markdown(1).md",
+        "lines": [
+          1,
+          1000,
+          1549
+        ],
+        "warnings": [],
+        "chars": 15970,
+        "headingSamples": [
+          "# F2B LAB",
+          "## FOOTBALL → BASKETBALL CONVERSION ENGINE",
+          "### MATRIU MESTRA — VERSIÓ EXPORTABLE",
+          "# 0. IDENTITAT DEL PROJECTE",
+          "# 1. PRINCIPI FONAMENTAL",
+          "# 2. UNIVERS DE POSICIONS F2B",
+          "# 3. REGLA INVIOLABLE DE POSICIONS",
+          "# 4. CONVERSIÓ FÍSICA",
+          "# 5. EL FUTBOLISTA ÉS UNA VERSIÓ CONCRETA",
+          "# 6. ELEGIBILITAT",
+          "### NOMÉS:",
+          "### EXCLOSOS:",
+          "# 7. 36 ATRIBUTS F2B",
+          "## SHOOTING",
+          "## FINISHING",
+          "## PLAYMAKING",
+          "## DEFENSE",
+          "## REBOUNDING",
+          "## ATHLETICISM",
+          "## MENTAL & MISC",
+          "# 8. ESCALA DELS ATRIBUTS",
+          "# 9. PRINCIPI DE TRADUCCIÓ DELS ATRIBUTS",
+          "### Pass IQ",
+          "### Pass Vision",
+          "### Hands",
+          "### Defensive IQ",
+          "### Steal",
+          "### Hustle",
+          "# 10. NO SOBREVALORAR",
+          "# 11. OVR",
+          "# 12. OVR = CAPACITAT F2B REAL",
+          "# 13. CALIBRATGE OVR",
+          "### Lionel Messi",
+          "### Cristiano Ronaldo",
+          "# 14. REFERÈNCIES DE CALIBRATGE — BARÇA 2011/12",
+          "# 15. REFERÈNCIES DE CALIBRATGE — REAL MADRID 2011/12",
+          "### Regla específica",
+          "# 16. POTENTIAL",
+          "# 17. OVR I DISPONIBILITAT",
+          "# 18. ESTRUCTURA FINAL DEL PERFIL INDIVIDUAL"
+        ],
+        "status": "PARTIAL_READ"
+      },
+      {
+        "ref": "libfile_14359463749c8191915b60255b35e874",
+        "name": "Texto pegado.txt",
+        "lines": [
+          1,
+          520,
+          520
+        ],
+        "warnings": [],
+        "chars": 25010,
+        "headingSamples": [
+          "# F2B — PROMPT MESTRE DEFINITIU",
+          "## Univers alternatiu de futbol convertit al bàsquet",
+          "### 1. MISSIÓ I FILOSOFIA DEL PROJECTE",
+          "### 2. REGLA ABSOLUTA D'ELEGIBILITAT",
+          "# NOMÉS MIGCAMPISTES I DAVANTERS",
+          "### 3. SEPARACIÓ ENTRE HISTÒRIA REAL I UNIVERS F2B",
+          "### 4. SISTEMA DE CONVERSIÓ DELS JUGADORS",
+          "#### Posicions F2B",
+          "# 5. SISTEMA MESTRE DE CALIBRATGE OVR",
+          "## 5.1. Què significa l'OVR?",
+          "## 5.2. Escala OVR definitiva",
+          "### 5.3. Restriccions de l'elit històrica",
+          "## 5.4. Com assignar l'OVR",
+          "# 6. SISTEMA MESTRE DE CALIBRATGE POT",
+          "## 6.1. Què significa el POT?",
+          "## 6.2. Escala POT definitiva",
+          "## 6.3. Principis per assignar el POT",
+          "# 7. DIFERÈNCIA POT − OVR",
+          "# 8. EXEMPLES MESTRES DE CALIBRATGE OVR/POT",
+          "## 8.1. Exemples de referència aportats pel projecte",
+          "## 8.2. Nous exemples de calibratge proposats",
+          "## 8.3. Regles d'ús dels exemples",
+          "# 9. MÈTODE DE VALORACIÓ I CONTROL DE QUALITAT",
+          "## Fitxa recomanada",
+          "# 10. ESTADÍSTIQUES I COMPETICIONS",
+          "# 11. IDENTITAT TÀCTICA I FUNCIONAMENT DELS EQUIPS",
+          "# 12. SIMULACIÓ I EVOLUCIÓ DE LES CARRERES",
+          "# 13. REGISTRE I CONTINUÏTAT DEL PROJECTE",
+          "# 14. ESTIL DE TREBALL",
+          "# 15. PRIMER PAS EN AQUEST NOU XAT"
+        ],
+        "status": "TEXT_WINDOW_READ"
+      },
+      {
+        "ref": "libfile_7659558e3b8c8191bf72d12a6cefb2e9",
+        "name": "Texto pegado(5).txt",
+        "lines": [
+          1,
+          1000,
+          1792
+        ],
+        "warnings": [],
+        "chars": 39729,
+        "headingSamples": [
+          "# **F2B — CATÀLEG MESTRE D'ARQUETIPS**",
+          "## **BA — BASE | 15 arquetips desenvolupats**",
+          "# **1. Estructura de classificació dels bases**",
+          "## **1.1. Identificació de la posició**",
+          "## **1.2. Les cinc famílies dels arquetips BA**",
+          "# **BA-01 · BA-02 · BA-03 · BA-15**",
+          "# **BA-04 · BA-05**",
+          "# **BA-06 · BA-08 · BA-10 · BA-11**",
+          "# **BA-09**",
+          "# **BA-07 · BA-12 · BA-13 · BA-14**",
+          "# **2. Diccionari d'atributs per avaluar els arquetips**",
+          "# **3. Desenvolupament dels 15 arquetips**",
+          "## **BA-01 — FLOOR GENERAL**",
+          "# **Floor General**",
+          "### **Identitat i concepte**",
+          "### **Funcions principals**",
+          "### **Rols i subrols**",
+          "### **Atributs determinants**",
+          "### **Estil i tendències**",
+          "### **Fortaleses**",
+          "### **Limitacions possibles**",
+          "### **Encaix tàctic**",
+          "### **Diferenciació respecte dels altres**",
+          "## **BA-02 — PURE PLAYMAKER**",
+          "# **Pure Playmaker**",
+          "### **Identitat i concepte**",
+          "### **Funcions principals**",
+          "### **Rols i subrols**",
+          "### **Atributs determinants**",
+          "### **Estil i tendències**",
+          "### **Fortaleses**",
+          "### **Limitacions possibles**",
+          "### **Encaix tàctic**",
+          "### **Diferenciació respecte dels altres**",
+          "## **BA-03 — TEMPO CONTROLLER**",
+          "# **Tempo Controller**",
+          "### **Identitat i concepte**",
+          "### **Funcions principals**",
+          "### **Rols i subrols**",
+          "### **Atributs determinants**"
+        ],
+        "status": "PARTIAL_READ"
+      },
+      {
+        "ref": "libfile_5bb12522546081919ef26aae03368e6d",
+        "name": "F2B-Primera-Divisio-2008-09-6-clubs-v0.5.html",
+        "lines": [
+          1,
+          614,
+          614
+        ],
+        "warnings": [],
+        "chars": 533862,
+        "headingSamples": [],
+        "status": "TEXT_WINDOW_READ"
+      }
+    ],
+    "continuation": [
+      {
+        "name": "Se ha pegado el markdown(1).md",
+        "lines": [
+          1001,
+          1549,
+          1549
+        ],
+        "warnings": [],
+        "chars": 8840,
+        "headingSamples": [
+          "# 29. EXEMPLE TEAM ENGINE — BARÇA 2011/12",
+          "# 30. BARÇA — FUNCIONS",
+          "### Messi",
+          "### Xavi",
+          "### Iniesta",
+          "### Cesc",
+          "### Busquets",
+          "# 31. CITY 2018/19 — POSICIONS DEFINITIVES",
+          "# 32. CITY 2018/19 — IDENTITAT",
+          "# 33. CITY — RELACIONS CLAU",
+          "### Fernandinho",
+          "### David Silva",
+          "### Bernardo Silva",
+          "### De Bruyne",
+          "### Gündoğan",
+          "### Sterling",
+          "### Sané",
+          "### Mahrez",
+          "### Gabriel Jesus",
+          "### Foden / Brahim",
+          "# 34. CITY — DEFENSA",
+          "# 35. WERDER BREMEN 2005/06 — REFERÈNCIA",
+          "# 36. WERDER — JUGADORS",
+          "# 37. PRINCIPIS DE CONSISTÈNCIA",
+          "### Escala d'OVR",
+          "### Posició",
+          "### Físic",
+          "### Atributs",
+          "### POT",
+          "### Defensa"
+        ],
+        "htmlDataMarkers": []
+      },
+      {
+        "name": "Texto pegado(5).txt",
+        "lines": [
+          1001,
+          1792,
+          1792
+        ],
+        "warnings": [],
+        "chars": 36144,
+        "headingSamples": [
+          "### **Rols i subrols**",
+          "### **Atributs determinants**",
+          "### **Estil i tendències**",
+          "### **Fortaleses**",
+          "### **Limitacions possibles**",
+          "### **Encaix tàctic**",
+          "### **Diferenciació respecte dels altres**",
+          "## **BA-12 — DEFENSIVE POINT GUARD**",
+          "# **Defensive Point Guard**",
+          "### **Identitat i concepte**",
+          "### **Funcions principals**",
+          "### **Rols i subrols**",
+          "### **Atributs determinants**",
+          "### **Estil i tendències**",
+          "### **Fortaleses**",
+          "### **Limitacions possibles**",
+          "### **Encaix tàctic**",
+          "### **Diferenciació respecte dels altres**",
+          "## **BA-13 — BALL-HAWK DISRUPTOR**",
+          "# **Ball-Hawk Disruptor**",
+          "### **Identitat i concepte**",
+          "### **Funcions principals**",
+          "### **Rols i subrols**",
+          "### **Atributs determinants**",
+          "### **Estil i tendències**",
+          "### **Fortaleses**",
+          "### **Limitacions possibles**",
+          "### **Encaix tàctic**",
+          "### **Diferenciació respecte dels altres**",
+          "## **BA-14 — PHYSICAL ORGANIZER**"
+        ],
+        "htmlDataMarkers": []
+      },
+      {
+        "name": "F2B-Primera-Divisio-2008-09-6-clubs-v0.5.html",
+        "lines": [
+          1,
+          614,
+          614
+        ],
+        "warnings": [],
+        "chars": 533862,
+        "headingSamples": [],
+        "htmlDataMarkers": [
+          "indexes",
+          "files",
+          "out",
+          "payload",
+          "route",
+          "parts",
+          "tabs",
+          "tabs",
+          "ordered",
+          "attrGroups",
+          "posOptions",
+          "statusOptions",
+          "convOptions",
+          "roleOptions",
+          "footOptions",
+          "results",
+          "hay",
+          "hay"
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "166 distinct URL strings, not 166 independently verified publishers. URLs registered, no live recheck in F6.1; F6.3 reviews source evidence and availability.",
+    "Library text windows for H02/H04 covered through end via continuation, H03 and v0.5 read; older v0.5 compressed payload not decoded, no structural import; other historical conversations and branches not exhausted.",
+    "Excel original extraction covers roster rows, not independent source of approval."
+  ]
+}

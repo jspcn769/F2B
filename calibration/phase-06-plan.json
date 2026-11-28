@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.1_READY",
+  "execution": "F6.1_REVIEW_REQUIRED",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -41,7 +41,7 @@
   "subphases": [
     {
       "name": "6.1 inventory",
-      "status": "READY"
+      "status": "REVIEW_REQUIRED"
     },
     {
       "name": "6.2 sampling",
