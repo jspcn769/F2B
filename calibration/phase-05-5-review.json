@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "phase": "5.5",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "date": "2026-11-28",
+  "deliverables": {
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/prototype/pot-assignment.mjs": "1bf95fb1079a70bd3a48065f11550f774f4b7c26",
+    "calibration/prototype/test-pot-assignment.mjs": "42219a888970f0d239ced3e44e489d724c9b3865",
+    "calibration/phase-05-5-results.json": "d76aa35b63af3778a1d004b7de1d3599138574de",
+    "calibration/phase-05-5-cases.json": "eb6b9df0fa85f6c16b27b0a8e58dacd752c6263b",
+    "calibration/POT_SYSTEM.md": "5ba0be7801195f55fe929add2602fb01fd2bddb1"
+  },
+  "summary": {
+    "horizonYears": 10,
+    "scenarios": 3,
+    "legacyMemberships": 324,
+    "legacyM2EqualsPOT": 324,
+    "approvedPOT": 0,
+    "tests": 510,
+    "passed": 510,
+    "casesSpecified": 24,
+    "globalCasesSpecified": 146,
+    "semanticCasesExecuted": 0,
+    "empiricalValidation": false,
+    "nodeCLI": false
+  },
+  "decisions": [
+    {
+      "id": "A55-01",
+      "title": "Definició POT, sòl OVR i horitzó",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A55-02",
+      "title": "Temporalitat i desenvolupament per escenaris",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A55-03",
+      "title": "M2 alias derivat i preservació del llegat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A55-04",
+      "title": "Prototip, incertesa, autoritat i continuïtat",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "limitations": [
+    "Normative 10-year horizon and three scenarios, no probability or fitted age curves",
+    "Milestone OVR values human-coded, not generated from projected attributes; sustainability and completeness declared not verified",
+    "Bounds are scenario envelope with normative current-OVR adjustment, not statistically calibrated",
+    "Trusted caller authority and evidence independence not authenticated; career peak not calculated",
+    "Node CLI and full integration pending; 24 cases specified only"
+  ],
+  "exit": "F5.5 REVIEW_REQUIRED; F5.6 PENDING; C08/C09/G05/G07 normative resolution proposed; physical migration F8 and empirical contrast F6/F7 pending; 16 debts preserved"
+}
