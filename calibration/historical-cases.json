@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "status": "HISTORICAL_EVIDENCE",
+  "sources": {
+    "H02": "Library matriu mestra 2026-09-21",
+    "H05": "Library registre projecte 2026-11-26"
+  },
+  "corrections": [
+    {
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 76,
+      "after": 79,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 73,
+      "after": 77,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 81,
+      "after": 83,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 79,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 87,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 85,
+      "after": 84,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 82,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 75,
+      "after": 78,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 70,
+      "after": 76,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 69,
+      "after": 74,
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AP/AL",
+      "after": "P/AP",
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AL/ES",
+      "after": "P/AL/AP",
+      "status": "APPROVED",
+      "source": "H05"
+    },
+    {
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "ES/AL",
+      "after": "AL/ES",
+      "status": "APPROVED",
+      "source": "H05"
+    }
+  ],
+  "references": [
+    {
+      "name": "Peio Canales",
+      "positions": "ES/BA",
+      "ovr": 77,
+      "pot": 89,
+      "heightF2bCm": 194,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Nico Paz",
+      "positions": "AL/BA/ES",
+      "ovr": 84,
+      "pot": 91,
+      "heightF2bCm": 200,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Máximo Perrone",
+      "positions": "BA/AP",
+      "ovr": 77,
+      "pot": 84,
+      "heightF2bCm": 193,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Samuele Ricci",
+      "positions": "BA/AP",
+      "ovr": 80,
+      "pot": 85,
+      "heightF2bCm": 197,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Diego Moreira",
+      "positions": "AL/ES",
+      "ovr": 77,
+      "pot": 85,
+      "heightF2bCm": 194,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Morten Hjulmand",
+      "positions": "AP/BA",
+      "ovr": 84,
+      "pot": 84,
+      "heightF2bCm": 200,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Rodrigo Mendoza",
+      "positions": "BA/ES",
+      "ovr": 76,
+      "pot": 88,
+      "heightF2bCm": 197,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Alejandro Rego",
+      "positions": "AP/BA",
+      "ovr": 79,
+      "pot": 86,
+      "heightF2bCm": 207,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Álvaro Djaló",
+      "positions": "ES/AL",
+      "ovr": 76,
+      "pot": 78,
+      "heightF2bCm": 190,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Beñat Gerenabarrena",
+      "positions": "BA/AP",
+      "ovr": 73,
+      "pot": 80,
+      "heightF2bCm": 188,
+      "season": "2026/27",
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    },
+    {
+      "name": "Emmanuel Emegha",
+      "positions": "P/AP",
+      "ovr": 82,
+      "pot": 87,
+      "heightF2bCm": 211,
+      "season": null,
+      "status": "REVIEWED_HISTORICAL",
+      "source": "H02"
+    }
+  ],
+  "positionCases": [
+    {
+      "name": "Valentín Barco",
+      "before": "BA/AL",
+      "after": "ES/BA",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "name": "Geovany Quenda",
+      "after": "ES/AL",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    }
+  ],
+  "seasonReferences": [
+    {
+      "club": "FCB",
+      "name": "Messi",
+      "positions": "ES",
+      "ovr": 96,
+      "pot": 96,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Iniesta",
+      "positions": "BA/ES",
+      "ovr": 92,
+      "pot": 92,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Xavi",
+      "positions": "BA",
+      "ovr": 92,
+      "pot": 92,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Cesc Fàbregas",
+      "positions": "BA/AP",
+      "ovr": 89,
+      "pot": 89,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Busquets",
+      "positions": "AP/P",
+      "ovr": 87,
+      "pot": 89,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Villa",
+      "positions": "ES/AL",
+      "ovr": 89,
+      "pot": 89,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Alexis Sánchez",
+      "positions": "ES/AL",
+      "ovr": 85,
+      "pot": 87,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Pedro",
+      "positions": "ES/AL",
+      "ovr": 84,
+      "pot": 86,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Thiago",
+      "positions": "BA",
+      "ovr": 78,
+      "pot": 88,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Keita",
+      "positions": "AP/P",
+      "ovr": 84,
+      "pot": 84,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Afellay",
+      "positions": "AL",
+      "ovr": 79,
+      "pot": 79,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Cuenca",
+      "positions": "AL/ES",
+      "ovr": 74,
+      "pot": 80,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Tello",
+      "positions": "AL",
+      "ovr": 76,
+      "pot": 81,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Jonathan dos Santos",
+      "positions": "BA/ES",
+      "ovr": 75,
+      "pot": 79,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Sergi Roberto",
+      "positions": "BA/ES/AL",
+      "ovr": 73,
+      "pot": 82,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "FCB",
+      "name": "Deulofeu",
+      "positions": "ES/AL",
+      "ovr": 70,
+      "pot": 86,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Cristiano Ronaldo",
+      "positions": "AL/ES",
+      "ovr": 94,
+      "pot": 95,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Özil",
+      "positions": "BA/ES",
+      "ovr": 89,
+      "pot": 90,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Benzema",
+      "positions": "P/AP",
+      "ovr": 87,
+      "pot": 91,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Di María",
+      "positions": "ES/AL",
+      "ovr": 87,
+      "pot": 89,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Xabi Alonso",
+      "positions": "AP",
+      "ovr": 87,
+      "pot": 87,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Higuaín",
+      "positions": "P",
+      "ovr": 85,
+      "pot": 88,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Khedira",
+      "positions": "AP/P",
+      "ovr": 84,
+      "pot": 84,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Kaká",
+      "positions": "AL/BA",
+      "ovr": 85,
+      "pot": 85,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Callejón",
+      "positions": "ES",
+      "ovr": 78,
+      "pot": 82,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Lass",
+      "positions": "BA",
+      "ovr": 79,
+      "pot": 79,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Granero",
+      "positions": "AP",
+      "ovr": 76,
+      "pot": 77,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Nuri Şahin",
+      "positions": "BA",
+      "ovr": 79,
+      "pot": 82,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Altıntop",
+      "positions": "AP",
+      "ovr": 78,
+      "pot": 78,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Morata",
+      "positions": "P",
+      "ovr": 72,
+      "pot": 85,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    },
+    {
+      "club": "RMA",
+      "name": "Joselu",
+      "positions": "P",
+      "ovr": 64,
+      "pot": 78,
+      "season": "2011/12",
+      "source": "H02",
+      "status": "REVIEWED_HISTORICAL"
+    }
+  ]
+}
