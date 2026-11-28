@@ -8,7 +8,7 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
 | 3 | 75 arquetips | CLOSED_WITH_TRACKED_DEBT | Matrius completes i aprovades |
 | 4 | 36 atributs | CLOSED_WITH_TRACKED_DEBT | Definicions, escales i traducció funcional aprovades |
-| 5 | OVR/POT | READY | Fórmules, ancoratges i evolució temporal validats |
+| 5 | OVR/POT | IN_PROGRESS | Fórmules, ancoratges i evolució temporal validats |
 | 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
 | 7 | Protocol universal | PENDING | Validació executable, proves i traçabilitat |
 | 8 | Recalibratge 2008/09 | PENDING | 324 participacions revisades, regressions i artefacte regenerat |
@@ -128,3 +128,6 @@ DEC-113–116; cinc blobs verificats i preservats, resultats 215/215 verificats 
 
 ## F4.7 · Tancament definitiu autoritzat 2026-11-28
 DEC-117–120. [Attribute System 1.0](ATTRIBUTE_SYSTEM.md) · [Revisió](phase-04-7-review.json) · [Deutes](phase-04-validation-debt.json) · [Entrada F5](phase-05-entry.md). F4.7 CLOSED_WITH_TRACKED_DEBT; F4 CLOSED_WITH_TRACKED_DEBT; F5 READY. 1010/1010 regressions, 9/9 sensibilitats, 215/215 patch, 567/567 integració corregida (508/567 inicial). 325 casos inventariats (190 analogies parcials, 135 documentals); 16 deutes (14 OPEN,2 PARTIAL). Node CLI, autenticació i contrast empíric pendents. Motor 1.0.1 preserva original; no publicació.
+
+## F5.1 · Inventari i contracte universal OVR/POT 1.0-RC1 — REVIEW_REQUIRED
+[Inventari](phase-05-1-inventory.json) · [Contracte](RATING_CONTRACT.md) · [Casos](phase-05-1-cases.json) · [Revisió](phase-05-1-review.json). 324 participacions, 648 camps, 13 OVR aprovats DEC-016, 0 POT allowlisted, 8 flags sense decisió vinculada, 90 camps històrics/revisats audit-only; M2=POT 324/324 observació no regla. 10/10 controls inventari, 4/4 casos, 28 casos especificats no executats. A51-01–04 pendents; F5 IN_PROGRESS, F5.2 PENDING. G06 MISSING, G07 CONFLICT, C04/C08 OPEN, C05/C09/G05/G08 PARTIAL; 16 deutes preservats. No fórmules, pesos, sostre, notes noves ni publicació. Catàlegs, fitxes, HTML i main intactes.
