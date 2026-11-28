@@ -74,3 +74,6 @@ A32-01–04 aprovats DEC-073–076; tres blobs RC1 verificats i preservats. [Rev
 
 ## F3.3 · Tancament aprovat 2026-11-28
 A33-01–04 aprovats sense observacions (DEC-077–080). [Revisió aprovada](phase-03-3-review.json) · [Entrada F3.4](phase-03-4-entry.md). F3.3 CLOSED; F3.4 READY; F3 IN_PROGRESS. Sis blobs F3.2/F3.3 verificats i preservats; 75/75 identitats metodològiques aprovades, 164 casos especificats no executats, 33/33 controls estructurals originals. G01: 365 cel·les comparatives mancants; G02: 73 files d'encaix mancants. D26-01–06 oberts, C03 PARTIAL. No validació empírica, ni canvi de catàlegs, fitxes, HTML o main.
+
+## F3.4 · Matriu comparativa 1.0-RC1 — REVIEW_REQUIRED
+[Matriu](phase-03-4-comparison.json) · [Especificació](ARCHETYPE_COMPARISON.md) · [Auditoria](phase-03-4-audit.json) · [Revisió](phase-03-4-review.json). 75×5=375 cel·les, 10 originals preservades i 365 reconstruïdes candidates; G01 originals absents, recuperació limitada. 52 parelles contrastades (10 vectors idèntics), 221 connexions, 44 vectors diferents, 16 grups de coincidència. 9/9 i 5/5 controls estructurals. A34-01–04 pendents; F3.5 PENDING. G02 pendent; no validació empírica ni canvis de catàleg, fitxes, HTML o main.
