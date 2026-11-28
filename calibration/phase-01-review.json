@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "groups": [
     {
       "id": "P01",
@@ -14,8 +14,10 @@
         "CCS-U17",
         "CCS-U19"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "Fixa el mètode general, no l'OVR ni traduccions individuals."
+      "status": "APPROVED",
+      "note": "Fixa el mètode general, no l'OVR ni traduccions individuals.",
+      "decisionId": "DEC-034",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "P02",
@@ -23,8 +25,10 @@
       "ruleIds": [
         "CCS-U04"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "Resol ambigüitat sense percentatges arbitraris; REVIEW_REQUIRED."
+      "status": "APPROVED",
+      "note": "Resol ambigüitat sense percentatges arbitraris; REVIEW_REQUIRED.",
+      "decisionId": "DEC-035",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "P03",
@@ -35,8 +39,10 @@
         "CCS-U07",
         "CCS-U09"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "Preparació separada de publicació; confiança no és nota."
+      "status": "APPROVED",
+      "note": "Preparació separada de publicació; confiança no és nota.",
+      "decisionId": "DEC-036",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "P04",
@@ -45,8 +51,10 @@
         "CCS-U13",
         "CCS-U14"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "Alçada primer, restriccions aprovades, encaix funcional; llindars a F2."
+      "status": "APPROVED",
+      "note": "Alçada primer, restriccions aprovades, encaix funcional; llindars a F2.",
+      "decisionId": "DEC-037",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "P05",
@@ -55,8 +63,10 @@
         "CCS-U16",
         "CCS-U20"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "Temporada/etapa i equivalència d'evidència; POT a F5."
+      "status": "APPROVED",
+      "note": "Temporada/etapa i equivalència d'evidència; POT a F5.",
+      "decisionId": "DEC-038",
+      "approvedAt": "2026-11-28"
     },
     {
       "id": "P06",
@@ -68,25 +78,31 @@
         "CCS-U25",
         "CCS-U27"
       ],
-      "status": "PENDING_USER_APPROVAL",
-      "note": "No forçar plantilla ni sobreescriure cànon; procedència."
+      "status": "APPROVED",
+      "note": "No forçar plantilla ni sobreescriure cànon; procedència.",
+      "decisionId": "DEC-039",
+      "approvedAt": "2026-11-28"
     }
   ],
   "dependencies": [
     {
       "id": "C01",
       "phase": 1,
-      "status": "PROPOSED_RESOLUTION",
+      "status": "RESOLVED",
       "rules": [
         "CCS-U12",
         "CCS-U13",
         "CCS-U14"
-      ]
+      ],
+      "decisionId": "DEC-037",
+      "scope": "General precedence only; numerical implementation F2."
     },
     {
       "id": "G03",
       "phase": 1,
-      "status": "PROPOSED_RESOLUTION"
+      "status": "RESOLVED",
+      "decisionId": "DEC-037",
+      "scope": "General precedence only; numerical implementation F2."
     },
     {
       "id": "C02",
@@ -124,5 +140,11 @@
       "status": "DEFERRED"
     }
   ],
-  "exit": "Explicit approval of candidate groups or revisions; update DEC_LOG and phase tracker; F2 ready only after F1 closed."
+  "exit": "Explicit approval of candidate groups or revisions; update DEC_LOG and phase tracker; F2 ready only after F1 closed.",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "Explicit user validation P01–P06 in ChatGPT, all approved, no observations",
+    "observations": null,
+    "approvedGroups": 6
+  }
 }
