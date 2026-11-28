@@ -6,7 +6,7 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 0 | Recuperació del coneixement original | CLOSED_WITH_TRACKED_DEBT | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
 | 1 | Principis universals | CLOSED | Regles i precedències aprovades |
 | 2 | Matriu posicional | CLOSED_WITH_TRACKED_DEBT | Metodologia i proves tècniques aprovades; validació empírica pendent F6/F7 |
-| 3 | 75 arquetips | READY | Matrius completes i aprovades |
+| 3 | 75 arquetips | IN_PROGRESS | Matrius completes i aprovades |
 | 4 | 36 atributs | PENDING | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
 | 6 | Golden Dataset | PENDING | Referències revisades i conjunt de prova separat |
@@ -59,3 +59,6 @@ C27-01–04 aprovats sense observacions (DEC-065–068). Position Assignment 1.0
 
 ## F3.1 · Inventari i contracte identitari 1.0-RC1 — REVIEW_REQUIRED
 [Inventari](phase-03-1-inventory.json) · [Contracte identitari](ARCHETYPE_IDENTITY_CONTRACT.md) · [Revisió](phase-03-1-review.json). 75/75 codis i perfils, 221 connexions vàlides, 129 referències audit-only per defecte (28 pilot, 101 contrast), 146 files mancants G01/G02. 9/9 comprovacions estructurals, no validació empírica. A31-01–04 pendents d'aprovació; F3.2 després de ratificació. Catàlegs i fitxes intactes; F2 i deutes preservats.
+
+## F3.1 · Tancament aprovat 2026-11-28
+A31-01–04 aprovats sense observacions (DEC-069–072). [Contracte identitari 1.0](ARCHETYPE_IDENTITY_CONTRACT.md) · [Inventari aprovat](phase-03-1-inventory.json) · [Validació](phase-03-1-review.json) · [Entrada F3.2](phase-03-2-entry.md). F3.1 CLOSED; F3.2 READY; F3 IN_PROGRESS. Quatre pins de fonts verificats; 9/9 comprovacions estructurals originals, no validació empírica ni ratificació individual. 146 files G01/G02 pendents; D26-01–06 oberts i C03 PARTIAL. No canvi de catàlegs, fitxes, HTML ni main.
