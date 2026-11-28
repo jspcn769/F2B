@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "source": "historical-cases.json; data/seasons/laliga/2008-09/conversions.json",
+  "rows": [
+    {
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 76,
+      "after": 79,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "playerId": "PLY-FCB-2008-09-010",
+      "actual": 79,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Bojan Krkić"
+      ]
+    },
+    {
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 73,
+      "after": 77,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "playerId": "PLY-FCB-2008-09-012",
+      "actual": 77,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Pedro Rodríguez"
+      ]
+    },
+    {
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "playerId": "PLY-FCB-2008-09-004",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Aleksandr Hleb"
+      ]
+    },
+    {
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 81,
+      "after": 83,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "playerId": "PLY-FCB-2008-09-003",
+      "actual": 83,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Seydou Keita"
+      ]
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 79,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "playerId": "PLY-FCB-2008-09-007",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Eiður Guðjohnsen"
+      ]
+    },
+    {
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "actual": 85,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Wesley Sneijder"
+      ]
+    },
+    {
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 87,
+      "after": 85,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "actual": 85,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Ruud van Nistelrooy"
+      ]
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 85,
+      "after": 84,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "actual": 84,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Klaas-Jan Huntelaar"
+      ]
+    },
+    {
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 84,
+      "after": 82,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "playerId": "PLY-LASSANA-DIARRA",
+      "actual": 82,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Lassana Diarra"
+      ]
+    },
+    {
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 78,
+      "after": 81,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "actual": 81,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Javier Saviola"
+      ]
+    },
+    {
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 75,
+      "after": 78,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "actual": 78,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Javi García"
+      ]
+    },
+    {
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 70,
+      "after": 76,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "playerId": "PLY-DANIEL-PAREJO",
+      "actual": 76,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Dani Parejo"
+      ]
+    },
+    {
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "before": 69,
+      "after": 74,
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "actual": 74,
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Julien Faubert"
+      ]
+    },
+    {
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AP/AL",
+      "after": "P/AP",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "playerId": "PLY-FCB-2008-09-007",
+      "actual": "P/AP",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Eiður Guðjohnsen"
+      ]
+    },
+    {
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "AL/ES",
+      "after": "P/AL/AP",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "actual": "P/AL/AP",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Gonzalo Higuaín"
+      ]
+    },
+    {
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "before": "ES/AL",
+      "after": "AL/ES",
+      "status": "APPROVED",
+      "source": "H05",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "actual": "AL/ES",
+      "confirmed": true,
+      "match": true,
+      "candidates": [
+        "Arjen Robben"
+      ]
+    }
+  ]
+}
