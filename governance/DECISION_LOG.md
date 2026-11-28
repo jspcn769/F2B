@@ -228,3 +228,6 @@ A35-01–04 aprovats; usuari autoritza execució directa F3.6.
 | DEC-087 | A35-03 Incertesa i fronteres | APPROVED | Intervals, cobertura ponderada, desconeguts no zero, coincidències legítimes. |
 | DEC-088 | A35-04 Governança | APPROVED | G02 resolt per reconstrucció, originals absents; tancament F3.5 i execució F3.6. |
 F3.5 CLOSED; F3.6 READY. Tres blobs RC1 verificats i preservats. D26-01–06 oberts; C03 PARTIAL. No validació empírica.
+
+## CCS · Fase 3.6 — tancament tècnic explícit 2026-11-28
+L'usuari autoritza completar proves, sensibilitat, registre i tancament formal. DEC-089: tancament tècnic amb deutes D36-01–04, no ratificació empírica dels llindars. 192/192 proves sintètiques, 9/9 combinacions de sensibilitat, 14/14 fonts; integració F2 end-to-end i runner Node pendents F3.7. [Revisió](../calibration/phase-03-6-review.json) · [Contracte](../calibration/ARCHETYPE_ASSIGNMENT.md). F3.6 CLOSED_WITH_TRACKED_DEBT; F3.7 READY. D26-01–06 oberts, C03 PARTIAL. No publicació.
