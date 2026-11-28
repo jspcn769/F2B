@@ -263,3 +263,12 @@ F4.1 CLOSED; tres blobs verificats i preservats. G05 separació semàntica resol
 | DEC-103 | A43-03 Traducció, fronteres i límits de F4.3 | APPROVED | Metodologia i definicions; no calibratge empíric. |
 | DEC-104 | A423-01 Casos, governança i pas a F4.4 | APPROVED | Metodologia i definicions; no calibratge empíric. |
 Set aprovacions explícites; usuari autoritza F4.4 directament. Quatre blobs RC1 verificats i preservats. F4.2 CLOSED, F4.3 CLOSED, F4.4 READY. G05/C09 PARTIAL, G08 MISSING; no publicació.
+
+## CCS · Fase 4.4 — aprovació explícita 2026-11-28
+| ID | Decisió | Estat | Àmbit |
+|---|---|---|---|
+| DEC-105 | A44-01 R1/R2 | APPROVED | Rebot i responsabilitat de possessió. |
+| DEC-106 | A44-02 A1–A6 | APPROVED | Capacitat física, aplicació i esforç. |
+| DEC-107 | A44-03 M1/M2 | APPROVED | Tres components M1, agregació pendent; M2 projecció, escala i POT/OVR F5. |
+| DEC-108 | A44-04 Continuïtat | APPROVED | 38 casos especificats, cobertura 36/36; autoritza F4.5. |
+Tres blobs RC1 verificats i preservats. F4.4 CLOSED; F4.5 READY. G05/C09 PARTIAL, G08 pendent; D26/D36 i C03 preservats. No publicació.
