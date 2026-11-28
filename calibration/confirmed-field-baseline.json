@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-28",
+  "note": "Dataset confirmation flags; not independent proof of explicit user approval. Correction audit links 16 approved changes. No other fields inherit confirmation.",
+  "records": [
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 92,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 96,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 91,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES",
+        "AL"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-008",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 90,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-011",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-011",
+      "name": "Thierry Henry",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 88,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-002",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 92,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-005",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-005",
+      "name": "Yaya Touré",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "name": "Arjen Robben",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "name": "Gonzalo Higuaín",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "team": "RMA",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-HEDWIGES-MADURO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-001",
+      "name": "Hedwiges Maduro",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-DAVID-ALBELDA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-002",
+      "name": "David Albelda",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-RUBEN-BARAJA",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-003",
+      "name": "Rubén Baraja",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-JOAQUIN-SANCHEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-005",
+      "name": "Joaquín Sánchez",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-PABLO-HERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-007",
+      "name": "Pablo Hernández",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES",
+        "AL"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-EDU-GASPAR",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-009",
+      "name": "Edu Gaspar",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AP",
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-FERNANDO-MORIENTES",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-013",
+      "name": "Fernando Morientes",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-MIGUEL-ANGEL-ANGULO",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-014",
+      "name": "Miguel Ángel Angulo",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    },
+    {
+      "playerId": "PLY-NIKOLA-ZIGIC",
+      "membershipId": "PS-ESP-PRI-2008-09-VAL-016",
+      "name": "Nikola Žigić",
+      "team": "VAL",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P"
+      ],
+      "status": "CONFIRMED_IN_DATASET",
+      "source": "data/seasons/laliga/2008-09/conversions.json",
+      "decisionId": null
+    }
+  ]
+}
