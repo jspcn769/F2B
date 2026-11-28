@@ -1,5 +1,5 @@
 # CCS Fase 2.4 — Sistema de puntuació posicional: contracte d'entrada
-2026-11-28 · READY. No és encara una fórmula aprovada ni implementada.
+2026-11-28 · REVIEW_REQUIRED. Prototip RC1 implementat, pendent d'aprovació.
 ## Entrades vinculants
 F1 (27 regles), F2.1 DEC-040, F2.2 DEC-041–044 (physical-matrix.json), F2.3 DEC-046–049 (functional-matrix.json v1.0), DEC-045 (reference-policy.json). 20 casos sintètics F2.3: filtre físic executat, hipòtesis funcionals no classificades. C03 parcial.
 ## Blocs de treball proposats
@@ -16,3 +16,6 @@ DEC-045: no llegir ni utilitzar conversions 2008/09 provisionals, experiments an
 POSITION_SCORING.md, position-scoring.json, prototip i proves reproduïbles, registre de resultats i grups de validació. Noms orientatius, reutilitzar estructures existents si escau. Cap canvi de jugador, catàleg ni artefacte.
 ## Sortida
 Fórmula candidata explícita, pesos i marges justificats, proves executades amb resultats i limitacions, validació de l'usuari. No donar per validada empíricament la classificació fins F2.6; no avançar F2.5 abans d'aprovació F2.4.
+
+## Entrega RC1
+[Especificació](POSITION_SCORING.md) · [Configuració](position-scoring.json) · [Casos](phase-02-4-cases.json) · [Resultats](phase-02-4-results.json) · [Prototip](prototype/position-scoring.mjs) · [Runner](prototype/test-position-scoring.mjs). 28/28 hipòtesis sintètiques, 23/23 invariants, 249/252 coincidències en sensibilitat; no validació empírica. Q01–Q04 pendents. F2.5 PENDING.
