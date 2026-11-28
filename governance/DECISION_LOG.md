@@ -286,3 +286,10 @@ Tres blobs verificats i preservats. F4.5 CLOSED; F4.6 READY. Usuari autoritza ex
 - DEC-115 — A46-03 Agregació M1 i encaix amb intervals: APPROVED.
 - DEC-116 — A46-04 Proves, limitacions i continuïtat: APPROVED.
 Cinc blobs verificats i preservats; 215/215 proves registrades verificades (no reexecució). F4.6 CLOSED_WITH_TRACKED_DEBT; F4.7 READY. G08 PARTIAL: contracte i consumidor executable ratificats; traducció empírica i integració F7 pendents. G05/C09 PARTIAL, M2 F5. Node CLI, correspondència dels 325 casos, regressions, autenticació d'autoritat i contrast empíric pendents. No publicació.
+
+## CCS · Fase 4.7 — tancament autoritzat 2026-11-28
+- DEC-117 — Consolidació 36 camps i 175 ancoratges: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
+- DEC-118 — Regressions, integració i correcció tècnica M1 1.0.1: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
+- DEC-119 — Traçabilitat i 16 deutes: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
+- DEC-120 — Tancament F4 amb deute i entrada F5: APPROVED_UNDER_EXPLICIT_CLOSURE_AUTHORIZATION.
+Autorització explícita: completar definitivament F4.7 i tancar F4. Correcció tècnica M1 1.0.1 adoptada, original preservat. 1010/1010 regressions, 215/215 patch, 567/567 integració corregida, 9/9 sensibilitats. 325 casos inventariats (190 analogies parcials, 135 documentals); 16 deutes (14 OPEN,2 PARTIAL). Node CLI i contrast empíric pendents. F4 CLOSED_WITH_TRACKED_DEBT; F5 READY; no publicació.
