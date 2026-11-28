@@ -161,3 +161,6 @@ DEC-137–140; sis blobs verificats. [Revisió](phase-05-5-review.json) · [Entr
 
 ## F5.6 · Prototip integrat 1.0-RC1 — REVIEW_REQUIRED
 [Contracte](CCS_INTEGRATION.md) · [Motor](prototype/ccs-conversion.mjs) · [Autoritat](prototype/ccs-authority.mjs) · [Proves](phase-05-6-results.json) · [Regressions](phase-05-6-regressions.json) · [Revisió](phase-05-6-review.json). 42 pins verificats, 310/310 proves integrals i 3365/3365 regressions V8 adaptades; 75/75 arquetips, 13/13 OVR protegits, 0 POT aprovats. Node CLI i contrast empíric pendents. A56-01–04 pendents, F5.7 PENDING, 16 deutes preservats. No publicació.
+
+## F5.6 · Tancament aprovat 2026-11-28
+DEC-141–144; 13 blobs verificats. [Revisió](phase-05-6-review.json) · [Entrada F5.7](phase-05-7-entry.md). F5.6 CLOSED_WITH_TRACKED_DEBT; F5.7 READY. 310/310 proves integrals i 3365/3365 regressions registrades. 16 deutes preservats; no publicació.

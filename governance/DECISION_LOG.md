@@ -328,3 +328,10 @@ Cinc blobs verificats. Model B normatiu, 1054/1054 proves V8; no calibratge emp�
 - DEC-139 — A55-03 M2 alias derivat i preservació del llegat: APPROVED.
 - DEC-140 — A55-04 Prototip, incertesa, autoritat i continuïtat: APPROVED.
 Sis blobs verificats i preservats. F5.5 CLOSED_WITH_TRACKED_DEBT; F5.6 READY. 510/510 proves registrades, no reexecució; 16 deutes preservats. Sense publicació.
+
+## CCS · Fase 5.6 — aprovació explícita 2026-11-28
+- DEC-141 — A56-01 Arquitectura, contractes i orquestrador integral: APPROVED.
+- DEC-142 — A56-02 Integració posicional, arquetips, atributs, OVR i POT: APPROVED.
+- DEC-143 — A56-03 Doble canal, autoritat, incertesa i governança: APPROVED.
+- DEC-144 — A56-04 Proves, regressions, limitacions i continuïtat: APPROVED.
+13 blobs verificats i preservats; 310/310 proves integrals i 3365/3365 regressions V8 adaptades registrades (no reexecució en aquest tancament). F5.6 CLOSED_WITH_TRACKED_DEBT; F5.7 READY. 16 deutes preservats. No publicació.
