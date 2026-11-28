@@ -62,3 +62,6 @@ C27-01–04 aprovats sense observacions (DEC-065–068). Position Assignment 1.0
 
 ## F3.1 · Tancament aprovat 2026-11-28
 A31-01–04 aprovats sense observacions (DEC-069–072). [Contracte identitari 1.0](ARCHETYPE_IDENTITY_CONTRACT.md) · [Inventari aprovat](phase-03-1-inventory.json) · [Validació](phase-03-1-review.json) · [Entrada F3.2](phase-03-2-entry.md). F3.1 CLOSED; F3.2 READY; F3 IN_PROGRESS. Quatre pins de fonts verificats; 9/9 comprovacions estructurals originals, no validació empírica ni ratificació individual. 146 files G01/G02 pendents; D26-01–06 oberts i C03 PARTIAL. No canvi de catàlegs, fitxes, HTML ni main.
+
+## F3.2 · Identitats BA i ES 1.0-RC1 — REVIEW_REQUIRED
+[Identitats](phase-03-2-identities.json) · [Fronteres](PHASE_03_2_BOUNDARIES.md) · [Casos](phase-03-2-cases.json) · [Revisió](phase-03-2-review.json). 30/30 identitats, 91 connexions originals revisades (33 no recíproques), 30 fronteres dirigides prioritzades (20 parelles), 44 referències audit-only, 64 casos sintètics especificats no executats, 10/10 i 4/4 controls estructurals. A32-01–04 pendents d'aprovació; F3.3 encara PENDING. No canvis de catàlegs, fitxes, HTML ni main; F6/F7 contrast empíric pendent.
