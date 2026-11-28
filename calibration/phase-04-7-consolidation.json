@@ -1,0 +1,519 @@
+{
+  "phase": "4.7",
+  "pins": [
+    {
+      "path": "calibration/phase-04-6-entry.md",
+      "expected": "f4fa7412d00317656fe370f6f2ea6d1ee52002ee",
+      "actual": "f4fa7412d00317656fe370f6f2ea6d1ee52002ee",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-5-review.json",
+      "expected": "27e79ed8e6414c63844acddf23e03f04a6979620",
+      "actual": "27e79ed8e6414c63844acddf23e03f04a6979620",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-5-anchors.json",
+      "expected": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+      "actual": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-2-attributes.json",
+      "expected": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "actual": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-3-attributes.json",
+      "expected": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "actual": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-4-attributes.json",
+      "expected": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "actual": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-1-review.json",
+      "expected": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+      "actual": "092453af8c1ec13b4d7878bd587c3780244a4e11",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-2-3-review.json",
+      "expected": "6bc6487b0c4302d741769dc44704dca0a4d28c11",
+      "actual": "6bc6487b0c4302d741769dc44704dca0a4d28c11",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-4-review.json",
+      "expected": "b3e05d2c91477f28dea61db818a13eb8ad696350",
+      "actual": "b3e05d2c91477f28dea61db818a13eb8ad696350",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-5-fit.json",
+      "expected": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "actual": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "pass": true
+    },
+    {
+      "path": "calibration/reference-policy.json",
+      "expected": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "actual": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "pass": true
+    },
+    {
+      "path": "calibration/ATTRIBUTE_CONTRACT.md",
+      "expected": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+      "actual": "be8da20cebcdb8fe7fd97cab1957c9b4f36d29d5",
+      "pass": true
+    },
+    {
+      "path": "data/catalog/attributes.json",
+      "expected": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+      "actual": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+      "pass": true
+    }
+  ],
+  "checks": {
+    "pins": true,
+    "definitions": true,
+    "anchors": true,
+    "fit": true,
+    "m2": true,
+    "bands": true
+  },
+  "index": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "definition": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "definition": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": [
+        30,
+        70,
+        80,
+        92,
+        97
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "Potencial",
+      "definition": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+      "anchors": null
+    }
+  ]
+}
