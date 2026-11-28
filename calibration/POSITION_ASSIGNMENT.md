@@ -1,5 +1,5 @@
-# CCS · Matriu posicional mestra — Position Assignment 1.0-RC1
-2026-11-28 · REVIEW_REQUIRED. Consolidació candidata F2.7; F2.1–2.5 aprovades; F2.6 CLOSED_WITH_TRACKED_DEBT. F3 PENDING fins aprovació explícita. No validació empírica establerta.
+# CCS · Matriu posicional mestra — Position Assignment 1.0
+2026-11-28 · APPROVED. F2.7 tancada DEC-065–068; F2 CLOSED_WITH_TRACKED_DEBT; F3 READY. No validació empírica establerta.
 ## 1. Fonts i precedència
 [Índex mestre](position-matrix.json) registra versions, fonts, hashes i dependències, no és una còpia rival de les fórmules. [Manifest congelat](phase-02-6-freeze.json): 13/13 fitxers verificats. Fonts: [regles universals](universal-rules.json), [identitats](position-identities.json), [física](physical-matrix.json), [funció](functional-matrix.json), [puntuació](position-scoring.json), [polivalència](position-versatility.json), [política de referències](reference-policy.json), [suplement aprovat](phase-02-6b-user-labels.json), [contracte de sortida](position-assignment-contract.json), [deutes](phase-02-validation-debt.json). Precedència segons F0/F1: decisió explícita aplicable > norma aprovada > correcció individual aprovada dins el seu abast > exemple validat > document revisat > historial/proposta. Conflicte entre aprovacions requereix revisió; no sobreescriure. docs/POSITION_MATRIX.md guia històrica preservada, no norma executable. DEC-045 vinculant; conversions provisionals, proves antigues i OVR/POT no són entrades ni ancoratges.
 ## 2. Arquitectura i ordre operatiu
@@ -38,4 +38,7 @@ D26-01–06 oberts segons DEC-064. F0 deutes G01/G02: completar 73 files mancant
 - C27-02 Contracte de traducció i evidència dirigida: Formalitzar DEC-061/062: contracte de cinc camps, traçabilitat, filtre de senyal amb nucli acreditat, oportunitat i priorització de rutes.
 - C27-03 Doble canal, protecció i publicació: Formalitzar DEC-063: dos canals, discrepàncies, excepcions i terceres, camps protegits, sortides de només lectura i gate F8.
 - C27-04 Proves i tancament amb deute; entrada F3: Aprovar lliurament de F2.7 amb resultats i limitacions, mantenir sis deutes i C03 oberts, tancar F2 documentalment i preparar F3 després d'aprovació.
-[Registre](phase-02-7-review.json). Quatre blocs pendents d'aprovació; F2 encara no tancada. L'aprovació tancarà l'arquitectura posicional amb deute registrat i prepararà F3, no certificarà encert empíric.
+[Registre](phase-02-7-review.json). Quatre blocs aprovats DEC-065–068; F2 tancada amb deute registrat i F3 READY. No certifica encert empíric.
+
+## Tancament final F2 · 2026-11-28
+C27-01–04 aprovats sense observacions (DEC-065–068). Position Assignment 1.0 APPROVED; F2.7 CLOSED; F2 CLOSED_WITH_TRACKED_DEBT; F3 READY. [Validació](phase-02-7-review.json) · [matriu](position-matrix.json) · [contracte F3](phase-03-entry.md). 21 pins RC1 verificats abans d'actualitzar metadades; fórmules, codi i resultats conservats. Sis deutes D26-01–06 oberts i C03 PARTIAL. Contrast independent F6/F7 abans F8; cap publicació automàtica ni validació empírica inferida. 75 noms/codis i perfils descriptius existents, 2/75 files de cadascuna de les dues matrius; 146 files mancants G01/G02 pendents de recuperació o reconstrucció candidata a F3. No canvi de catàlegs, fitxes, HTML ni main.
