@@ -1,0 +1,79 @@
+{
+  "phase": 0,
+  "status": "IN_PROGRESS",
+  "date": "2026-11-28",
+  "gaps": [
+    {
+      "id": "G01",
+      "status": "MISSING",
+      "description": "73 files originals comparativa",
+      "targetPhase": 3
+    },
+    {
+      "id": "G02",
+      "status": "MISSING",
+      "description": "73 files originals encaix",
+      "targetPhase": 3
+    },
+    {
+      "id": "G03",
+      "status": "CONFLICT",
+      "description": "Precedència alçada/funció",
+      "targetPhase": 1
+    },
+    {
+      "id": "G04",
+      "status": "DRAFT",
+      "description": "Restriccions P i justificació excepcions",
+      "targetPhase": 2
+    },
+    {
+      "id": "G05",
+      "status": "CONFLICT",
+      "description": "M2 potencial dins atributs actuals",
+      "targetPhase": 4
+    },
+    {
+      "id": "G06",
+      "status": "MISSING",
+      "description": "Ponderacions OVR per posició",
+      "targetPhase": 5
+    },
+    {
+      "id": "G07",
+      "status": "CONFLICT",
+      "description": "Límits OVR i convenció POT",
+      "targetPhase": 5
+    },
+    {
+      "id": "G08",
+      "status": "MISSING",
+      "description": "Traducció funcional completa",
+      "targetPhase": 4
+    },
+    {
+      "id": "G09",
+      "status": "MISSING",
+      "description": "Procedència correccions històriques",
+      "targetPhase": 0
+    },
+    {
+      "id": "G10",
+      "status": "DRAFT",
+      "description": "Referències i camps confirmats",
+      "targetPhase": 6
+    },
+    {
+      "id": "G11",
+      "status": "MISSING",
+      "description": "Proves esportives i protocol executable",
+      "targetPhase": 7
+    },
+    {
+      "id": "G12",
+      "status": "DRAFT",
+      "description": "Revisió 324 participacions",
+      "targetPhase": 8
+    }
+  ]
+}
