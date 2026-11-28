@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.6-B",
+  "status": "DIRECTED_DIAGNOSTIC_COMPLETE_VALIDATION_DEBT_REMAINS",
+  "date": "2026-11-28",
+  "predictionsBlob": "f640d4a012d4c180ffb8177802ec86e4445edb58",
+  "metrics": {
+    "labelled": 8,
+    "beforeLeader": {
+      "matching": 3,
+      "observed": 6
+    },
+    "afterLeader": {
+      "matching": 7,
+      "observed": 7
+    },
+    "primary": {
+      "matching": 0,
+      "observed": 0
+    },
+    "ordered": {
+      "matching": 0,
+      "observed": 0
+    },
+    "coverage": {
+      "recommended": 0,
+      "total": 8
+    },
+    "unlabelled": 1,
+    "independence": "KNOWN_LABELS_DIRECTED_RETROSPECTIVE_NOT_HOLDOUT"
+  },
+  "comparisons": [
+    {
+      "id": "A01",
+      "name": "Lionel Messi",
+      "approved": [
+        "ES"
+      ],
+      "decisionId": "DEC-009",
+      "before": "ES",
+      "after": "ES",
+      "matchBefore": true,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "A02",
+      "name": "Xavi Hernández",
+      "approved": [
+        "BA"
+      ],
+      "decisionId": "DEC-013",
+      "before": "BA",
+      "after": "BA",
+      "matchBefore": true,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "A03",
+      "name": "Eiður Guðjohnsen",
+      "approved": [
+        "P",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "before": null,
+      "after": null,
+      "matchBefore": null,
+      "matchAfter": null,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "A04",
+      "name": "Gonzalo Higuaín",
+      "approved": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "before": null,
+      "after": "P",
+      "matchBefore": null,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "A05",
+      "name": "Arjen Robben",
+      "approved": [
+        "AL",
+        "ES"
+      ],
+      "decisionId": "DEC-015",
+      "before": "AL",
+      "after": "AL",
+      "matchBefore": true,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "B02",
+      "name": "Rodri",
+      "approved": [
+        "AP",
+        "P"
+      ],
+      "decisionId": "DEC-058",
+      "before": "BA",
+      "after": "AP",
+      "matchBefore": false,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "B08",
+      "name": "Phil Foden",
+      "approved": [
+        "ES",
+        "BA"
+      ],
+      "decisionId": "DEC-059",
+      "before": "AL",
+      "after": "ES",
+      "matchBefore": false,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    },
+    {
+      "id": "B12",
+      "name": "Jérémy Doku",
+      "approved": [
+        "ES"
+      ],
+      "decisionId": "DEC-060",
+      "before": "AL",
+      "after": "ES",
+      "matchBefore": false,
+      "matchAfter": true,
+      "primaryAgreement": null,
+      "orderedListAgreement": null
+    }
+  ],
+  "heightSensitivity": [
+    {
+      "id": "B02",
+      "heights": [
+        190,
+        191
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/first-team/players/16286/---------------rodri",
+        "https://www.transfermarkt.com/rodri/leistungsdaten/spieler/357565/saison/2023/plus/1"
+      ],
+      "note": "Published conflicting 190/191; not exact 2022/23 measurement.",
+      "heightF2bCm": [
+        205,
+        206
+      ],
+      "status": "REVIEW_REQUIRED",
+      "leader": "AP",
+      "grades": [
+        [
+          "AP",
+          "N"
+        ],
+        [
+          "BA",
+          "R"
+        ],
+        [
+          "P",
+          "N"
+        ],
+        [
+          "AL",
+          "V"
+        ],
+        [
+          "ES",
+          "E"
+        ]
+      ],
+      "sameScores": true
+    },
+    {
+      "id": "B08",
+      "heights": [
+        170,
+        171
+      ],
+      "sources": [
+        "https://uk.sports.yahoo.com/football/teams/man-city/players/",
+        "https://www.englandfootball.com/england/mens-senior-team/squad/phil-foden"
+      ],
+      "note": "FA lists 171; 170 in other current list. Retrospective sensitivity.",
+      "heightF2bCm": [
+        185,
+        186
+      ],
+      "status": "REVIEW_REQUIRED",
+      "leader": "ES",
+      "grades": [
+        [
+          "ES",
+          "N"
+        ],
+        [
+          "AL",
+          "R"
+        ],
+        [
+          "BA",
+          "N"
+        ],
+        [
+          "AP",
+          "R"
+        ],
+        [
+          "P",
+          "X"
+        ]
+      ],
+      "sameScores": true
+    },
+    {
+      "id": "B12",
+      "heights": [
+        173,
+        173
+      ],
+      "sources": [
+        "https://www.laliga.com/es-GB/jugador/jeremy-doku",
+        "https://www.soccerbase.com/players/player.sd?player_id=117472&season_id=156"
+      ],
+      "note": "173 in both listings, not exact contemporaneous measurement.",
+      "heightF2bCm": [
+        188,
+        188
+      ],
+      "status": "REVIEW_REQUIRED",
+      "leader": "ES",
+      "grades": [
+        [
+          "ES",
+          "N"
+        ],
+        [
+          "AL",
+          "R"
+        ],
+        [
+          "BA",
+          "N"
+        ],
+        [
+          "AP",
+          "R"
+        ],
+        [
+          "P",
+          "X"
+        ]
+      ],
+      "sameScores": true
+    }
+  ],
+  "syntheticPrioritizerTests": [
+    {
+      "id": "T01",
+      "position": "BA",
+      "fullStatus": "PRIMARY_CANDIDATE",
+      "fullBlockingRoutes": 0,
+      "partialStatus": "REVIEW_REQUIRED",
+      "partialBlockingRoutes": 9,
+      "priorityCount": 27,
+      "nonMutating": true,
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "position": "ES",
+      "fullStatus": "PRIMARY_CANDIDATE",
+      "fullBlockingRoutes": 0,
+      "partialStatus": "REVIEW_REQUIRED",
+      "partialBlockingRoutes": 9,
+      "priorityCount": 25,
+      "nonMutating": true,
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "position": "AL",
+      "fullStatus": "PRIMARY_CANDIDATE",
+      "fullBlockingRoutes": 0,
+      "partialStatus": "REVIEW_REQUIRED",
+      "partialBlockingRoutes": 12,
+      "priorityCount": 34,
+      "nonMutating": true,
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "position": "AP",
+      "fullStatus": "PRIMARY_CANDIDATE",
+      "fullBlockingRoutes": 0,
+      "partialStatus": "REVIEW_REQUIRED",
+      "partialBlockingRoutes": 12,
+      "priorityCount": 35,
+      "nonMutating": true,
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "position": "P",
+      "fullStatus": "PRIMARY_CANDIDATE",
+      "fullBlockingRoutes": 0,
+      "partialStatus": "REVIEW_REQUIRED",
+      "partialBlockingRoutes": 9,
+      "priorityCount": 27,
+      "nonMutating": true,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact_readback",
+      "pass": true
+    },
+    {
+      "id": "no_new_approved_position_from_model",
+      "pass": true
+    },
+    {
+      "id": "physical_sensitivity_unchanged",
+      "pass": true
+    },
+    {
+      "id": "no_label_input",
+      "pass": true
+    },
+    {
+      "id": "priorities_real_valid_selectors",
+      "pass": true
+    },
+    {
+      "id": "synthetic_mask_behavior",
+      "pass": true
+    }
+  ],
+  "findings": [
+    "Three corrected primary exploratory signals now align (Rodri AP, Foden ES, Doku ES), but P/BA alternatives not certified. Known labels mean not independent accuracy evidence.",
+    "A03 still lacks adequately contextualized indicators. A04 now has weak P signal. B17 comparison remains unlabelled.",
+    "No automatic recommendation in nine; all blocked by robust margin, five by minimum lower bound. Four exceed minimum; no exact-list validation.",
+    "Role translation is ambiguous between football geography and basketball function. Keep location, mechanism, responsibility, physical transfer and counterevidence distinct.",
+    "Source-level dependence and opportunity metadata gaps remain; polivalence has not been validated.",
+    "Route prioritizer identifies unresolved route exposure only; no empirical claims, no fabricated role absences."
+  ],
+  "limits": [
+    "No full-match review, no independent blinded evaluator. Sources and candidate ordinal assessments remain provisional.",
+    "Height sensitivity ranges are published measurements from different dates; not verified season-specific heights. None changes grade in tested intervals.",
+    "Directed retest cannot be used to tune parameters and then report holdout accuracy.",
+    "No modification of frozen inputs, player records or artefact."
+  ]
+}
