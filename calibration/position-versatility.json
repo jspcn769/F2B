@@ -364,5 +364,51 @@
     "Choose strongest qualifying score-bearing pair across all routes, with at least one group per contributing selector. Search witnesses for required selector coverage, not only the first combination. No modification of F2.4 score or primary.",
     "Primary evidence group reservation and subsequent witness allocation are conservative and greedy across positions; possible alternate allocations may need review, never automatic rejection or certification. No new hard pair restrictions.",
     "Distinct evidence groups with contradictory episode metadata, or repeated evidence IDs with inconsistent metadata, halt all list proposals."
-  ]
+  ],
+  "decisions": [
+    {
+      "id": "V01",
+      "title": "Identitat i sostenibilitat",
+      "scope": "Posició principal, alternativa sostenible, ús situacional, mínims de capacitat i execució, evidència contextual.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "V02",
+      "title": "Llindars i independència",
+      "scope": "Secundària 60/40, terciària 65/35, grups i episodis, ordre robust, ratificació de tercera.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "V03",
+      "title": "Combinacions i excepcions",
+      "scope": "10 parelles i 10 triples, màxim tres, sense adjacència obligatòria, restriccions i incertesa.",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "V04",
+      "title": "Prototip i proves",
+      "scope": "Contracte de sortida, proves sintètiques, sensibilitat i limitacions.",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "checks": {
+    "cases": 31,
+    "passed": 31,
+    "properties": 28,
+    "propertyPassed": 28,
+    "statusCounts": {
+      "SPECIALIST_CANDIDATE": 3,
+      "DUAL_CANDIDATE": 8,
+      "REVIEW_REQUIRED": 19,
+      "EXCLUDED": 1
+    },
+    "positionCount": {
+      "0": 5,
+      "1": 13,
+      "2": 11,
+      "3": 2
+    },
+    "sensitivitySame": 267,
+    "sensitivityTotal": 279
+  }
 }
