@@ -3,8 +3,8 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 ## Pla director
 | Fase | Objectiu | Estat | Criteri de sortida |
 |---|---|---|---|
-| 0 | Recuperació del coneixement original | IN_PROGRESS | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
-| 1 | Principis universals | PENDING | Regles i precedències aprovades |
+| 0 | Recuperació del coneixement original | CLOSED_WITH_TRACKED_DEBT | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
+| 1 | Principis universals | READY | Regles i precedències aprovades |
 | 2 | Matriu posicional | PENDING | Restriccions, puntuacions i casos frontera validats |
 | 3 | 75 arquetips | PENDING | Matrius completes i aprovades |
 | 4 | 36 atributs | PENDING | Definicions, escales i traducció funcional aprovades |
@@ -14,3 +14,6 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | 8 | Recalibratge 2008/09 | PENDING | 324 participacions revisades, regressions i artefacte regenerat |
 ## Governança
 APPROVED: decisió explícita; REVIEWED: referència revisada; DRAFT: proposta; MISSING: original absent; CONFLICT: criteris incompatibles pendents de resolució. No elevar una proposta a cànon. Registrar decisió, font, data, camp, abast i substitucions al registre de governança. Cada fase actualitza aquest índex i deixa proves verificables. No alterar perfils aprovats sense decisió explícita. Vegeu [inventari F0](phase-00-inventory.md) i [registre de buits](phase-00-gaps.json).
+
+## Punt de continuïtat
+[Base mestra F0 v0.1](MASTER_BASELINE.md) és l'entrada obligatòria a F1. Tancament documental amb deute explícit, no recuperació exhaustiva. Reconstrucció F3 pendent de validació. [Auditoria de correccions](phase-00-correction-audit.json), [camps confirmats](confirmed-field-baseline.json), [conflictes](conflict-register.json).
