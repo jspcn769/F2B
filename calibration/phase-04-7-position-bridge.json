@@ -1,0 +1,1064 @@
+{
+  "execution": "Actual F2 function; exact integration fixture builder; F3 not executed in this capture; projection of identity/status/f3 only",
+  "runner": "e541bf4d07c5ab93114e4f7c236c19596dcb9ed0",
+  "outputs": [
+    {
+      "identity": {
+        "name": "Synthetic T01",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T01"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T02",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T02"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "ES-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T03",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T03"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "AL"
+        ],
+        "archetypePrefixes": [
+          "AL-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T04",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T04"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "AP"
+        ],
+        "archetypePrefixes": [
+          "AP-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T05",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T05"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "P"
+        ],
+        "archetypePrefixes": [
+          "P-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T06",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T06"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T07",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T07"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "ES-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T08",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T08"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "AL"
+        ],
+        "archetypePrefixes": [
+          "AL-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T09",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T09"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "AP"
+        ],
+        "archetypePrefixes": [
+          "AP-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T10",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T10"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "P"
+        ],
+        "archetypePrefixes": [
+          "P-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T11",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T11"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T12",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T12"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T13",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T13"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T14",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T14"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T15",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T15"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T16",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T16"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T18",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T18"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T19",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T19"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "ES-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T20",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T20"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "P"
+        ],
+        "archetypePrefixes": [
+          "P-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T21",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T21"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T22",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T22"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T23",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T23"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T24",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T24"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T25",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T25"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T26",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T26"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T27",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T27"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T28",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T28"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic T29",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "T29"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V01",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V01"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V02",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V02"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V03",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V03"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V04",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V04"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V05",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V05"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V06",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V06"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "AL",
+          "AP"
+        ],
+        "archetypePrefixes": [
+          "AL-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V07",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V07"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "P",
+          "AP"
+        ],
+        "archetypePrefixes": [
+          "P-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V08",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V08"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V09",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V09"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V10",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V10"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V11",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V11"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V12",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V12"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V13",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V13"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "P",
+          "AL"
+        ],
+        "archetypePrefixes": [
+          "P-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V14",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V14"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V15",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V15"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V16",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V16"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V17",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V17"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V18",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V18"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V19",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V19"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V20",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V20"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V21",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V21"
+      },
+      "status": "EXCLUDED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V22",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V22"
+      },
+      "status": "INPUT_REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V23",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V23"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V24",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V24"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V25",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V25"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V26",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V26"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V27",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V27"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V28",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V28"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V29",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V29"
+      },
+      "status": "COMPUTATIONAL_CANDIDATE",
+      "f3": {
+        "state": "PROVISIONAL_BRANCH_ONLY",
+        "positions": [
+          "BA",
+          "ES"
+        ],
+        "archetypePrefixes": [
+          "BA-"
+        ]
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V30",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V30"
+      },
+      "status": "INPUT_REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    },
+    {
+      "identity": {
+        "name": "Synthetic V31",
+        "season": "SYNTHETIC",
+        "teamStage": "SYNTHETIC",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "V31"
+      },
+      "status": "REVIEW_REQUIRED",
+      "f3": {
+        "state": "NO_POSITION_INPUT",
+        "positions": [],
+        "archetypePrefixes": []
+      }
+    }
+  ]
+}
