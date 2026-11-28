@@ -1,0 +1,1125 @@
+{
+  "phase": "5.2",
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-05-2-entry.md": "5259dfd55b2ab9b446c60c242bb18d4d49e444e8",
+    "calibration/phase-05-1-review.json": "d8a7a6292754795a7eb8f5971b41517d8a06f0dc",
+    "calibration/phase-05-1-inventory.json": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+    "calibration/RATING_CONTRACT.md": "96fadbb257cbbce95a5d0eacd7b1033145805895",
+    "docs/RATING_FRAMEWORK.md": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+    "calibration/phase-00-historical-recovery.md": "f947f1f7fd0aba64bd56eae0d3e2bc7d7c7321fb",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/conflict-register.json": "610db0e40303d1a0847ed2663787a60107e4063a",
+    "calibration/phase-02-6b-user-labels.json": "79d222452d97d49cc62781628a5494d51c31788b",
+    "calibration/phase-04-validation-debt.json": "25e63058d61736811d9649267e94b4ae41df5979"
+  },
+  "bands": [
+    {
+      "id": "OVR-B01",
+      "min": 0,
+      "max": 39,
+      "label": "Residual",
+      "description": "Qualitat global molt reduïda; no pot sostenir les funcions elementals en context professional F2B de referència."
+    },
+    {
+      "id": "OVR-B02",
+      "min": 40,
+      "max": 59,
+      "label": "Molt baix",
+      "description": "Capacitats globals insuficients per sostenir una responsabilitat professional ordinària; pot mostrar habilitats aïllades."
+    },
+    {
+      "id": "OVR-B03",
+      "min": 60,
+      "max": 69,
+      "label": "Limitat",
+      "description": "Pot aportar funcions delimitades amb restriccions importants; dependència de context favorable."
+    },
+    {
+      "id": "OVR-B04",
+      "min": 70,
+      "max": 74,
+      "label": "Funcional",
+      "description": "Sosté responsabilitats ordinàries delimitades amb fiabilitat suficient; limitacions significatives davant exigència alta."
+    },
+    {
+      "id": "OVR-B05",
+      "min": 75,
+      "max": 79,
+      "label": "Bo",
+      "description": "Qualitat consolidada, aportació útil i repetible en diverses situacions, sense domini global diferencial."
+    },
+    {
+      "id": "OVR-B06",
+      "min": 80,
+      "max": 84,
+      "label": "Molt bo",
+      "description": "Domini sòlid de funcions centrals, impacte rellevant i resposta a contextos exigents, amb límits identificables."
+    },
+    {
+      "id": "OVR-B07",
+      "min": 85,
+      "max": 89,
+      "label": "Elit",
+      "description": "Capacitat diferencial sostinguda en funcions rellevants davant oposició elevada; pot ser especialista o polivalent."
+    },
+    {
+      "id": "OVR-B08",
+      "min": 90,
+      "max": 94,
+      "label": "Superestrella",
+      "description": "Domini funcional global extraordinari i capacitat de condicionar el joc en contextos de màxima exigència."
+    },
+    {
+      "id": "OVR-B09",
+      "min": 95,
+      "max": 96,
+      "label": "Històric",
+      "description": "Qualitat global excepcional fins i tot entre superestrelles; contrast històric específic i representativitat elevada."
+    },
+    {
+      "id": "OVR-B10",
+      "min": 97,
+      "max": 97,
+      "label": "Referència extraordinària reservada",
+      "description": "Nivell teòric superior a 96, només disponible després de decisió explícita sobre un cas concret i contrast extraordinari."
+    }
+  ],
+  "policy": {
+    "storageDomain": [
+      0,
+      99
+    ],
+    "ratingDomain": [
+      0,
+      97
+    ],
+    "ordinaryAssignableDomain": [
+      0,
+      96
+    ],
+    "reserved": [
+      97
+    ],
+    "outsideRatingDomain": [
+      98,
+      99
+    ],
+    "historicalReferenceMaximum": 96,
+    "historicalReferenceMaximumStatus": "REVIEWED_NOT_INDEPENDENTLY_RATIFIED",
+    "reason": "Preserva referència històrica 96 de H02/H07 i espai teòric 97 de H03 sense adoptar el Messi 97 ni alterar notes; 97 no es publica per arrodoniment, clamp, formula o fama.",
+    "zero": "Valor justificat de qualitat residual extrema en context viable, no absència de dada.",
+    "extremes": "95–96 exigeixen contrast global històric i evidència específica; 97 requereix addicionalment autorització exacta i ratificació explícita; 98/99 invalid OVR, not attribute ratings; no silent clamping.",
+    "status": "CANDIDATE"
+  },
+  "historicalSources": [
+    {
+      "id": "H01",
+      "bands": "93–96 superestrella; 90–92 top mundial; 87–89 estrella; 84–86 elit",
+      "disposition": "Preservar document; llenguatge revisat i substitució proposada, no traslladar talls literalment."
+    },
+    {
+      "id": "H02",
+      "bands": "OVR ponderat per rol; Messi 96, Cristiano 95, Zlatan <=92",
+      "disposition": "Preservar principis; casos no ratificats només audit."
+    },
+    {
+      "id": "H03",
+      "bands": "Messi 97; Pelé/Maradona 96; Cristiano 95; 93–94 superelit; 90–92 superestrella; 87–89 estrella; 84–86 molt alt; 82–83 titular fort",
+      "disposition": "No adoptar notes individuals; 97 espai teòric candidat."
+    },
+    {
+      "id": "H07",
+      "bands": "93–96,90–93,87–90,84–87,81–84,77–81,<=76",
+      "disposition": "Solapaments resolts per escala candidata nova, no deduir equivalència automàtica de termes de rol."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "BA-20",
+      "position": "BA",
+      "value": 20,
+      "universal": "Qualitat residual extrema; funcions elementals no sostenibles",
+      "description": "No sosté control i decisió elemental",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-50",
+      "position": "BA",
+      "value": 50,
+      "universal": "Qualitat molt baixa; execució bàsica parcial sense sostenibilitat professional ordinària",
+      "description": "Direcció elemental intermitent, errors importants",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-65",
+      "position": "BA",
+      "value": 65,
+      "universal": "Qualitat limitada; aportació delimitada i dependent de context",
+      "description": "Organitza seqüències senzilles amb suport i limitacions",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-72",
+      "position": "BA",
+      "value": 72,
+      "universal": "Qualitat funcional; responsabilitats ordinàries sostenibles",
+      "description": "Dirigeix possessions ordinàries i conserva control",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-77",
+      "position": "BA",
+      "value": 77,
+      "universal": "Bon nivell; domini consolidat i resposta a dificultat ordinària",
+      "description": "Crea avantatges i gestiona ritme amb solidesa",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-82",
+      "position": "BA",
+      "value": 82,
+      "universal": "Molt bon nivell; domini sòlid i impacte rellevant amb oposició exigent",
+      "description": "Dirigeix i crea contra pressió diversa, limita errors",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-87",
+      "position": "BA",
+      "value": 87,
+      "universal": "Elit; mecanismes diferencials sostinguts contra oposició alta",
+      "description": "Genera avantatges diferencials i resol defenses exigents",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-92",
+      "position": "BA",
+      "value": 92,
+      "universal": "Superestrella; condiciona el joc davant màxima exigència",
+      "description": "Controla ritme, creació i decisions de gran impacte contra màxima oposició",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-95",
+      "position": "BA",
+      "value": 95,
+      "universal": "Històric; domini global excepcional amb contrast històric",
+      "description": "Direcció i creació extraordinàries, transforma capacitat col·lectiva sense requerir gran anotació",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "BA-96",
+      "position": "BA",
+      "value": 96,
+      "universal": "Referència històrica extrema dins rang ordinari; domini i contrast superiors al 95",
+      "description": "Domini històric extrem de creació i govern del joc en contextos comparables",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-20",
+      "position": "ES",
+      "value": 20,
+      "universal": "Qualitat residual extrema; funcions elementals no sostenibles",
+      "description": "No sosté control o finalització elemental",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-50",
+      "position": "ES",
+      "value": 50,
+      "universal": "Qualitat molt baixa; execució bàsica parcial sense sostenibilitat professional ordinària",
+      "description": "Anotació i continuïtat parcials en oportunitats favorables",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-65",
+      "position": "ES",
+      "value": 65,
+      "universal": "Qualitat limitada; aportació delimitada i dependent de context",
+      "description": "Aporta anotació delimitada amb suport",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-72",
+      "position": "ES",
+      "value": 72,
+      "universal": "Qualitat funcional; responsabilitats ordinàries sostenibles",
+      "description": "Amenaça anotadora funcional i continuïtat ordinària",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-77",
+      "position": "ES",
+      "value": 77,
+      "universal": "Bon nivell; domini consolidat i resposta a dificultat ordinària",
+      "description": "Crea o aprofita avantatges amb fiabilitat",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-82",
+      "position": "ES",
+      "value": 82,
+      "universal": "Molt bon nivell; domini sòlid i impacte rellevant amb oposició exigent",
+      "description": "Anotació i desequilibri sòlids davant oposició diversa",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-87",
+      "position": "ES",
+      "value": 87,
+      "universal": "Elit; mecanismes diferencials sostinguts contra oposició alta",
+      "description": "Anotació o desequilibri diferencial sostingut",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-92",
+      "position": "ES",
+      "value": 92,
+      "universal": "Superestrella; condiciona el joc davant màxima exigència",
+      "description": "Condiciona defenses amb amenaça i resolució extraordinàries",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-95",
+      "position": "ES",
+      "value": 95,
+      "universal": "Històric; domini global excepcional amb contrast històric",
+      "description": "Domini anotador o creador des de l'exterior excepcional històric",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "ES-96",
+      "position": "ES",
+      "value": 96,
+      "universal": "Referència històrica extrema dins rang ordinari; domini i contrast superiors al 95",
+      "description": "Referència extrema de qualitat exterior, contrast global i històric",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-20",
+      "position": "AL",
+      "value": 20,
+      "universal": "Qualitat residual extrema; funcions elementals no sostenibles",
+      "description": "No sosté funcions exteriors elementals",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-50",
+      "position": "AL",
+      "value": 50,
+      "universal": "Qualitat molt baixa; execució bàsica parcial sense sostenibilitat professional ordinària",
+      "description": "Execució exterior parcial i molt dependent de suport",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-65",
+      "position": "AL",
+      "value": 65,
+      "universal": "Qualitat limitada; aportació delimitada i dependent de context",
+      "description": "Contribució delimitada en transició, tir o defensa",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-72",
+      "position": "AL",
+      "value": 72,
+      "universal": "Qualitat funcional; responsabilitats ordinàries sostenibles",
+      "description": "Funcions exteriors ordinàries sostenibles",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-77",
+      "position": "AL",
+      "value": 77,
+      "universal": "Bon nivell; domini consolidat i resposta a dificultat ordinària",
+      "description": "Aportació sòlida en responsabilitats exteriors pròpies",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-82",
+      "position": "AL",
+      "value": 82,
+      "universal": "Molt bon nivell; domini sòlid i impacte rellevant amb oposició exigent",
+      "description": "Impacte rellevant exterior en contextos exigents",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-87",
+      "position": "AL",
+      "value": 87,
+      "universal": "Elit; mecanismes diferencials sostinguts contra oposició alta",
+      "description": "Mecanisme diferencial exterior, ofensiu o defensiu, sostingut",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-92",
+      "position": "AL",
+      "value": 92,
+      "universal": "Superestrella; condiciona el joc davant màxima exigència",
+      "description": "Condiciona joc exterior i respostes rivals en màxima exigència",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-95",
+      "position": "AL",
+      "value": 95,
+      "universal": "Històric; domini global excepcional amb contrast històric",
+      "description": "Qualitat exterior històrica en mecanismes determinants",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AL-96",
+      "position": "AL",
+      "value": 96,
+      "universal": "Referència històrica extrema dins rang ordinari; domini i contrast superiors al 95",
+      "description": "Referència històrica extrema en impacte funcional exterior",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-20",
+      "position": "AP",
+      "value": 20,
+      "universal": "Qualitat residual extrema; funcions elementals no sostenibles",
+      "description": "No sosté responsabilitats interiors/híbrides elementals",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-50",
+      "position": "AP",
+      "value": 50,
+      "universal": "Qualitat molt baixa; execució bàsica parcial sense sostenibilitat professional ordinària",
+      "description": "Aportació híbrida parcial i molt limitada",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-65",
+      "position": "AP",
+      "value": 65,
+      "universal": "Qualitat limitada; aportació delimitada i dependent de context",
+      "description": "Funció interior o híbrida delimitada amb suport",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-72",
+      "position": "AP",
+      "value": 72,
+      "universal": "Qualitat funcional; responsabilitats ordinàries sostenibles",
+      "description": "Responsabilitats híbrides ordinàries sostenibles",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-77",
+      "position": "AP",
+      "value": 77,
+      "universal": "Bon nivell; domini consolidat i resposta a dificultat ordinària",
+      "description": "Domini consolidat de funcions interiors o híbrides pròpies",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-82",
+      "position": "AP",
+      "value": 82,
+      "universal": "Molt bon nivell; domini sòlid i impacte rellevant amb oposició exigent",
+      "description": "Impacte sòlid en espais i responsabilitats híbrides exigents",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-87",
+      "position": "AP",
+      "value": 87,
+      "universal": "Elit; mecanismes diferencials sostinguts contra oposició alta",
+      "description": "Mecanisme híbrid diferencial sostingut",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-92",
+      "position": "AP",
+      "value": 92,
+      "universal": "Superestrella; condiciona el joc davant màxima exigència",
+      "description": "Condiciona joc interior o híbrid en màxima exigència",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-95",
+      "position": "AP",
+      "value": 95,
+      "universal": "Històric; domini global excepcional amb contrast històric",
+      "description": "Domini híbrid excepcional amb contrast històric",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "AP-96",
+      "position": "AP",
+      "value": 96,
+      "universal": "Referència històrica extrema dins rang ordinari; domini i contrast superiors al 95",
+      "description": "Referència històrica extrema de qualitat híbrida",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-20",
+      "position": "P",
+      "value": 20,
+      "universal": "Qualitat residual extrema; funcions elementals no sostenibles",
+      "description": "No sosté responsabilitats interiors elementals viables",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-50",
+      "position": "P",
+      "value": 50,
+      "universal": "Qualitat molt baixa; execució bàsica parcial sense sostenibilitat professional ordinària",
+      "description": "Execució interior parcial i molt dependent de suport",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-65",
+      "position": "P",
+      "value": 65,
+      "universal": "Qualitat limitada; aportació delimitada i dependent de context",
+      "description": "Aportació interior delimitada en tasques favorables",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-72",
+      "position": "P",
+      "value": 72,
+      "universal": "Qualitat funcional; responsabilitats ordinàries sostenibles",
+      "description": "Funcions interiors ordinàries sostenibles",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-77",
+      "position": "P",
+      "value": 77,
+      "universal": "Bon nivell; domini consolidat i resposta a dificultat ordinària",
+      "description": "Domini interior consolidat dins responsabilitats pròpies",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-82",
+      "position": "P",
+      "value": 82,
+      "universal": "Molt bon nivell; domini sòlid i impacte rellevant amb oposició exigent",
+      "description": "Impacte interior rellevant davant oposició exigent",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-87",
+      "position": "P",
+      "value": 87,
+      "universal": "Elit; mecanismes diferencials sostinguts contra oposició alta",
+      "description": "Mecanisme interior diferencial sostingut, ofensiu o defensiu",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-92",
+      "position": "P",
+      "value": 92,
+      "universal": "Superestrella; condiciona el joc davant màxima exigència",
+      "description": "Condiciona joc interior davant màxima oposició",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-95",
+      "position": "P",
+      "value": 95,
+      "universal": "Històric; domini global excepcional amb contrast històric",
+      "description": "Domini interior excepcional històric, sense exigir tir exterior",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    },
+    {
+      "id": "P-96",
+      "position": "P",
+      "value": 96,
+      "universal": "Referència històrica extrema dins rang ordinari; domini i contrast superiors al 95",
+      "description": "Referència històrica extrema de qualitat interior",
+      "status": "SYNTHETIC_NORMATIVE",
+      "conditions": "Posició viable F2; responsabilitats representatives; contrast contextual i evidència independent; no requisits d'arquetip o atributs numèrics; especialització admissible."
+    }
+  ],
+  "approved": [
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B05"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B05"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": [
+        "P",
+        "AP"
+      ],
+      "positionDecision": "DEC-015",
+      "positionAuthority": "APPROVED_FIELD",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B07"
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B07"
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B06"
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B05"
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B05"
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json",
+      "sourceBlob": "e67a4a66a51b73c81a3742e691f84dc007a17af9",
+      "scope": "membership",
+      "status": "APPROVED_FIELD",
+      "verified": true,
+      "position": null,
+      "positionDecision": null,
+      "positionAuthority": "UNKNOWN_FOR_CALIBRATION",
+      "band": "OVR-B04"
+    }
+  ],
+  "candidates": [
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "playerId": "PLY-FCB-2008-09-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 92,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P01",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "playerId": "PLY-FCB-2008-09-009",
+      "name": "Lionel Messi",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 96,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P02",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "playerId": "PLY-FCB-2008-09-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P03",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "playerId": "PLY-FCB-2008-09-001",
+      "name": "Xavi Hernández",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 91,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P04",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "playerId": "PLY-FCB-2008-09-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 90,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P05",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-008",
+      "playerId": "PLY-FCB-2008-09-008",
+      "name": "Samuel Eto’o",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 90,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P06",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "playerId": "PLY-FCB-2008-09-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 88,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P07",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-002",
+      "playerId": "PLY-FCB-2008-09-002",
+      "name": "Andrés Iniesta",
+      "team": "FCB",
+      "season": "2008/09",
+      "field": "pot",
+      "value": 92,
+      "confirmedFlag": true,
+      "approval": null,
+      "status": "PENDING_EXPLICIT_FIELD_RATIFICATION",
+      "id": "R52-P08",
+      "sourcePath": "data/seasons/laliga/2008-09/conversions.json",
+      "sourceBlob": "1051ffc5591db8e59b9a46b3afdd8d68513816b9",
+      "eligibleForCalibration": false
+    }
+  ],
+  "reviewed": [
+    {
+      "name": "Lionel Messi",
+      "season": "2011/12",
+      "field": "ovr",
+      "value": 96,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H01",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    },
+    {
+      "name": "Diego Maradona",
+      "season": "1986",
+      "field": "ovr",
+      "value": 96,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H02",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "season": "2013/14",
+      "field": "ovr",
+      "value": 95,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H03",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    },
+    {
+      "name": "Ronaldinho",
+      "season": "2004/05",
+      "field": "ovr",
+      "value": 93,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H04",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    },
+    {
+      "name": "Thierry Henry",
+      "season": "2003/04",
+      "field": "ovr",
+      "value": 93,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H05",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    },
+    {
+      "name": "Xavi Hernández",
+      "season": "2009/10",
+      "field": "ovr",
+      "value": 92,
+      "status": "AUDIT_ONLY_SCOPE_UNRESOLVED",
+      "source": "H07",
+      "id": "R52-H06",
+      "playerId": null,
+      "membershipId": null,
+      "teamStage": null,
+      "sourcePath": "docs/RATING_FRAMEWORK.md",
+      "sourceBlob": "ad2459a360205a1fcddbd591a85654e50fd971a4",
+      "eligibleForCalibration": false
+    }
+  ],
+  "coverage": {
+    "byBand": [
+      {
+        "id": "OVR-B01",
+        "count": 0
+      },
+      {
+        "id": "OVR-B02",
+        "count": 0
+      },
+      {
+        "id": "OVR-B03",
+        "count": 0
+      },
+      {
+        "id": "OVR-B04",
+        "count": 1
+      },
+      {
+        "id": "OVR-B05",
+        "count": 4
+      },
+      {
+        "id": "OVR-B06",
+        "count": 6
+      },
+      {
+        "id": "OVR-B07",
+        "count": 2
+      },
+      {
+        "id": "OVR-B08",
+        "count": 0
+      },
+      {
+        "id": "OVR-B09",
+        "count": 0
+      },
+      {
+        "id": "OVR-B10",
+        "count": 0
+      }
+    ],
+    "byPosition": {
+      "BA": 0,
+      "ES": 0,
+      "AL": 0,
+      "AP": 0,
+      "P": 1
+    },
+    "positionUnknown": 12,
+    "seasons": [
+      "2008/09"
+    ],
+    "clubs": [
+      "FCB",
+      "RMA"
+    ]
+  },
+  "checks": {
+    "prior": true,
+    "domain": true,
+    "outside": true,
+    "reserved": true,
+    "anchors": true,
+    "positionCoverage": true,
+    "points": true,
+    "approved": true,
+    "candidates": true,
+    "reviewed": true,
+    "positionScope": true,
+    "noPot": true
+  },
+  "limitations": "Normative proposals; no new individual ratings approved; reviewed 96 historical maximum not certified actual maximum; no formula, empirical calibration or POT model."
+}
