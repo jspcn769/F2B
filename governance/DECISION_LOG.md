@@ -314,3 +314,10 @@ Tres blobs verificats i preservats. Domini OVR 0–97, 0–96 ordinari, 97 reser
 - DEC-131 — A53-03 Especialització, redundàncies i política posicional: APPROVED.
 - DEC-132 — A53-04 Diagnòstics, incertesa i continuïtat: APPROVED.
 Quatre blobs verificats i preservats. 175 pesos, cinc vectors 10.000 BP, M2 exclòs OVR; posició principal F2, secundàries diagnòstiques. 420/420 aritmètiques, 24 casos semàntics especificats. G06 reconstrucció normativa resolta, G05/C09 PARTIAL fins POT. F5.3 CLOSED_WITH_TRACKED_DEBT; F5.4 READY. No validació empírica ni publicació.
+
+## CCS · Fase 5.4 — aprovació explícita 2026-11-28
+- DEC-133 — A54-01 Transformació OVR candidata per trams: APPROVED.
+- DEC-134 — A54-02 Incertesa, cobertura i extrems: APPROVED.
+- DEC-135 — A54-03 Prototip, autoritat i doble canal preliminar: APPROVED.
+- DEC-136 — A54-04 Proves, limitacions i continuïtat: APPROVED.
+Cinc blobs verificats. Model B normatiu, 1054/1054 proves V8; no calibratge empíric ni integració completa. F5.4 CLOSED_WITH_TRACKED_DEBT; F5.5 READY. 16 deutes preservats i nous deutes OVR a consolidar F5.7. No publicació.
