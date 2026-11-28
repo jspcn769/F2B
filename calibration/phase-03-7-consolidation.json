@@ -1,0 +1,639 @@
+{
+  "phase": "3.7",
+  "status": "REVIEW_REQUIRED",
+  "sources": {
+    "calibration/phase-03-2-identities.json": "fd148855ce991fcfc526887862b534ce56b1015a",
+    "calibration/phase-03-3-identities.json": "15417c7df5fc11be018ddc161c1cb96e32498c1f",
+    "calibration/phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/phase-03-6-config.json": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+    "data/catalog/archetypes.json": "6371d18257a4732ec99492abc1faa283f015a789",
+    "data/catalog/attributes.json": "4e754dda33e07ed7b1f00e5e4a07b1e317f6109c",
+    "calibration/phase-00-gaps.json": "f3ebb9e9f07e5ba5e42fe87338da4845013ef04e",
+    "calibration/phase-03-6-review.json": "00603ee205aedc1fdf58bfc83b3013e495d4e0be"
+  },
+  "counts": {
+    "identities": 75,
+    "comparisonCells": 375,
+    "fitRelations": 718,
+    "selectors": 151,
+    "priorityPairs": 52,
+    "attributes": 36
+  },
+  "checks": {
+    "identities": true,
+    "comparison": true,
+    "fit": true,
+    "selectors": true,
+    "relations": true,
+    "attributes": true,
+    "families": true,
+    "pairs": true,
+    "originalComparison": true,
+    "originalFit": true,
+    "gaps": true,
+    "closure": true
+  },
+  "index": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "identitySource": "calibration/phase-03-2-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-01",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-02",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-03",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-04",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-05",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-06",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-07",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-08",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-09",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-10",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-11",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-12",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-13",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-14",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AL-15",
+      "position": "AL",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-01",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-02",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-03",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-04",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-05",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-06",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-07",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-08",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-09",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-10",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-11",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-12",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-13",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-14",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "AP-15",
+      "position": "AP",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-01",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-02",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-03",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-04",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-05",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-06",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-07",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-08",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-09",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-10",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-11",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-12",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-13",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-14",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    },
+    {
+      "id": "P-15",
+      "position": "P",
+      "identitySource": "calibration/phase-03-3-identities.json",
+      "comparisonSource": "calibration/phase-03-4-comparison.json",
+      "fitSource": "calibration/phase-03-5-fit.json",
+      "selectorSource": "calibration/phase-03-6-config.json"
+    }
+  ]
+}
