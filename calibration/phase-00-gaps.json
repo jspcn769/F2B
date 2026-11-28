@@ -19,9 +19,11 @@
     },
     {
       "id": "G03",
-      "status": "CONFLICT",
+      "status": "RESOLVED",
       "description": "Precedència alçada/funció",
-      "targetPhase": 1
+      "targetPhase": 1,
+      "disposition": "DEC-037: precedència general aprovada, concreció a F2.",
+      "resolvedAt": "2026-11-28"
     },
     {
       "id": "G04",
