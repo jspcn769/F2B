@@ -89,3 +89,6 @@ DEC-085–088, G02 resolt per reconstrucció ratificada; F3.5 CLOSED.
 
 ## F3.6 · Tancament tècnic amb deute — 2026-11-28
 [Contracte](ARCHETYPE_ASSIGNMENT.md) · [Resultats](phase-03-6-results.json) · [Revisió](phase-03-6-review.json) · [Entrada F3.7](phase-03-7-entry.md). DEC-089 autoritzat per l'usuari. 192/192 proves sintètiques adaptades, 9/9 combinacions de sensibilitat (675 execucions), 14/14 pins. F3.6 CLOSED_WITH_TRACKED_DEBT; F3.7 READY. D36-01–04 i D26-01–06 oberts, C03 PARTIAL; Node i integració F2 end-to-end pendents F3.7; cap validació empírica ni publicació.
+
+## F3.7 · Consolidació integral 1.0-RC1 — REVIEW_REQUIRED
+[Sistema mestre](ARCHETYPE_SYSTEM.md) · [Índex](phase-03-7-consolidation.json) · [Integració](phase-03-7-integration.json) · [Deutes](phase-03-validation-debt.json) · [Revisió](phase-03-7-review.json). 346/346 regressions, 449/449 integracions F2→F3, 12/12 controls estructurals, 35/35 verificacions de pins, 9/9 configuracions de sensibilitat. D36-03 PARTIAL: Node CLI pendent; 9 altres deutes oberts, C03 PARTIAL. A37-01–04 pendents; F3 IN_PROGRESS, F4 PENDING fins aprovació explícita. No validació empírica ni publicació, cap canvi de catàlegs, fitxes, HTML o main.
