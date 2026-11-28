@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "phase": "2.7",
+  "status": "EXECUTED_IN_JS_ISOLATE",
+  "frozenVerified": 13,
+  "scoring": {
+    "cases": [
+      {
+        "id": "T01",
+        "pass": true
+      },
+      {
+        "id": "T02",
+        "pass": true
+      },
+      {
+        "id": "T03",
+        "pass": true
+      },
+      {
+        "id": "T04",
+        "pass": true
+      },
+      {
+        "id": "T05",
+        "pass": true
+      },
+      {
+        "id": "T06",
+        "pass": true
+      },
+      {
+        "id": "T07",
+        "pass": true
+      },
+      {
+        "id": "T08",
+        "pass": true
+      },
+      {
+        "id": "T09",
+        "pass": true
+      },
+      {
+        "id": "T10",
+        "pass": true
+      },
+      {
+        "id": "T11",
+        "pass": true
+      },
+      {
+        "id": "T12",
+        "pass": true
+      },
+      {
+        "id": "T13",
+        "pass": true
+      },
+      {
+        "id": "T14",
+        "pass": true
+      },
+      {
+        "id": "T15",
+        "pass": true
+      },
+      {
+        "id": "T16",
+        "pass": true
+      },
+      {
+        "id": "T18",
+        "pass": true
+      },
+      {
+        "id": "T19",
+        "pass": true
+      },
+      {
+        "id": "T20",
+        "pass": true
+      },
+      {
+        "id": "T21",
+        "pass": true
+      },
+      {
+        "id": "T22",
+        "pass": true
+      },
+      {
+        "id": "T23",
+        "pass": true
+      },
+      {
+        "id": "T24",
+        "pass": true
+      },
+      {
+        "id": "T25",
+        "pass": true
+      },
+      {
+        "id": "T26",
+        "pass": true
+      },
+      {
+        "id": "T27",
+        "pass": true
+      },
+      {
+        "id": "T28",
+        "pass": true
+      },
+      {
+        "id": "T29",
+        "pass": true
+      }
+    ],
+    "properties": [
+      {
+        "id": "duplicate_invariance",
+        "pass": true
+      },
+      {
+        "id": "dependent_group_not_bonus",
+        "pass": true
+      },
+      {
+        "id": "quality_invariance",
+        "pass": true
+      },
+      {
+        "id": "capacity_zero_review",
+        "pass": true
+      },
+      {
+        "id": "monotonic_core_support",
+        "pass": true
+      },
+      {
+        "id": "missing_not_zero",
+        "pass": true
+      },
+      {
+        "id": "conflict_abstains",
+        "pass": true
+      },
+      {
+        "id": "reused_evidence_conflict",
+        "pass": true
+      },
+      {
+        "id": "physical_boundaries",
+        "pass": true
+      },
+      {
+        "id": "height_interval_crosses",
+        "pass": true
+      },
+      {
+        "id": "unknown_height",
+        "pass": true
+      },
+      {
+        "id": "ineligible",
+        "pass": true
+      },
+      {
+        "id": "unknown_eligibility",
+        "pass": true
+      },
+      {
+        "id": "no_evidence",
+        "pass": true
+      },
+      {
+        "id": "medium_interval",
+        "pass": true
+      },
+      {
+        "id": "low_confidence_interval",
+        "pass": true
+      },
+      {
+        "id": "no_transversal_scoring",
+        "pass": true
+      },
+      {
+        "id": "permutation_invariance",
+        "pass": true
+      },
+      {
+        "id": "range_invariants",
+        "pass": true
+      },
+      {
+        "id": "equal_route_ceiling",
+        "pass": true
+      },
+      {
+        "id": "context_not_transfer",
+        "pass": true
+      },
+      {
+        "id": "route_max_not_sum",
+        "pass": true
+      },
+      {
+        "id": "no_automatic_secondary",
+        "pass": true
+      }
+    ]
+  },
+  "versatility": {
+    "cases": [
+      {
+        "id": "V01",
+        "pass": true
+      },
+      {
+        "id": "V02",
+        "pass": true
+      },
+      {
+        "id": "V03",
+        "pass": true
+      },
+      {
+        "id": "V04",
+        "pass": true
+      },
+      {
+        "id": "V05",
+        "pass": true
+      },
+      {
+        "id": "V06",
+        "pass": true
+      },
+      {
+        "id": "V07",
+        "pass": true
+      },
+      {
+        "id": "V08",
+        "pass": true
+      },
+      {
+        "id": "V09",
+        "pass": true
+      },
+      {
+        "id": "V10",
+        "pass": true
+      },
+      {
+        "id": "V11",
+        "pass": true
+      },
+      {
+        "id": "V12",
+        "pass": true
+      },
+      {
+        "id": "V13",
+        "pass": true
+      },
+      {
+        "id": "V14",
+        "pass": true
+      },
+      {
+        "id": "V15",
+        "pass": true
+      },
+      {
+        "id": "V16",
+        "pass": true
+      },
+      {
+        "id": "V17",
+        "pass": true
+      },
+      {
+        "id": "V18",
+        "pass": true
+      },
+      {
+        "id": "V19",
+        "pass": true
+      },
+      {
+        "id": "V20",
+        "pass": true
+      },
+      {
+        "id": "V21",
+        "pass": true
+      },
+      {
+        "id": "V22",
+        "pass": true
+      },
+      {
+        "id": "V23",
+        "pass": true
+      },
+      {
+        "id": "V24",
+        "pass": true
+      },
+      {
+        "id": "V25",
+        "pass": true
+      },
+      {
+        "id": "V26",
+        "pass": true
+      },
+      {
+        "id": "V27",
+        "pass": true
+      },
+      {
+        "id": "V28",
+        "pass": true
+      },
+      {
+        "id": "V29",
+        "pass": true
+      },
+      {
+        "id": "V30",
+        "pass": true
+      },
+      {
+        "id": "V31",
+        "pass": true
+      }
+    ],
+    "properties": [
+      {
+        "id": "all_ten_pairs",
+        "pass": true
+      },
+      {
+        "id": "all_ten_triples",
+        "pass": true
+      },
+      {
+        "id": "scoring_unchanged",
+        "pass": true
+      },
+      {
+        "id": "unique_and_max_three",
+        "pass": true
+      },
+      {
+        "id": "no_list_if_primary_unresolved",
+        "pass": true
+      },
+      {
+        "id": "physical_exclusion",
+        "pass": true
+      },
+      {
+        "id": "exception_requires_review",
+        "pass": true
+      },
+      {
+        "id": "nonadjacent_possible",
+        "pass": true
+      },
+      {
+        "id": "situational_separate",
+        "pass": true
+      },
+      {
+        "id": "duplicate_invariance",
+        "pass": true
+      },
+      {
+        "id": "permutation_invariance",
+        "pass": true
+      },
+      {
+        "id": "quality_above_minimum_invariance",
+        "pass": true
+      },
+      {
+        "id": "roster_and_old_fields_ignored",
+        "pass": true
+      },
+      {
+        "id": "capacity_floor",
+        "pass": true
+      },
+      {
+        "id": "unknown_execution_not_zero",
+        "pass": true
+      },
+      {
+        "id": "two_episodes_required",
+        "pass": true
+      },
+      {
+        "id": "primary_groups_not_reused",
+        "pass": true
+      },
+      {
+        "id": "missing_group_not_certified",
+        "pass": true
+      },
+      {
+        "id": "metadata_conflict_blocks",
+        "pass": true
+      },
+      {
+        "id": "third_mandatory_ratification",
+        "pass": true
+      },
+      {
+        "id": "third_independence",
+        "pass": true
+      },
+      {
+        "id": "third_single_selector_pending",
+        "pass": true
+      },
+      {
+        "id": "overflow_preserved",
+        "pass": true
+      },
+      {
+        "id": "uncertain_alt_order",
+        "pass": true
+      },
+      {
+        "id": "third_stricter_floor",
+        "pass": true
+      },
+      {
+        "id": "unknown_score_interval",
+        "pass": true
+      },
+      {
+        "id": "support_witness_correct",
+        "pass": true
+      },
+      {
+        "id": "specialist_not_penalized",
+        "pass": true
+      }
+    ]
+  },
+  "prioritizer": [
+    {
+      "id": "T01",
+      "position": "BA",
+      "fullBlockingRoutes": 0,
+      "partialBlockingRoutes": 9,
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "position": "ES",
+      "fullBlockingRoutes": 0,
+      "partialBlockingRoutes": 9,
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "position": "AL",
+      "fullBlockingRoutes": 0,
+      "partialBlockingRoutes": 12,
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "position": "AP",
+      "fullBlockingRoutes": 0,
+      "partialBlockingRoutes": 12,
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "position": "P",
+      "fullBlockingRoutes": 0,
+      "partialBlockingRoutes": 9,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "regressionCases": 59,
+    "regressionPassed": 59,
+    "regressionProperties": 51,
+    "regressionPropertiesPassed": 51,
+    "prioritizerCases": 5,
+    "prioritizerPassed": 5
+  }
+}
