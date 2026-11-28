@@ -4,8 +4,8 @@ Inici: 2026-11-28. Pla de nou fases aprovat per l'usuari. Font de veritat: repos
 | Fase | Objectiu | Estat | Criteri de sortida |
 |---|---|---|---|
 | 0 | Recuperació del coneixement original | CLOSED_WITH_TRACKED_DEBT | Inventari, fonts, contradiccions i buits registrats; recuperar originals o acordar reconstrucció explícita |
-| 1 | Principis universals | REVIEW_REQUIRED | Regles i precedències aprovades |
-| 2 | Matriu posicional | PENDING | Restriccions, puntuacions i casos frontera validats |
+| 1 | Principis universals | CLOSED | Regles i precedències aprovades |
+| 2 | Matriu posicional | READY | Restriccions, puntuacions i casos frontera validats |
 | 3 | 75 arquetips | PENDING | Matrius completes i aprovades |
 | 4 | 36 atributs | PENDING | Definicions, escales i traducció funcional aprovades |
 | 5 | OVR/POT | PENDING | Fórmules, ancoratges i evolució temporal validats |
@@ -18,5 +18,8 @@ APPROVED: decisió explícita; REVIEWED: referència revisada; DRAFT: proposta; 
 ## Punt de continuïtat
 [Base mestra F0 v0.1](MASTER_BASELINE.md) és l'entrada obligatòria a F1. Tancament documental amb deute explícit, no recuperació exhaustiva. Reconstrucció F3 pendent de validació. [Auditoria de correccions](phase-00-correction-audit.json), [camps confirmats](confirmed-field-baseline.json), [conflictes](conflict-register.json).
 
-## Fase 1 · RC1
-[Principis universals](UNIVERSAL_PRINCIPLES.md) · [27 regles](universal-rules.json) · [27 casos d'acceptació](phase-01-acceptance-cases.json) · [6 grups de revisió](phase-01-review.json). 7 regles heretades de decisions aprovades, 20 candidates. C01/G03 amb resolució proposada; resta de conflictes no canvien d'estat. F2 continua pendent fins a validació explícita. No s'han executat proves esportives ni compilació.
+## Fase 1 · v1.0 aprovada
+[Principis universals](UNIVERSAL_PRINCIPLES.md) · [27 regles](universal-rules.json) · [27 casos d'acceptació](phase-01-acceptance-cases.json) · [6 grups aprovats](phase-01-review.json). 7 regles heretades i 20 aprovades explícitament (DEC-034–039), P01–P06 sense observacions. C01/G03 resolts en precedència general; C02/C03/C10 pendents F2. F1 tancada documentalment i F2 preparada. No s'han executat proves esportives ni compilació.
+
+## Fase 2 · READY
+[Contracte d'entrada F2](phase-02-entry.md). La matriu encara no està desenvolupada ni aprovada.
