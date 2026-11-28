@@ -191,3 +191,6 @@ DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (no
 
 ## F6.3 · Lot experimental L01 — REVIEW_REQUIRED_PARTIAL
 [Informe](GOLDEN_DATASET_PILOT_L01.md) · [Resultats](phase-06-3-l01-results.json). 24/24 expedients amb evidència inicial parcial, 0 complets; 60 registres de font, 13/13 controls JS. F6.3 IN_PROGRESS; no etiquetatge, prediccions, holdout ni escalar fins revisió. No temps individual instrumentat ni validació empírica.
+
+## F6.3 · L01B — REVIEW_REQUIRED_PARTIAL
+[Informe](GOLDEN_DATASET_PILOT_L01B.md) · [Resultats](phase-06-3-l01b-results.json). 24/24 expedients amb recerca addicional, 60 fonts actives, 13 hipòtesis funcionals de cinc camps, 14/14 controls. L01 preservat; fonts prèvies no recuperades excloses de vista activa. 0 preparats per etiquetar/congelar; no escalat, no holdout, no publicació.

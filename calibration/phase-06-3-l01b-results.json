@@ -1,0 +1,105 @@
+{
+  "phase": "6.3",
+  "lot": "L01B",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED_PARTIAL",
+  "baseCommit": "40774c9a1d1f072216f74cee02154871f667cd34",
+  "sourcePins": {
+    "calibration/golden-dataset/dossiers/f63-l01.jsonl": "63c4916db1ebba468d127873da07ebef88833a8e",
+    "calibration/golden-dataset/sources/f63-l01.jsonl": "1d6883dcba3a903f230b9852c738f1d91c2fc9ba",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385"
+  },
+  "stats": {
+    "selected": 24,
+    "activeEvidenceDossiers": 24,
+    "sourceRecords": 60,
+    "openedPageRecords": 10,
+    "excerptRecords": 50,
+    "priorSourceRecords": 60,
+    "priorUrlsRetrieved": 17,
+    "priorSourcesExcluded": 43,
+    "heightReported": 13,
+    "weightReported": 7,
+    "bothReported": 6,
+    "stageRosterPhysical": 2,
+    "stageDatedPhysical": 0,
+    "birthDateReported": 10,
+    "functionalExploratory": 13,
+    "atLeastTwoPublishers": 21,
+    "canonicalLinksResolved": 0,
+    "complete": 0,
+    "eligibleForLabel": 0,
+    "labels": 0,
+    "predictions": 0,
+    "holdoutInvestigated": 0,
+    "checksPassed": 14
+  },
+  "checks": [
+    {
+      "id": "24_exact_order",
+      "pass": true
+    },
+    {
+      "id": "development_only",
+      "pass": true
+    },
+    {
+      "id": "unique_source_ids",
+      "pass": true
+    },
+    {
+      "id": "source_linkage",
+      "pass": true
+    },
+    {
+      "id": "all_l01_sources_audited",
+      "pass": true
+    },
+    {
+      "id": "no_imputed_stage_physical",
+      "pass": true
+    },
+    {
+      "id": "translation_five_fields",
+      "pass": true
+    },
+    {
+      "id": "no_selector_promotion",
+      "pass": true
+    },
+    {
+      "id": "no_labels_predictions",
+      "pass": true
+    },
+    {
+      "id": "no_holdout",
+      "pass": true
+    },
+    {
+      "id": "no_prospective",
+      "pass": true
+    },
+    {
+      "id": "no_freeze",
+      "pass": true
+    },
+    {
+      "id": "no_fake_ids",
+      "pass": true
+    },
+    {
+      "id": "reported_physical_trace",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Search excerpts are not full-page verification; only OPEN records represent opened text, and only the stated excerpts or lines are relied on.",
+    "L01 unverified assertions quarantined from active evidence, not declared false.",
+    "Five pages failed to open: four Worldfootball profiles returned 402, Barcelona Stoichkov player archive returned 502. No PDF relied on.",
+    "No exact individual time or prior search-pass instrumentation; no assertion of compliance with total three-pass budget. No actual match footage seen.",
+    "Physical profile values and season rosters are not dated measurements; no conversion or canonical ID creation.",
+    "No representative selector coding, eligibility adjudication, independent labels or debt resolution."
+  ],
+  "next": "Review L01B; targeted stage evidence and canonical reconciliation remain necessary before F6.4 or mass expansion."
+}

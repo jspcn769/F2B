@@ -1,0 +1,394 @@
+{
+  "status": "PARTIAL_RETRIEVAL_AUDIT",
+  "priorSources": [
+    {
+      "oldSourceId": "F63-L01-110-S1",
+      "dossierId": "GD-G110-01",
+      "url": "https://datencenter.dfb.de/en/people/43917/player",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-110-S2",
+      "dossierId": "GD-G110-01",
+      "url": "https://rsssf.org/players/hwimmerdata.html",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-110-S3",
+      "dossierId": "GD-G110-01",
+      "url": "https://datencenter.dfb.de/en/data-center/bundesliga/1976-1977/2/hertha-bsc-borussia-monchengladbach-184076",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-111-S1",
+      "dossierId": "GD-G111-01",
+      "url": "https://datencenter.dfb.de/en/people/uli-hoeness/player",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-111-S2",
+      "dossierId": "GD-G111-01",
+      "url": "https://www.transfermarkt.com/uli-hoeness/verletzungen/spieler/72351",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-111-S3",
+      "dossierId": "GD-G111-01",
+      "url": "https://fcbayern.com/en/club/hall-of-fame/uli-hoeness",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-112-S1",
+      "dossierId": "GD-G112-01",
+      "url": "https://datencenter.dfb.de/datencenter/personen/dieter-mueller/spieler/spiele-in-saison/bundesliga/1976-1977/1-fc-koeln",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-112-S2",
+      "dossierId": "GD-G112-01",
+      "url": "https://fc.de/club/ueber-den-fc/historie-und-erfolge/club-der-legenden/dieter-mueller",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-113-S1",
+      "dossierId": "GD-G113-01",
+      "url": "https://www.mufcinfo.com/manupag/squads/squads_by_season.html?season=1976-1977",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-113-S2",
+      "dossierId": "GD-G113-01",
+      "url": "https://www.manutd.com/en/news/steve-coppell-holds-man-utd-record-for-consecutive-league-appearances",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-113-S3",
+      "dossierId": "GD-G113-01",
+      "url": "https://www.national-football-teams.com/player/6321/Steve_Coppell.html",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-114-S1",
+      "dossierId": "GD-G114-01",
+      "url": "https://www.mufcinfo.com/manupag/squads/squads_by_season.html?season=1979-1980",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-114-S2",
+      "dossierId": "GD-G114-01",
+      "url": "https://www.thepfa.com/news/2018/4/4/pfa-deeply-saddened-by-passing-of-ray-wilkins",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-114-S3",
+      "dossierId": "GD-G114-01",
+      "url": "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/wilkins_ray.html",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-115-S1",
+      "dossierId": "GD-G115-01",
+      "url": "https://donfutbolisto.com/en/player/olsen-48902/",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-115-S2",
+      "dossierId": "GD-G115-01",
+      "url": "https://www.ajax.nl/archief-2019-2020/1981-1984-jesper-olsen-afspelen-op-van-basten-hij-scoorde-al-zo-veel",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-115-S3",
+      "dossierId": "GD-G115-01",
+      "url": "https://www.transfermarkt.com/ajax-amsterdam/kader/verein/610/saison_id/1983/plus/1",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-116-S1",
+      "dossierId": "GD-G116-01",
+      "url": "https://www.liverpoolfc.com/past-players/jan-molby",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-116-S2",
+      "dossierId": "GD-G116-01",
+      "url": "https://www.lfchistory.net/players/378",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-116-S3",
+      "dossierId": "GD-G116-01",
+      "url": "https://www.janmolby.co.uk/",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-117-S1",
+      "dossierId": "GD-G117-01",
+      "url": "https://www.fcbarcelona.com/en/ficha/648078/michael-laudrup",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-117-S2",
+      "dossierId": "GD-G117-01",
+      "url": "https://fbref.com/en/squads/206d90db/1991-1992/Barcelona-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-118-S1",
+      "dossierId": "GD-G118-01",
+      "url": "https://www.fcbarcelona.com/en/football/barca-legends/jugadores/1054352/stoichkov",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-118-S2",
+      "dossierId": "GD-G118-01",
+      "url": "https://fbref.com/en/squads/206d90db/1991-1992/Barcelona-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-134-S1",
+      "dossierId": "GD-G134-01",
+      "url": "https://datencenter.dfb.de/en/people/wout-weghorst/player",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-134-S2",
+      "dossierId": "GD-G134-01",
+      "url": "https://theanalyst.com/players/9612/wout-weghorst/career",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-119-S1",
+      "dossierId": "GD-G119-01",
+      "url": "https://www.acmilan.com/en/roster-archive/men-first-team-archive/acmilan-1993-roster",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-119-S2",
+      "dossierId": "GD-G119-01",
+      "url": "https://fbref.com/en/squads/dc56fe14/1993-1994/Milan-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-135-S1",
+      "dossierId": "GD-G135-01",
+      "url": "https://en.atalanta.it/news/teun-koopmeiners-2023-2024-season-in-stats",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-135-S2",
+      "dossierId": "GD-G135-01",
+      "url": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-135-S3",
+      "dossierId": "GD-G135-01",
+      "url": "https://fbref.com/en/players/a26fb8aa/matchlogs/2023-2024/c19/Teun-Koopmeiners-Match-Logs",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-129-S1",
+      "dossierId": "GD-G129-01",
+      "url": "https://fbref.com/en/squads/361ca564/2016-2017/Tottenham-Hotspur-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-129-S2",
+      "dossierId": "GD-G129-01",
+      "url": "https://www.tottenhamhotspur.com/news/1057462/winks-on-wanyama-and-dembele-theyre-two-of-the-best-in-the-league",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-129-S3",
+      "dossierId": "GD-G129-01",
+      "url": "https://www.tottenhamhotspur.com/news/1030451/dembele-latest",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-132-S1",
+      "dossierId": "GD-G132-01",
+      "url": "https://theanalyst.com/players/16985/josip-ilicic/career",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-132-S2",
+      "dossierId": "GD-G132-01",
+      "url": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-132-S3",
+      "dossierId": "GD-G132-01",
+      "url": "https://sport.sky.it/calcio/champions-league/2020/03/10/valencia-atalanta-risultato-gol",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-128-S1",
+      "dossierId": "GD-G128-01",
+      "url": "https://datencenter.dfb.de/en/data-center/people/ivica-olic/player",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-128-S2",
+      "dossierId": "GD-G128-01",
+      "url": "https://fcbayern.com/en/news/matchreports/2010/04/olic-hat-trick-sends-sublime-bayern-to-madrid",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-133-S1",
+      "dossierId": "GD-G133-01",
+      "url": "https://fbref.com/en/squads/33c895d4/2021-2022/Southampton-Stats",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-133-S2",
+      "dossierId": "GD-G133-01",
+      "url": "https://theanalyst.com/players/4227/james-ward-prowse/career",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-133-S3",
+      "dossierId": "GD-G133-01",
+      "url": "https://www.statmuse.com/fc/ask/ward-prowse-career-free-kick-goals",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-130-S1",
+      "dossierId": "GD-G130-01",
+      "url": "https://www.premierleague.com/en/news/123574/payet-set-to-hit-heights-of-last-season",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-130-S2",
+      "dossierId": "GD-G130-01",
+      "url": "https://www.footballinfo.net/Players/Details/1912",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-130-S3",
+      "dossierId": "GD-G130-01",
+      "url": "https://www.whufc.com/en/news/day-payet-and-emenike-double-blackburn-win",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-109-S1",
+      "dossierId": "GD-G109-01",
+      "url": "https://datencenter.dfb.de/en/people/rainer-bonhof/player/matches-in-season/bundesliga/1977-1978/borussia-monchengladbach",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-109-S2",
+      "dossierId": "GD-G109-01",
+      "url": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1977-1978/teams/borussia-moenchengladbach",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-131-S1",
+      "dossierId": "GD-G131-01",
+      "url": "https://fbref.com/en/squads/13dc44fd/2016-2017/Sporting-CP-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-131-S2",
+      "dossierId": "GD-G131-01",
+      "url": "https://www.transfermarkt.com/sporting-cp/startseite/verein/336/saison_id/2016",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-121-S1",
+      "dossierId": "GD-G121-01",
+      "url": "https://www.rsssf.org/players/signoridata.html",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-121-S2",
+      "dossierId": "GD-G121-01",
+      "url": "https://www.myjuve.it/statistics-opponent_players-juventus/giuseppe-signori-all_matches-overall-5574-Tot.aspx",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-121-S3",
+      "dossierId": "GD-G121-01",
+      "url": "https://fbref.com/en/players/b48c2ccb/all_comps/Giuseppe-Signori-Stats---All-Competitions",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-120-S1",
+      "dossierId": "GD-G120-01",
+      "url": "https://fbref.com/en/squads/e0652b02/1992-1993/Juventus-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-120-S2",
+      "dossierId": "GD-G120-01",
+      "url": "https://www.juventus.com/en/news/articles/juvebvb-previous-encounters",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-123-S1",
+      "dossierId": "GD-G123-01",
+      "url": "https://www.mufcinfo.com/manupag/squads/squads_by_season.html?season=1998-1999",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-123-S2",
+      "dossierId": "GD-G123-01",
+      "url": "https://www.manutd.com/en/mutv/videos/detail/beckham-1st-assist-v-inter-h-1999",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-122-S1",
+      "dossierId": "GD-G122-01",
+      "url": "https://www.acmilan.com/en/roster-archive/men-first-team-archive/acmilan-1993-roster",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-122-S2",
+      "dossierId": "GD-G122-01",
+      "url": "https://fbref.com/en/squads/dc56fe14/1993-1994/Milan-Stats",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    },
+    {
+      "oldSourceId": "F63-L01-125-S1",
+      "dossierId": "GD-G125-01",
+      "url": "https://www.uefa.com/uefachampionsleague/news/01b2-0e6d65fc4647-b5a0bb928927-1000--juninho-strike-leaves-lyon-on-top/",
+      "status": "URL_RETRIEVED_CLAIMS_REQUIRE_FIELD_CHECK"
+    },
+    {
+      "oldSourceId": "F63-L01-125-S2",
+      "dossierId": "GD-G125-01",
+      "url": "https://fbref.com/en/players/622922eb/all_comps/Juninho-Pernambucano-Stats---All-Competitions",
+      "status": "NOT_RETRIEVED_IN_L01B_EXCLUDED_FROM_ACTIVE_EVIDENCE"
+    }
+  ],
+  "failedOpen": [
+    {
+      "url": "https://www.worldfootball.net/person/pe43917/herbert-wimmer/",
+      "status": 402
+    },
+    {
+      "url": "https://www.worldfootball.net/person/pe44295/rainer-bonhof/",
+      "status": 402
+    },
+    {
+      "url": "https://www.worldfootball.net/person/pe150437/josip-ilicic/",
+      "status": 402
+    },
+    {
+      "url": "https://www.worldfootball.net/person/pe44507/dieter-mueller/",
+      "status": 402
+    },
+    {
+      "url": "https://players.fcbarcelona.com/en/player/854-stoitxkov-hristo-stoitxkov",
+      "status": 502
+    }
+  ],
+  "searchBatches": [
+    "24 player-season queries, three batches of eight",
+    "targeted Ajax Olsen, Molby, Dembele, Ilicic, Baggio, Juninho, Wimmer, Bonhof",
+    "physical profile searches Wimmer, Hoeness, Molby, Dembele, Bonhof, Juninho, Ilicic",
+    "selected source opens"
+  ],
+  "timing": "Not instrumented per dossier; prior query count unknown"
+}
