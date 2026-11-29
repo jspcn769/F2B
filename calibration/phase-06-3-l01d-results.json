@@ -1,0 +1,322 @@
+{
+  "phase": "6.3",
+  "lot": "L01D",
+  "status": "REVIEW_REQUIRED_PARTIAL",
+  "date": "2026-11-29",
+  "decisions": [
+    "DEC-161",
+    "DEC-162",
+    "DEC-163"
+  ],
+  "sourcePins": {
+    "calibration/golden-dataset/dossiers/f63-l01b.jsonl": "affa5ab0a9557f761707377c785fb46309bd442a",
+    "calibration/golden-dataset/dossiers/f63-l01c-master.jsonl": "7ba695d5d600a131b275d22994c58c1e070ffb1b",
+    "calibration/golden-dataset/sources/f63-l01b.jsonl": "3078859ed8e730f3310bd24c95cc00962c5227a7",
+    "calibration/golden-dataset/sources/f63-l01c.jsonl": "4ef5ff29dfd2bd71a76c22b6a154d049008b990b",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef",
+    "calibration/golden-dataset/dossiers/master-dossier-contract.json": "594beba9d971ca92c2c70a87411d24cd657e4905",
+    "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037"
+  },
+  "summary": {
+    "masterFormat": 24,
+    "newMigrations": 19,
+    "priorMasters": 5,
+    "sourceRecordsReferenced": 74,
+    "evidenceRecords": 72,
+    "withHeight": 17,
+    "withWeight": 10,
+    "withBoth": 10,
+    "birthDates": 14,
+    "exploratoryFunctional": 14,
+    "canonicalLinks": 0,
+    "freezeReady": 0,
+    "labels": 0,
+    "predictions": 0,
+    "holdoutInvestigated": 0,
+    "checksPassed": 14,
+    "fullConversions": 0,
+    "physicalPreflights": 5,
+    "newExternalResearch": 0
+  },
+  "checks": [
+    {
+      "id": "24_order",
+      "pass": true
+    },
+    {
+      "id": "19_new",
+      "pass": true
+    },
+    {
+      "id": "five_preserved",
+      "pass": true
+    },
+    {
+      "id": "development_only",
+      "pass": true
+    },
+    {
+      "id": "unique_ids",
+      "pass": true
+    },
+    {
+      "id": "contract_sections",
+      "pass": true
+    },
+    {
+      "id": "linked_sources",
+      "pass": true
+    },
+    {
+      "id": "translation_fields",
+      "pass": true
+    },
+    {
+      "id": "no_selector_promotion",
+      "pass": true
+    },
+    {
+      "id": "no_labels_predictions",
+      "pass": true
+    },
+    {
+      "id": "no_freeze",
+      "pass": true
+    },
+    {
+      "id": "no_fake_ids",
+      "pass": true
+    },
+    {
+      "id": "no_physical_imputation",
+      "pass": true
+    },
+    {
+      "id": "preflight_no_rating",
+      "pass": true
+    }
+  ],
+  "preflight": [
+    {
+      "dossierId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "team": "Liverpool",
+      "season": "1985/86",
+      "physical": {
+        "height": "CONFLICT_PRESERVED",
+        "weight": "PROFILE_REPORTED_REVIEW",
+        "method": "DEC-162; no new source verification or canonical selection",
+        "arithmeticCandidates": {
+          "heightCm": [
+            {
+              "sourceId": "F63-L01C-116-S4",
+              "value": 200
+            },
+            {
+              "sourceId": "F63-L01C-116-S5",
+              "value": 203
+            }
+          ],
+          "weightKg": [
+            {
+              "sourceId": "F63-L01C-116-S4",
+              "value": 99.06
+            }
+          ]
+        }
+      },
+      "conversion": {
+        "eligibility": "REVIEW_REQUIRED",
+        "positions": null,
+        "archetype": null,
+        "attributes": null,
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "BLOCKED_ON_INPUT_EVIDENCE_NOT_ENGINE_RESULT"
+      },
+      "blockers": [
+        "Unadjudicated eligibility and evidence scope; documentary translation not qualifying coded selectors; no attribute anchors",
+        "No authorized independent label/forecast or prospective cutoff",
+        "Engine not executed; no verified native runner"
+      ]
+    },
+    {
+      "dossierId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "team": "Wolfsburg",
+      "season": "2020/21",
+      "physical": {
+        "height": "ROSTER_REPORTED_CANDIDATE",
+        "weight": "CONFLICT_PRESERVED",
+        "method": "DEC-162; no new source verification or canonical selection",
+        "arithmeticCandidates": {
+          "heightCm": [
+            {
+              "sourceId": "F63-L01C-134-S2",
+              "value": 212
+            },
+            {
+              "sourceId": "F63-L01C-134-S6",
+              "value": 212
+            }
+          ],
+          "weightKg": [
+            {
+              "sourceId": "F63-L01C-134-S2",
+              "value": 89
+            },
+            {
+              "sourceId": "F63-L01C-134-S6",
+              "value": 90
+            }
+          ]
+        }
+      },
+      "conversion": {
+        "eligibility": "REVIEW_REQUIRED",
+        "positions": null,
+        "archetype": null,
+        "attributes": null,
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "BLOCKED_ON_INPUT_EVIDENCE_NOT_ENGINE_RESULT"
+      },
+      "blockers": [
+        "Unadjudicated eligibility and evidence scope; documentary translation not qualifying coded selectors; no attribute anchors",
+        "No authorized independent label/forecast or prospective cutoff",
+        "Engine not executed; no verified native runner"
+      ]
+    },
+    {
+      "dossierId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "team": "Atalanta",
+      "season": "2023/24",
+      "physical": {
+        "height": "ROSTER_REPORTED_CANDIDATE",
+        "weight": "ROSTER_REPORTED_CANDIDATE",
+        "method": "DEC-162; no new source verification or canonical selection",
+        "arithmeticCandidates": {
+          "heightCm": [
+            {
+              "sourceId": "F63-L01C-135-S1",
+              "value": 199
+            }
+          ],
+          "weightKg": [
+            {
+              "sourceId": "F63-L01C-135-S1",
+              "value": 84
+            }
+          ]
+        }
+      },
+      "conversion": {
+        "eligibility": "REVIEW_REQUIRED",
+        "positions": null,
+        "archetype": null,
+        "attributes": null,
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "BLOCKED_ON_INPUT_EVIDENCE_NOT_ENGINE_RESULT"
+      },
+      "blockers": [
+        "Unadjudicated eligibility and evidence scope; documentary translation not qualifying coded selectors; no attribute anchors",
+        "No authorized independent label/forecast or prospective cutoff",
+        "Engine not executed; no verified native runner"
+      ]
+    },
+    {
+      "dossierId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "team": "Atalanta",
+      "season": "2019/20",
+      "physical": {
+        "height": "ROSTER_REPORTED_CANDIDATE",
+        "weight": "ROSTER_REPORTED_CANDIDATE",
+        "method": "DEC-162; no new source verification or canonical selection",
+        "arithmeticCandidates": {
+          "heightCm": [
+            {
+              "sourceId": "F63-L01C-132-S1",
+              "value": 205
+            }
+          ],
+          "weightKg": [
+            {
+              "sourceId": "F63-L01C-132-S1",
+              "value": 86
+            }
+          ]
+        }
+      },
+      "conversion": {
+        "eligibility": "REVIEW_REQUIRED",
+        "positions": null,
+        "archetype": null,
+        "attributes": null,
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "BLOCKED_ON_INPUT_EVIDENCE_NOT_ENGINE_RESULT"
+      },
+      "blockers": [
+        "Unadjudicated eligibility and evidence scope; documentary translation not qualifying coded selectors; no attribute anchors",
+        "No authorized independent label/forecast or prospective cutoff",
+        "Engine not executed; no verified native runner"
+      ]
+    },
+    {
+      "dossierId": "GD-G123-01",
+      "name": "David Beckham",
+      "team": "Manchester United",
+      "season": "1998/99",
+      "physical": {
+        "height": "CORROBORATED_PROFILE_CANDIDATE",
+        "weight": "PROFILE_REPORTED_REVIEW",
+        "method": "DEC-162; no new source verification or canonical selection",
+        "arithmeticCandidates": {
+          "heightCm": [
+            {
+              "sourceId": "F63-L01C-123-S1",
+              "value": 198
+            },
+            {
+              "sourceId": "F63-L01C-123-S2",
+              "value": 198
+            }
+          ],
+          "weightKg": [
+            {
+              "sourceId": "F63-L01C-123-S2",
+              "value": 80.94
+            }
+          ]
+        }
+      },
+      "conversion": {
+        "eligibility": "REVIEW_REQUIRED",
+        "positions": null,
+        "archetype": null,
+        "attributes": null,
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "BLOCKED_ON_INPUT_EVIDENCE_NOT_ENGINE_RESULT"
+      },
+      "blockers": [
+        "Unadjudicated eligibility and evidence scope; documentary translation not qualifying coded selectors; no attribute anchors",
+        "No authorized independent label/forecast or prospective cutoff",
+        "Engine not executed; no verified native runner"
+      ]
+    }
+  ],
+  "limitations": [
+    "19 schema migrations using existing L01B evidence only; no new external source verification",
+    "No full engine execution, no selector ratings, no invented attributes or OVR/POT",
+    "No F6.4, holdout, labels or publication; 24 debts open"
+  ]
+}
