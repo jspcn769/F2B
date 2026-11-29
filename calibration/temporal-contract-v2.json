@@ -1,0 +1,74 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R1",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-168",
+    "DEC-169",
+    "DEC-170",
+    "DEC-171"
+  ],
+  "publication": false,
+  "fields": {
+    "stageStart": "Inclusive ISO day or null, supported by source or declared competition/season window, not fictitious exact membership",
+    "stageEnd": "Inclusive ISO day or null",
+    "stageReferenceDate": "Historical reference day, explicit convention when day not observed; inside stage window",
+    "researchAsOf": "Actual research cutoff day",
+    "knowledgeCutoff": "Last admissible knowledge date for declared POT mode"
+  },
+  "modes": {
+    "PROSPECTIVE": "knowledgeCutoff <= stageReferenceDate <= researchAsOf; publication and observation window ends known <= cutoff; no retrospective sources published later.",
+    "RETROSPECTIVE_RECONSTRUCTION": "stageReferenceDate <= knowledgeCutoff <= researchAsOf; current abilities must remain inside stage, later publications about stage allowed; post-stage developmental evidence separately scoped within 10-year horizon, never current ability or contemporaneous prediction.",
+    "UNKNOWN_LEGACY": "Legacy raw only; no new POT forecast."
+  },
+  "precision": [
+    "DAY",
+    "MONTH",
+    "SEASON",
+    "CAREER",
+    "UNKNOWN"
+  ],
+  "observationWindow": {
+    "fields": [
+      "start",
+      "end",
+      "precision",
+      "basis"
+    ],
+    "rule": "Bounds describe a documented interval, not exact event date; MONTH uses month bounds, SEASON uses documented calendar window, CAREER/UNKNOWN context only. For stage quantitative/mechanism claim, entire interval must be contained in stage; otherwise only context unless source separates stage."
+  },
+  "publicationWindow": {
+    "fields": [
+      "start",
+      "end",
+      "precision",
+      "basis"
+    ],
+    "rule": "Unknown publication window allowed for B retrospective only, record limitation and retrieval <= researchAsOf. Prospective requires upper bound <= cutoff. Known retrospective publication must end <= cutoff."
+  },
+  "lanes": {
+    "CURRENT_STAGE": "Only observation window inside stage; retrospective later publication allowed, prospective also observation <= cutoff.",
+    "DEVELOPMENT": "Separate POT evidence, after reference permitted only in retrospective with cutoff and ten-year horizon; prospective may use earlier evidence, not future realization.",
+    "CONTEXT_ONLY": "Cannot drive numerical inference as sole evidence for defining fields; unknown dates and career-wide retained."
+  },
+  "physical": "Document date != measurement date; adult profile/season roster allowed under DEC-162; general undated weight provisional; estimated weight only B explicitly inferred, no REAL input; height range crossing grade needs review.",
+  "horizonYears": 10,
+  "sourcePins": {
+    "calibration/universal-rules.json": "3120f5b986049c5fa8a71644fa22c93d1ff4693b",
+    "calibration/golden-dataset/dossiers/master-dossier-contract.json": "594beba9d971ca92c2c70a87411d24cd657e4905",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385",
+    "calibration/ccs-input-contract.json": "9811c330a12bc355a7ec8124826ca22f9d62e7af",
+    "calibration/ccs-output-contract.json": "c06350968ceb787bbb7906a30635e428c95ea602",
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/phase-06-2-config.json": "50bde6d106b11335695535ee312bc19516ae2859",
+    "calibration/phase-06-3-r0-results.json": "d9e4de0ad24ce320c6e6fa8d6762d86378682c07",
+    "calibration/CCS_2_0_REFORM_PLAN.md": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df"
+  }
+}
