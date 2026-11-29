@@ -1322,8 +1322,9 @@
     "structuralTests": 19,
     "boundaryTests": 6,
     "invariants": 11,
-    "passed": 36,
+    "passed": 40,
     "newUniqueSource": 1,
-    "reopenedPriorSources": 2
+    "reopenedPriorSources": 2,
+    "additionalControls": 4
   }
 }

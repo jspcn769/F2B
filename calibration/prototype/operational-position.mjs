@@ -15,6 +15,8 @@ export function operationalPosition(vector,proposal,config,physical){
  const errors=[],fail=()=>({status:"REVIEW_REQUIRED",selected:[],proposed:null,errors,publication:false});
  if(!vector||!proposal||!["BRIDGE_READY","CONDITIONAL_BRIDGE_READY"].includes(vector.status)||vector.errors?.length||proposal.caseId!==vector.identity?.caseId||!arr(vector.indicatorVector)||!arr(proposal.alternatives)||!proposal.primary)return {...fail(),errors:["INPUT_CONTRACT"]};
  for(const k of ["authority","approved","override","publication","selected","legacy","ovr","pot"])if(Object.hasOwn(proposal,k))errors.push("FORBIDDEN_INPUT:"+k);
+ if(vector.eligibility==="EXCLUDED")return {status:"EXCLUDED",selected:[],proposed:null,errors:["EXCLUDED_NO_CONVERSION"],publication:false};
+ if(!["ELIGIBLE","REVIEW_REQUIRED"].includes(vector.eligibility))return {...fail(),errors:["ELIGIBILITY_CONTRACT"]};
  const grades=physicalGrades(vector.physical?.height,physical),signals=new Map();
  for(const i of vector.indicatorVector)for(const s of i.signals??[]){const old=signals.get(s.observationId)??[];old.push({...s,indicator:i.id});signals.set(s.observationId,old);}
  const route=config.routes.find(r=>r.id===proposal.primary.routeId&&r.position===proposal.primary.position);
@@ -42,7 +44,7 @@ export function operationalPosition(vector,proposal,config,physical){
   const pg=ep(p.evidenceIds),sg=ep(secondary.evidenceIds??[]);
   const scopeEvidence=(secondary.evidenceIds??[]).some(id=>(signals.get(id)??[]).some(s=>s.scope?.precision==="SEASON"));
   const distinct=arr(secondary.evidenceIds)&&secondary.evidenceIds.every(id=>!p.evidenceIds.includes(id))&&[...sg].every(g=>!pg.has(g));
-  if(selected.length&&secondary.position!==p.position&&grades[secondary.position]?.status==="VIABLE"&&sl.valid&&sl.core.length&&distinct&&(sg.size>=2||scopeEvidence)&&["STRUCTURAL_CANDIDATE","RECURRENT_CANDIDATE"].includes(secondary.centrality)&&[secondary.rationale,secondary.sustainability,secondary.physicalRationale,secondary.contextRationale,secondary.counterEvidence].every(text)){selected.push(secondary.position);secondaryStatus="PROVISIONAL_SECONDARY";}
+  if(selected.length&&secondary.position!==p.position&&grades[secondary.position]?.status==="VIABLE"&&sl.valid&&sl.core.length&&distinct&&(sg.size>=2||scopeEvidence)&&["STRUCTURAL_CANDIDATE","RECURRENT_CANDIDATE"].includes(secondary.centrality)&&["LOW","MEDIUM"].includes(secondary.confidence)&&[secondary.rationale,secondary.sustainability,secondary.physicalRationale,secondary.contextRationale,secondary.counterEvidence].every(text)){selected.push(secondary.position);secondaryStatus="PROVISIONAL_SECONDARY";}
  }
  return {status:selected.length?"PROVISIONAL_POSITION":vector.eligibility!=="ELIGIBLE"?"CONDITIONAL_POSITION":"REVIEW_REQUIRED",selected,proposed:p,routeEvidence:link,grades,alternatives:proposal.alternatives,secondaryStatus,reasons,errors:[],physicalF2B:{heightCm:vector.physical.height.value==null?null:vector.physical.height.value+15,heightRangeCm:[vector.physical.height.lower,vector.physical.height.upper].map(x=>x==null?null:x+15),weightKg:vector.physical.weight.value==null?null:vector.physical.weight.value+7,weightRangeKg:[vector.physical.weight.lower,vector.physical.weight.upper].map(x=>x==null?null:x+7)},publication:false};
 }
