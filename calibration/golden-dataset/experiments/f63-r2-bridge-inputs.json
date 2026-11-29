@@ -1550,6 +1550,48 @@
       "GD-G132-01",
       "GD-G134-01"
     ],
-    "SYNTHETIC_TEST": []
+    "SYNTHETIC_TEST": [],
+    "identities": {
+      "GD-G116-01": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G116-01"
+      },
+      "GD-G123-01": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01"
+      },
+      "GD-G135-01": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01"
+      },
+      "GD-G132-01": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01"
+      },
+      "GD-G134-01": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01"
+      }
+    }
   }
 }
