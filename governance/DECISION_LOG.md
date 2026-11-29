@@ -383,3 +383,10 @@ Observacions: cap. Pla proposat blob 22901508eeddf15bceeea6065b71f95852d5575f, c
 - DEC-170 — A-R0-03 ADR, mapa de migració i deutes preservats: APPROVED.
 - DEC-171 — A-R0-04 Tancament R0 amb limitacions i autorització R1: APPROVED.
 Observacions: cap. 8 lliurables R0 i 42 pins originals confrontats amb arbre Git; 48 controls R0 registrats, no reexecució en tancament. R0 CLOSED_WITH_TRACKED_DEBT; R1 autoritzada. 24 deutes preservats; Node pendent; no F6.4 ni holdout ni publicació.
+
+## CCS · Reforma 2.0 · R1 — aprovació explícita 2026-11-29
+- DEC-172 — A-R1-01 Tres canals, autoritat i protecció de camps: APPROVED.
+- DEC-173 — A-R1-02 Nivells E0–E3, suficiència i intervals provisionals: APPROVED.
+- DEC-174 — A-R1-03 Temporalitat, físic i admissibilitat documental: APPROVED.
+- DEC-175 — A-R1-04 Contractes, proves, limitacions i autorització R2: APPROVED.
+Observacions: cap. 8 lliurables R1 i 42 pins originals verificats. R1 CLOSED_WITH_TRACKED_DEBT; R2 autoritzada. Contractes RC1 preservats amb aprovació per registre, amplades provisionals 20/8 subjectes a contrast; Node i adaptador E3 pendents. No F6.4 ni holdout ni publicació.
