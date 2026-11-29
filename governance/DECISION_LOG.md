@@ -397,3 +397,10 @@ Observacions: cap. 8 lliurables R1 i 42 pins originals verificats. R1 CLOSED_WIT
 - DEC-178 — A-R2-03 Cinc vectors experimentals, traçabilitat i limitacions: APPROVED.
 - DEC-179 — A-R2-04 Proves, tancament R2 i autorització R3: APPROVED.
 Observacions: cap. 9 lliurables R2 i 42 pins originals verificats. R2 CLOSED_WITH_TRACKED_DEBT; R3 autoritzada. Codificació manual, pressupostos candidats i Node pendent preservats. No F6.4 ni holdout ni publicació.
+
+## CCS · Reforma 2.0 · R3 — aprovació explícita 2026-11-29
+- DEC-180 — A-R3-01 Motor posicional operatiu, viabilitat física i polivalència: APPROVED.
+- DEC-181 — A-R3-02 Motor d'arquetips, mecanismes i rivals plausibles: APPROVED.
+- DEC-182 — A-R3-03 Cinc propostes provisionals i cas condicional Mølby: APPROVED.
+- DEC-183 — A-R3-04 Proves, limitacions i autorització R4: APPROVED.
+Observacions: cap. 8 lliurables R3 i 42 pins originals verificats. R3 CLOSED_WITH_TRACKED_DEBT; R4 autoritzada. Propostes provisionals, no aprovació individual canònica. Mølby condicional; Node i calibratge pendents. No F6.4 ni holdout ni publicació.

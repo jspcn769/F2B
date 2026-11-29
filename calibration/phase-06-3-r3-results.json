@@ -3,7 +3,7 @@
   "program": "F6.3-R CCS 2.0",
   "version": "2.0-RC1",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -704,23 +704,42 @@
     {
       "id": "A-R3-01",
       "title": "Motor posicional operatiu, viabilitat física i polivalència",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-180",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R3-02",
       "title": "Motor d'arquetips, mecanismes i rivals plausibles",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-181",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R3-03",
       "title": "Cinc propostes provisionals i cas condicional Mølby",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-182",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R3-04",
       "title": "Proves, limitacions i autorització R4",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-183",
+      "approvedAt": "2026-11-29"
     }
   ],
-  "next": "R4 after explicit ratification; generate complete provisional vectors for four eligible selected cases and separate conditional Mølby dossier where feasible; do not override exception."
+  "next": "R4 after explicit ratification; generate complete provisional vectors for four eligible selected cases and separate conditional Mølby dossier where feasible; do not override exception.",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      "DEC-180",
+      "DEC-181",
+      "DEC-182",
+      "DEC-183"
+    ],
+    "originalResultSHA": "303b9db4944232fa26afcaf334db30f8323f4afc",
+    "scope": "R3 provisional methods accepted; four provisional selections and Mølby conditional; no canonical approval. R4 authorized. Eight deliverables and 42 v1 pins verified."
+  }
 }

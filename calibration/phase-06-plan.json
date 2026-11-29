@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.3_R3_REVIEW_REQUIRED",
+  "execution": "F6.3_R4_IN_PROGRESS",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -143,7 +143,7 @@
         "DEC-167"
       ],
       "plan": "calibration/CCS_2_0_REFORM_PLAN.md",
-      "status": "R3_REVIEW_REQUIRED",
+      "status": "R4_IN_PROGRESS",
       "scalingPaused": true,
       "phases": [
         {
@@ -200,18 +200,25 @@
         },
         {
           "id": "R3",
-          "status": "REVIEW_REQUIRED",
+          "status": "CLOSED_WITH_TRACKED_DEBT",
           "results": "calibration/phase-06-3-r3-results.json",
           "resultSHA": "303b9db4944232fa26afcaf334db30f8323f4afc",
           "provisionalPositions": 4,
           "provisionalArchetypes": 4,
           "conditional": 1,
           "checksPassed": 40,
-          "staticPassed": 14
+          "staticPassed": 14,
+          "approvedBaselineSHA": "303b9db4944232fa26afcaf334db30f8323f4afc",
+          "decisions": [
+            "DEC-180",
+            "DEC-181",
+            "DEC-182",
+            "DEC-183"
+          ]
         },
         {
           "id": "R4",
-          "status": "NOT_STARTED"
+          "status": "IN_PROGRESS"
         },
         {
           "id": "R5",
@@ -230,7 +237,7 @@
           "status": "NOT_STARTED"
         }
       ],
-      "next": "R4 subject to explicit R3 ratification",
+      "next": "R4 authorized",
       "holdout": "QUARANTINED",
       "publication": false
     }
