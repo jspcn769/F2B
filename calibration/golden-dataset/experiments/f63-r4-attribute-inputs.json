@@ -923,24 +923,25 @@
           "fieldId": "S5",
           "fieldClass": "COMPLEMENTARY",
           "value": 82,
-          "lower": 70,
-          "upper": 94,
-          "supportTier": "E1",
+          "lower": 61,
+          "upper": 99,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Selective long delivery and occasional wrong final ball; shot choice only weakly inferred.",
-          "counterEvidence": "Evaluate chosen shot versus alternatives, not success alone.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-123-A"
-          ],
+          "rationale": "Passing choice does not establish shooting choice; moderate contextual assumption.",
+          "counterEvidence": "Evaluate chosen shot versus alternatives, not success alone.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G123-01-C-E1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-123-A"
+          ]
         },
         {
           "fieldId": "S6",
@@ -1143,24 +1144,25 @@
           "fieldId": "C2",
           "fieldClass": "COMPLEMENTARY",
           "value": 81,
-          "lower": 69,
-          "upper": 93,
-          "supportTier": "E1",
+          "lower": 61,
+          "upper": 99,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Adjustment before delivery; limited sustained active control evidence.",
-          "counterEvidence": "Active control under pressure, not foot-to-hand equivalence.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-123-C"
-          ],
+          "rationale": "Difficult initial reception supports C6, not sustained active handling; separate contextual estimate.",
+          "counterEvidence": "Active control under pressure, not foot-to-hand equivalence.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G123-01-C-E1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-123-C"
+          ]
         },
         {
           "fieldId": "C3",
@@ -1346,24 +1348,25 @@
           "fieldId": "D5",
           "fieldClass": "COMPLEMENTARY",
           "value": 76,
-          "lower": 64,
-          "upper": 88,
-          "supportTier": "E1",
+          "lower": 57,
+          "upper": 95,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Doubles and lane anticipation inferred, actual interceptions unobserved.",
-          "counterEvidence": "Anticipate passing lane, not steal count.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-123-C"
-          ],
+          "rationale": "Double-up demonstrates support, not specific passing-lane anticipation.",
+          "counterEvidence": "Anticipate passing lane, not steal count.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G123-01-C-E1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-123-C"
+          ]
         },
         {
           "fieldId": "D6",
@@ -1541,24 +1544,25 @@
           "fieldId": "A5",
           "fieldClass": "COMPLEMENTARY",
           "value": 81,
-          "lower": 69,
-          "upper": 93,
-          "supportTier": "E1",
+          "lower": 61,
+          "upper": 99,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Repeated flank work suggests load tolerance; no recovery test.",
-          "counterEvidence": "Sustained load/recovery, not mere minutes.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-123-C"
-          ],
+          "rationale": "Work-rate supports effort but no load/recovery observation; contextual tolerance assumption.",
+          "counterEvidence": "Sustained load/recovery, not mere minutes.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G123-01-C-E1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-123-C"
+          ]
         },
         {
           "fieldId": "A6",
@@ -2655,24 +2659,25 @@
           "fieldId": "F2",
           "fieldClass": "COMPLEMENTARY",
           "value": 72,
-          "lower": 60,
-          "upper": 84,
-          "supportTier": "E1",
+          "lower": 53,
+          "upper": 91,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Aerial timing in headed finishes partly supports coordination in movement, no dunk or running jump measurement.",
-          "counterEvidence": "Running elevation and reception coordination separate from static.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-134-A"
-          ],
+          "rationale": "Heading confirms aerial resolution but not running impulse and reception coordination; contextual estimate.",
+          "counterEvidence": "Running elevation and reception coordination separate from static.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G134-01-R2-1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-134-A"
+          ]
         },
         {
           "fieldId": "F3",
@@ -3070,24 +3075,25 @@
           "fieldId": "R1",
           "fieldClass": "COMPLEMENTARY",
           "value": 73,
-          "lower": 61,
-          "upper": 85,
-          "supportTier": "E1",
+          "lower": 54,
+          "upper": 92,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Headed finishes suggest partial aerial timing only; no missed-shot capture or boxing out.",
-          "counterEvidence": "Offensive second possession; aerial contest is partial support only.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-134-A"
-          ],
+          "rationale": "Aerial goals are not offensive recovery after missed shot; contextual estimate.",
+          "counterEvidence": "Offensive second possession; aerial contest is partial support only.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G134-01-R2-1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-134-A"
+          ]
         },
         {
           "fieldId": "R2",
@@ -3156,24 +3162,25 @@
           "fieldId": "A3",
           "fieldClass": "COMPLEMENTARY",
           "value": 76,
-          "lower": 64,
-          "upper": 88,
-          "supportTier": "E1",
+          "lower": 57,
+          "upper": 95,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Protects/links under opposition, qualitative stability not measured force.",
-          "counterEvidence": "Contact evidence, never mass proxy.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "GD-G134-01-R2-1"
-          ],
+          "rationale": "Back-to-opponent association does not establish production/resistance of force; contextual estimate.",
+          "counterEvidence": "Contact evidence, never mass proxy.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G134-01-R2-1"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "GD-G134-01-R2-1"
+          ]
         },
         {
           "fieldId": "A4",
@@ -3322,24 +3329,25 @@
           "fieldId": "S1",
           "fieldClass": "COMPLEMENTARY",
           "value": 78,
-          "lower": 66,
-          "upper": 90,
-          "supportTier": "E1",
+          "lower": 59,
+          "upper": 97,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Advanced possession and threat suggest short control, no close finish sample.",
-          "counterEvidence": "Separate close touch from driving and scoring volume.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-135-A"
-          ],
+          "rationale": "Long-range and advanced possession do not establish close touch; contextual estimate.",
+          "counterEvidence": "Separate close touch from driving and scoring volume.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G135-01-C-E2"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-135-A"
+          ]
         },
         {
           "fieldId": "S2",
@@ -3415,24 +3423,25 @@
           "fieldId": "S5",
           "fieldClass": "COMPLEMENTARY",
           "value": 82,
-          "lower": 70,
-          "upper": 94,
-          "supportTier": "E1",
+          "lower": 61,
+          "upper": 99,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Decision-making and distance selection, alternatives not quantified.",
-          "counterEvidence": "Evaluate chosen shot versus alternatives, not success alone.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-135-A"
-          ],
+          "rationale": "General decision praise is insufficient for shot choice; contextual estimate.",
+          "counterEvidence": "Evaluate chosen shot versus alternatives, not success alone.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G135-01-C-E2"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-135-A"
+          ]
         },
         {
           "fieldId": "S6",
@@ -3725,24 +3734,25 @@
           "fieldId": "C6",
           "fieldClass": "COMPLEMENTARY",
           "value": 79,
-          "lower": 67,
-          "upper": 91,
-          "supportTier": "E1",
+          "lower": 60,
+          "upper": 98,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Retention/receiving inferred; no specific hand technique.",
-          "counterEvidence": "Reception and preparation separate from dribble.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-135-A"
-          ],
+          "rationale": "Possession retention is not specific receiving technique; contextual estimate.",
+          "counterEvidence": "Reception and preparation separate from dribble.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G135-01-C-E2"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-135-A"
+          ]
         },
         {
           "fieldId": "D1",
@@ -4033,24 +4043,25 @@
           "fieldId": "A5",
           "fieldClass": "COMPLEMENTARY",
           "value": 83,
-          "lower": 71,
-          "upper": 95,
-          "supportTier": "E1",
+          "lower": 61,
+          "upper": 99,
+          "supportTier": "E0",
           "confidence": "LOW",
-          "rationale": "Returns and movement imply load tolerance; recovery unknown.",
-          "counterEvidence": "Sustained load/recovery, not mere minutes.; Source scope and transfer uncertainty retained.",
-          "evidenceIds": [
-            "R4-135-B"
-          ],
+          "rationale": "Effort and repeated returns are not a load/recovery assessment.",
+          "counterEvidence": "Sustained load/recovery, not mere minutes.; no construct-specific observation. Prior reference excluded as direct support.",
+          "evidenceIds": [],
           "dependencies": [
             "GD-G135-01-C-E2"
           ],
-          "inferenceType": "FUNCTIONAL_INFERENCE",
+          "inferenceType": "MODEL_ASSUMPTION",
           "sourceScope": "STAGE_CONTEXT",
           "temporalScope": "CURRENT_STAGE",
           "methodVersion": "R4-2.0-RC1",
           "status": "PROVISIONAL_ESTIMATE",
-          "adjudicator": "ChatGPT single expert evaluator, not independent"
+          "adjudicator": "ChatGPT single expert evaluator, not independent",
+          "reviewedFormerEvidenceIds": [
+            "R4-135-B"
+          ]
         },
         {
           "fieldId": "A6",
@@ -4998,5 +5009,9 @@
       "independence": "NOT_ESTABLISHED"
     }
   ],
-  "limitations": "Manual exact-point hypotheses; wide conditional bounds. Sources reused, no independence certified; R2/R3 frozen."
+  "limitations": "Manual exact-point hypotheses; wide conditional bounds. Sources reused, no independence certified; R2/R3 frozen.",
+  "constructReview": {
+    "downgradedToE0": 11,
+    "rule": "Do not credit reception as active handling, goal or aerial finish as rebound, effort as endurance or general decision as shot choice. Point retained as explicitly low-confidence contextual assumption, wider range."
+  }
 }

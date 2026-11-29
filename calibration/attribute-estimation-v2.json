@@ -1396,7 +1396,75 @@
       0.3333333333333333
     ],
     "status": "CANDIDATE",
-    "method": "Three individually proposed components; arithmetic mean half-up once for point and each bound; weakest support and confidence propagate; no independent evidence claimed; if any component unresolved M1 point null; no M1 direct proposal."
+    "method": "Three individually proposed components; arithmetic mean half-up once for point and each bound; weakest support and confidence propagate; no independent evidence claimed; if any component unresolved M1 point null; no M1 direct proposal.",
+    "componentAnchors": {
+      "adaptability": [
+        {
+          "value": 30,
+          "description": "Fails to adjust to changed responsibility despite opportunity"
+        },
+        {
+          "value": 70,
+          "description": "Adjusts to ordinary role changes"
+        },
+        {
+          "value": 80,
+          "description": "Maintains useful contribution across distinct role changes"
+        },
+        {
+          "value": 92,
+          "description": "Adapts effectively to difficult novel responsibilities"
+        },
+        {
+          "value": 97,
+          "description": "Exceptional adaptive performance across varied demanding roles"
+        }
+      ],
+      "adversityResponse": [
+        {
+          "value": 30,
+          "description": "Repeatedly fails to regain functional contribution after setbacks when opportunity exists"
+        },
+        {
+          "value": 70,
+          "description": "Returns to ordinary functional contribution after setbacks"
+        },
+        {
+          "value": 80,
+          "description": "Restores contribution under varied setbacks"
+        },
+        {
+          "value": 92,
+          "description": "Sustains or recovers functional contribution under demanding setbacks"
+        },
+        {
+          "value": 97,
+          "description": "Exceptional demonstrated recovery of functional contribution across diverse demanding setbacks"
+        }
+      ],
+      "observableCoordination": [
+        {
+          "value": 30,
+          "description": "Repeatedly miscoordinates collective responsibility when communication opportunity exists"
+        },
+        {
+          "value": 70,
+          "description": "Communicates and coordinates ordinary responsibilities"
+        },
+        {
+          "value": 80,
+          "description": "Coordinates complex shared duties across contexts"
+        },
+        {
+          "value": 92,
+          "description": "Explicitly coordinates difficult changing collective responsibilities"
+        },
+        {
+          "value": 97,
+          "description": "Exceptional observable communication and coordination across demanding contexts"
+        }
+      ]
+    }
   },
   "m2": {
     "id": "M2",
@@ -1431,8 +1499,8 @@
       "note": "Candidate governance guards, not calibrated confidence intervals; E0 range at least 20 integer points, E1 at least 8 unless protected exact value (outside proposal). Bounds near domain edge must widen inward. Do not silently clamp prohibited extremes. Ratify in R1; assess R4/R7."
     },
     "operationalWidth": {
-      "E0": 30,
-      "E1": 12,
+      "E0": 38,
+      "E1": 24,
       "E2": 8
     },
     "rule": "Widths used in pilot are deliberately wider than R1 minimums; not statistical intervals. E0 needs real stage-context dependency but not specific evidence; no E0 defining fields. E1 requires explicit relevant observation and transfer reasoning. E2 requires a field-specific documented contextual mechanism (not merely source quality); in this pilot all numerical cross-sport transfers use E1 or E0, not E2/E3.",
@@ -1442,6 +1510,7 @@
     "coherenceRule": "Flag large contrasts for expert review, never force equal values or cap by position. Separate F2/F3/A4, C1/C4/C5, C2/C3/A1, D3/D5, R1/R2, S6/A5/A6, D7/A6. No automatic penalties or bonuses.",
     "conditionalRule": "Mølby can have a complete conditional vector, never count as eligible complete or authorize OVR from unselected position. Excluded not converted.",
     "protection": "Read only; no canonical changes. Trusted authority E3 and source authentication R6. No direct global score.",
-    "confidence": "E0 LOW; E1 LOW or MEDIUM; E2 LOW or MEDIUM; E3 rejected in R4 without trusted adapter."
+    "confidence": "E0 LOW; E1 LOW or MEDIUM; E2 LOW or MEDIUM; E3 rejected in R4 without trusted adapter.",
+    "operationalWidthNote": "Pilot default widths only; normative R1 minimums remain 20/8; no empirical coverage interpretation."
   }
 }
