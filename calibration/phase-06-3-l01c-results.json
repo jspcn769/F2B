@@ -136,17 +136,35 @@
     {
       "id": "A63C-01",
       "title": "Esquema mestre i suficiència per camp",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-161",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A63C-02",
       "title": "Política física i temporal: decidir adequació de rosters/perfils",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-162",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A63C-03",
       "title": "Cobertura, limitacions i protocol d'escala",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-163",
+      "approvedAt": "2026-11-29"
     }
-  ]
+  ],
+  "methodStatus": "APPROVED_WITH_TRACKED_LIMITATIONS",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      "DEC-161",
+      "DEC-162",
+      "DEC-163"
+    ],
+    "scope": "Model documental aprovat; 19 restants autoritzats; no F6.4 ni ratificació individual",
+    "observations": "Sol·licita conversió total dels cinc jugadors i pregunta si el sistema està preparat.",
+    "originalResultSHA": "0df27555de43a39ae1566b0e9bf76bb01414bcb4"
+  }
 }
