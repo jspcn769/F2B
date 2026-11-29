@@ -1,0 +1,3259 @@
+{
+  "phase": "6.3",
+  "lot": "E01",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED_EXPERIMENT_EXECUTED",
+  "runner": "V8 module adaptation: actual retrieved engine functions, import/export adaptation only; native Node loader not executed",
+  "sourcePinsManifest": "6662fb3dc3b85482c10bebb842b4640222547caa",
+  "runtimePins": [
+    {
+      "path": "calibration/position-scoring.json",
+      "expected": "fc3152198a7ebcd9e14fa360889a45196269f164",
+      "actual": "fc3152198a7ebcd9e14fa360889a45196269f164",
+      "pass": true
+    },
+    {
+      "path": "calibration/physical-matrix.json",
+      "expected": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+      "actual": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+      "pass": true
+    },
+    {
+      "path": "calibration/position-assignment-contract.json",
+      "expected": "959014901e33941efd2fac87350b0f27d922a385",
+      "actual": "959014901e33941efd2fac87350b0f27d922a385",
+      "pass": true
+    },
+    {
+      "path": "calibration/reference-policy.json",
+      "expected": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "actual": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-02-6b-user-labels.json",
+      "expected": "79d222452d97d49cc62781628a5494d51c31788b",
+      "actual": "79d222452d97d49cc62781628a5494d51c31788b",
+      "pass": true
+    },
+    {
+      "path": "calibration/position-versatility.json",
+      "expected": "35b863e3a6ed63ec4dfaf1249423599ee657dc36",
+      "actual": "35b863e3a6ed63ec4dfaf1249423599ee657dc36",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-02-validation-debt.json",
+      "expected": "30eb249864c9e1b2c11a9268009d5d84d02b7544",
+      "actual": "30eb249864c9e1b2c11a9268009d5d84d02b7544",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-6-config.json",
+      "expected": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+      "actual": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-4-comparison.json",
+      "expected": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+      "actual": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-6-config.json",
+      "expected": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+      "actual": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-05-3-weights.json",
+      "expected": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+      "actual": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-03-5-fit.json",
+      "expected": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "actual": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-05-4-config.json",
+      "expected": "526b1a778cb44368e01be082a24a2e73185a0952",
+      "actual": "526b1a778cb44368e01be082a24a2e73185a0952",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-05-5-config.json",
+      "expected": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+      "actual": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-05-1-inventory.json",
+      "expected": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+      "actual": "c087041a93ad3a5531d0d0560a81fdb17996f19a",
+      "pass": true
+    },
+    {
+      "path": "calibration/phase-04-validation-debt.json",
+      "expected": "25e63058d61736811d9649267e94b4ae41df5979",
+      "actual": "25e63058d61736811d9649267e94b4ae41df5979",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/position-assignment.mjs",
+      "expected": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "actual": "8d3e7cb480cfd0b4134e33a99303abdf53987151",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/position-scoring.mjs",
+      "expected": "4ebe3687d291e3369a02f241c2517097ea3beb41",
+      "actual": "4ebe3687d291e3369a02f241c2517097ea3beb41",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/archetype-assignment.mjs",
+      "expected": "189983e6ecf4006800f69d245e3a983a99715ea2",
+      "actual": "189983e6ecf4006800f69d245e3a983a99715ea2",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/position-versatility.mjs",
+      "expected": "5e6f99e27d3abef07475d69ccefc2aa564a2d089",
+      "actual": "5e6f99e27d3abef07475d69ccefc2aa564a2d089",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/evidence-priorities.mjs",
+      "expected": "ff1070ffdceba2137c80d6965ad3a398e91400ad",
+      "actual": "ff1070ffdceba2137c80d6965ad3a398e91400ad",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/attribute-assignment-1.0.1.mjs",
+      "expected": "27302e45c1b8208904fa884471c60cd4343f214f",
+      "actual": "27302e45c1b8208904fa884471c60cd4343f214f",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/ovr-assignment.mjs",
+      "expected": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+      "actual": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+      "pass": true
+    },
+    {
+      "path": "calibration/prototype/pot-assignment.mjs",
+      "expected": "1bf95fb1079a70bd3a48065f11550f774f4b7c26",
+      "actual": "1bf95fb1079a70bd3a48065f11550f774f4b7c26",
+      "pass": true
+    }
+  ],
+  "otherPins": {
+    "calibration/prototype/ccs-conversion.mjs": "6766a365d5ca7ff188f38600804f062664780eab",
+    "calibration/golden-dataset/sources/f63-l01c.jsonl": "4ef5ff29dfd2bd71a76c22b6a154d049008b990b",
+    "calibration/golden-dataset/dossiers/f63-l01d-pilot-master.jsonl": "d290eab96cc347f6452359206e658caa9a3a7eed",
+    "calibration/prototype/ccs-authority.mjs": "bffc7b2bc524d436f428b35ecd7a2ec34d3a34bb",
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/prototype/ccs-load.mjs": "f2f0c765baac7f6717bb24f1a2a5c707848b2090",
+    "calibration/phase-05-7-consolidation.json": "539cc063036d532ce479d5c4f0a31074e89b984b",
+    "calibration/functional-matrix.json": "913d8d6345e88ea82bd0d0832ed7d6f34d532571"
+  },
+  "stats": {
+    "realRuns": 5,
+    "conditionalAndSensitivityRuns": 3,
+    "repeatRuns": 5,
+    "pinnedConsumed": 24,
+    "pinsMatchCurrent": 24,
+    "positionEvidence": 10,
+    "positionAssessments": 9,
+    "attributeEvidence": 11,
+    "anchorEvidence": 2,
+    "primaryRecommendations": 0,
+    "pointAttributes": 0,
+    "informativeIntervals": 1,
+    "archetypes": 0,
+    "ovrPoints": 0,
+    "potPoints": 0,
+    "checks": 42,
+    "passed": 42
+  },
+  "checks": [
+    {
+      "id": "GD-G116-01:no_publication",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:no_motor_error",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:no_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:no_unjustified_point",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:reproducible",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:no_mutation",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01:M2_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:no_publication",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:no_motor_error",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:no_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:no_unjustified_point",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:reproducible",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:no_mutation",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01:M2_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:no_publication",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:no_motor_error",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:no_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:no_unjustified_point",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:reproducible",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:no_mutation",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01:M2_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:no_publication",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:no_motor_error",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:no_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:no_unjustified_point",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:reproducible",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:no_mutation",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01:M2_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:no_publication",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:no_motor_error",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:no_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:no_unjustified_point",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:reproducible",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:no_mutation",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01:M2_alias",
+      "pass": true
+    },
+    {
+      "id": "exact_five_development",
+      "pass": true
+    },
+    {
+      "id": "no_synthetic_inputs",
+      "pass": true
+    }
+  ],
+  "summaries": [
+    {
+      "dossierId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "season": "1985/86",
+      "team": "Liverpool",
+      "eligibility": "REVIEW_REQUIRED",
+      "eligibilityRationale": "Some sweeper appearances reported in 1985/86; role proportions unresolved. Conditional midfield eligibility tested separately.",
+      "physical": {
+        "heightRealCm": 185,
+        "weightRealKg": 92.06,
+        "heightF2BCm": 200,
+        "weightF2BKg": 99.06,
+        "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+      },
+      "expertHypotheses": {
+        "positions": [
+          "BA",
+          "AP"
+        ],
+        "routes": [
+          "BA-ORG",
+          "AP-CON"
+        ],
+        "archetypes": [
+          {
+            "id": "BA-02",
+            "mechanism": "creació directa per passada"
+          },
+          {
+            "id": "AP-04",
+            "mechanism": "organització des de pal alt"
+          }
+        ],
+        "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+        "focusAttributes": [
+          "C1",
+          "C4",
+          "C5",
+          "S4"
+        ],
+        "status": "RESEARCH_HYPOTHESIS_NOT_LABEL"
+      },
+      "positionEvidence": 0,
+      "positionAssessments": 0,
+      "attributeEvidence": 1,
+      "anchorEvidence": 0,
+      "primary": null,
+      "exploratory": null,
+      "expertState": "BLOCKED_PROPOSAL",
+      "expertReasons": [
+        "ELIGIBILITY_UNRESOLVED"
+      ],
+      "computationalState": "REVIEW_REQUIRED",
+      "diagnostic": [
+        {
+          "position": "AL",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AL-CRE"
+        },
+        {
+          "position": "AP",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AP-ANO"
+        },
+        {
+          "position": "P",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "P-ASS"
+        },
+        {
+          "position": "ES",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "ES-CRE"
+        },
+        {
+          "position": "BA",
+          "grade": "E",
+          "lower": 0,
+          "upper": 93,
+          "leadingRoute": "BA-DEF"
+        }
+      ],
+      "positionReasons": [
+        "ELIGIBILITY_UNKNOWN",
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "archetype": null,
+      "archetypeReasons": [],
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "attributeFields": {
+        "S1": {
+          "name": "Tir de prop",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S2": {
+          "name": "Tir de mitja distància",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S3": {
+          "name": "Tir de tres",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S4": {
+          "name": "Tir lliure",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S5": {
+          "name": "Selecció de tir",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S6": {
+          "name": "Regularitat ofensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F1": {
+          "name": "Safata en penetració",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F2": {
+          "name": "Esmaixada en cursa",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F3": {
+          "name": "Esmaixada en estàtic",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F4": {
+          "name": "Control al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F5": {
+          "name": "Ganxo al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F6": {
+          "name": "Tir en suspensió enrere al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F7": {
+          "name": "Forçar faltes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C1": {
+          "name": "Precisió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C2": {
+          "name": "Maneig de pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C3": {
+          "name": "Velocitat amb pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C4": {
+          "name": "Criteri de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C5": {
+          "name": "Visió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C6": {
+          "name": "Mans",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D1": {
+          "name": "Defensa interior",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D2": {
+          "name": "Defensa perimetral",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D3": {
+          "name": "Robatori",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D4": {
+          "name": "Tap",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D5": {
+          "name": "Lectura de línies de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D6": {
+          "name": "Lectura de les ajudes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D7": {
+          "name": "Regularitat defensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R1": {
+          "name": "Rebot ofensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R2": {
+          "name": "Rebot defensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A1": {
+          "name": "Velocitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A2": {
+          "name": "Agilitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A3": {
+          "name": "Força",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A4": {
+          "name": "Salt vertical",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A5": {
+          "name": "Resistència",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A6": {
+          "name": "Esforç",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M1": {
+          "name": "Intangibles",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": 0,
+            "upper": 99,
+            "confidence": "UNKNOWN",
+            "pointCoverage": 0,
+            "intervalCoverage": 0,
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M2": {
+          "name": "Potencial (àlies POT)",
+          "result": {
+            "status": "NOT_REACHED",
+            "value": null
+          }
+        }
+      },
+      "attributePointCount": 0,
+      "informativeAttributeIntervals": [],
+      "issues": [
+        "ELIGIBILITY_UNRESOLVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "excludedFromCoding": [
+        "FA Cup final detailed archives E01-116-S02/S03 have no explicit publication date; exclude from dated inputs.",
+        "Mixed midfield/sweeper role unresolved."
+      ],
+      "sensitivity": [
+        {
+          "variant": "CONDITIONAL_MIDFIELD_ELIGIBILITY_NOT_ADJUDICATED",
+          "physical": {
+            "heightRealCm": 185,
+            "weightRealKg": 92.06,
+            "heightF2BCm": 200,
+            "weightF2BKg": 99.06,
+            "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+          },
+          "status": "REVIEW_REQUIRED",
+          "position": "REVIEW_REQUIRED",
+          "expert": "INCOMPLETE_PROPOSAL",
+          "attributeCount": 35,
+          "ovr": null,
+          "pot": null,
+          "issues": [
+            "ovr:POSITION_UNRESOLVED"
+          ]
+        },
+        {
+          "variant": "ALTERNATIVE_REPORTED_HEIGHT_CONDITIONAL",
+          "physical": {
+            "heightRealCm": 188,
+            "weightRealKg": 92.06,
+            "heightF2BCm": 203,
+            "weightF2BKg": 99.06,
+            "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+          },
+          "status": "REVIEW_REQUIRED",
+          "position": "REVIEW_REQUIRED",
+          "expert": "INCOMPLETE_PROPOSAL",
+          "attributeCount": 35,
+          "ovr": null,
+          "pot": null,
+          "issues": [
+            "ovr:POSITION_UNRESOLVED"
+          ]
+        }
+      ]
+    },
+    {
+      "dossierId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "eligibility": "ELIGIBLE",
+      "eligibilityRationale": "Midfield/right-wing function documented; single-evaluator provisional judgment.",
+      "physical": {
+        "heightRealCm": 183,
+        "weightRealKg": 73.94,
+        "heightF2BCm": 198,
+        "weightF2BKg": 80.94,
+        "source": "F63-L01C-123-S1/S2; corroborated adult height; undated profile weight"
+      },
+      "expertHypotheses": {
+        "positions": [
+          "AL",
+          "ES"
+        ],
+        "routes": [
+          "AL-CRE",
+          "ES-EXE"
+        ],
+        "archetypes": [
+          {
+            "id": "AL-08",
+            "mechanism": "creació exterior des de l'ala"
+          },
+          {
+            "id": "ES-05",
+            "mechanism": "resolució immediata de recepció"
+          }
+        ],
+        "rationale": "Wide creation documented; not automatically shooting or lead-ball handling. Revises previous ES/BA research hypothesis.",
+        "focusAttributes": [
+          "C1",
+          "C4",
+          "C5",
+          "S3",
+          "S4"
+        ],
+        "status": "RESEARCH_HYPOTHESIS_NOT_LABEL"
+      },
+      "positionEvidence": 3,
+      "positionAssessments": 2,
+      "attributeEvidence": 4,
+      "anchorEvidence": 2,
+      "primary": null,
+      "exploratory": null,
+      "expertState": "INCOMPLETE_PROPOSAL",
+      "expertReasons": [
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AL",
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:ES",
+        "EXPERT_SUSTAINABILITY_UNRESOLVED:ES"
+      ],
+      "computationalState": "REVIEW_REQUIRED",
+      "diagnostic": [
+        {
+          "position": "AL",
+          "grade": "N",
+          "lower": 15,
+          "upper": 100,
+          "leadingRoute": "AL-CRE"
+        },
+        {
+          "position": "AP",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AP-ANO"
+        },
+        {
+          "position": "ES",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "ES-CRE"
+        },
+        {
+          "position": "P",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "P-ASS"
+        },
+        {
+          "position": "BA",
+          "grade": "E",
+          "lower": 0,
+          "upper": 93,
+          "leadingRoute": "BA-DEF"
+        }
+      ],
+      "positionReasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "archetype": null,
+      "archetypeReasons": [
+        "POSITION_GATE"
+      ],
+      "ovr": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      },
+      "pot": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 0,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "CURRENT_OVR_UNRESOLVED"
+        ]
+      },
+      "m2": {
+        "status": "DERIVED_READ_ONLY_ALIAS",
+        "value": null,
+        "source": "POT",
+        "writable": false
+      },
+      "attributeFields": {
+        "S1": {
+          "name": "Tir de prop",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S2": {
+          "name": "Tir de mitja distància",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S3": {
+          "name": "Tir de tres",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S4": {
+          "name": "Tir lliure",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S5": {
+          "name": "Selecció de tir",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S6": {
+          "name": "Regularitat ofensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F1": {
+          "name": "Safata en penetració",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F2": {
+          "name": "Esmaixada en cursa",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F3": {
+          "name": "Esmaixada en estàtic",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F4": {
+          "name": "Control al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F5": {
+          "name": "Ganxo al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F6": {
+          "name": "Tir en suspensió enrere al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F7": {
+          "name": "Forçar faltes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C1": {
+          "name": "Precisió de passada",
+          "result": {
+            "status": "REVIEW_REQUIRED",
+            "value": null,
+            "lower": 70,
+            "upper": 99,
+            "confidence": "MEDIUM",
+            "reasons": [
+              "INTERVAL_ONLY"
+            ],
+            "extremeAuthorized": false,
+            "evidenceIds": [
+              "E01:GD-G123-01:E1:A",
+              "E01:GD-G123-01:E2:A"
+            ]
+          }
+        },
+        "C2": {
+          "name": "Maneig de pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C3": {
+          "name": "Velocitat amb pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C4": {
+          "name": "Criteri de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C5": {
+          "name": "Visió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C6": {
+          "name": "Mans",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D1": {
+          "name": "Defensa interior",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D2": {
+          "name": "Defensa perimetral",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D3": {
+          "name": "Robatori",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D4": {
+          "name": "Tap",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D5": {
+          "name": "Lectura de línies de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D6": {
+          "name": "Lectura de les ajudes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D7": {
+          "name": "Regularitat defensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R1": {
+          "name": "Rebot ofensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R2": {
+          "name": "Rebot defensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A1": {
+          "name": "Velocitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A2": {
+          "name": "Agilitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A3": {
+          "name": "Força",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A4": {
+          "name": "Salt vertical",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A5": {
+          "name": "Resistència",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A6": {
+          "name": "Esforç",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M1": {
+          "name": "Intangibles",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": 0,
+            "upper": 99,
+            "confidence": "UNKNOWN",
+            "pointCoverage": 0,
+            "intervalCoverage": 0,
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M2": {
+          "name": "Potencial (àlies POT)",
+          "result": {
+            "status": "DERIVED_READ_ONLY_ALIAS",
+            "value": null,
+            "source": "POT",
+            "writable": false
+          }
+        }
+      },
+      "attributePointCount": 0,
+      "informativeAttributeIntervals": [
+        {
+          "id": "C1",
+          "lower": 70,
+          "upper": 99,
+          "status": "REVIEW_REQUIRED"
+        }
+      ],
+      "issues": [
+        "ovr:POSITION_UNRESOLVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "excludedFromCoding": [
+        "Crosses and long shots do not certify S3 or S4.",
+        "No full-season receiving/defensive sample."
+      ],
+      "sensitivity": []
+    },
+    {
+      "dossierId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "eligibility": "ELIGIBLE",
+      "eligibilityRationale": "AM and central midfield in two stage matches; provisional judgment.",
+      "physical": {
+        "heightRealCm": 184,
+        "weightRealKg": 77,
+        "heightF2BCm": 199,
+        "weightF2BKg": 84,
+        "source": "F63-L01C-135-S1 dated roster 2024-03-10; not measured on date"
+      },
+      "expertHypotheses": {
+        "positions": [
+          "AP",
+          "AL"
+        ],
+        "routes": [
+          "AP-DEF",
+          "AL-DEF"
+        ],
+        "archetypes": [
+          {
+            "id": "AP-13",
+            "mechanism": "correcció de desajustos defensius"
+          },
+          {
+            "id": "AL-11",
+            "mechanism": "aportació de dos sentits"
+          }
+        ],
+        "rationale": "Shared central cover and lateral support; roles not transferable without context.",
+        "focusAttributes": [
+          "D5",
+          "D6",
+          "D7",
+          "M1"
+        ],
+        "status": "RESEARCH_HYPOTHESIS_NOT_LABEL"
+      },
+      "positionEvidence": 3,
+      "positionAssessments": 3,
+      "attributeEvidence": 2,
+      "anchorEvidence": 0,
+      "primary": null,
+      "exploratory": null,
+      "expertState": "INCOMPLETE_PROPOSAL",
+      "expertReasons": [
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AP",
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AL",
+        "EXPERT_SUSTAINABILITY_UNRESOLVED:AL"
+      ],
+      "computationalState": "REVIEW_REQUIRED",
+      "diagnostic": [
+        {
+          "position": "AL",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AL-CRE"
+        },
+        {
+          "position": "AP",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AP-ANO"
+        },
+        {
+          "position": "ES",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "ES-CRE"
+        },
+        {
+          "position": "P",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "P-ASS"
+        },
+        {
+          "position": "BA",
+          "grade": "E",
+          "lower": 0,
+          "upper": 93,
+          "leadingRoute": "BA-DEF"
+        }
+      ],
+      "positionReasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "archetype": null,
+      "archetypeReasons": [
+        "POSITION_GATE"
+      ],
+      "ovr": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      },
+      "pot": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 0,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "CURRENT_OVR_UNRESOLVED"
+        ]
+      },
+      "m2": {
+        "status": "DERIVED_READ_ONLY_ALIAS",
+        "value": null,
+        "source": "POT",
+        "writable": false
+      },
+      "attributeFields": {
+        "S1": {
+          "name": "Tir de prop",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S2": {
+          "name": "Tir de mitja distància",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S3": {
+          "name": "Tir de tres",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S4": {
+          "name": "Tir lliure",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S5": {
+          "name": "Selecció de tir",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S6": {
+          "name": "Regularitat ofensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F1": {
+          "name": "Safata en penetració",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F2": {
+          "name": "Esmaixada en cursa",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F3": {
+          "name": "Esmaixada en estàtic",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F4": {
+          "name": "Control al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F5": {
+          "name": "Ganxo al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F6": {
+          "name": "Tir en suspensió enrere al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F7": {
+          "name": "Forçar faltes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C1": {
+          "name": "Precisió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C2": {
+          "name": "Maneig de pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C3": {
+          "name": "Velocitat amb pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C4": {
+          "name": "Criteri de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C5": {
+          "name": "Visió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C6": {
+          "name": "Mans",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D1": {
+          "name": "Defensa interior",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D2": {
+          "name": "Defensa perimetral",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D3": {
+          "name": "Robatori",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D4": {
+          "name": "Tap",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D5": {
+          "name": "Lectura de línies de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D6": {
+          "name": "Lectura de les ajudes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D7": {
+          "name": "Regularitat defensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R1": {
+          "name": "Rebot ofensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R2": {
+          "name": "Rebot defensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A1": {
+          "name": "Velocitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A2": {
+          "name": "Agilitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A3": {
+          "name": "Força",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A4": {
+          "name": "Salt vertical",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A5": {
+          "name": "Resistència",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A6": {
+          "name": "Esforç",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M1": {
+          "name": "Intangibles",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": 0,
+            "upper": 99,
+            "confidence": "UNKNOWN",
+            "pointCoverage": 0,
+            "intervalCoverage": 0,
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M2": {
+          "name": "Potencial (àlies POT)",
+          "result": {
+            "status": "DERIVED_READ_ONLY_ALIAS",
+            "value": null,
+            "source": "POT",
+            "writable": false
+          }
+        }
+      },
+      "attributePointCount": 0,
+      "informativeAttributeIntervals": [],
+      "issues": [
+        "ovr:POSITION_UNRESOLVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "excludedFromCoding": [
+        "Distinct UEFA observers and episodes, same institution; not independent labels.",
+        "No season role distribution, shot opportunities or physical capacities."
+      ],
+      "sensitivity": []
+    },
+    {
+      "dossierId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "eligibility": "ELIGIBLE",
+      "eligibilityRationale": "FW/AM in stage tactical analysis; provisional judgment.",
+      "physical": {
+        "heightRealCm": 190,
+        "weightRealKg": 79,
+        "heightF2BCm": 205,
+        "weightF2BKg": 86,
+        "source": "F63-L01C-132-S1 season roster, measurement date unknown"
+      },
+      "expertHypotheses": {
+        "positions": [
+          "AL",
+          "AP"
+        ],
+        "routes": [
+          "AL-CRE",
+          "AP-CON"
+        ],
+        "archetypes": [
+          {
+            "id": "AL-08",
+            "mechanism": "creació exterior des de l'ala"
+          },
+          {
+            "id": "AP-04",
+            "mechanism": "organització des de pal alt"
+          }
+        ],
+        "rationale": "Hybrid creator between lines/right flank; contact and central support sustainability unresolved.",
+        "focusAttributes": [
+          "C1",
+          "C2",
+          "C4",
+          "C5",
+          "S1",
+          "F7"
+        ],
+        "status": "RESEARCH_HYPOTHESIS_NOT_LABEL"
+      },
+      "positionEvidence": 1,
+      "positionAssessments": 1,
+      "attributeEvidence": 2,
+      "anchorEvidence": 0,
+      "primary": null,
+      "exploratory": null,
+      "expertState": "INCOMPLETE_PROPOSAL",
+      "expertReasons": [
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AL",
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AP",
+        "EXPERT_SUSTAINABILITY_UNRESOLVED:AP"
+      ],
+      "computationalState": "REVIEW_REQUIRED",
+      "diagnostic": [
+        {
+          "position": "AP",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "AP-ANO"
+        },
+        {
+          "position": "P",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "P-ASS"
+        },
+        {
+          "position": "AL",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "AL-CRE"
+        },
+        {
+          "position": "ES",
+          "grade": "E",
+          "lower": 0,
+          "upper": 93,
+          "leadingRoute": "ES-CRE"
+        },
+        {
+          "position": "BA",
+          "grade": "R",
+          "lower": 0,
+          "upper": 88,
+          "leadingRoute": "BA-DEF"
+        }
+      ],
+      "positionReasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "archetype": null,
+      "archetypeReasons": [
+        "POSITION_GATE"
+      ],
+      "ovr": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      },
+      "pot": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 0,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "CURRENT_OVR_UNRESOLVED"
+        ]
+      },
+      "m2": {
+        "status": "DERIVED_READ_ONLY_ALIAS",
+        "value": null,
+        "source": "POT",
+        "writable": false
+      },
+      "attributeFields": {
+        "S1": {
+          "name": "Tir de prop",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S2": {
+          "name": "Tir de mitja distància",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S3": {
+          "name": "Tir de tres",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S4": {
+          "name": "Tir lliure",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S5": {
+          "name": "Selecció de tir",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S6": {
+          "name": "Regularitat ofensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F1": {
+          "name": "Safata en penetració",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F2": {
+          "name": "Esmaixada en cursa",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F3": {
+          "name": "Esmaixada en estàtic",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F4": {
+          "name": "Control al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F5": {
+          "name": "Ganxo al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F6": {
+          "name": "Tir en suspensió enrere al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F7": {
+          "name": "Forçar faltes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C1": {
+          "name": "Precisió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C2": {
+          "name": "Maneig de pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C3": {
+          "name": "Velocitat amb pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C4": {
+          "name": "Criteri de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C5": {
+          "name": "Visió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C6": {
+          "name": "Mans",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D1": {
+          "name": "Defensa interior",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D2": {
+          "name": "Defensa perimetral",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D3": {
+          "name": "Robatori",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D4": {
+          "name": "Tap",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D5": {
+          "name": "Lectura de línies de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D6": {
+          "name": "Lectura de les ajudes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D7": {
+          "name": "Regularitat defensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R1": {
+          "name": "Rebot ofensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R2": {
+          "name": "Rebot defensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A1": {
+          "name": "Velocitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A2": {
+          "name": "Agilitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A3": {
+          "name": "Força",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A4": {
+          "name": "Salt vertical",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A5": {
+          "name": "Resistència",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A6": {
+          "name": "Esforç",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M1": {
+          "name": "Intangibles",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": 0,
+            "upper": 99,
+            "confidence": "UNKNOWN",
+            "pointCoverage": 0,
+            "intervalCoverage": 0,
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M2": {
+          "name": "Potencial (àlies POT)",
+          "result": {
+            "status": "DERIVED_READ_ONLY_ALIAS",
+            "value": null,
+            "source": "POT",
+            "writable": false
+          }
+        }
+      },
+      "attributePointCount": 0,
+      "informativeAttributeIntervals": [],
+      "issues": [
+        "ovr:POSITION_UNRESOLVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "excludedFromCoding": [
+        "TFA report 06/04 describes sustained connecting/creation but examples lack exact match date; non-scoring context.",
+        "UEFA match selected for extreme outcome."
+      ],
+      "sensitivity": []
+    },
+    {
+      "dossierId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "eligibility": "ELIGIBLE",
+      "eligibilityRationale": "CF at Wolfsburg documented; provisional judgment.",
+      "physical": {
+        "heightRealCm": 197,
+        "weightRealKg": 82,
+        "heightF2BCm": 212,
+        "weightF2BKg": 89,
+        "source": "F63-L01C-134-S2 season roster; 83 kg alternative S6 excerpt"
+      },
+      "expertHypotheses": {
+        "positions": [
+          "P",
+          "AP"
+        ],
+        "routes": [
+          "P-ASS",
+          "AP-CON"
+        ],
+        "archetypes": [
+          {
+            "id": "P-05",
+            "mechanism": "organització interior com a cinc"
+          },
+          {
+            "id": "AP-11",
+            "mechanism": "connexió mitjançant contacte"
+          }
+        ],
+        "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+        "focusAttributes": [
+          "S1",
+          "F4",
+          "C1",
+          "R1",
+          "D1",
+          "A3"
+        ],
+        "status": "RESEARCH_HYPOTHESIS_NOT_LABEL"
+      },
+      "positionEvidence": 3,
+      "positionAssessments": 3,
+      "attributeEvidence": 2,
+      "anchorEvidence": 0,
+      "primary": null,
+      "exploratory": null,
+      "expertState": "INCOMPLETE_PROPOSAL",
+      "expertReasons": [
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:P",
+        "EXPERT_CORE_OR_INDEPENDENCE_MISSING:AP",
+        "EXPERT_SUSTAINABILITY_UNRESOLVED:AP"
+      ],
+      "computationalState": "REVIEW_REQUIRED",
+      "diagnostic": [
+        {
+          "position": "P",
+          "grade": "N",
+          "lower": 0,
+          "upper": 100,
+          "leadingRoute": "P-DEF"
+        },
+        {
+          "position": "AP",
+          "grade": "V",
+          "lower": 0,
+          "upper": 97,
+          "leadingRoute": "AP-ANO"
+        },
+        {
+          "position": "AL",
+          "grade": "R",
+          "lower": 0,
+          "upper": 88,
+          "leadingRoute": "AL-CRE"
+        },
+        {
+          "position": "BA",
+          "grade": "R",
+          "lower": 0,
+          "upper": 88,
+          "leadingRoute": "BA-DEF"
+        },
+        {
+          "position": "ES",
+          "grade": "R",
+          "lower": 0,
+          "upper": 88,
+          "leadingRoute": "ES-CRE"
+        }
+      ],
+      "positionReasons": [
+        "INSUFFICIENT_LOWER_BOUND",
+        "AMBIGUOUS_MARGIN"
+      ],
+      "archetype": null,
+      "archetypeReasons": [
+        "POSITION_GATE"
+      ],
+      "ovr": {
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "status": "REVIEW_REQUIRED",
+        "confidence": "UNKNOWN",
+        "reasons": []
+      },
+      "pot": {
+        "status": "REVIEW_REQUIRED",
+        "value": null,
+        "lower": 0,
+        "upper": 96,
+        "confidence": "UNKNOWN",
+        "reasons": [
+          "CURRENT_OVR_UNRESOLVED"
+        ]
+      },
+      "m2": {
+        "status": "DERIVED_READ_ONLY_ALIAS",
+        "value": null,
+        "source": "POT",
+        "writable": false
+      },
+      "attributeFields": {
+        "S1": {
+          "name": "Tir de prop",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S2": {
+          "name": "Tir de mitja distància",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S3": {
+          "name": "Tir de tres",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S4": {
+          "name": "Tir lliure",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S5": {
+          "name": "Selecció de tir",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "S6": {
+          "name": "Regularitat ofensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F1": {
+          "name": "Safata en penetració",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F2": {
+          "name": "Esmaixada en cursa",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F3": {
+          "name": "Esmaixada en estàtic",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F4": {
+          "name": "Control al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F5": {
+          "name": "Ganxo al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F6": {
+          "name": "Tir en suspensió enrere al pal baix",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "F7": {
+          "name": "Forçar faltes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C1": {
+          "name": "Precisió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C2": {
+          "name": "Maneig de pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C3": {
+          "name": "Velocitat amb pilota",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C4": {
+          "name": "Criteri de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C5": {
+          "name": "Visió de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "C6": {
+          "name": "Mans",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D1": {
+          "name": "Defensa interior",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D2": {
+          "name": "Defensa perimetral",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D3": {
+          "name": "Robatori",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D4": {
+          "name": "Tap",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D5": {
+          "name": "Lectura de línies de passada",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D6": {
+          "name": "Lectura de les ajudes",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "D7": {
+          "name": "Regularitat defensiva",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R1": {
+          "name": "Rebot ofensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "R2": {
+          "name": "Rebot defensiu",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A1": {
+          "name": "Velocitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A2": {
+          "name": "Agilitat",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A3": {
+          "name": "Força",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A4": {
+          "name": "Salt vertical",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A5": {
+          "name": "Resistència",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "A6": {
+          "name": "Esforç",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": null,
+            "upper": null,
+            "confidence": "UNKNOWN",
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M1": {
+          "name": "Intangibles",
+          "result": {
+            "status": "UNKNOWN",
+            "value": null,
+            "lower": 0,
+            "upper": 99,
+            "confidence": "UNKNOWN",
+            "pointCoverage": 0,
+            "intervalCoverage": 0,
+            "reasons": [],
+            "evidenceIds": []
+          }
+        },
+        "M2": {
+          "name": "Potencial (àlies POT)",
+          "result": {
+            "status": "DERIVED_READ_ONLY_ALIAS",
+            "value": null,
+            "source": "POT",
+            "writable": false
+          }
+        }
+      },
+      "attributePointCount": 0,
+      "informativeAttributeIntervals": [],
+      "issues": [
+        "ovr:POSITION_UNRESOLVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "excludedFromCoding": [
+        "Opta 20 goals and five headers, but aggregate/undated and mixed-window counts cannot serve dated event.",
+        "No proof of rebounding, blocks or interior defense."
+      ],
+      "sensitivity": [
+        {
+          "variant": "ALTERNATIVE_REPORTED_WEIGHT",
+          "physical": {
+            "heightRealCm": 197,
+            "weightRealKg": 83,
+            "heightF2BCm": 212,
+            "weightF2BKg": 90,
+            "source": "F63-L01C-134-S2 season roster; 83 kg alternative S6 excerpt"
+          },
+          "status": "REVIEW_REQUIRED",
+          "position": "REVIEW_REQUIRED",
+          "expert": "INCOMPLETE_PROPOSAL",
+          "attributeCount": 35,
+          "ovr": null,
+          "pot": null,
+          "issues": [
+            "ovr:POSITION_UNRESOLVED"
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "The native Node loader validates all 42 pins; this run checked only runtime paths against connector-returned SHA (not computed byte hashes).",
+    "Evidence selection and provisional eligibility are single-evaluator interpretations; no independent labels, empirical accuracy, or forecasts.",
+    "Physical input is a test selection from reported values, not canonical; alternatives tested. Mølby mixed eligibility remains unresolved.",
+    "Selected documentary observations, no actual video watched. Only Beckham C1 lower 70 human-coded anchor comparison, not a point or validation.",
+    "Retrospective research asOf is 2026-11-29; not an end-of-season prospective POT reference. No trajectory inputs.",
+    "No holdout, F6.4, model changes, publication or debt resolution."
+  ]
+}
