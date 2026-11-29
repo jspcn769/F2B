@@ -1,0 +1,359 @@
+{
+  "phase": "R1",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-168",
+    "DEC-169",
+    "DEC-170",
+    "DEC-171"
+  ],
+  "sourcePins": {
+    "calibration/universal-rules.json": "3120f5b986049c5fa8a71644fa22c93d1ff4693b",
+    "calibration/golden-dataset/dossiers/master-dossier-contract.json": "594beba9d971ca92c2c70a87411d24cd657e4905",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385",
+    "calibration/ccs-input-contract.json": "9811c330a12bc355a7ec8124826ca22f9d62e7af",
+    "calibration/ccs-output-contract.json": "c06350968ceb787bbb7906a30635e428c95ea602",
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/phase-06-2-config.json": "50bde6d106b11335695535ee312bc19516ae2859",
+    "calibration/phase-06-3-r0-results.json": "d9e4de0ad24ce320c6e6fa8d6762d86378682c07",
+    "calibration/CCS_2_0_REFORM_PLAN.md": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df"
+  },
+  "deliverablePins": {
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/temporal-contract-v2.json": "3f7505b59c693fa16399463ce203542c525af7c6",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117",
+    "calibration/prototype/r1-policy-validator.mjs": "303c065c4e74c7bcd7a85d205bccaab1f8731ffe",
+    "calibration/golden-dataset/experiments/f63-r1-minimum-dossier-synthetic.json": "e02fa9a220749850dbe6faa8da502a3fb0cf00a3",
+    "calibration/phase-06-3-r1-policy-checks.json": "f6eb36bb226836e9c012fefcb5ca601d0e00b99c",
+    "calibration/phase-06-3-r1-test-cases.json": "07dda31d7c936e3a20397b431280d0cc7a05a96c",
+    "calibration/prototype/test-r1-policy-validator.mjs": "6a04fa0613202030aa9797c592294f2276ea3855"
+  },
+  "replay": [
+    {
+      "id": "retrospective_season_unknown_publication",
+      "pass": true
+    },
+    {
+      "id": "prospective_unknown_publication",
+      "pass": true
+    },
+    {
+      "id": "prospective_known_publication",
+      "pass": true
+    },
+    {
+      "id": "prospective_later_publication",
+      "pass": true
+    },
+    {
+      "id": "retrospective_later_publication",
+      "pass": true
+    },
+    {
+      "id": "out_of_stage",
+      "pass": true
+    },
+    {
+      "id": "career_context_not_defining",
+      "pass": true
+    },
+    {
+      "id": "future_research",
+      "pass": true
+    },
+    {
+      "id": "invalid_day",
+      "pass": true
+    },
+    {
+      "id": "research_reference_mix",
+      "pass": true
+    },
+    {
+      "id": "midstage_reference",
+      "pass": true
+    },
+    {
+      "id": "prospective_context_future",
+      "pass": true
+    },
+    {
+      "id": "retrospective_after_cutoff",
+      "pass": true
+    },
+    {
+      "id": "e0_defining",
+      "pass": true
+    },
+    {
+      "id": "e0_high_confidence",
+      "pass": true
+    },
+    {
+      "id": "e0_narrow",
+      "pass": true
+    },
+    {
+      "id": "e0_missing_context",
+      "pass": true
+    },
+    {
+      "id": "e0_unlinked_context",
+      "pass": true
+    },
+    {
+      "id": "e1_missing_source",
+      "pass": true
+    },
+    {
+      "id": "e1_without_evidence",
+      "pass": true
+    },
+    {
+      "id": "e1_bad_transfer_type",
+      "pass": true
+    },
+    {
+      "id": "e1_narrow",
+      "pass": true
+    },
+    {
+      "id": "e3_self_certification",
+      "pass": true
+    },
+    {
+      "id": "point_outside_bounds",
+      "pass": true
+    },
+    {
+      "id": "extreme_99",
+      "pass": true
+    },
+    {
+      "id": "unknown_not_zero",
+      "pass": true
+    },
+    {
+      "id": "unknown_hidden_number",
+      "pass": true
+    },
+    {
+      "id": "mixed_identity",
+      "pass": true
+    },
+    {
+      "id": "holdout",
+      "pass": true
+    },
+    {
+      "id": "synthetic_as_real",
+      "pass": true
+    },
+    {
+      "id": "authority_injection",
+      "pass": true
+    },
+    {
+      "id": "publication_injection",
+      "pass": true
+    },
+    {
+      "id": "excluded",
+      "pass": true
+    },
+    {
+      "id": "unresolved_eligibility",
+      "pass": true
+    },
+    {
+      "id": "conditional_eligibility",
+      "pass": true
+    },
+    {
+      "id": "duplicate_field",
+      "pass": true
+    },
+    {
+      "id": "duplicate_record",
+      "pass": true
+    },
+    {
+      "id": "duplicated_episode_different_group",
+      "pass": true
+    },
+    {
+      "id": "same_episode_same_group",
+      "pass": true
+    },
+    {
+      "id": "no_fake_episode_for_season_report",
+      "pass": true
+    },
+    {
+      "id": "horizon",
+      "pass": true
+    },
+    {
+      "id": "physical_missing_source",
+      "pass": true
+    },
+    {
+      "id": "physical_inferred_height",
+      "pass": true
+    },
+    {
+      "id": "physical_inferred_weight_no_range",
+      "pass": true
+    },
+    {
+      "id": "physical_unknown",
+      "pass": true
+    },
+    {
+      "id": "physical_unknown_not_zero",
+      "pass": true
+    },
+    {
+      "id": "physical_range",
+      "pass": true
+    },
+    {
+      "id": "physical_wrong_unit",
+      "pass": true
+    },
+    {
+      "id": "physical_unlinked_source",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "42_v1_pins",
+      "pass": true
+    },
+    {
+      "id": "R0_closed",
+      "pass": true
+    },
+    {
+      "id": "R1_in_progress",
+      "pass": true
+    },
+    {
+      "id": "four_tiers",
+      "pass": true
+    },
+    {
+      "id": "E0_no_defining",
+      "pass": true
+    },
+    {
+      "id": "three_channels",
+      "pass": true
+    },
+    {
+      "id": "three_dates",
+      "pass": true
+    },
+    {
+      "id": "no_publication",
+      "pass": true
+    },
+    {
+      "id": "holdout_quarantined",
+      "pass": true
+    },
+    {
+      "id": "F64_not_started",
+      "pass": true
+    },
+    {
+      "id": "24_debts",
+      "pass": true
+    },
+    {
+      "id": "all_R1_pins",
+      "pass": true
+    },
+    {
+      "id": "readback_all_cases",
+      "pass": true
+    },
+    {
+      "id": "case_results_consistent",
+      "pass": true
+    },
+    {
+      "id": "all_R1_artifacts_readback",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "policyContracts": 3,
+    "evidenceTiers": 4,
+    "channels": 3,
+    "fieldClasses": 3,
+    "temporalModes": 3,
+    "syntheticCases": 49,
+    "syntheticPassed": 49,
+    "readbackReplayed": 49,
+    "readbackPassed": 49,
+    "staticControls": 15,
+    "staticPassed": 15,
+    "originalPins": 42,
+    "debtsPreserved": 24,
+    "realConversions": 0,
+    "holdoutCleared": 0
+  },
+  "decisionsWithoutExplicitDetail": [
+    "E0 conditional interval minimum 20 points and E1 minimum 8; candidate, not calibrated; evaluate at R4/R7.",
+    "E3 HIGH/MEDIUM, E2/E1 MEDIUM/LOW, E0 LOW only; candidate guards.",
+    "R1 requires concrete supported stage window and a declared reference convention; incomplete stage dates stay preparatory.",
+    "Allow B-only weight assumption with linked stage context and positive-width range; height remains reported/unknown. R3 adjudicates physical grade and thresholds.",
+    "E0 requires linked stage-context dependency but not direct capacity evidence; defining classifications and verification are R3/R4."
+  ],
+  "limitations": [
+    "Structural validation only, not source authentication, semantics, authority verification or actual player conversion.",
+    "E3 rejected pending trusted A-result adapter; no self-certified evidence.",
+    "R1 requires concrete supported stage window to generate a draft; unresolved window is review, context archive may retain partial dates. Month precision calendar-bound checking and source-to-measurement verification remain R2 tasks.",
+    "No physical grade adjudication, position, archetype, rating or development engine implementation yet; R2–R6.",
+    "Native Node runner supplied, not executed.",
+    "No allowlist or trusted registry authentication is implemented in R1 validator; policy defines it, R6 integrates. No E3 positive case or authorized extreme accepted by this validator.",
+    "No empirical assessment of tier assignment, interval widths, truth of source assertions or cost reduction yet. Tests check structural declarations only.",
+    "Actual field catalog IDs/defining flags, estimate dependencies and cross-field contradiction semantics are R2–R4 tasks. No publication or canonical write.",
+    "Prior R0 and E01 replay counts not added to current R1 test count. 49 readback repeats not independent tests."
+  ],
+  "review": [
+    {
+      "id": "A-R1-01",
+      "title": "Tres canals, autoritat i protecció de camps",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R1-02",
+      "title": "Nivells E0–E3, suficiència i intervals provisionals",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R1-03",
+      "title": "Temporalitat, físic i admissibilitat documental",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R1-04",
+      "title": "Contractes, proves, limitacions i autorització R2",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "next": "R2 Evidence Bridge after explicit R1 ratification. Preserve A and C; no holdout, F6.4 or mass acquisition."
+}
