@@ -1,0 +1,159 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R1",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-168",
+    "DEC-169",
+    "DEC-170",
+    "DEC-171"
+  ],
+  "publication": false,
+  "scope": "Operational B only; A contracts unchanged; C independent",
+  "levels": [
+    {
+      "id": "E3",
+      "label": "Evidència directa suficient",
+      "nature": "DOCUMENTED",
+      "minimum": "Field-specific strict gate actually satisfied; cite exact accepted A output and source dependencies; no self-certification.",
+      "confidence": [
+        "HIGH",
+        "MEDIUM"
+      ],
+      "permitted": [
+        "DEFINING",
+        "COMPLEMENTARY",
+        "RESIDUAL"
+      ],
+      "forbidden": [
+        "Pretend F2B capacity is a REAL measured fact"
+      ]
+    },
+    {
+      "id": "E2",
+      "label": "Evidència contextual documentada",
+      "nature": "DOCUMENTED_CONTEXT",
+      "minimum": "At least one pertinent retrievable source with stage-scoped synthesis or concrete relevant mechanism, locator and limitation; material conflict must be resolved or flagged.",
+      "confidence": [
+        "MEDIUM",
+        "LOW"
+      ],
+      "permitted": [
+        "DEFINING",
+        "COMPLEMENTARY",
+        "RESIDUAL"
+      ],
+      "forbidden": [
+        "Equate source quality with ability",
+        "Treat one source as independent replication"
+      ]
+    },
+    {
+      "id": "E1",
+      "label": "Inferència funcional raonada",
+      "nature": "INFERENCE",
+      "minimum": "At least one linked stage-relevant factual/mechanism record; explicit transfer reasoning, dependencies, alternatives and limitations; no circular use of ratings.",
+      "confidence": [
+        "MEDIUM",
+        "LOW"
+      ],
+      "permitted": [
+        "DEFINING",
+        "COMPLEMENTARY",
+        "RESIDUAL"
+      ],
+      "forbidden": [
+        "Direct football-to-basketball stat mapping",
+        "Treat lack of opportunity as incapacity"
+      ]
+    },
+    {
+      "id": "E0",
+      "label": "Estimació de referència provisional",
+      "nature": "MODEL_ASSUMPTION",
+      "minimum": "Explicit contextual reference or expert assumption and wide conditional range; method/version, rationale and dependence on profile; no invented observation or generic constant.",
+      "confidence": [
+        "LOW"
+      ],
+      "permitted": [
+        "COMPLEMENTARY",
+        "RESIDUAL"
+      ],
+      "forbidden": [
+        "Defining role or archetype mechanism",
+        "Identity or eligibility",
+        "Physical fact",
+        "Extreme value",
+        "Uncalibrated statistical prior claim"
+      ]
+    }
+  ],
+  "fieldClasses": {
+    "DEFINING": "Mechanisms on which position/archetype or key strengths depend; R3/R4 declare per profile before scoring.",
+    "COMPLEMENTARY": "Relevant but not determinative capacity",
+    "RESIDUAL": "Non-defining capacity with limited opportunity"
+  },
+  "confidence": {
+    "HIGH": "Direct strong documented support; E3 only under RC1",
+    "MEDIUM": "Relevant evidence or strong contextual inference with bounded limits",
+    "LOW": "Sparse or uncertain support; wide conditional bounds",
+    "UNKNOWN": "Unresolved, value null; not E0 with a concealed point"
+  },
+  "bounds": {
+    "domain": [
+      0,
+      99
+    ],
+    "nonProbabilistic": true,
+    "minimumWidthE0": 20,
+    "minimumWidthE1": 8,
+    "minimumWidthE2": 0,
+    "minimumWidthE3": 0,
+    "note": "Candidate governance guards, not calibrated confidence intervals; E0 range at least 20 integer points, E1 at least 8 unless protected exact value (outside proposal). Bounds near domain edge must widen inward. Do not silently clamp prohibited extremes. Ratify in R1; assess R4/R7."
+  },
+  "extremes": {
+    "attribute": [
+      0,
+      99
+    ],
+    "rating": [
+      0,
+      95,
+      96,
+      97
+    ],
+    "rule": "No unsupported extremes; trusted scoped authority required, never a caller flag. R1 validator blocks new extremes; R5 handles trusted exception."
+  },
+  "sourceRules": [
+    "Separate facts REAL from F2B interpretations and model assumptions; no inferred REAL height, weight, event or date.",
+    "Source records retain production group, locator, retrieval status, source type, temporal scope and dependencies. Same episode or production is not an independent replication merely through another URL.",
+    "One relevant documented source may suffice for E2 in B; no general two-episode minimum. E1 grounded in explicit E2/E3 or documented facts, not in an E0 or other ungrounded estimate.",
+    "Career-wide evidence is context only unless stage linkage separately demonstrated. Mixed-stage aggregate cannot be used as stage statistic.",
+    "Preserve material conflicts and alternative interpretations. Missing tracking/video is not a gate. Unknown is null, not zero.",
+    "Confidence measures knowledge, never performance; no confidence penalty to OVR. E0/E1 cannot be treated as certified evidence or independent validation labels."
+  ],
+  "research": {
+    "minimumIdentity": "Name, season, teamStage, caseId or exact canonical pair",
+    "minimumProfile": "Stage role and eligibility, reported physical if available, differentiating mechanisms and limitations",
+    "stop": "Stop when defining role/mechanisms are defensible and remaining gaps can use bounded complementary estimates. Escalate identity/eligibility or material physical contradictions; R2 defines search budgets.",
+    "eraPolicy": "Same capacity definitions across eras; no automatic penalty for older evidence"
+  },
+  "sourcePins": {
+    "calibration/universal-rules.json": "3120f5b986049c5fa8a71644fa22c93d1ff4693b",
+    "calibration/golden-dataset/dossiers/master-dossier-contract.json": "594beba9d971ca92c2c70a87411d24cd657e4905",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385",
+    "calibration/ccs-input-contract.json": "9811c330a12bc355a7ec8124826ca22f9d62e7af",
+    "calibration/ccs-output-contract.json": "c06350968ceb787bbb7906a30635e428c95ea602",
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/phase-06-2-config.json": "50bde6d106b11335695535ee312bc19516ae2859",
+    "calibration/phase-06-3-r0-results.json": "d9e4de0ad24ce320c6e6fa8d6762d86378682c07",
+    "calibration/CCS_2_0_REFORM_PLAN.md": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df"
+  }
+}
