@@ -95,7 +95,21 @@
     "reported": "REAL source record or null, retain alternatives",
     "operationalWeight": "B-only estimate allowed with context, range and rationale; not a measured weight",
     "derivation": "+15 cm, +7 kg; ranges propagated; no automatic force/speed/jump from size",
-    "hardGate": "P below 195 cm F2B excluded. 195–197 inclusive E; other E/R and unknown height require review, no automatic exception."
+    "hardGate": "P below 195 cm F2B excluded. 195–197 inclusive E; other E/R and unknown height require review, no automatic exception.",
+    "required": [
+      "height",
+      "weight"
+    ],
+    "reportedShape": {
+      "value": "Positive number or null",
+      "lower": "Positive number or null",
+      "upper": "Positive number or null",
+      "basis": "REPORTED or INFERRED_B_ONLY or UNKNOWN",
+      "sourceIds": "Linked active source IDs; reported requires at least one",
+      "rationale": "Nonblank",
+      "unit": "cm or kg"
+    },
+    "inferenceRule": "Only weight can be INFERRED_B_ONLY with linked stage context and nonzero range; derived F2B bounds computed later; unknown fields null; material height/grade uncertainty reviewed R3."
   },
   "precedence": [
     "Scoped explicit approval",
