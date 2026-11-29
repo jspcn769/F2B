@@ -1,0 +1,203 @@
+{
+  "runner": "V8 functions runtime, authored pure functions; transform exact equivalent of frozen helper; native Node runner provided NOT executed; no independent empirical validation",
+  "passed": 49,
+  "total": 49,
+  "checks": [
+    {
+      "id": "four_eligible",
+      "pass": true
+    },
+    {
+      "id": "conditional",
+      "pass": true
+    },
+    {
+      "id": "read_only",
+      "pass": true
+    },
+    {
+      "id": "strict_null",
+      "pass": true
+    },
+    {
+      "id": "replay",
+      "pass": true
+    },
+    {
+      "id": "weights",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_floor",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_bounds",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_weights",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_contributions",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_position",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_temporal",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_floor",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_bounds",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_weights",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_contributions",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_position",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_temporal",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_floor",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_bounds",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_weights",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_contributions",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_position",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_temporal",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_floor",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_alias",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_bounds",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_weights",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_contributions",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_position",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_temporal",
+      "pass": true
+    },
+    {
+      "id": "missing",
+      "pass": true
+    },
+    {
+      "id": "duplicate",
+      "pass": true
+    },
+    {
+      "id": "bad_range",
+      "pass": true
+    },
+    {
+      "id": "bad_weights",
+      "pass": true
+    },
+    {
+      "id": "identity",
+      "pass": true
+    },
+    {
+      "id": "publication",
+      "pass": true
+    },
+    {
+      "id": "no_confidence_penalty",
+      "pass": true
+    },
+    {
+      "id": "extreme_gate",
+      "pass": true
+    },
+    {
+      "id": "no_POT",
+      "pass": true
+    },
+    {
+      "id": "future_cutoff",
+      "pass": true
+    },
+    {
+      "id": "unknown_pub",
+      "pass": true
+    },
+    {
+      "id": "scenario_order",
+      "pass": true
+    },
+    {
+      "id": "future_observation",
+      "pass": true
+    },
+    {
+      "id": "unknown_evidence",
+      "pass": true
+    },
+    {
+      "id": "horizon",
+      "pass": true
+    }
+  ]
+}
