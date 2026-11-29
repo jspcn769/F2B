@@ -1,0 +1,44 @@
+{
+  "version": "2.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-184",
+    "DEC-185",
+    "DEC-186",
+    "DEC-187"
+  ],
+  "sourcePins": {
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-outputs.json": "1d71168a286871331c142072d76009e813917086",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-inputs.json": "d93ba2bc0b2294da5c0d346bcf7edad7ca12e67b",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/phase-06-3-r4-results.json": "8dacbc7d39df4967dce72e3155fa657a17a32969",
+    "calibration/prototype/ovr-assignment.mjs": "3b324c73f28a28eee3d93e306f697ecc38ad9433"
+  },
+  "policy": {
+    "model": "piecewise",
+    "denominator": 10000,
+    "blockedPoints": [
+      0,
+      95,
+      96
+    ],
+    "ordinaryMax": 96,
+    "reserved": 97,
+    "publication": false,
+    "canonicalWrites": false,
+    "confidence": "Separate; no confidence penalty",
+    "interval": "Nonprobabilistic endpoint envelope",
+    "position": "R3 primary only; other plausible viable positions diagnostic only",
+    "pot": "Three explicit stage-context expert trajectories, not trained, no observed career peak or age formula; retrospective pilot only; prospective requires known dates; no 97 in B RC1",
+    "m2": "Read-only alias of operational POT",
+    "authority": "No canonical selection; R6 trusted integration required"
+  }
+}
