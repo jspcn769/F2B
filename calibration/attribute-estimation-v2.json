@@ -1,0 +1,1447 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R4",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-180",
+    "DEC-181",
+    "DEC-182",
+    "DEC-183"
+  ],
+  "sourcePins": {
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/phase-06-3-r3-results.json": "6e3c71811196f42bedcabbf0185a56f7154dfd58",
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2"
+  },
+  "publication": false,
+  "fields": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "construct": "Control de la trajectòria i tacte del llançament curt en proximitat, sense exigir penetració o esmaixada",
+      "qualityCriteria": "Precisió, tacte, adaptació angular i control del contacte",
+      "opportunity": "Separar recepció franca de finalització amb oposició i angle difícil",
+      "transferLimit": "Transferir calibratge de distància i orientació sota pressió; no assumir tècnica manual",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tocs curts imprecisos fins i tot en situacions netes"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs curts equilibrats amb espai"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i angle davant pressió ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol tirs curts difícils amb contacte i angles diversos"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i trajectòria en finestres mínimes"
+        }
+      ],
+      "indicatorIds": [
+        "I10",
+        "I22"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Separate close touch from driving and scoring volume."
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "construct": "Capacitat de convertir llançaments de mitja distància des de parada, recepció o elevació convencional",
+      "qualityCriteria": "Control de distància, estabilitat i precisió sota pressió",
+      "opportunity": "Comparar preparació, pressió, angle i qualitat d'opció; no volum de xuts",
+      "transferLimit": "Transferir control de trajectòria i resolució a distància intermèdia, no metres futbolístics a zones F2B",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla trajectòria intermèdia en situació neta"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs intermedis preparats i equilibrats"
+        },
+        {
+          "value": 80,
+          "description": "Manté precisió amb preparació curta i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Genera i converteix separació intermèdia sota pressió diversa"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de distància i equilibri en tirs intermedis difícils"
+        }
+      ],
+      "indicatorIds": [
+        "I10"
+      ],
+      "supplementalMechanisms": [
+        "K-LONG"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Distance calibration is not a football-to-basketball distance equation."
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "construct": "Capacitat de convertir llançaments més enllà de la línia exterior F2B",
+      "qualityCriteria": "Rang funcional, precisió i manteniment de tècnica amb oposició",
+      "opportunity": "Mostra de xuts pertinents, distingir pilota aturada, joc obert i pressió",
+      "transferLimit": "Transferir calibratge de força, precisió i estabilitat a distància; la tècnica de tres és contrafactual",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Control exterior molt deficient amb espai"
+        },
+        {
+          "value": 70,
+          "description": "Tir exterior funcional en recepció franca"
+        },
+        {
+          "value": 80,
+          "description": "Rang i precisió sostinguts en recepció i alguna creació"
+        },
+        {
+          "value": 92,
+          "description": "Rang exterior excepcional amb preparació curta i oposició"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria exterior en contextos variats i exigents"
+        }
+      ],
+      "indicatorIds": [
+        "I10"
+      ],
+      "supplementalMechanisms": [
+        "K-LONG"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Long-range trajectory control is a partial transfer, not shooting percentage."
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "construct": "Execució d'un llançament estàndard sense oposició activa amb rutina repetible",
+      "qualityCriteria": "Repetibilitat i precisió de gest en condicions estandarditzades",
+      "opportunity": "Separar tipus de pilota aturada, dificultat, pressió i mostra",
+      "transferLimit": "Transferir control i consistència d'una acció tancada; penal i falta no equivalen a tir lliure",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Rutina i trajectòria molt inestables sense oposició"
+        },
+        {
+          "value": 70,
+          "description": "Rutina funcional repetible en condicions estàndard"
+        },
+        {
+          "value": 80,
+          "description": "Precisió estable amb pressió situacional diversa"
+        },
+        {
+          "value": 92,
+          "description": "Control excepcional de rutina i precisió sota pressió"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de precisió i repetibilitat en execució reglada"
+        }
+      ],
+      "indicatorIds": [],
+      "supplementalMechanisms": [
+        "K-STATIC"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Set-piece routine/precision only; penalty/free kick not free throw."
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "construct": "Qualitat de l'elecció de llançament segons espai, oposició, temps i alternatives",
+      "qualityCriteria": "Valoració de risc, temps, oposició i alternatives",
+      "opportunity": "Observar alternatives realment accessibles i instrucció tàctica",
+      "transferLimit": "Transferir decisió relativa a alternatives; no equiparar xG brut amb criteri",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Escull reiteradament tirs clarament desfavorables"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix opcions netes i evita tirs evidentment forçats"
+        },
+        {
+          "value": 80,
+          "description": "Pondera oposició, temps i alternatives en situacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres breus i renuncia amb criteri a tirs atractius però pobres"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari davant alternatives subtils i pressió extrema"
+        }
+      ],
+      "indicatorIds": [
+        "I07",
+        "I09",
+        "I12",
+        "I37"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Evaluate chosen shot versus alternatives, not success alone."
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "construct": "Estabilitat de l'execució ofensiva pròpia en situacions representatives repetides",
+      "qualityCriteria": "Dispersió contextualitzada, estabilitat i recuperació d'errors",
+      "opportunity": "Necessita múltiples finestres temporals comparables; separar canvis de rol i lesió",
+      "transferLimit": "Transferir repetibilitat ajustada per rol, dificultat i mostra; no punts per partit",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat extrema no explicada en oportunitats comparables"
+        },
+        {
+          "value": 70,
+          "description": "Manté un nivell propi bàsicament estable en finestres similars"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat del nivell propi amb diversitat contextual moderada"
+        },
+        {
+          "value": 92,
+          "description": "Variabilitat residual excepcionalment baixa sota contextos exigents"
+        },
+        {
+          "value": 97,
+          "description": "Repetibilitat extraordinària del nivell propi en mostres àmplies i diverses"
+        }
+      ],
+      "indicatorIds": [
+        "I12",
+        "I39"
+      ],
+      "supplementalMechanisms": [
+        "K-REPEAT"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Require repeated comparable opportunities for strong evidence; aggregate goals are context."
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "construct": "Finalització de penetració amb control de pilota, angle i protecció en moviment",
+      "qualityCriteria": "Control en carrera, protecció, adaptació d'angle i precisió",
+      "opportunity": "Comparar velocitat, contacte, angle, oposició i control de recepció",
+      "transferLimit": "Transferir coordinació en moviment, protecció i resolució angular; no inferir mà dominant",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o angle fins i tot en penetració neta"
+        },
+        {
+          "value": 70,
+          "description": "Finalitza penetracions clares amb control"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta trajectòria i protecció sota ajuda ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol penetracions difícils amb contacte i angles canviants"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i control en penetracions molt exigents"
+        }
+      ],
+      "indicatorIds": [
+        "I07",
+        "I09",
+        "I14",
+        "I15",
+        "I19",
+        "I22"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Transfer control, movement and angle, not actual layup."
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "construct": "Capacitat de culminar elevant-se en moviment i coordinant impuls, recepció i finalització",
+      "qualityCriteria": "Coordinació en cursa, control de recepció i impuls aplicat",
+      "opportunity": "Observar carrera, impuls, contacte, recepció i viabilitat física; separar falta d'ocasió",
+      "transferLimit": "Transferir impuls dinàmic i coordinació vertical; no assumir que l'alçada permet esmaixar",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls i recepció dinàmics descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Coordina esmaixada amb carrera en situació franca viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls i pilota amb trajectòries variables i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Culmina amb elevació dinàmica sota contacte i finestres exigents"
+        },
+        {
+          "value": 97,
+          "description": "Coordinació extraordinària d'impuls, recepció i culminació dinàmica"
+        }
+      ],
+      "indicatorIds": [
+        "I22",
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Running elevation and reception coordination separate from static."
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "construct": "Capacitat de culminar amb elevació des d'una posició establerta i poc recorregut d'impuls",
+      "qualityCriteria": "Impuls curt, estabilitat i coordinació en recepció interior",
+      "opportunity": "Separar impuls estàtic de carrera, contacte i alçada efectiva d'accés",
+      "transferLimit": "Transferir producció d'impuls curt i estabilitat en espai reduït; no inferir tècnica manual",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls curt i control descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Culmina elevació estàtica en espai franc viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls curt i control amb contacte moderat"
+        },
+        {
+          "value": 92,
+          "description": "Culmina elevació estàtica amb espai mínim i oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de culminació elevada amb impuls curt i pressió"
+        }
+      ],
+      "indicatorIds": [
+        "I22",
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Short-impulse coordination separate from running elevation."
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "construct": "Control de pilota i posició d'avantatge al pal baix sota pressió de contacte",
+      "qualityCriteria": "Protecció, equilibri, gir i conservació de l'avantatge",
+      "opportunity": "Oportunitats reals d'esquena i pressió, no només mida o rol interior",
+      "transferLimit": "Transferir ús del cos, base de suport i control sota contacte; el peu de pivot reglamentari és inferència",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o base amb pressió mínima d'esquena"
+        },
+        {
+          "value": 70,
+          "description": "Conserva posició i prepara sortida amb contacte ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Protegeix, gira i conserva avantatge sota pressió diversa"
+        },
+        {
+          "value": 92,
+          "description": "Domina control i preparació de sortides davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari d'espai, base i pilota al pal baix"
+        }
+      ],
+      "indicatorIds": [
+        "I17",
+        "I18",
+        "I21",
+        "I23",
+        "I34"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Back-to-opponent protection/connection, not literal post footwork."
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "construct": "Capacitat contrafactual de finalitzar amb ganxo protegit lateralment des del pal baix",
+      "qualityCriteria": "Tacte, orientació lateral i protecció; incertesa tècnica alta",
+      "opportunity": "Requereix evidència funcional específica i ancoratge F4.5; sense proxy discriminant, abstenció",
+      "transferLimit": "Transferència feble: coordinació lateral i protecció només sustenten hipòtesi de gest",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No coordina extensió lateral protegida en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa ganxo protegit en situació favorable"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i extensió lateral davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Converteix ganxos amb angles i contacte exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del ganxo protegit en contextos difícils"
+        }
+      ],
+      "indicatorIds": [
+        "I22"
+      ],
+      "supplementalMechanisms": [
+        "K-ROTATE"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Specific lateral extension unobserved: use bounded weak assumption unless specific mechanism."
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "construct": "Capacitat contrafactual de convertir una suspensió amb separació cap enrere des del pal baix",
+      "qualityCriteria": "Equilibri en retrocés, separació i precisió; incertesa tècnica alta",
+      "opportunity": "Cal observar mecànica funcional discriminant; no deduir de mida, gols o tir genèric",
+      "transferLimit": "Transferència feble: equilibri i precisió en separació enrere no demostren gest de bàsquet",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla gir i separació enrere en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa suspensió enrere al pal baix amb espai favorable"
+        },
+        {
+          "value": 80,
+          "description": "Manté equilibri i trajectòria davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Crea separació i converteix sota contacte exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de gir, separació i precisió en retrocés"
+        }
+      ],
+      "indicatorIds": [
+        "I22"
+      ],
+      "supplementalMechanisms": [
+        "K-ROTATE"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Specific turn/separation unobserved: use bounded weak assumption."
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "construct": "Capacitat de generar contactes reglamentàriament sancionables en accions ofensives legítimes",
+      "qualityCriteria": "Control del contacte, ritme i capacitat de forçar resposta defensiva",
+      "opportunity": "Separar faltes rebudes per rol, volum, criteri arbitral i oportunitats",
+      "transferLimit": "Transferir generació d'avantatge que obliga el rival a defensar tard; arbitratge diferent",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No crea avantatge amb contacte legítim en ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Genera contacte sancionable mitjançant avantatge ofensiu clar"
+        },
+        {
+          "value": 80,
+          "description": "Atrau contacte amb protecció i canvis de ritme diversos"
+        },
+        {
+          "value": 92,
+          "description": "Força respostes tardanes legítimament sota oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria i ritme per generar faltes legítimes"
+        }
+      ],
+      "indicatorIds": [
+        "I05",
+        "I07",
+        "I17",
+        "I21"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Advantage/contact, never penalty count or referee outcome alone."
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "construct": "Precisió i control del lliurament de pilota cap al receptor o espai intencionat",
+      "qualityCriteria": "Precisió, força, temps i adaptació al receptor",
+      "opportunity": "Comparar distància, pressió, risc i moviment del receptor",
+      "transferLimit": "Transferir precisió espacial i temporal; no copiar percentatge de passades ni tècnica de peu",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Lliuraments imprecisos fins i tot amb destinació clara"
+        },
+        {
+          "value": 70,
+          "description": "Passades precises en distàncies i pressió ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta força, trajectòria i moment a receptors mòbils"
+        },
+        {
+          "value": 92,
+          "description": "Executa passades complexes amb precisió sota pressió alta"
+        },
+        {
+          "value": 97,
+          "description": "Precisió extraordinària en finestres estretes i trajectòries diverses"
+        }
+      ],
+      "indicatorIds": [
+        "I04",
+        "I08",
+        "I13",
+        "I18",
+        "I23"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Execution toward moving target, not assists count."
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "construct": "Control de pilota durant maneig actiu, protecció i canvis de mà/direcció contrafactuals",
+      "qualityCriteria": "Seguretat, adaptabilitat, protecció i control sota pressió",
+      "opportunity": "Separar control en espai, oposició, velocitat i risc; no només regats reeixits",
+      "transferLimit": "Transferir control dinàmic i coordinació; tècnica de bot manual no observada directament",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control actiu amb pressió mínima"
+        },
+        {
+          "value": 70,
+          "description": "Manté control i protecció en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Manipula pilota amb seguretat sota pressió i espais reduïts"
+        },
+        {
+          "value": 92,
+          "description": "Domina control actiu i adaptació davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de pilota en espais i pressions extremes"
+        }
+      ],
+      "indicatorIds": [
+        "I02",
+        "I05",
+        "I06",
+        "I07",
+        "I17",
+        "I38"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Active control under pressure, not foot-to-hand equivalence."
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "construct": "Velocitat funcional de progressió mentre es manté el control de pilota",
+      "qualityCriteria": "Ritme amb control, estabilitat i eficiència de progressió",
+      "opportunity": "Comparar recorregut, espai, pressió i control; diferenciar acceleració sense pilota",
+      "transferLimit": "Transferir pèrdua relativa de velocitat sota control i estabilitat; no copiar km/h a nota",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Progressió amb control molt lenta o inestable"
+        },
+        {
+          "value": 70,
+          "description": "Progressa a ritme funcional mantenint control"
+        },
+        {
+          "value": 80,
+          "description": "Manté ritme elevat amb control i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Progressió molt ràpida i estable sota pressió exigent"
+        },
+        {
+          "value": 97,
+          "description": "Velocitat funcional extraordinària amb control en contextos diversos"
+        }
+      ],
+      "indicatorIds": [
+        "I06",
+        "I14",
+        "I15",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Progression with control separate from free speed."
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "construct": "Qualitat de la selecció de passada entre opcions detectades i disponibles",
+      "qualityCriteria": "Adequació de risc, moment i priorització",
+      "opportunity": "Reconstruir opcions i temps disponibles, instrucció i conseqüències",
+      "transferLimit": "Transferir judici de decisió entre opcions reals; assistència final no prova criteri",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tria reiteradament passades pobres entre opcions detectades"
+        },
+        {
+          "value": 70,
+          "description": "Escull receptor i moment adequats en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Gestiona risc i prioritats entre alternatives complexes"
+        },
+        {
+          "value": 92,
+          "description": "Escull opcions d'alt valor amb pressió temporal i tàctica"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari de passada entre alternatives subtils i exigents"
+        }
+      ],
+      "indicatorIds": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I08",
+        "I15",
+        "I16",
+        "I18",
+        "I23",
+        "I37",
+        "I38"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Choice among options separate from accuracy."
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "construct": "Capacitat de detectar opcions de passada i anticipar finestres abans que siguin evidents",
+      "qualityCriteria": "Amplitud perceptiva, anticipació i detecció de finestres",
+      "opportunity": "Necessita oportunitats amb alternatives visibles i no trivials; distingir visió de decisió",
+      "transferLimit": "Transferir percepció i anticipació d'espai i temps; no deduir només d'assistències",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet opcions de passada evidents amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Detecta opcions accessibles i anticipa moviments simples"
+        },
+        {
+          "value": 80,
+          "description": "Detecta receptors no trivials i finestres anticipades"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres ocultes i anticipa moviments complexos"
+        },
+        {
+          "value": 97,
+          "description": "Percepció extraordinària d'opcions subtils abans que es materialitzin"
+        }
+      ],
+      "indicatorIds": [
+        "I01",
+        "I03",
+        "I04",
+        "I08",
+        "I13",
+        "I16",
+        "I37"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Anticipation of options separate from choice."
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "construct": "Capacitat de rebre, assegurar i preparar la pilota per a l'acció següent",
+      "qualityCriteria": "Seguretat inicial, adaptació i continuïtat",
+      "opportunity": "Comparar qualitat de servei, pressió, angle i moviment del receptor",
+      "transferLimit": "Transferir coordinació percepció–control i preparació; no assumir literalment habilitat manual",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Falla controls inicials manejables amb poca pressió"
+        },
+        {
+          "value": 70,
+          "description": "Assegura recepcions ordinàries i prepara continuïtat"
+        },
+        {
+          "value": 80,
+          "description": "Controla serveis difícils en moviment i pressió moderada"
+        },
+        {
+          "value": 92,
+          "description": "Assegura recepcions molt exigents amb orientació funcional"
+        },
+        {
+          "value": 97,
+          "description": "Control inicial extraordinari davant trajectòries i contactes diversos"
+        }
+      ],
+      "indicatorIds": [
+        "I01",
+        "I02",
+        "I10",
+        "I18",
+        "I21",
+        "I23"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Reception and preparation separate from dribble."
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "construct": "Capacitat de defensar accions interiors amb posició, contacte legítim i control d'espai",
+      "qualityCriteria": "Posició, contenció, ús del cos i control de zona",
+      "opportunity": "Oportunitats de contenció interior, responsabilitat i suport de companys",
+      "transferLimit": "Transferir ocupació d'espai i contenció de proximitat; no copiar posició futbolística",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Cedeix espai interior fins i tot en contenció favorable"
+        },
+        {
+          "value": 70,
+          "description": "Manté posició i dificulta accés interior ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Controla espai i contacte davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega accés interior sota oposició exigent sense dependre del tap"
+        },
+        {
+          "value": 97,
+          "description": "Contenció interior extraordinària davant amenaces complexes"
+        }
+      ],
+      "indicatorIds": [
+        "I24",
+        "I29",
+        "I30",
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Containment/contact/space, not position label."
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "construct": "Capacitat de contenir i orientar adversari exterior sense perdre equilibri ni accés defensiu",
+      "qualityCriteria": "Distància, orientació, equilibri i contenció",
+      "opportunity": "Comparar rival, espai, ajuda disponible i responsabilitat",
+      "transferLimit": "Transferir control de distància i direcció sota amenaça; regles de contacte diferents",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd orientació i distància en duels favorables"
+        },
+        {
+          "value": 70,
+          "description": "Conté i orienta adversaris en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta distància i recupera lateralment davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega progressió exterior sota canvis de ritme exigents"
+        },
+        {
+          "value": 97,
+          "description": "Contenció perimetral extraordinària davant amenaces diverses i difícils"
+        }
+      ],
+      "indicatorIds": [
+        "I25",
+        "I26",
+        "I28"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Orientation and containment, not pressing count."
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "construct": "Capacitat d'executar recuperació directa de pilota mitjançant intervenció defensiva legítima",
+      "qualityCriteria": "Timing, precisió, control de risc i recuperació efectiva",
+      "opportunity": "Distingir recuperació directa, intercepció, error rival i pilota lliure",
+      "transferLimit": "Transferir timing i execució de recuperació; no sumar totes les recuperacions com robatoris",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions directes mal sincronitzades amb ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Recupera pilota amb intervencions legítimes en ocasions favorables"
+        },
+        {
+          "value": 80,
+          "description": "Executa recuperacions precises amb risc controlat sota pressió"
+        },
+        {
+          "value": 92,
+          "description": "Recupera directament en finestres breus davant control rival exigent"
+        },
+        {
+          "value": 97,
+          "description": "Timing i execució extraordinaris de recuperació directa legítima"
+        }
+      ],
+      "indicatorIds": [
+        "I25",
+        "I26",
+        "I27"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Execution of intervention, not team turnover."
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "construct": "Capacitat contrafactual d'interceptar o desviar el llançament rival abans que arribi al cèrcol, legalment",
+      "qualityCriteria": "Timing, abast funcional i control de la intervenció",
+      "opportunity": "Separar bloqueig de trajectòria, duel aeri i simple altura; considerar viabilitat",
+      "transferLimit": "Transferència parcial: anticipació i sincronització defensiva; legalitat i gest manual F2B inferits",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions sobre tir descoordinades en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Sincronitza desviació legal en oportunitats favorables"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta abast i timing davant llançaments diversos"
+        },
+        {
+          "value": 92,
+          "description": "Intervé legalment sobre tirs difícils sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de sincronització i control de taps viables"
+        }
+      ],
+      "indicatorIds": [
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Timing on trajectory, not height or heading."
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "construct": "Capacitat de percebre i anticipar línies de passada rivals i ajustar-se per negar-les",
+      "qualityCriteria": "Anticipació, posició preventiva i lectura de trajectòries",
+      "opportunity": "Observar moviments previs i alternatives rivals, no sols resultat",
+      "transferLimit": "Transferir lectura d'intencions i espais; intercepció comptada no prova procés",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet línies de passada detectables amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa línies accessibles i nega receptors clars"
+        },
+        {
+          "value": 80,
+          "description": "Llegeix trajectòries i moviments rivals no trivials"
+        },
+        {
+          "value": 92,
+          "description": "Nega finestres subtils abans de l'execució rival"
+        },
+        {
+          "value": 97,
+          "description": "Anticipació extraordinària de canals de passada complexos"
+        }
+      ],
+      "indicatorIds": [
+        "I27",
+        "I30"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Anticipate passing lane, not steal count."
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "construct": "Capacitat de reconèixer i seleccionar ajudes, cobertures i rotacions davant amenaces col·lectives",
+      "qualityCriteria": "Priorització, anticipació, timing i adaptació col·lectiva",
+      "opportunity": "Reconstruir responsabilitats, companys, amenaça i alternatives de cobertura",
+      "transferLimit": "Transferir lectura defensiva col·lectiva i responsabilitat; no confondre disciplina general amb tota la capacitat",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Ajudes tardanes o inadequades en situacions clares"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix ajuda necessària i retorna en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Prioritza amenaces i ajusta rotacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Llegeix i selecciona cobertures exigents sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Lectura extraordinària de desajustos i responsabilitats col·lectives"
+        }
+      ],
+      "indicatorIds": [
+        "I20",
+        "I24",
+        "I28",
+        "I30",
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Choose cover/rotation, not team result."
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "construct": "Estabilitat de la qualitat d'execució i decisió defensiva en situacions comparables repetides",
+      "qualityCriteria": "Variabilitat contextualitzada i manteniment de qualitat defensiva",
+      "opportunity": "Necessita mostres temporals i contextos comparables; separar lesió i canvi de funció",
+      "transferLimit": "Transferir consistència ajustada per rol, dificultat i oportunitat; no equiparar minuts amb regularitat",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat defensiva extrema no explicada en context comparable"
+        },
+        {
+          "value": 70,
+          "description": "Manté el nivell propi en responsabilitats ordinàries repetides"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat defensiva en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Repetibilitat excepcional del nivell propi en tasques exigents"
+        },
+        {
+          "value": 97,
+          "description": "Estabilitat extraordinària de decisions i execució defensives contextualitzades"
+        }
+      ],
+      "indicatorIds": [
+        "I39"
+      ],
+      "supplementalMechanisms": [
+        "K-REPEAT"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Consistency across opportunities, not effort."
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "construct": "Capacitat de recuperar i assegurar una possessió després d'un tir fallat del propi equip, mitjançant anticipació, ocupació, disputa i control",
+      "qualityCriteria": "Lectura de trajectòria, anticipació, posicionament, disputa i assegurament",
+      "opportunity": "Comparar disponibilitat real de segones pilotes, rol d'atac al rebot versus balanç, oposició, trajectòria i zona",
+      "transferLimit": "Transferir lectura de segona pilota, posicionament i disputa; no equiparar rebot futbolístic, remats de cap o duels aeris a rebots ofensius F2B",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd captures ofensives manejables i posició favorable"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa i assegura rebots ofensius accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Guanya posició i captura sota disputa diversa"
+        },
+        {
+          "value": 92,
+          "description": "Genera segones possessions en trajectòries i oposició exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de lectura, disputa i assegurament ofensiu"
+        }
+      ],
+      "indicatorIds": [
+        "I11",
+        "I19",
+        "I31"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Offensive second possession; aerial contest is partial support only."
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "construct": "Capacitat d'acabar la possessió defensiva recuperant i assegurant la pilota després d'un tir fallat del rival",
+      "qualityCriteria": "Tancament, lectura, disputa, control i consistència davant pressió",
+      "opportunity": "Comparar responsabilitat de tancament, posició inicial, companys, trajectòria i oposició; no atribuir captures lliures a domini disputat",
+      "transferLimit": "Transferir responsabilitat de finalització defensiva i control de segones pilotes; distingir rebuig sense possessió de recuperació assegurada",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd tancaments i captures defensives favorables"
+        },
+        {
+          "value": 70,
+          "description": "Tanca rival i assegura rebots accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Controla tancament i captura amb trajectòries diverses"
+        },
+        {
+          "value": 92,
+          "description": "Finalitza possessions rivals sota disputa exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de tancament, lectura i assegurament defensiu"
+        }
+      ],
+      "indicatorIds": [
+        "I24",
+        "I31"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Defensive possession closure; do not mirror R1."
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "construct": "Capacitat de desplaçament lineal ràpid sense pilota, amb acceleració i velocitat assolible en recorreguts representatius",
+      "qualityCriteria": "Acceleració, velocitat assolible i manteniment en recorregut pertinent",
+      "opportunity": "Distingir distància, superfície, sortida, fatiga, protocol i oportunitat; màxima registrada no sempre és màxima possible",
+      "transferLimit": "Transferir capacitat locomotora documentada; normalitzar unitats i protocol; no aplicar km/h a nota sense ancoratge F4.5 ni convertir velocitat futbolística en velocitat F2B exacta",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Desplaçament lineal molt limitat en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Acceleració i velocitat funcionals en recorreguts pertinents"
+        },
+        {
+          "value": 80,
+          "description": "Genera separació lineal elevada en recorreguts diversos"
+        },
+        {
+          "value": 92,
+          "description": "Acceleració i velocitat excepcionals en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de desplaçament lineal, amb subcomponents documentats"
+        }
+      ],
+      "indicatorIds": [
+        "I06",
+        "I14",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Linear movement; not height or mass."
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "construct": "Capacitat de frenar, reorientar i accelerar el cos amb control i equilibri davant canvis de trajectòria",
+      "qualityCriteria": "Desacceleració, equilibri, reacceleració i control de canvis angulars",
+      "opportunity": "Comparar angles, velocitat inicial, espai, càrrega, estímul i fatiga; distingir circuit preprogramat de reacció",
+      "transferLimit": "Transferir control locomotor i reorientació; separar resposta perceptiva de capacitat física i regat de tècnica específica",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Frenada i reorientació molt limitades en tasques comparables"
+        },
+        {
+          "value": 70,
+          "description": "Canvia direcció mantenint control en tasques ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Frena i reaccelera amb equilibri sota angles diversos"
+        },
+        {
+          "value": 92,
+          "description": "Reorientació excepcional amb velocitat inicial i estímuls exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini locomotor extraordinari de frenada, ajust i reacceleració"
+        }
+      ],
+      "indicatorIds": [
+        "I05",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Reorientation and balance; not dribble total."
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "construct": "Capacitat física de generar i resistir força rellevant per al contacte, estabilitat i desplaçament corporal",
+      "qualityCriteria": "Força absoluta i relativa contextualitzades, estabilitat i capacitat de resistir càrrega",
+      "opportunity": "Comparar massa, postura, tipus de càrrega, contacte, oposició i tècnica; duels guanyats no són prova única",
+      "transferLimit": "Transferir capacitat de producció i resistència de força; diferenciar força relativa i absoluta, palanques i tècnica; +7 kg no implica força addicional quantificada",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Producció o resistència de força molt limitada en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Força funcional en càrregues esportives ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Genera i resisteix força elevada en càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Força excepcional amb estabilitat davant càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Producció i resistència de força extraordinàries contextualitzades"
+        }
+      ],
+      "indicatorIds": [
+        "I17",
+        "I29",
+        "I34"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Contact evidence, never mass proxy."
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "construct": "Capacitat física de produir elevació vertical del cos mitjançant impuls, independentment de la tècnica de finalització",
+      "qualityCriteria": "Magnitud d'elevació, producció d'impuls i repetibilitat sota protocol",
+      "opportunity": "Distingir salt amb carrera, sense carrera, unilateral/bilateral, superfície, fatiga i mesura d'abast",
+      "transferLimit": "Transferir capacitat d'impuls vertical; no deduir centímetres de vídeo sense escala ni confondre altura de contacte amb desplaçament vertical",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Elevació vertical molt limitada en protocol pertinent"
+        },
+        {
+          "value": 70,
+          "description": "Elevació funcional en protocol documentat"
+        },
+        {
+          "value": 80,
+          "description": "Elevació elevada i repetible amb impuls pertinent"
+        },
+        {
+          "value": 92,
+          "description": "Elevació excepcional en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària d'elevació vertical documentada"
+        }
+      ],
+      "indicatorIds": [
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Elevation independent of height and aerial goals."
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "construct": "Capacitat de sostenir i recuperar rendiment físic durant períodes d'activitat intermitent representativa",
+      "qualityCriteria": "Manteniment de rendiment, recuperació i tolerància a esforç repetit",
+      "opportunity": "Controlar ritme, rol, substitucions, minuts, intensitat, descans i estat físic; separar càrrega externa i resposta",
+      "transferLimit": "Transferir tolerància a càrrega intermitent; no igualar 90 minuts futbolístics a minuts F2B ni copiar distància total",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Caiguda física marcada sota càrrega intermitent moderada"
+        },
+        {
+          "value": 70,
+          "description": "Sosté càrrega ordinària i recupera funcionalment"
+        },
+        {
+          "value": 80,
+          "description": "Manté rendiment físic sota sèries i càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Tolerància i recuperació excepcionals sota càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Sosteniment extraordinari de rendiment intermitent contextualitzat"
+        }
+      ],
+      "indicatorIds": [
+        "I36",
+        "I39"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Sustained load/recovery, not mere minutes."
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "construct": "Disposició funcional observable a executar i reiterar esforços útils exigits per la responsabilitat esportiva",
+      "qualityCriteria": "Recurrència d'esforç útil, resposta a responsabilitat i context de càrrega",
+      "opportunity": "Reconstruir instrucció, responsabilitat, oportunitat, fatiga i limitació física; no penalitzar estalvi tàctic d'energia",
+      "transferLimit": "Transferir patró d'esforç esportiu observable; no inferir motivació íntima, caràcter moral ni esforç a partir de distància sola",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet reiteradament esforços útils exigibles amb capacitat i oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Executa esforços útils exigibles en responsabilitats ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Reitera suports, retorns i esforços útils en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Esforç funcional excepcionalment recurrent sota responsabilitats exigents"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de continuïtat d'esforç útil contextualitzat"
+        }
+      ],
+      "indicatorIds": [
+        "I11",
+        "I16",
+        "I19",
+        "I20",
+        "I26",
+        "I28",
+        "I36",
+        "I40"
+      ],
+      "supplementalMechanisms": [],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Observable useful effort, not moral character."
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "construct": "Capacitat mental i col·lectiva residual estrictament delimitada: adaptació a canvis de responsabilitat, resposta funcional a adversitat i coordinació comunicativa observable no cobertes per altres atributs",
+      "qualityCriteria": "Adaptabilitat, resposta funcional a adversitat i coordinació comunicativa; no agregar sense regla F4.5",
+      "opportunity": "Necessita situacions diverses amb responsabilitat observable; separar oportunitat de lideratge i context col·lectiu; valorar subconstructes sense fórmula anticipada",
+      "transferLimit": "Transferir adaptabilitat i coordinació funcional; no convertir reputació, capitania o èxit col·lectiu en valor mental; no usar M1 com a residu d'incertesa",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Dificultat recurrent d'adaptació, resposta i coordinació observables"
+        },
+        {
+          "value": 70,
+          "description": "Ajust funcional ordinari dels tres components quan hi ha oportunitat"
+        },
+        {
+          "value": 80,
+          "description": "Adaptació, resposta i coordinació sòlides en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Domini conjunt excepcional dels tres components en situacions exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini conjunt extraordinari amb evidència específica dels tres components"
+        }
+      ],
+      "indicatorIds": [
+        "I38",
+        "I40"
+      ],
+      "supplementalMechanisms": [
+        "K-M1"
+      ],
+      "estimationRule": "Expert interpolates an anchor bracket with a field-specific rationale. A football mechanism is not a measured basketball capacity. Direct basketball techniques remain uncertain.",
+      "guard": "Three independently described constructs; no fame or duplication of decisions/effort."
+    }
+  ],
+  "m1": {
+    "components": [
+      "adaptability",
+      "adversityResponse",
+      "observableCoordination"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "status": "CANDIDATE",
+    "method": "Three individually proposed components; arithmetic mean half-up once for point and each bound; weakest support and confidence propagate; no independent evidence claimed; if any component unresolved M1 point null; no M1 direct proposal."
+  },
+  "m2": {
+    "id": "M2",
+    "status": "DEFERRED_R5"
+  },
+  "policy": {
+    "mode": "EXPERT_ANCHOR_ESTIMATION_WITH_DETERMINISTIC_VALIDATION",
+    "domain": [
+      0,
+      99
+    ],
+    "ordinaryPointRange": [
+      1,
+      98
+    ],
+    "tiers": [
+      "E0",
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "r1Widths": {
+      "domain": [
+        0,
+        99
+      ],
+      "nonProbabilistic": true,
+      "minimumWidthE0": 20,
+      "minimumWidthE1": 8,
+      "minimumWidthE2": 0,
+      "minimumWidthE3": 0,
+      "note": "Candidate governance guards, not calibrated confidence intervals; E0 range at least 20 integer points, E1 at least 8 unless protected exact value (outside proposal). Bounds near domain edge must widen inward. Do not silently clamp prohibited extremes. Ratify in R1; assess R4/R7."
+    },
+    "operationalWidth": {
+      "E0": 30,
+      "E1": 12,
+      "E2": 8
+    },
+    "rule": "Widths used in pilot are deliberately wider than R1 minimums; not statistical intervals. E0 needs real stage-context dependency but not specific evidence; no E0 defining fields. E1 requires explicit relevant observation and transfer reasoning. E2 requires a field-specific documented contextual mechanism (not merely source quality); in this pilot all numerical cross-sport transfers use E1 or E0, not E2/E3.",
+    "anchorRule": "Use exact approved anchor descriptors surrounding proposed integer. No linear stat conversion; no forced score if expert cannot defend it. Exact point is operational hypothesis, not calibrated precision.",
+    "definingRule": "Declare profile defining set before estimates, with mechanism justification; no downgrade to E0 to evade gate. R4 can flag missing defining field; no forced complete.",
+    "dependencyRule": "No other numerical ratings, OVR, POT, archetype template, fame, height, team strength or confidence penalty as evidence. Source/episode reuse recorded, no independence assumed.",
+    "coherenceRule": "Flag large contrasts for expert review, never force equal values or cap by position. Separate F2/F3/A4, C1/C4/C5, C2/C3/A1, D3/D5, R1/R2, S6/A5/A6, D7/A6. No automatic penalties or bonuses.",
+    "conditionalRule": "Mølby can have a complete conditional vector, never count as eligible complete or authorize OVR from unselected position. Excluded not converted.",
+    "protection": "Read only; no canonical changes. Trusted authority E3 and source authentication R6. No direct global score.",
+    "confidence": "E0 LOW; E1 LOW or MEDIUM; E2 LOW or MEDIUM; E3 rejected in R4 without trusted adapter."
+  }
+}
