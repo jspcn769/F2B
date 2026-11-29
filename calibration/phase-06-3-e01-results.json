@@ -178,7 +178,10 @@
     "ovrPoints": 0,
     "potPoints": 0,
     "checks": 42,
-    "passed": 42
+    "passed": 42,
+    "syntheticRuns": 3,
+    "allChecks": 45,
+    "allPassed": 45
   },
   "checks": [
     {
@@ -931,7 +934,8 @@
             "ovr:POSITION_UNRESOLVED"
           ]
         }
-      ]
+      ],
+      "attributeFieldScope": "Conditional ELIGIBLE sensitivity, not strict real branch; strict branch stops before F4. All 35 value fields null."
     },
     {
       "dossierId": "GD-G123-01",
@@ -3255,5 +3259,32 @@
     "Selected documentary observations, no actual video watched. Only Beckham C1 lower 70 human-coded anchor comparison, not a point or validation.",
     "Retrospective research asOf is 2026-11-29; not an end-of-season prospective POT reference. No trajectory inputs.",
     "No holdout, F6.4, model changes, publication or debt resolution."
-  ]
+  ],
+  "syntheticControl": {
+    "path": "calibration/golden-dataset/experiments/f63-e01-synthetic-control.json",
+    "fixture": "T01",
+    "checksPassed": 3,
+    "checksTotal": 3,
+    "position": [
+      "BA"
+    ],
+    "archetype": "BA-01",
+    "attributePoints": 35,
+    "ovr": 85,
+    "pot": 89,
+    "m2": 89,
+    "status": "PROVISIONAL_DOSSIER",
+    "scope": "Synthetic positive control, not real result or empirical validation"
+  },
+  "diagnostic": {
+    "mainFinding": "Input preparation/translation and sufficiency bottleneck: no real primary position passes current thresholds; F4 receives almost exclusively context-only evidence; POT scenario inputs absent. No full-real conversion generated.",
+    "caution": "Insufficient evidence does not establish that normative thresholds are wrong. Assess coverage and calibrate before changing them.",
+    "technical": [
+      "Native Node loader and full 42-pin byte hash verification not executed; V8 import/export adaptation, 24 consumed pins matched.",
+      "Position scores use medium-confidence ordinal lower bounds; single role=1 gives lower 0. Unknown rival routes keep upper bounds high. Do not rank ties by display ordering.",
+      "Orchestrator real-review asOf research date vs historical stage reference needs separate temporal handling before prospective POT.",
+      "Mølby mixed MF/sweeper scope must be adjudicated; conditional runs are sensitivity only."
+    ],
+    "next": "Targeted F6.3 translation and readiness pilot; preserve independent F6.4 and holdout. Consider separate visibly manual draft channel if user authorizes non-CCS estimates; no formula/threshold edits without ratification."
+  }
 }
