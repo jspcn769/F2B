@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.3_R5_REVIEW_REQUIRED",
+  "execution": "F6.3_R6_READY",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -143,7 +143,7 @@
         "DEC-167"
       ],
       "plan": "calibration/CCS_2_0_REFORM_PLAN.md",
-      "status": "R5_REVIEW_REQUIRED",
+      "status": "R6_READY",
       "scalingPaused": true,
       "phases": [
         {
@@ -242,18 +242,25 @@
         },
         {
           "id": "R5",
-          "status": "REVIEW_REQUIRED",
+          "status": "CLOSED_WITH_TRACKED_DEBT",
           "results": "calibration/phase-06-3-r5-results.json",
-          "resultSHA": "c8b3763a9d8a91674688efba9e1f4827ad353c90",
+          "resultSHA": "e8b1388d3dc7dd6f191658c25de4299689edf6e3",
           "ovr": 4,
           "pot": 4,
           "m2": 4,
           "conditional": 1,
-          "checksPassed": 49
+          "checksPassed": 49,
+          "approvedBaselineSHA": "c8b3763a9d8a91674688efba9e1f4827ad353c90",
+          "decisions": [
+            "DEC-188",
+            "DEC-189",
+            "DEC-190",
+            "DEC-191"
+          ]
         },
         {
           "id": "R6",
-          "status": "NOT_STARTED"
+          "status": "READY"
         },
         {
           "id": "R7",
@@ -264,7 +271,7 @@
           "status": "NOT_STARTED"
         }
       ],
-      "next": "R6 subject to explicit R5 ratification",
+      "next": "R6 authorized; R7 subject to explicit E02 review",
       "holdout": "QUARANTINED",
       "publication": false
     }
