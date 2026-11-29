@@ -1,0 +1,716 @@
+{
+  "outputs": [
+    {
+      "caseId": "GD-G116-01",
+      "identity": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G116-01"
+      },
+      "status": "REVIEW_REQUIRED",
+      "publication": false,
+      "canonicalSelected": null,
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "diagnostic": [],
+      "conditional": {
+        "status": "DIAGNOSTIC_ONLY",
+        "reason": "ELIGIBILITY_OR_POSITION_UNRESOLVED",
+        "hypothesis": {
+          "position": "BA",
+          "index": 73.9762,
+          "unrounded": 77.16906,
+          "value": 77,
+          "lower": 57,
+          "upper": 93,
+          "status": "PROVISIONAL_OPERATIONAL",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5436,
+            "E1": 4564,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 36.1347,
+            "E1": 37.8415,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000
+        }
+      },
+      "strictComparison": {
+        "source": "phase-06-3-e01-results.json",
+        "ovr": null,
+        "pot": null,
+        "m2": null
+      }
+    },
+    {
+      "caseId": "GD-G123-01",
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01"
+      },
+      "status": "PROVISIONAL_OPERATIONAL",
+      "publication": false,
+      "canonicalSelected": null,
+      "ovr": {
+        "position": "AL",
+        "index": 71.3602,
+        "unrounded": 73.76826000000001,
+        "value": 74,
+        "lower": 54,
+        "upper": 91,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "reasons": [],
+        "weightBPByTier": {
+          "E0": 5761,
+          "E1": 4239,
+          "E2": 0,
+          "E3": 0
+        },
+        "indexContributionByTier": {
+          "E0": 36.458,
+          "E1": 34.9022,
+          "E2": 0,
+          "E3": 0
+        },
+        "confidence": "LOW",
+        "coverageBP": 10000
+      },
+      "pot": {
+        "value": 79,
+        "lower": 55,
+        "upper": 96,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "confidence": "LOW",
+        "m2": 79,
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Early senior stage; recurring deliveries and distribution from deep or wide, reception adaptation. Reference hypothesizes improved complementary control and shot selection. Limited gain.",
+            "constraints": "Limited first-step/contact and finishing evidence; role and opportunity constrain ceiling.",
+            "counterEvidence": "Overhit deliveries and slower wide execution; no verified basketball trajectory.",
+            "evidenceIds": [
+              "R4-123-A",
+              "R4-123-B"
+            ],
+            "milestones": [
+              {
+                "date": "2000-06-30",
+                "ovr": 75,
+                "sustainable": true
+              },
+              {
+                "date": "2009-06-30",
+                "ovr": 65,
+                "sustainable": true
+              }
+            ],
+            "peak": 75,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Early senior stage; recurring deliveries and distribution from deep or wide, reception adaptation. Reference hypothesizes improved complementary control and shot selection. Plausible refinement.",
+            "constraints": "Limited first-step/contact and finishing evidence; role and opportunity constrain ceiling.",
+            "counterEvidence": "Overhit deliveries and slower wide execution; no verified basketball trajectory.",
+            "evidenceIds": [
+              "R4-123-A",
+              "R4-123-B"
+            ],
+            "milestones": [
+              {
+                "date": "2002-06-30",
+                "ovr": 79,
+                "sustainable": true
+              },
+              {
+                "date": "2009-06-30",
+                "ovr": 69,
+                "sustainable": true
+              }
+            ],
+            "peak": 79,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Early senior stage; recurring deliveries and distribution from deep or wide, reception adaptation. Reference hypothesizes improved complementary control and shot selection. Favorable opportunity and refinement.",
+            "constraints": "Limited first-step/contact and finishing evidence; role and opportunity constrain ceiling.",
+            "counterEvidence": "Overhit deliveries and slower wide execution; no verified basketball trajectory.",
+            "evidenceIds": [
+              "R4-123-A",
+              "R4-123-B"
+            ],
+            "milestones": [
+              {
+                "date": "2002-06-30",
+                "ovr": 83,
+                "sustainable": true
+              },
+              {
+                "date": "2009-06-30",
+                "ovr": 72,
+                "sustainable": true
+              }
+            ],
+            "peak": 83,
+            "independenceEstablished": false
+          }
+        ],
+        "referenceDate": "1999-06-30",
+        "knowledgeCutoff": "2026-11-29",
+        "researchAsOf": "2026-11-29",
+        "horizonEnd": "2009-06-30",
+        "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+        "posteriorObservationsUsed": false,
+        "reasons": [
+          "EXPERT_SCENARIOS_NOT_FORECAST",
+          "NO_INDEPENDENT_TRAJECTORY_VALIDATION"
+        ]
+      },
+      "m2": 79,
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 75.2178,
+          "unrounded": 78.78314,
+          "value": 79,
+          "lower": 58,
+          "upper": 93,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5219,
+            "E1": 4781,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 35.5055,
+            "E1": 39.7123,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 5
+        }
+      ],
+      "conditional": null,
+      "strictComparison": {
+        "source": "phase-06-3-e01-results.json",
+        "ovr": null,
+        "pot": null,
+        "m2": null
+      }
+    },
+    {
+      "caseId": "GD-G135-01",
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01"
+      },
+      "status": "PROVISIONAL_OPERATIONAL",
+      "publication": false,
+      "canonicalSelected": null,
+      "ovr": {
+        "position": "AP",
+        "index": 74.6243,
+        "unrounded": 78.01159000000001,
+        "value": 78,
+        "lower": 58,
+        "upper": 94,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "reasons": [],
+        "weightBPByTier": {
+          "E0": 5974,
+          "E1": 4026,
+          "E2": 0,
+          "E3": 0
+        },
+        "indexContributionByTier": {
+          "E0": 41.5851,
+          "E1": 33.0392,
+          "E2": 0,
+          "E3": 0
+        },
+        "confidence": "LOW",
+        "coverageBP": 10000
+      },
+      "pot": {
+        "value": 82,
+        "lower": 59,
+        "upper": 96,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "confidence": "LOW",
+        "m2": 82,
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Established senior stage; range, retention, recovery and advanced responsibilities provide mechanisms for further refinement. Limited gain.",
+            "constraints": "Interior contact and role across contexts unverified.",
+            "counterEvidence": "Selected match and promotional report are not independent career trajectory labels.",
+            "evidenceIds": [
+              "R4-135-A",
+              "R4-135-B"
+            ],
+            "milestones": [
+              {
+                "date": "2025-06-30",
+                "ovr": 79,
+                "sustainable": true
+              },
+              {
+                "date": "2034-06-30",
+                "ovr": 71,
+                "sustainable": true
+              }
+            ],
+            "peak": 79,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Established senior stage; range, retention, recovery and advanced responsibilities provide mechanisms for further refinement. Plausible refinement.",
+            "constraints": "Interior contact and role across contexts unverified.",
+            "counterEvidence": "Selected match and promotional report are not independent career trajectory labels.",
+            "evidenceIds": [
+              "R4-135-A",
+              "R4-135-B"
+            ],
+            "milestones": [
+              {
+                "date": "2027-06-30",
+                "ovr": 82,
+                "sustainable": true
+              },
+              {
+                "date": "2034-06-30",
+                "ovr": 75,
+                "sustainable": true
+              }
+            ],
+            "peak": 82,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Established senior stage; range, retention, recovery and advanced responsibilities provide mechanisms for further refinement. Favorable opportunity and refinement.",
+            "constraints": "Interior contact and role across contexts unverified.",
+            "counterEvidence": "Selected match and promotional report are not independent career trajectory labels.",
+            "evidenceIds": [
+              "R4-135-A",
+              "R4-135-B"
+            ],
+            "milestones": [
+              {
+                "date": "2027-06-30",
+                "ovr": 86,
+                "sustainable": true
+              },
+              {
+                "date": "2034-06-30",
+                "ovr": 79,
+                "sustainable": true
+              }
+            ],
+            "peak": 86,
+            "independenceEstablished": false
+          }
+        ],
+        "referenceDate": "2024-06-30",
+        "knowledgeCutoff": "2026-11-29",
+        "researchAsOf": "2026-11-29",
+        "horizonEnd": "2034-06-30",
+        "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+        "posteriorObservationsUsed": false,
+        "reasons": [
+          "EXPERT_SCENARIOS_NOT_FORECAST",
+          "NO_INDEPENDENT_TRAJECTORY_VALIDATION"
+        ]
+      },
+      "m2": 82,
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 76.4783,
+          "unrounded": 80.42179,
+          "value": 80,
+          "lower": 60,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5387,
+            "E1": 4613,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 38.5997,
+            "E1": 37.8786,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 2
+        }
+      ],
+      "conditional": null,
+      "strictComparison": {
+        "source": "phase-06-3-e01-results.json",
+        "ovr": null,
+        "pot": null,
+        "m2": null
+      }
+    },
+    {
+      "caseId": "GD-G132-01",
+      "identity": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01"
+      },
+      "status": "PROVISIONAL_OPERATIONAL",
+      "publication": false,
+      "canonicalSelected": null,
+      "ovr": {
+        "position": "AL",
+        "index": 74.3001,
+        "unrounded": 77.59013,
+        "value": 78,
+        "lower": 59,
+        "upper": 93,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "reasons": [],
+        "weightBPByTier": {
+          "E0": 4168,
+          "E1": 5832,
+          "E2": 0,
+          "E3": 0
+        },
+        "indexContributionByTier": {
+          "E0": 26.7842,
+          "E1": 47.5159,
+          "E2": 0,
+          "E3": 0
+        },
+        "confidence": "LOW",
+        "coverageBP": 10000
+      },
+      "pot": {
+        "value": 80,
+        "lower": 59,
+        "upper": 96,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "confidence": "LOW",
+        "m2": 80,
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Mature stage; hybrid creation and improved shooting suggest modest refinement. Limited gain.",
+            "constraints": "Contact, defence consistency and durability unknown.",
+            "counterEvidence": "Shooting risk and selected pressing episodes do not establish sustainable gains.",
+            "evidenceIds": [
+              "R4-132-A",
+              "R4-132-B",
+              "R4-132-C"
+            ],
+            "milestones": [
+              {
+                "date": "2021-08-31",
+                "ovr": 78,
+                "sustainable": true
+              },
+              {
+                "date": "2030-08-31",
+                "ovr": 59,
+                "sustainable": true
+              }
+            ],
+            "peak": 78,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Mature stage; hybrid creation and improved shooting suggest modest refinement. Plausible refinement.",
+            "constraints": "Contact, defence consistency and durability unknown.",
+            "counterEvidence": "Shooting risk and selected pressing episodes do not establish sustainable gains.",
+            "evidenceIds": [
+              "R4-132-A",
+              "R4-132-B",
+              "R4-132-C"
+            ],
+            "milestones": [
+              {
+                "date": "2023-08-31",
+                "ovr": 80,
+                "sustainable": true
+              },
+              {
+                "date": "2030-08-31",
+                "ovr": 63,
+                "sustainable": true
+              }
+            ],
+            "peak": 80,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Mature stage; hybrid creation and improved shooting suggest modest refinement. Favorable opportunity and refinement.",
+            "constraints": "Contact, defence consistency and durability unknown.",
+            "counterEvidence": "Shooting risk and selected pressing episodes do not establish sustainable gains.",
+            "evidenceIds": [
+              "R4-132-A",
+              "R4-132-B",
+              "R4-132-C"
+            ],
+            "milestones": [
+              {
+                "date": "2023-08-31",
+                "ovr": 83,
+                "sustainable": true
+              },
+              {
+                "date": "2030-08-31",
+                "ovr": 69,
+                "sustainable": true
+              }
+            ],
+            "peak": 83,
+            "independenceEstablished": false
+          }
+        ],
+        "referenceDate": "2020-08-31",
+        "knowledgeCutoff": "2026-11-29",
+        "researchAsOf": "2026-11-29",
+        "horizonEnd": "2030-08-31",
+        "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+        "posteriorObservationsUsed": false,
+        "reasons": [
+          "EXPERT_SCENARIOS_NOT_FORECAST",
+          "NO_INDEPENDENT_TRAJECTORY_VALIDATION"
+        ]
+      },
+      "m2": 80,
+      "diagnostic": [
+        {
+          "position": "AP",
+          "index": 71.1193,
+          "unrounded": 73.45509,
+          "value": 73,
+          "lower": 55,
+          "upper": 91,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5296,
+            "E1": 4704,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 32.7354,
+            "E1": 38.3839,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -5
+        }
+      ],
+      "conditional": null,
+      "strictComparison": {
+        "source": "phase-06-3-e01-results.json",
+        "ovr": null,
+        "pot": null,
+        "m2": null
+      }
+    },
+    {
+      "caseId": "GD-G134-01",
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01"
+      },
+      "status": "PROVISIONAL_OPERATIONAL",
+      "publication": false,
+      "canonicalSelected": null,
+      "ovr": {
+        "position": "P",
+        "index": 71.9302,
+        "unrounded": 74.50926,
+        "value": 75,
+        "lower": 54,
+        "upper": 93,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "reasons": [],
+        "weightBPByTier": {
+          "E0": 7143,
+          "E1": 2857,
+          "E2": 0,
+          "E3": 0
+        },
+        "indexContributionByTier": {
+          "E0": 48.3272,
+          "E1": 23.603,
+          "E2": 0,
+          "E3": 0
+        },
+        "confidence": "LOW",
+        "coverageBP": 10000
+      },
+      "pot": {
+        "value": 77,
+        "lower": 54,
+        "upper": 96,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "confidence": "LOW",
+        "m2": 77,
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Established senior stage; central reference and lay-offs suggest refinement of interior decisions. Limited gain.",
+            "constraints": "Mobility and perimeter creation limit upside.",
+            "counterEvidence": "Goals and aerial actions do not directly establish basketball rebounding or growth.",
+            "evidenceIds": [
+              "R4-134-A"
+            ],
+            "milestones": [
+              {
+                "date": "2022-06-30",
+                "ovr": 75,
+                "sustainable": true
+              },
+              {
+                "date": "2031-06-30",
+                "ovr": 60,
+                "sustainable": true
+              }
+            ],
+            "peak": 75,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Established senior stage; central reference and lay-offs suggest refinement of interior decisions. Plausible refinement.",
+            "constraints": "Mobility and perimeter creation limit upside.",
+            "counterEvidence": "Goals and aerial actions do not directly establish basketball rebounding or growth.",
+            "evidenceIds": [
+              "R4-134-A"
+            ],
+            "milestones": [
+              {
+                "date": "2024-06-30",
+                "ovr": 77,
+                "sustainable": true
+              },
+              {
+                "date": "2031-06-30",
+                "ovr": 64,
+                "sustainable": true
+              }
+            ],
+            "peak": 77,
+            "independenceEstablished": false
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Established senior stage; central reference and lay-offs suggest refinement of interior decisions. Favorable opportunity and refinement.",
+            "constraints": "Mobility and perimeter creation limit upside.",
+            "counterEvidence": "Goals and aerial actions do not directly establish basketball rebounding or growth.",
+            "evidenceIds": [
+              "R4-134-A"
+            ],
+            "milestones": [
+              {
+                "date": "2024-06-30",
+                "ovr": 80,
+                "sustainable": true
+              },
+              {
+                "date": "2031-06-30",
+                "ovr": 69,
+                "sustainable": true
+              }
+            ],
+            "peak": 80,
+            "independenceEstablished": false
+          }
+        ],
+        "referenceDate": "2021-06-30",
+        "knowledgeCutoff": "2026-11-29",
+        "researchAsOf": "2026-11-29",
+        "horizonEnd": "2031-06-30",
+        "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+        "posteriorObservationsUsed": false,
+        "reasons": [
+          "EXPERT_SCENARIOS_NOT_FORECAST",
+          "NO_INDEPENDENT_TRAJECTORY_VALIDATION"
+        ]
+      },
+      "m2": 77,
+      "diagnostic": [
+        {
+          "position": "AP",
+          "index": 71.213,
+          "unrounded": 73.5769,
+          "value": 74,
+          "lower": 54,
+          "upper": 92,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 7075,
+            "E1": 2925,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 47.3428,
+            "E1": 23.8702,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -1
+        }
+      ],
+      "conditional": null,
+      "strictComparison": {
+        "source": "phase-06-3-e01-results.json",
+        "ovr": null,
+        "pot": null,
+        "m2": null
+      }
+    }
+  ]
+}
