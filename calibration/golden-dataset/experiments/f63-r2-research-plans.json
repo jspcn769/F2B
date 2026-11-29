@@ -1,0 +1,303 @@
+{
+  "status": "CANDIDATE_QUERIES_NOT_EXECUTED",
+  "plans": [
+    {
+      "caseId": "GD-G116-01",
+      "usage": {
+        "queryCount": 0,
+        "openedSourceCount": 1,
+        "failedAccessCount": 0,
+        "activeResearchSeconds": null,
+        "extensionUsed": false
+      },
+      "gaps": [
+        {
+          "question": "Recuperar alineacions i responsabilitat principal",
+          "kind": "ELIGIBILITY"
+        },
+        {
+          "question": "Informes d'organització a la temporada, no perfil general",
+          "kind": "DEFINING"
+        }
+      ],
+      "plan": {
+        "status": "DIRECTED_RESEARCH",
+        "queries": [
+          {
+            "packet": "P1",
+            "kind": "ELIGIBILITY",
+            "query": "Jan Mølby Liverpool 1985/86 Recuperar alineacions i responsabilitat principal",
+            "purpose": "Recuperar alineacions i responsabilitat principal"
+          },
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Jan Mølby Liverpool 1985/86 Informes d'organització a la temporada, no perfil general",
+            "purpose": "Informes d'organització a la temporada, no perfil general"
+          }
+        ],
+        "reason": "MATERIAL_GAPS",
+        "critical": [
+          {
+            "question": "Recuperar alineacions i responsabilitat principal",
+            "kind": "ELIGIBILITY"
+          },
+          {
+            "question": "Informes d'organització a la temporada, no perfil general",
+            "kind": "DEFINING"
+          }
+        ],
+        "remainingBudget": {
+          "queries": 12,
+          "opens": 7
+        },
+        "timingKnown": false
+      }
+    },
+    {
+      "caseId": "GD-G123-01",
+      "usage": {
+        "queryCount": 0,
+        "openedSourceCount": 1,
+        "failedAccessCount": 0,
+        "activeResearchSeconds": null,
+        "extensionUsed": false
+      },
+      "gaps": [
+        {
+          "question": "Mostra de rol defensiu i pilota aturada",
+          "kind": "DEFINING"
+        },
+        {
+          "question": "Distingir creació lateral i control primari",
+          "kind": "DEFINING"
+        }
+      ],
+      "plan": {
+        "status": "DIRECTED_RESEARCH",
+        "queries": [
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "David Beckham Manchester United 1998/99 Mostra de rol defensiu i pilota aturada",
+            "purpose": "Mostra de rol defensiu i pilota aturada"
+          },
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "David Beckham Manchester United 1998/99 Distingir creació lateral i control primari",
+            "purpose": "Distingir creació lateral i control primari"
+          }
+        ],
+        "reason": "MATERIAL_GAPS",
+        "critical": [
+          {
+            "question": "Mostra de rol defensiu i pilota aturada",
+            "kind": "DEFINING"
+          },
+          {
+            "question": "Distingir creació lateral i control primari",
+            "kind": "DEFINING"
+          }
+        ],
+        "remainingBudget": {
+          "queries": 12,
+          "opens": 7
+        },
+        "timingKnown": false
+      }
+    },
+    {
+      "caseId": "GD-G135-01",
+      "usage": {
+        "queryCount": 0,
+        "openedSourceCount": 1,
+        "failedAccessCount": 0,
+        "activeResearchSeconds": null,
+        "extensionUsed": false
+      },
+      "gaps": [
+        {
+          "question": "Mecanismes de creació amb pilota",
+          "kind": "DEFINING"
+        },
+        {
+          "question": "Mostra de rol defensiu en partits ordinaris",
+          "kind": "DEFINING"
+        }
+      ],
+      "plan": {
+        "status": "DIRECTED_RESEARCH",
+        "queries": [
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Teun Koopmeiners Atalanta 2023/24 Mecanismes de creació amb pilota",
+            "purpose": "Mecanismes de creació amb pilota"
+          },
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Teun Koopmeiners Atalanta 2023/24 Mostra de rol defensiu en partits ordinaris",
+            "purpose": "Mostra de rol defensiu en partits ordinaris"
+          }
+        ],
+        "reason": "MATERIAL_GAPS",
+        "critical": [
+          {
+            "question": "Mecanismes de creació amb pilota",
+            "kind": "DEFINING"
+          },
+          {
+            "question": "Mostra de rol defensiu en partits ordinaris",
+            "kind": "DEFINING"
+          }
+        ],
+        "remainingBudget": {
+          "queries": 12,
+          "opens": 7
+        },
+        "timingKnown": false
+      }
+    },
+    {
+      "caseId": "GD-G132-01",
+      "usage": {
+        "queryCount": 0,
+        "openedSourceCount": 2,
+        "failedAccessCount": 0,
+        "activeResearchSeconds": null,
+        "extensionUsed": false
+      },
+      "gaps": [
+        {
+          "question": "Mostra de duel i creació pròpia",
+          "kind": "DEFINING"
+        },
+        {
+          "question": "Contacte interior i defensa sense pilota",
+          "kind": "DEFINING"
+        }
+      ],
+      "plan": {
+        "status": "DIRECTED_RESEARCH",
+        "queries": [
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Josip Iličić Atalanta 2019/20 Mostra de duel i creació pròpia",
+            "purpose": "Mostra de duel i creació pròpia"
+          },
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Josip Iličić Atalanta 2019/20 Contacte interior i defensa sense pilota",
+            "purpose": "Contacte interior i defensa sense pilota"
+          }
+        ],
+        "reason": "MATERIAL_GAPS",
+        "critical": [
+          {
+            "question": "Mostra de duel i creació pròpia",
+            "kind": "DEFINING"
+          },
+          {
+            "question": "Contacte interior i defensa sense pilota",
+            "kind": "DEFINING"
+          }
+        ],
+        "remainingBudget": {
+          "queries": 12,
+          "opens": 6
+        },
+        "timingKnown": false
+      }
+    },
+    {
+      "caseId": "GD-G134-01",
+      "usage": {
+        "queryCount": 0,
+        "openedSourceCount": 1,
+        "failedAccessCount": 0,
+        "activeResearchSeconds": null,
+        "extensionUsed": false
+      },
+      "gaps": [
+        {
+          "question": "Contrastar mecanismes en altres partits",
+          "kind": "DEFINING"
+        },
+        {
+          "question": "No equiparar joc aeri i rebot; recuperar defensa i duels",
+          "kind": "COMPLEMENTARY"
+        }
+      ],
+      "plan": {
+        "status": "DIRECTED_RESEARCH",
+        "queries": [
+          {
+            "packet": "P2",
+            "kind": "DEFINING",
+            "query": "Wout Weghorst Wolfsburg 2020/21 Contrastar mecanismes en altres partits",
+            "purpose": "Contrastar mecanismes en altres partits"
+          }
+        ],
+        "reason": "MATERIAL_GAPS",
+        "critical": [
+          {
+            "question": "Contrastar mecanismes en altres partits",
+            "kind": "DEFINING"
+          }
+        ],
+        "remainingBudget": {
+          "queries": 12,
+          "opens": 7
+        },
+        "timingKnown": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "eligibility_first",
+      "pass": true
+    },
+    {
+      "id": "five_plans",
+      "pass": true
+    },
+    {
+      "id": "residual_stop",
+      "pass": true
+    },
+    {
+      "id": "budget_queries",
+      "pass": true
+    },
+    {
+      "id": "budget_opens",
+      "pass": true
+    },
+    {
+      "id": "budget_time",
+      "pass": true
+    },
+    {
+      "id": "extension_once",
+      "pass": true
+    },
+    {
+      "id": "unknown_time_not_faked",
+      "pass": true
+    },
+    {
+      "id": "no_residual_queries",
+      "pass": true
+    },
+    {
+      "id": "invalid_budget",
+      "pass": true
+    }
+  ],
+  "limits": "Budget policy is proposed, not validated. New directed queries not executed in this artifact. Usage from current R2 source reopens, unknown research/coding seconds; no retroactive timing."
+}
