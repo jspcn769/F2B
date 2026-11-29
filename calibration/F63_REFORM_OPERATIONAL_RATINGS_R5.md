@@ -33,3 +33,6 @@ Mølby: BA hipòtesi diagnòstica 77 [57–93], cap posició seleccionada ni OVR
 - A-R5-02 — POT per tres escenaris, temporalitat, incertesa i M2 derivat: PENDING_USER_APPROVAL
 - A-R5-03 — Quatre valoracions provisionals i diagnòstic condicional Mølby: PENDING_USER_APPROVAL
 - A-R5-04 — Proves, deutes, limitacions i autorització R6: PENDING_USER_APPROVAL
+
+## Ratificació 2026-11-29
+A-R5-01–04 APPROVED (DEC-188–191), observacions cap. R5 CLOSED_WITH_TRACKED_DEBT; R6 READY. 15 pins verificats; no reexecució ni ratificació individual. Baseline de resultats: `c8b3763a9d8a91674688efba9e1f4827ad353c90`.
