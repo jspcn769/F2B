@@ -261,3 +261,6 @@ Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3
 - DEC-195 — A-R6-04 Proves, limitacions i autorització condicionada R7: APPROVED.
 Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compartits), baseline 552c2eed1e5404fdf5e0f7f37dad93c081d82fbe preservada. R6 CLOSED_WITH_TRACKED_DEBT; R7 autoritzada amb anàlisi de debilitats E02. 4 completes, 1 condicional; 24 deutes preservats; Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
  [Revisió aprovada](phase-06-3-r6-results.json).
+
+## R7 — pilot parcial, 2026-11-29
+[Informe](F63_REFORM_PILOT_R7.md) · [Estat](phase-06-3-r7-results.json) · [24 expedients](golden-dataset/experiments/f63-r7-results.json) · [Incidències](golden-dataset/experiments/f63-r7-incidents.json). IN_PROGRESS: 9 noves conversions; 13/24 completes provisionals, 1 condicional i 10 pendents; 45/45 comprovacions V8 noves. Objectiu 23/24 no assolit; 24 deutes preservats. R8 NOT_STARTED, F6.4 i holdout intactes. No ratificació ni publicació.
