@@ -3,7 +3,7 @@
   "program": "F6.3-R CCS 2.0",
   "version": "2.0-RC1",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -694,23 +694,60 @@
     {
       "id": "A-R4-01",
       "title": "Catàleg de 35 capacitats, ancoratges i estimació contextual",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-184"
     },
     {
       "id": "A-R4-02",
       "title": "Motor operatiu, intervals, coherència i M1 derivat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-185"
     },
     {
       "id": "A-R4-03",
       "title": "Cinc vectors complets provisionals, distribució E0/E1 i cas condicional",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-186"
     },
     {
       "id": "A-R4-04",
       "title": "Proves, limitacions i autorització R5",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-187"
     }
   ],
-  "next": "R5 after explicit ratification: use frozen weights and transformation to compute four provisional OVR values and conditional sensitivity if authorized, propagate ranges, three POT trajectories with temporal distinction, M2=POT; no canonical changes."
+  "next": "R5 READY",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      {
+        "id": "DEC-184",
+        "reviewId": "A-R4-01",
+        "title": "Catàleg de 35 capacitats, ancoratges i estimació contextual",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-185",
+        "reviewId": "A-R4-02",
+        "title": "Motor operatiu, intervals, coherència i M1 derivat",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-186",
+        "reviewId": "A-R4-03",
+        "title": "Cinc vectors complets provisionals, distribució E0/E1 i cas condicional",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-187",
+        "reviewId": "A-R4-04",
+        "title": "Proves, limitacions i autorització R5",
+        "status": "APPROVED"
+      }
+    ],
+    "observations": "Cap",
+    "baselineSHA": "c316bb2e8f0d36cd3c5910a38abc61110b02de07",
+    "pinsVerified": 16,
+    "notes": "Aprovació metodològica, no ratificació individual ni validació empírica. 24 deutes preservats; R5 autoritzada."
+  }
 }
