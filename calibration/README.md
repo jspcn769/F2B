@@ -197,3 +197,6 @@ DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (no
 
 ## F6.3 · L01C — Expedients mestres 1.0-RC1
 [Informe](GOLDEN_DATASET_PILOT_L01C.md) · [Contracte](golden-dataset/dossiers/master-dossier-contract.json) · [Resultats](phase-06-3-l01c-results.json). 5/5 expedients mestres parcials, 26 fonts, 24 observacions, 20/20 controls JS. REVIEW_REQUIRED_PARTIAL; 0 congelables, no labels/prediccions, holdout intacte. A63C-01–03 pendents; no escalat automàtic.
+
+## F6.3 · L01C aprovada i L01D — 2026-11-29
+DEC-161–163; [contracte 1.0](golden-dataset/dossiers/master-dossier-contract.json). [Dataset pilot](golden-dataset/dossiers/f63-l01d-pilot-master.jsonl) · [Resultats i preflight](phase-06-3-l01d-results.json). 24/24 estructures mestres, 19 migracions documentals sense nova recerca, 14/14 controls, 5 preflights físics, 0 conversions integrals executades. F6.3 IN_PROGRESS, F6.4 NOT_STARTED; no holdout ni publicació.
