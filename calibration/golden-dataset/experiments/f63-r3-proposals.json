@@ -1,0 +1,462 @@
+{
+  "cases": [
+    {
+      "caseId": "GD-G116-01",
+      "position": {
+        "caseId": "GD-G116-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "primary": {
+          "position": "BA",
+          "routeId": "BA-ORG",
+          "evidenceIds": [
+            "GD-G116-01-C-E1"
+          ],
+          "confidence": "LOW",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Distribució i voluntat de construir joc; final de FA Cup amb contribució creativa. El perfil general de passador és context, no freqüència exacta d'etapa.",
+          "sustainability": "Distribució i voluntat de construir joc; final de FA Cup amb contribució creativa. El perfil general de passador és context, no freqüència exacta d'etapa.",
+          "physicalRationale": "185–188 cm originals: E/R, exigeix contrast específic i no hi ha excepció aprovada.",
+          "contextRationale": "I04 de creació només dona suport a BA-ORG; I01/I03 d'iniciació o reinici no acreditats.",
+          "counterEvidence": "Rol mixt de lliure i migcampista; falta gestió exterior sota pressió. No assignar AP per alçada."
+        },
+        "alternatives": [
+          {
+            "position": "ES",
+            "state": "SITUATIONAL",
+            "rationale": "Progressió individual puntual."
+          },
+          {
+            "position": "AL",
+            "state": "UNSUPPORTED",
+            "rationale": "No amplitud documentada."
+          },
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "Connector possible però falta suport interior sostingut."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència central."
+          }
+        ],
+        "secondary": null
+      },
+      "archetype": {
+        "caseId": "GD-G116-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "archetypeId": "BA-02",
+        "conditions": [
+          {
+            "id": "BA-02:N1",
+            "state": "UNKNOWN",
+            "evidenceIds": [],
+            "rationale": "Detecció de receptor no reconstruïda."
+          },
+          {
+            "id": "BA-02:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G116-01-C-E1"
+            ],
+            "rationale": "Contribució creativa; perfil general de passada curta/llarga dona context, no detall de variació."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "BA-01",
+            "rationale": "No govern global o reinici acreditat."
+          },
+          {
+            "id": "BA-03",
+            "rationale": "No regulació sostinguda del ritme."
+          }
+        ],
+        "rationale": "creació directa per passada",
+        "counterEvidence": "Rol mixt de lliure i migcampista; falta gestió exterior sota pressió. No assignar AP per alçada."
+      },
+      "supplementalSourceIds": [
+        "R3-116-S01",
+        "R3-116-S02"
+      ]
+    },
+    {
+      "caseId": "GD-G123-01",
+      "position": {
+        "caseId": "GD-G123-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "primary": {
+          "position": "AL",
+          "routeId": "AL-CRE",
+          "evidenceIds": [
+            "GD-G123-01-C-E1",
+            "GD-G123-01-C-E3",
+            "GD-G123-01-R2-1"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Creació lateral i distribució a receptors des de banda en dos partits; rol de migcampista dret.",
+          "sustainability": "Creació lateral i distribució a receptors des de banda en dos partits; rol de migcampista dret.",
+          "physicalRationale": "183 cm originals, AL N; pes reportat no acredita contacte.",
+          "contextRationale": "I13 WIDE primari en dos episodis i I04 complementari; iniciativa de servei lateral més que govern de ritme.",
+          "counterEvidence": "No mostra representativa de tota temporada; profunditat, defensa d'ala i creació aïllada no verificades."
+        },
+        "alternatives": [
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E i no iniciació estructural."
+          },
+          {
+            "position": "ES",
+            "state": "PLAUSIBLE",
+            "rationale": "Execució de recepció en partit Arsenal, però no rol sostingut separat de creació d'ala."
+          },
+          {
+            "position": "AP",
+            "state": "UNSUPPORTED",
+            "rationale": "No suport interior estructural."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència interior."
+          }
+        ],
+        "secondary": null
+      },
+      "archetype": {
+        "caseId": "GD-G123-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "archetypeId": "AL-08",
+        "conditions": [
+          {
+            "id": "AL-08:N1",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G123-01-C-E1",
+              "GD-G123-01-R2-1"
+            ],
+            "rationale": "Assumeix creació lateral repetida en mostra; iniciativa global no acreditada."
+          },
+          {
+            "id": "AL-08:N2",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G123-01-C-E1",
+              "GD-G123-01-C-E3",
+              "GD-G123-01-R2-1"
+            ],
+            "rationale": "Distribueix des de zona exterior a receptors mòbils; no tècnica manual."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AL-10",
+            "rationale": "El servei creador sembla més representatiu que una mera sortida curta."
+          },
+          {
+            "id": "AL-01",
+            "rationale": "No atac de profunditat com a eix documentat."
+          }
+        ],
+        "rationale": "creació exterior des de l'ala",
+        "counterEvidence": "No mostra representativa de tota temporada; profunditat, defensa d'ala i creació aïllada no verificades."
+      },
+      "supplementalSourceIds": []
+    },
+    {
+      "caseId": "GD-G135-01",
+      "position": {
+        "caseId": "GD-G135-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "primary": {
+          "position": "AP",
+          "routeId": "AP-DEF",
+          "evidenceIds": [
+            "GD-G135-01-C-E2",
+            "GD-G135-01-C-E3"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Suport compartit, cobertura central i coordinació defensiva en dos partits; representativitat parcial.",
+          "sustainability": "Suport compartit, cobertura central i coordinació defensiva en dos partits; representativitat parcial.",
+          "physicalRationale": "184 cm originals, AP N; cap deducció de força ni rebot.",
+          "contextRationale": "I20 SUPPORT primari i I30 SUPPORT; correcció col·lectiva, no ancoratge primari.",
+          "counterEvidence": "Perfil ofensiu més prominent possible; no atribuir tota pressió col·lectiva a defensa individual."
+        },
+        "alternatives": [
+          {
+            "position": "AL",
+            "state": "PLAUSIBLE",
+            "rationale": "I28 WIDE, ajuda lateral en un dels mateixos partits; no ala sostinguda."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E i falta govern de possessió."
+          },
+          {
+            "position": "ES",
+            "state": "UNSUPPORTED",
+            "rationale": "No execució exterior dominant."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "Cobertura compartida, no referència central."
+          }
+        ],
+        "secondary": null
+      },
+      "archetype": {
+        "caseId": "GD-G135-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "archetypeId": "AP-13",
+        "conditions": [
+          {
+            "id": "AP-13:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G135-01-C-E2",
+              "GD-G135-01-C-E3"
+            ],
+            "rationale": "Cobertura i compensació de línies compartides."
+          },
+          {
+            "id": "AP-13:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G135-01-C-E2"
+            ],
+            "rationale": "Retorn i suport; no seguiment complet de reassignació."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AP-07",
+            "rationale": "No protecció de zona amb recuperació específica interior."
+          },
+          {
+            "id": "AP-02",
+            "rationale": "Activitat de suport plausible, ajust de cobertura més discriminant."
+          }
+        ],
+        "rationale": "correcció de desajustos defensius",
+        "counterEvidence": "Perfil ofensiu més prominent possible; no atribuir tota pressió col·lectiva a defensa individual."
+      },
+      "supplementalSourceIds": []
+    },
+    {
+      "caseId": "GD-G132-01",
+      "position": {
+        "caseId": "GD-G132-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "primary": {
+          "position": "AL",
+          "routeId": "AL-CRE",
+          "evidenceIds": [
+            "GD-G132-01-R2-2",
+            "GD-G132-01-R2-1"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "STRUCTURAL_CANDIDATE",
+          "rationale": "Creació des de zones dretes i centrals avançades, connexió de línies; informe parcial de temporada.",
+          "sustainability": "Creació des de zones dretes i centrals avançades, connexió de línies; informe parcial de temporada.",
+          "physicalRationale": "190 cm originals, AL V, ES E; no confondre alçada amb responsabilitat interior.",
+          "contextRationale": "I13 primari i I16 contextual de síntesi d'etapa; WIDE interpretat, no selector estricte imputat.",
+          "counterEvidence": "Connexió central plausible; contacte interior sostingut i creació pròpia no verificats."
+        },
+        "alternatives": [
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "I18 central, sense prova de contacte o suport interior sostingut."
+          },
+          {
+            "position": "ES",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E; execució puntual no justifica excepció."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no govern estructural."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència primària."
+          }
+        ],
+        "secondary": null
+      },
+      "archetype": {
+        "caseId": "GD-G132-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "archetypeId": "AL-08",
+        "conditions": [
+          {
+            "id": "AL-08:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G132-01-R2-1"
+            ],
+            "rationale": "Descens actiu per reconnectar atac quan falla progressió."
+          },
+          {
+            "id": "AL-08:N2",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G132-01-R2-2"
+            ],
+            "rationale": "Creació amb passades des de zona avançada i dreta."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AL-04",
+            "rationale": "No confirmada anotació multivia amb creació pròpia i atac interior."
+          },
+          {
+            "id": "AL-14",
+            "rationale": "No acreditada manipulació de segona ajuda."
+          }
+        ],
+        "rationale": "creació exterior des de l'ala",
+        "counterEvidence": "Connexió central plausible; contacte interior sostingut i creació pròpia no verificats."
+      },
+      "supplementalSourceIds": []
+    },
+    {
+      "caseId": "GD-G134-01",
+      "position": {
+        "caseId": "GD-G134-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "primary": {
+          "position": "P",
+          "routeId": "P-REF",
+          "evidenceIds": [
+            "GD-G134-01-R2-1",
+            "GD-G134-01-R2-2",
+            "GD-G134-01-R2-3"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "STRUCTURAL_CANDIDATE",
+          "rationale": "Referència central, fixació, recepció d'esquena i reocupació per resoldre. Síntesi externa de temporada concordant amb partit R2.",
+          "sustainability": "Referència central, fixació, recepció d'esquena i reocupació per resoldre. Síntesi externa de temporada concordant amb partit R2.",
+          "physicalRationale": "197 cm originals, P N; pes 82–83 kg, no inferir força ni salt.",
+          "contextRationale": "I21/I22 primaris CENTRAL_REF i I23 d'associació; no reduir a talla o gols.",
+          "counterEvidence": "Tres mecanismes R2 dins mateix partit; no acreditar rebot o protecció defensiva."
+        },
+        "alternatives": [
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "Connexió central auxiliar però no rol híbrid independent."
+          },
+          {
+            "position": "AL",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no ala."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no direcció."
+          },
+          {
+            "position": "ES",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no execució exterior."
+          }
+        ],
+        "secondary": null
+      },
+      "archetype": {
+        "caseId": "GD-G134-01",
+        "adjudicator": "ChatGPT R3 single evaluator, provisional",
+        "archetypeId": "P-01",
+        "conditions": [
+          {
+            "id": "P-01:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G134-01-R2-2",
+              "GD-G134-01-R2-3"
+            ],
+            "rationale": "Fixació i reocupació de zona central de rematada."
+          },
+          {
+            "id": "P-01:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G134-01-R2-1",
+              "GD-G134-01-R2-2"
+            ],
+            "rationale": "Recepció com a referència i síntesi externa; recurrència plausible no quantificada."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "P-06",
+            "rationale": "Descàrrega ràpida real, referència i ocupació són més amplis."
+          },
+          {
+            "id": "P-05",
+            "rationale": "No reorganització de l'atac com a eix."
+          },
+          {
+            "id": "P-02",
+            "rationale": "No finalització sostinguda sota contacte acreditada."
+          }
+        ],
+        "rationale": "ocupació interior de referència",
+        "counterEvidence": "Tres mecanismes R2 dins mateix partit; no acreditar rebot o protecció defensiva."
+      },
+      "supplementalSourceIds": [
+        "R3-134-S01"
+      ]
+    }
+  ],
+  "sourceNotes": [
+    {
+      "caseId": "GD-G116-01",
+      "url": "https://www.lfchistory.net/articles/977",
+      "sourceId": "R3-116-S01",
+      "priorSourceId": "F63-L01C-116-S3",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "locator": "L85–96, L114–115",
+      "claim": "Mølby relata funció de creació i explica que Dalglish l'utilitzava de lliure per iniciar joc; repartiment de rols no quantificat.",
+      "scope": "CAREER_CONTEXT_AND_STAGE_RECOLLECTION",
+      "use": "ELIGIBILITY_CONTRAST_ONLY"
+    },
+    {
+      "caseId": "GD-G116-01",
+      "url": "https://www.liverpoolfc.com/info/jan-molby?lfm_campaign=other-marketing-blocks&lfm_content=basic-page-formatted-text&lfm_medium=marketing-block-other&lfm_page=/info/past-players&lfm_page_position=13&lfm_source=cms",
+      "sourceId": "R3-116-S02",
+      "priorSourceId": "F63-L01C-116-S1",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "locator": "L17–24",
+      "claim": "Perfil de migcampista creador i possible lliure; 1985/86 destacada i contribució a tres gols final FA Cup.",
+      "scope": "CAREER_CONTEXT_AND_STAGE_RECOLLECTION",
+      "use": "ELIGIBILITY_CONTRAST_ONLY"
+    },
+    {
+      "caseId": "GD-G134-01",
+      "url": "https://breakingthelines.com/@btl/bundesliga-land-of-the-apex-predators",
+      "sourceId": "R3-134-S01",
+      "publicationDate": null,
+      "retrievedAt": "2026-11-29",
+      "locator": "L57–65",
+      "claim": "Síntesi 2020/21 descriu referència ofensiva que associa des de zones profundes, ataca canals i rep centrades.",
+      "scope": "SEASON_SYNTHESIS_2020_21",
+      "use": "QUALITATIVE_STAGE_CONTEXT_NOT_NEW_R2_SELECTOR",
+      "limitation": "Article opinionat; no recompte d'oportunitats o independència acreditada; no emprar alçada citada."
+    }
+  ],
+  "limitations": "Supplemental source records are qualitative context for expert proposal; not integrated into R2 vector or treated as independent labelled evidence. No new roles or position labels certified."
+}

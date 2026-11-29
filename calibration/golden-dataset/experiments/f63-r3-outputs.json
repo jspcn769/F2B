@@ -1,0 +1,1329 @@
+{
+  "outputs": [
+    {
+      "caseId": "GD-G116-01",
+      "identity": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G116-01"
+      },
+      "position": {
+        "status": "CONDITIONAL_POSITION",
+        "selected": [],
+        "proposed": {
+          "position": "BA",
+          "routeId": "BA-ORG",
+          "evidenceIds": [
+            "GD-G116-01-C-E1"
+          ],
+          "confidence": "LOW",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Distribució i voluntat de construir joc; final de FA Cup amb contribució creativa. El perfil general de passador és context, no freqüència exacta d'etapa.",
+          "sustainability": "Distribució i voluntat de construir joc; final de FA Cup amb contribució creativa. El perfil general de passador és context, no freqüència exacta d'etapa.",
+          "physicalRationale": "185–188 cm originals: E/R, exigeix contrast específic i no hi ha excepció aprovada.",
+          "contextRationale": "I04 de creació només dona suport a BA-ORG; I01/I03 d'iniciació o reinici no acreditats.",
+          "counterEvidence": "Rol mixt de lliure i migcampista; falta gestió exterior sota pressió. No assignar AP per alçada."
+        },
+        "routeEvidence": {
+          "core": [],
+          "support": [
+            "GD-G116-01-C-E1"
+          ],
+          "valid": true
+        },
+        "grades": {
+          "BA": {
+            "grades": [
+              "E",
+              "R"
+            ],
+            "point": "E",
+            "status": "REVIEW_REQUIRED"
+          },
+          "ES": {
+            "grades": [
+              "V",
+              "E"
+            ],
+            "point": "V",
+            "status": "REVIEW_REQUIRED"
+          },
+          "AL": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "AP": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "P": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          }
+        },
+        "alternatives": [
+          {
+            "position": "ES",
+            "state": "SITUATIONAL",
+            "rationale": "Progressió individual puntual."
+          },
+          {
+            "position": "AL",
+            "state": "UNSUPPORTED",
+            "rationale": "No amplitud documentada."
+          },
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "Connector possible però falta suport interior sostingut."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència central."
+          }
+        ],
+        "secondaryStatus": "NOT_PROPOSED",
+        "reasons": [
+          "ELIGIBILITY_PENDING",
+          "PHYSICAL_REVIEW_REQUIRED",
+          "SUPPORT_ONLY_ROUTE"
+        ],
+        "errors": [],
+        "physicalF2B": {
+          "heightCm": 200,
+          "heightRangeCm": [
+            200,
+            203
+          ],
+          "weightKg": 99.06,
+          "weightRangeKg": [
+            99.06,
+            99.06
+          ]
+        },
+        "publication": false
+      },
+      "archetype": {
+        "status": "CONDITIONAL_ARCHETYPE",
+        "selected": null,
+        "proposed": "BA-02",
+        "mechanism": "creació directa per passada",
+        "confidence": "LOW",
+        "conditions": [
+          {
+            "id": "BA-02:N1",
+            "state": "UNKNOWN",
+            "evidenceIds": [],
+            "rationale": "Detecció de receptor no reconstruïda."
+          },
+          {
+            "id": "BA-02:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G116-01-C-E1"
+            ],
+            "rationale": "Contribució creativa; perfil general de passada curta/llarga dona context, no detall de variació."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "BA-01",
+            "rationale": "No govern global o reinici acreditat."
+          },
+          {
+            "id": "BA-03",
+            "rationale": "No regulació sostinguda del ritme."
+          }
+        ],
+        "familyReview": [
+          {
+            "id": "BA-01",
+            "state": "COMPARED"
+          },
+          {
+            "id": "BA-02",
+            "state": "PROPOSED"
+          },
+          {
+            "id": "BA-03",
+            "state": "COMPARED"
+          },
+          {
+            "id": "BA-04",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-05",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-06",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-07",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-08",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-09",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-10",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-11",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-12",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-13",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-14",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "BA-15",
+            "state": "NOT_REVIEWED"
+          }
+        ],
+        "fit": null,
+        "reasons": [
+          "NO_SUPPORTED_DEFINING_MECHANISM",
+          "POSITION_NOT_SELECTED"
+        ],
+        "errors": [],
+        "publication": false
+      },
+      "strictE01": {
+        "source": "phase-06-3-e01-results.json",
+        "selected": null,
+        "diagnostic": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AL-CRE"
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AP-ANO"
+          },
+          {
+            "position": "P",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "P-ASS"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "ES-CRE"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 93,
+            "leadingRoute": "BA-DEF"
+          }
+        ]
+      },
+      "status": "R3_CONDITIONAL_REVIEW",
+      "publication": false
+    },
+    {
+      "caseId": "GD-G123-01",
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01"
+      },
+      "position": {
+        "status": "PROVISIONAL_POSITION",
+        "selected": [
+          "AL"
+        ],
+        "proposed": {
+          "position": "AL",
+          "routeId": "AL-CRE",
+          "evidenceIds": [
+            "GD-G123-01-C-E1",
+            "GD-G123-01-C-E3",
+            "GD-G123-01-R2-1"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Creació lateral i distribució a receptors des de banda en dos partits; rol de migcampista dret.",
+          "sustainability": "Creació lateral i distribució a receptors des de banda en dos partits; rol de migcampista dret.",
+          "physicalRationale": "183 cm originals, AL N; pes reportat no acredita contacte.",
+          "contextRationale": "I13 WIDE primari en dos episodis i I04 complementari; iniciativa de servei lateral més que govern de ritme.",
+          "counterEvidence": "No mostra representativa de tota temporada; profunditat, defensa d'ala i creació aïllada no verificades."
+        },
+        "routeEvidence": {
+          "core": [
+            "GD-G123-01-C-E1",
+            "GD-G123-01-R2-1"
+          ],
+          "support": [],
+          "valid": true
+        },
+        "grades": {
+          "BA": {
+            "grades": [
+              "E"
+            ],
+            "point": "E",
+            "status": "REVIEW_REQUIRED"
+          },
+          "ES": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          },
+          "AL": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "AP": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "P": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          }
+        },
+        "alternatives": [
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E i no iniciació estructural."
+          },
+          {
+            "position": "ES",
+            "state": "PLAUSIBLE",
+            "rationale": "Execució de recepció en partit Arsenal, però no rol sostingut separat de creació d'ala."
+          },
+          {
+            "position": "AP",
+            "state": "UNSUPPORTED",
+            "rationale": "No suport interior estructural."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència interior."
+          }
+        ],
+        "secondaryStatus": "NOT_PROPOSED",
+        "reasons": [],
+        "errors": [],
+        "physicalF2B": {
+          "heightCm": 198,
+          "heightRangeCm": [
+            198,
+            198
+          ],
+          "weightKg": 80.94,
+          "weightRangeKg": [
+            80.94,
+            80.94
+          ]
+        },
+        "publication": false
+      },
+      "archetype": {
+        "status": "PROVISIONAL_ARCHETYPE",
+        "selected": "AL-08",
+        "proposed": "AL-08",
+        "mechanism": "creació exterior des de l'ala",
+        "confidence": "LOW",
+        "conditions": [
+          {
+            "id": "AL-08:N1",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G123-01-C-E1",
+              "GD-G123-01-R2-1"
+            ],
+            "rationale": "Assumeix creació lateral repetida en mostra; iniciativa global no acreditada."
+          },
+          {
+            "id": "AL-08:N2",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G123-01-C-E1",
+              "GD-G123-01-C-E3",
+              "GD-G123-01-R2-1"
+            ],
+            "rationale": "Distribueix des de zona exterior a receptors mòbils; no tècnica manual."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AL-10",
+            "rationale": "El servei creador sembla més representatiu que una mera sortida curta."
+          },
+          {
+            "id": "AL-01",
+            "rationale": "No atac de profunditat com a eix documentat."
+          }
+        ],
+        "familyReview": [
+          {
+            "id": "AL-01",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AL-02",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-03",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-04",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-05",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-06",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-07",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-08",
+            "state": "PROPOSED"
+          },
+          {
+            "id": "AL-09",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-10",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AL-11",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-12",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-13",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-14",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-15",
+            "state": "NOT_REVIEWED"
+          }
+        ],
+        "fit": null,
+        "reasons": [],
+        "errors": [],
+        "publication": false
+      },
+      "strictE01": {
+        "source": "phase-06-3-e01-results.json",
+        "selected": null,
+        "diagnostic": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 15,
+            "upper": 100,
+            "leadingRoute": "AL-CRE"
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AP-ANO"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "ES-CRE"
+          },
+          {
+            "position": "P",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "P-ASS"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 93,
+            "leadingRoute": "BA-DEF"
+          }
+        ]
+      },
+      "status": "R3_PROVISIONAL_READY",
+      "publication": false
+    },
+    {
+      "caseId": "GD-G135-01",
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01"
+      },
+      "position": {
+        "status": "PROVISIONAL_POSITION",
+        "selected": [
+          "AP"
+        ],
+        "proposed": {
+          "position": "AP",
+          "routeId": "AP-DEF",
+          "evidenceIds": [
+            "GD-G135-01-C-E2",
+            "GD-G135-01-C-E3"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Suport compartit, cobertura central i coordinació defensiva en dos partits; representativitat parcial.",
+          "sustainability": "Suport compartit, cobertura central i coordinació defensiva en dos partits; representativitat parcial.",
+          "physicalRationale": "184 cm originals, AP N; cap deducció de força ni rebot.",
+          "contextRationale": "I20 SUPPORT primari i I30 SUPPORT; correcció col·lectiva, no ancoratge primari.",
+          "counterEvidence": "Perfil ofensiu més prominent possible; no atribuir tota pressió col·lectiva a defensa individual."
+        },
+        "routeEvidence": {
+          "core": [
+            "GD-G135-01-C-E2"
+          ],
+          "support": [
+            "GD-G135-01-C-E3"
+          ],
+          "valid": true
+        },
+        "grades": {
+          "BA": {
+            "grades": [
+              "E"
+            ],
+            "point": "E",
+            "status": "REVIEW_REQUIRED"
+          },
+          "ES": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          },
+          "AL": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "AP": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "P": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          }
+        },
+        "alternatives": [
+          {
+            "position": "AL",
+            "state": "PLAUSIBLE",
+            "rationale": "I28 WIDE, ajuda lateral en un dels mateixos partits; no ala sostinguda."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E i falta govern de possessió."
+          },
+          {
+            "position": "ES",
+            "state": "UNSUPPORTED",
+            "rationale": "No execució exterior dominant."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "Cobertura compartida, no referència central."
+          }
+        ],
+        "secondaryStatus": "NOT_PROPOSED",
+        "reasons": [],
+        "errors": [],
+        "physicalF2B": {
+          "heightCm": 199,
+          "heightRangeCm": [
+            199,
+            199
+          ],
+          "weightKg": 84,
+          "weightRangeKg": [
+            84,
+            84
+          ]
+        },
+        "publication": false
+      },
+      "archetype": {
+        "status": "PROVISIONAL_ARCHETYPE",
+        "selected": "AP-13",
+        "proposed": "AP-13",
+        "mechanism": "correcció de desajustos defensius",
+        "confidence": "LOW",
+        "conditions": [
+          {
+            "id": "AP-13:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G135-01-C-E2",
+              "GD-G135-01-C-E3"
+            ],
+            "rationale": "Cobertura i compensació de línies compartides."
+          },
+          {
+            "id": "AP-13:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G135-01-C-E2"
+            ],
+            "rationale": "Retorn i suport; no seguiment complet de reassignació."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AP-07",
+            "rationale": "No protecció de zona amb recuperació específica interior."
+          },
+          {
+            "id": "AP-02",
+            "rationale": "Activitat de suport plausible, ajust de cobertura més discriminant."
+          }
+        ],
+        "familyReview": [
+          {
+            "id": "AP-01",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-02",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AP-03",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-04",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-05",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-06",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-07",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AP-08",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-09",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-10",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-11",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-12",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-13",
+            "state": "PROPOSED"
+          },
+          {
+            "id": "AP-14",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AP-15",
+            "state": "NOT_REVIEWED"
+          }
+        ],
+        "fit": null,
+        "reasons": [],
+        "errors": [],
+        "publication": false
+      },
+      "strictE01": {
+        "source": "phase-06-3-e01-results.json",
+        "selected": null,
+        "diagnostic": [
+          {
+            "position": "AL",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AL-CRE"
+          },
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AP-ANO"
+          },
+          {
+            "position": "ES",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "ES-CRE"
+          },
+          {
+            "position": "P",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "P-ASS"
+          },
+          {
+            "position": "BA",
+            "grade": "E",
+            "lower": 0,
+            "upper": 93,
+            "leadingRoute": "BA-DEF"
+          }
+        ]
+      },
+      "status": "R3_PROVISIONAL_READY",
+      "publication": false
+    },
+    {
+      "caseId": "GD-G132-01",
+      "identity": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01"
+      },
+      "position": {
+        "status": "PROVISIONAL_POSITION",
+        "selected": [
+          "AL"
+        ],
+        "proposed": {
+          "position": "AL",
+          "routeId": "AL-CRE",
+          "evidenceIds": [
+            "GD-G132-01-R2-2",
+            "GD-G132-01-R2-1"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "STRUCTURAL_CANDIDATE",
+          "rationale": "Creació des de zones dretes i centrals avançades, connexió de línies; informe parcial de temporada.",
+          "sustainability": "Creació des de zones dretes i centrals avançades, connexió de línies; informe parcial de temporada.",
+          "physicalRationale": "190 cm originals, AL V, ES E; no confondre alçada amb responsabilitat interior.",
+          "contextRationale": "I13 primari i I16 contextual de síntesi d'etapa; WIDE interpretat, no selector estricte imputat.",
+          "counterEvidence": "Connexió central plausible; contacte interior sostingut i creació pròpia no verificats."
+        },
+        "routeEvidence": {
+          "core": [
+            "GD-G132-01-R2-2"
+          ],
+          "support": [],
+          "valid": true
+        },
+        "grades": {
+          "BA": {
+            "grades": [
+              "R"
+            ],
+            "point": "R",
+            "status": "REVIEW_REQUIRED"
+          },
+          "ES": {
+            "grades": [
+              "E"
+            ],
+            "point": "E",
+            "status": "REVIEW_REQUIRED"
+          },
+          "AL": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          },
+          "AP": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          },
+          "P": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          }
+        },
+        "alternatives": [
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "I18 central, sense prova de contacte o suport interior sostingut."
+          },
+          {
+            "position": "ES",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "E; execució puntual no justifica excepció."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no govern estructural."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "No referència primària."
+          }
+        ],
+        "secondaryStatus": "NOT_PROPOSED",
+        "reasons": [],
+        "errors": [],
+        "physicalF2B": {
+          "heightCm": 205,
+          "heightRangeCm": [
+            205,
+            205
+          ],
+          "weightKg": 86,
+          "weightRangeKg": [
+            86,
+            86
+          ]
+        },
+        "publication": false
+      },
+      "archetype": {
+        "status": "PROVISIONAL_ARCHETYPE",
+        "selected": "AL-08",
+        "proposed": "AL-08",
+        "mechanism": "creació exterior des de l'ala",
+        "confidence": "MEDIUM",
+        "conditions": [
+          {
+            "id": "AL-08:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G132-01-R2-1"
+            ],
+            "rationale": "Descens actiu per reconnectar atac quan falla progressió."
+          },
+          {
+            "id": "AL-08:N2",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G132-01-R2-2"
+            ],
+            "rationale": "Creació amb passades des de zona avançada i dreta."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AL-04",
+            "rationale": "No confirmada anotació multivia amb creació pròpia i atac interior."
+          },
+          {
+            "id": "AL-14",
+            "rationale": "No acreditada manipulació de segona ajuda."
+          }
+        ],
+        "familyReview": [
+          {
+            "id": "AL-01",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-02",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-03",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-04",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AL-05",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-06",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-07",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-08",
+            "state": "PROPOSED"
+          },
+          {
+            "id": "AL-09",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-10",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-11",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-12",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-13",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "AL-14",
+            "state": "COMPARED"
+          },
+          {
+            "id": "AL-15",
+            "state": "NOT_REVIEWED"
+          }
+        ],
+        "fit": null,
+        "reasons": [],
+        "errors": [],
+        "publication": false
+      },
+      "strictE01": {
+        "source": "phase-06-3-e01-results.json",
+        "selected": null,
+        "diagnostic": [
+          {
+            "position": "AP",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "AP-ANO"
+          },
+          {
+            "position": "P",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "P-ASS"
+          },
+          {
+            "position": "AL",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "AL-CRE"
+          },
+          {
+            "position": "ES",
+            "grade": "E",
+            "lower": 0,
+            "upper": 93,
+            "leadingRoute": "ES-CRE"
+          },
+          {
+            "position": "BA",
+            "grade": "R",
+            "lower": 0,
+            "upper": 88,
+            "leadingRoute": "BA-DEF"
+          }
+        ]
+      },
+      "status": "R3_PROVISIONAL_READY",
+      "publication": false
+    },
+    {
+      "caseId": "GD-G134-01",
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01"
+      },
+      "position": {
+        "status": "PROVISIONAL_POSITION",
+        "selected": [
+          "P"
+        ],
+        "proposed": {
+          "position": "P",
+          "routeId": "P-REF",
+          "evidenceIds": [
+            "GD-G134-01-R2-1",
+            "GD-G134-01-R2-2",
+            "GD-G134-01-R2-3"
+          ],
+          "confidence": "MEDIUM",
+          "centrality": "STRUCTURAL_CANDIDATE",
+          "rationale": "Referència central, fixació, recepció d'esquena i reocupació per resoldre. Síntesi externa de temporada concordant amb partit R2.",
+          "sustainability": "Referència central, fixació, recepció d'esquena i reocupació per resoldre. Síntesi externa de temporada concordant amb partit R2.",
+          "physicalRationale": "197 cm originals, P N; pes 82–83 kg, no inferir força ni salt.",
+          "contextRationale": "I21/I22 primaris CENTRAL_REF i I23 d'associació; no reduir a talla o gols.",
+          "counterEvidence": "Tres mecanismes R2 dins mateix partit; no acreditar rebot o protecció defensiva."
+        },
+        "routeEvidence": {
+          "core": [
+            "GD-G134-01-R2-2",
+            "GD-G134-01-R2-3"
+          ],
+          "support": [
+            "GD-G134-01-R2-1"
+          ],
+          "valid": true
+        },
+        "grades": {
+          "BA": {
+            "grades": [
+              "R"
+            ],
+            "point": "R",
+            "status": "REVIEW_REQUIRED"
+          },
+          "ES": {
+            "grades": [
+              "R"
+            ],
+            "point": "R",
+            "status": "REVIEW_REQUIRED"
+          },
+          "AL": {
+            "grades": [
+              "R"
+            ],
+            "point": "R",
+            "status": "REVIEW_REQUIRED"
+          },
+          "AP": {
+            "grades": [
+              "V"
+            ],
+            "point": "V",
+            "status": "VIABLE"
+          },
+          "P": {
+            "grades": [
+              "N"
+            ],
+            "point": "N",
+            "status": "VIABLE"
+          }
+        },
+        "alternatives": [
+          {
+            "position": "AP",
+            "state": "PLAUSIBLE",
+            "rationale": "Connexió central auxiliar però no rol híbrid independent."
+          },
+          {
+            "position": "AL",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no ala."
+          },
+          {
+            "position": "BA",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no direcció."
+          },
+          {
+            "position": "ES",
+            "state": "PHYSICALLY_RESTRICTED",
+            "rationale": "R i no execució exterior."
+          }
+        ],
+        "secondaryStatus": "NOT_PROPOSED",
+        "reasons": [],
+        "errors": [],
+        "physicalF2B": {
+          "heightCm": 212,
+          "heightRangeCm": [
+            212,
+            212
+          ],
+          "weightKg": 89,
+          "weightRangeKg": [
+            89,
+            90
+          ]
+        },
+        "publication": false
+      },
+      "archetype": {
+        "status": "PROVISIONAL_ARCHETYPE",
+        "selected": "P-01",
+        "proposed": "P-01",
+        "mechanism": "ocupació interior de referència",
+        "confidence": "LOW",
+        "conditions": [
+          {
+            "id": "P-01:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G134-01-R2-2",
+              "GD-G134-01-R2-3"
+            ],
+            "rationale": "Fixació i reocupació de zona central de rematada."
+          },
+          {
+            "id": "P-01:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G134-01-R2-1",
+              "GD-G134-01-R2-2"
+            ],
+            "rationale": "Recepció com a referència i síntesi externa; recurrència plausible no quantificada."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "P-06",
+            "rationale": "Descàrrega ràpida real, referència i ocupació són més amplis."
+          },
+          {
+            "id": "P-05",
+            "rationale": "No reorganització de l'atac com a eix."
+          },
+          {
+            "id": "P-02",
+            "rationale": "No finalització sostinguda sota contacte acreditada."
+          }
+        ],
+        "familyReview": [
+          {
+            "id": "P-01",
+            "state": "PROPOSED"
+          },
+          {
+            "id": "P-02",
+            "state": "COMPARED"
+          },
+          {
+            "id": "P-03",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-04",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-05",
+            "state": "COMPARED"
+          },
+          {
+            "id": "P-06",
+            "state": "COMPARED"
+          },
+          {
+            "id": "P-07",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-08",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-09",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-10",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-11",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-12",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-13",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-14",
+            "state": "NOT_REVIEWED"
+          },
+          {
+            "id": "P-15",
+            "state": "NOT_REVIEWED"
+          }
+        ],
+        "fit": null,
+        "reasons": [],
+        "errors": [],
+        "publication": false
+      },
+      "strictE01": {
+        "source": "phase-06-3-e01-results.json",
+        "selected": null,
+        "diagnostic": [
+          {
+            "position": "P",
+            "grade": "N",
+            "lower": 0,
+            "upper": 100,
+            "leadingRoute": "P-DEF"
+          },
+          {
+            "position": "AP",
+            "grade": "V",
+            "lower": 0,
+            "upper": 97,
+            "leadingRoute": "AP-ANO"
+          },
+          {
+            "position": "AL",
+            "grade": "R",
+            "lower": 0,
+            "upper": 88,
+            "leadingRoute": "AL-CRE"
+          },
+          {
+            "position": "BA",
+            "grade": "R",
+            "lower": 0,
+            "upper": 88,
+            "leadingRoute": "BA-DEF"
+          },
+          {
+            "position": "ES",
+            "grade": "R",
+            "lower": 0,
+            "upper": 88,
+            "leadingRoute": "ES-CRE"
+          }
+        ]
+      },
+      "status": "R3_PROVISIONAL_READY",
+      "publication": false
+    }
+  ],
+  "summary": {
+    "cases": 5,
+    "provisionalPositions": 4,
+    "provisionalArchetypes": 4,
+    "conditional": 1,
+    "secondaryPositions": 0,
+    "structuralTests": 19,
+    "boundaryTests": 6,
+    "invariants": 11,
+    "passed": 36,
+    "newUniqueSource": 1,
+    "reopenedPriorSources": 2
+  }
+}
