@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.3_R7_READY",
+  "execution": "F6.3_R7_IN_PROGRESS",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -143,7 +143,7 @@
         "DEC-167"
       ],
       "plan": "calibration/CCS_2_0_REFORM_PLAN.md",
-      "status": "R7_READY",
+      "status": "R7_IN_PROGRESS",
       "scalingPaused": true,
       "phases": [
         {
@@ -277,14 +277,22 @@
         },
         {
           "id": "R7",
-          "status": "READY"
+          "status": "IN_PROGRESS",
+          "results": "calibration/phase-06-3-r7-results.json",
+          "resultSHA": "74194e362a94d4756b3f6dbb211aa5f9bf6ac3b7",
+          "eligibleComplete": 13,
+          "executed": 14,
+          "conditional": 1,
+          "pending": 10,
+          "newChecksPassed": 45,
+          "closure": "NOT_READY"
         },
         {
           "id": "R8",
           "status": "NOT_STARTED"
         }
       ],
-      "next": "R7 authorized; diagnose E02 weaknesses before scaling; R8 subject to explicit R7 review",
+      "next": "Complete R7 remaining ten dossiers and conditional Mølby, address E0/viability debt; R8 not authorized",
       "holdout": "QUARANTINED",
       "publication": false
     }
