@@ -215,3 +215,6 @@ DEC-168–171; 8 lliurables R0 i 42 pins originals verificats contra arbre Git. 
 
 ## F6.3-R1 · Tancament aprovat 2026-11-29
 DEC-172–175; R1 CLOSED_WITH_TRACKED_DEBT. Contractes RC1 ratificats per registre, blobs preservats. R2 autoritzada; 42 pins v1 intactes; no F6.4 ni publicació.
+
+## F6.3-R2 · Evidence Bridge 2.0-RC1 — 2026-11-29
+[Informe](F63_REFORM_EVIDENCE_BRIDGE_R2.md) · [Coneixement](evidence-bridge-v2.json) · [Esquema](evidence-bridge-schema-v2.json) · [Adaptador](prototype/evidence-bridge.mjs) · [Resultats](phase-06-3-r2-results.json) · [Vectors](golden-dataset/experiments/f63-r2-bridge-vectors.json) · [Planificador](prototype/evidence-research-planner.mjs). R2 REVIEW_REQUIRED; 40 indicadors, 35 capacitats, 118 relacions candidates, 5 mecanismes suplementaris; cinc vectors (4 preparats per hipòtesis i 1 condicional), 30 observacions, 18 anotacions, 19 camps d'atribut amb senyal no numèric. 31/31 casos, 10/10 invariants, 10/10 controls planificador, 16/16 controls estàtics. V8, Node pendent. 42 pins originals, 8 R1 i 24 deutes preservats. R3 NOT_STARTED; F6.4 i holdout intactes, cap valoració ni publicació.
