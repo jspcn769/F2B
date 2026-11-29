@@ -411,3 +411,10 @@ Observacions: cap. 8 lliurables R3 i 42 pins originals verificats. R3 CLOSED_WIT
 - DEC-186 — A-R4-03 Cinc vectors complets provisionals, distribució E0/E1 i cas condicional: APPROVED.
 - DEC-187 — A-R4-04 Proves, limitacions i autorització R5: APPROVED.
 Observacions: cap. 16 pins R4 verificats (9 fonts i 7 lliurables), baseline c316bb2e8f0d36cd3c5910a38abc61110b02de07 preservada. R4 CLOSED_WITH_TRACKED_DEBT; R5 autoritzada. 175 punts provisionals, 112 E0/63 E1; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
+
+## CCS · Reforma 2.0 · R5 — aprovació explícita 2026-11-29
+- DEC-188 — A-R5-01 Motor OVR operatiu, pesos congelats, transformació i diagnòstics: APPROVED.
+- DEC-189 — A-R5-02 POT per tres escenaris, temporalitat, incertesa i M2 derivat: APPROVED.
+- DEC-190 — A-R5-03 Quatre valoracions provisionals i diagnòstic condicional Mølby: APPROVED.
+- DEC-191 — A-R5-04 Proves, deutes, limitacions i autorització R6: APPROVED.
+Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3763a9d8a91674688efba9e1f4827ad353c90 preservada. R5 CLOSED_WITH_TRACKED_DEBT; R6 autoritzada. Quatre OVR/POT/M2 provisionals; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
