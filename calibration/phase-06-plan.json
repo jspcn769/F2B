@@ -121,7 +121,8 @@
     "selected": 24,
     "fullDossiersReady": 0,
     "reviewBeforeScaling": true,
-    "latestIteration": "L01B",
-    "latestResults": "calibration/phase-06-3-l01b-results.json"
+    "latestIteration": "L01C",
+    "latestResults": "calibration/phase-06-3-l01c-results.json",
+    "masterDossiers": 5
   }
 }

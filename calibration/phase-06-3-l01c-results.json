@@ -1,0 +1,152 @@
+{
+  "phase": "6.3",
+  "lot": "L01C",
+  "status": "REVIEW_REQUIRED_PARTIAL",
+  "date": "2026-11-29",
+  "baseCommit": "595d981e8c3756b3dbb1aee82f5a2ec18e2a1897",
+  "sourcePins": {
+    "calibration/golden-dataset/dossiers/f63-l01b.jsonl": "affa5ab0a9557f761707377c785fb46309bd442a",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385",
+    "calibration/golden-dataset/manifests/candidate-universe.jsonl": "ef43e961ff163976197f1f80752baa32478e8037"
+  },
+  "stats": {
+    "masterDossiers": 5,
+    "sources": 26,
+    "fullTextOrScreenshot": 22,
+    "excerpts": 4,
+    "evidenceRecords": 24,
+    "datedEpisodeGroups": 10,
+    "allWithReportedHeightWeight": 5,
+    "datedRosterDocuments": 1,
+    "stageMeasurements": 0,
+    "birthDates": 5,
+    "canonicalLinks": 0,
+    "freezeReady": 0,
+    "labels": 0,
+    "predictions": 0,
+    "checksPassed": 20
+  },
+  "checks": [
+    {
+      "id": "five_exact",
+      "pass": true
+    },
+    {
+      "id": "development_only",
+      "pass": true
+    },
+    {
+      "id": "unique_source_ids",
+      "pass": true
+    },
+    {
+      "id": "unique_evidence_ids",
+      "pass": true
+    },
+    {
+      "id": "all_links",
+      "pass": true
+    },
+    {
+      "id": "five_field_contract",
+      "pass": true
+    },
+    {
+      "id": "no_selector_promotion",
+      "pass": true
+    },
+    {
+      "id": "same_date_same_episode",
+      "pass": true
+    },
+    {
+      "id": "no_measured_physical_imputation",
+      "pass": true
+    },
+    {
+      "id": "dated_document_not_measurement",
+      "pass": true
+    },
+    {
+      "id": "no_fake_ids",
+      "pass": true
+    },
+    {
+      "id": "no_prior_exact_name_match",
+      "pass": true
+    },
+    {
+      "id": "no_labels_predictions",
+      "pass": true
+    },
+    {
+      "id": "no_prospective",
+      "pass": true
+    },
+    {
+      "id": "no_freeze",
+      "pass": true
+    },
+    {
+      "id": "all_have_conflicts_and_gaps",
+      "pass": true
+    },
+    {
+      "id": "mixed_period_explicit",
+      "pass": true
+    },
+    {
+      "id": "molby_scope_sum",
+      "pass": true
+    },
+    {
+      "id": "beckham_scope_sum",
+      "pass": true
+    },
+    {
+      "id": "no_holdout_research",
+      "pass": true
+    }
+  ],
+  "retrievalFailures": [
+    {
+      "url": "https://www.transfermarkt.com/jan-molby/profil/spieler/116136",
+      "http": 403,
+      "disposition": "EXCERPT_ONLY"
+    },
+    {
+      "url": "https://fbref.com/en/players/53539318/David-Beckham",
+      "http": 403,
+      "disposition": "NOT_USED"
+    },
+    {
+      "url": "https://www.liverpoolfc.com/news/first-team/223723-molby-how-kenny-turned-around-my-lfc-career",
+      "http": 404,
+      "disposition": "NOT_USED"
+    }
+  ],
+  "limits": [
+    "No actual footage seen; opened source excerpts/lines, not comprehensive review of all source pages.",
+    "No exact elapsed time per dossier or cumulative three-pass budget measured; L01C explicit further research authorized, total prior attempts unknown.",
+    "F61 exact normalized-name lookup only, not global identity or contamination clearance.",
+    "Independence of underlying production not certified; not a blind sample; no selector/label or empirical test.",
+    "No exact stage boundary for any case; stage-dated document not dated measurement; all five full dossiers still partial."
+  ],
+  "review": [
+    {
+      "id": "A63C-01",
+      "title": "Esquema mestre i suficiència per camp",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A63C-02",
+      "title": "Política física i temporal: decidir adequació de rosters/perfils",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A63C-03",
+      "title": "Cobertura, limitacions i protocol d'escala",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ]
+}

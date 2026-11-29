@@ -194,3 +194,6 @@ DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (no
 
 ## F6.3 · L01B — REVIEW_REQUIRED_PARTIAL
 [Informe](GOLDEN_DATASET_PILOT_L01B.md) · [Resultats](phase-06-3-l01b-results.json). 24/24 expedients amb recerca addicional, 60 fonts actives, 13 hipòtesis funcionals de cinc camps, 14/14 controls. L01 preservat; fonts prèvies no recuperades excloses de vista activa. 0 preparats per etiquetar/congelar; no escalat, no holdout, no publicació.
+
+## F6.3 · L01C — Expedients mestres 1.0-RC1
+[Informe](GOLDEN_DATASET_PILOT_L01C.md) · [Contracte](golden-dataset/dossiers/master-dossier-contract.json) · [Resultats](phase-06-3-l01c-results.json). 5/5 expedients mestres parcials, 26 fonts, 24 observacions, 20/20 controls JS. REVIEW_REQUIRED_PARTIAL; 0 congelables, no labels/prediccions, holdout intacte. A63C-01–03 pendents; no escalat automàtic.

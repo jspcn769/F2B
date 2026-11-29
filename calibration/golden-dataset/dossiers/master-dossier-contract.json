@@ -1,0 +1,30 @@
+{
+  "version": "1.0-RC1",
+  "status": "REVIEW_REQUIRED",
+  "scope": "F6.3 documentary template; not F6.4 label rubric",
+  "requiredSections": [
+    "identity",
+    "temporal",
+    "physical",
+    "football",
+    "evidenceRecords",
+    "conflicts",
+    "fieldReadiness",
+    "nextResearch"
+  ],
+  "rules": {
+    "source": "sourceId, productionGroup, retrieval, locator, publication/document date, access date; same provider/episode not independent by duplication",
+    "physical": "Separate profile, season roster, dated document, actual dated measurement; preserve alternatives. Never invent conversion input or force stage measurement as sole gate unless ratified; propose field-specific adequacy review.",
+    "temporal": "Calendar/competition scoped stats, first/last stage evidence where available, no future career leakage; prospective requires cutoff",
+    "observation": "One primaryKey per observation; shared episodeId for same match; no repeated action counted as new independent sample; exclude mixed-window stats from stage values",
+    "translation": "Five contract fields, null if absent. Descriptive only until representative opportunity, positive core, and field-specific CCS gates. No mapping football role directly to F2B position.",
+    "admissibility": "Documentary evidence may support a mechanism but is not a label. Field readiness separate: identity, stage, physical, opportunity, role, position, archetype, attributes, OVR, POT. Unknown null. Do not equate missing to zero; distinguish date of publication from measurement date.",
+    "authority": "No promotion of canonical identity, labels, ratings or overrides; no holdout, no post-stage POT."
+  },
+  "proposedReview": [
+    "Accept template and field readiness approach",
+    "Decide whether corroborated roster or general adult height can qualify for physical gate; weight distinct",
+    "Define minimum representative episode protocol by field/era, do not impose arbitrary same count",
+    "Resolve canonical linking and time budget before scaling"
+  ]
+}
