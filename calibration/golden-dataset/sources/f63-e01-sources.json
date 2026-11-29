@@ -1,0 +1,77 @@
+{
+  "newSources": [
+    {
+      "sourceId": "E01-116-S01",
+      "dossierId": "GD-G116-01",
+      "publisher": "The Guardian",
+      "productionGroup": "The Guardian / Gregg Bakowski",
+      "url": "https://www.theguardian.com/football/blog/2015/feb/20/golden-goal-jan-molby-liverpool-manchester-united",
+      "publicationDate": "2015-02-20",
+      "locator": "L59–83, 88",
+      "observationDate": "1985-11-26",
+      "retrieval": "OPEN",
+      "limits": "Retrospective description; differing memories and sweeper appearances; exclude later career, no video watched."
+    },
+    {
+      "sourceId": "E01-116-S02",
+      "dossierId": "GD-G116-01",
+      "publisher": "LFChistory",
+      "productionGroup": "Liverpool Echo archive",
+      "url": "https://lfchistory.net/articles/2934",
+      "publicationDate": null,
+      "locator": "L82–95",
+      "observationDate": "1986-05-10",
+      "retrieval": "OPEN",
+      "limits": "Publication date not explicit; retained outside dated motor evidence."
+    },
+    {
+      "sourceId": "E01-116-S03",
+      "dossierId": "GD-G116-01",
+      "publisher": "LFChistory",
+      "productionGroup": "Sunday Times / Brian Glanville",
+      "url": "https://www.lfchistory.net/articles/1243",
+      "publicationDate": null,
+      "locator": "L62–80",
+      "observationDate": "1986-05-10",
+      "retrieval": "OPEN",
+      "limits": "Explicit original publication date absent; same episode as S02."
+    },
+    {
+      "sourceId": "E01-123-S01",
+      "dossierId": "GD-G123-01",
+      "publisher": "The Guardian",
+      "productionGroup": "The Guardian",
+      "url": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3",
+      "publicationDate": "1999-04-14",
+      "locator": "L62,74,91,99,144,154,160",
+      "observationDate": "1999-04-14",
+      "retrieval": "OPEN",
+      "limits": "Second distinct match but same outlet; high-profile selection, not season representative."
+    },
+    {
+      "sourceId": "E01-134-S01",
+      "dossierId": "GD-G134-01",
+      "publisher": "TheMastermindSite",
+      "productionGroup": "TheMastermindSite / Rhys Desmond",
+      "url": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/",
+      "publicationDate": "2021-04-10",
+      "locator": "L61–75",
+      "observationDate": "2021-04-10",
+      "retrieval": "OPEN",
+      "limits": "Single losing game; collective press and goals not proof of individual defense."
+    },
+    {
+      "sourceId": "E01-134-S02",
+      "dossierId": "GD-G134-01",
+      "publisher": "Opta Analyst",
+      "productionGroup": "Stats Perform / Nathan Evans",
+      "url": "https://theanalyst.com/articles/are-wolfsburg-a-title-contender",
+      "publicationDate": "2021-09-15",
+      "locator": "L56–62",
+      "observationDate": null,
+      "retrieval": "OPEN",
+      "limits": "2020/21 goals explicit; some data span early 2021/22; no exact dated observation."
+    }
+  ],
+  "notes": "Previously retrieved L01C sources referenced by ID; no claim independent production."
+}
