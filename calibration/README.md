@@ -239,3 +239,6 @@ DEC-180–183; R3 CLOSED_WITH_TRACKED_DEBT. 8 lliurables i 42 pins verificats. R
 - DEC-187 — A-R4-04 Proves, limitacions i autorització R5: APPROVED.
 Observacions: cap. 16 pins R4 verificats (9 fonts i 7 lliurables), baseline c316bb2e8f0d36cd3c5910a38abc61110b02de07 preservada. R4 CLOSED_WITH_TRACKED_DEBT; R5 autoritzada. 175 punts provisionals, 112 E0/63 E1; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
  [Revisió aprovada](phase-06-3-r4-results.json).
+
+## R5 · OVR, POT i M2 operatius — REVIEW_REQUIRED
+[Informe](F63_REFORM_OPERATIONAL_RATINGS_R5.md) · [Resultats](phase-06-3-r5-results.json) · [Motor](prototype/operational-ratings.mjs). 4/4 elegibles amb OVR/POT/M2 provisionals; Mølby condicional, sense valoració seleccionada. 49/49 controls V8; Node pendent, escenaris experts retrospectius i incertesa elevada. A-R5-01–04 pendents; R6 NOT_STARTED. 24 deutes preservats, cap publicació ni F6.4.
