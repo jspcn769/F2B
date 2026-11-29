@@ -1,0 +1,726 @@
+{
+  "phase": "R3",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-176",
+    "DEC-177",
+    "DEC-178",
+    "DEC-179"
+  ],
+  "sourcePins": {
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/position-identities.json": "af4d2070e5e95fcac5f2f4484ae3fe2a8c97f03d",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/position-versatility.json": "35b863e3a6ed63ec4dfaf1249423599ee657dc36",
+    "calibration/phase-03-6-config.json": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+    "calibration/phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/phase-06-3-r2-results.json": "dff57a343e80ad5db607af14498021cdf34ec980",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117"
+  },
+  "deliverablePins": {
+    "calibration/position-operational-v2.json": "87169a32ac39c300cac32a2315f3d7329d24db7d",
+    "calibration/archetype-operational-v2.json": "cabd1f56e591db4cb760f8be4407dfa3d172f5ab",
+    "calibration/prototype/operational-position.mjs": "eb39ed94d6c81950a0078197816e71df553df2d0",
+    "calibration/prototype/operational-archetype.mjs": "5d6d89082ba10750600cb27dbf833c18150b1099",
+    "calibration/golden-dataset/experiments/f63-r3-proposals.json": "f84456efebdd78e553ba709eecb61651bad4111b",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/phase-06-3-r3-test-cases.json": "df0a0eacc475cb22febf5dc8cdd17595e5fb17e2",
+    "calibration/prototype/test-r3-operational.mjs": "70521276eb191d93779f92e225f6706997442286"
+  },
+  "summary": {
+    "cases": 5,
+    "provisionalPositions": 4,
+    "provisionalArchetypes": 4,
+    "conditional": 1,
+    "secondaryPositions": 0,
+    "structuralTests": 19,
+    "boundaryTests": 6,
+    "invariants": 11,
+    "passed": 40,
+    "newUniqueSource": 1,
+    "reopenedPriorSources": 2,
+    "additionalControls": 4,
+    "positions": 5,
+    "routes": 15,
+    "archetypes": 75,
+    "conditions": 151,
+    "staticControls": 14,
+    "staticPassed": 14,
+    "originalPins": 42,
+    "r2Pins": 9,
+    "r1Pins": 8,
+    "debtsPreserved": 24,
+    "canonicalWrites": 0,
+    "holdoutCleared": 0
+  },
+  "individual": [
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "physical": {
+        "heightCm": 200,
+        "heightRangeCm": [
+          200,
+          203
+        ],
+        "weightKg": 99.06,
+        "weightRangeKg": [
+          99.06,
+          99.06
+        ]
+      },
+      "grades": {
+        "BA": {
+          "grades": [
+            "E",
+            "R"
+          ],
+          "point": "E",
+          "status": "REVIEW_REQUIRED"
+        },
+        "ES": {
+          "grades": [
+            "V",
+            "E"
+          ],
+          "point": "V",
+          "status": "REVIEW_REQUIRED"
+        },
+        "AL": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "AP": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "P": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        }
+      },
+      "position": [],
+      "positionProposal": "BA",
+      "route": "BA-ORG",
+      "archetype": null,
+      "archetypeProposal": "BA-02",
+      "mechanism": "creació directa per passada",
+      "confidence": "LOW",
+      "status": "R3_CONDITIONAL_REVIEW",
+      "reasons": [
+        "ELIGIBILITY_PENDING",
+        "PHYSICAL_REVIEW_REQUIRED",
+        "SUPPORT_ONLY_ROUTE"
+      ],
+      "archetypeReasons": [
+        "NO_SUPPORTED_DEFINING_MECHANISM",
+        "POSITION_NOT_SELECTED"
+      ],
+      "alternatives": [
+        {
+          "position": "ES",
+          "state": "SITUATIONAL",
+          "rationale": "Progressió individual puntual."
+        },
+        {
+          "position": "AL",
+          "state": "UNSUPPORTED",
+          "rationale": "No amplitud documentada."
+        },
+        {
+          "position": "AP",
+          "state": "PLAUSIBLE",
+          "rationale": "Connector possible però falta suport interior sostingut."
+        },
+        {
+          "position": "P",
+          "state": "UNSUPPORTED",
+          "rationale": "No referència central."
+        }
+      ]
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "physical": {
+        "heightCm": 198,
+        "heightRangeCm": [
+          198,
+          198
+        ],
+        "weightKg": 80.94,
+        "weightRangeKg": [
+          80.94,
+          80.94
+        ]
+      },
+      "grades": {
+        "BA": {
+          "grades": [
+            "E"
+          ],
+          "point": "E",
+          "status": "REVIEW_REQUIRED"
+        },
+        "ES": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        },
+        "AL": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "AP": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "P": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        }
+      },
+      "position": [
+        "AL"
+      ],
+      "positionProposal": "AL",
+      "route": "AL-CRE",
+      "archetype": "AL-08",
+      "archetypeProposal": "AL-08",
+      "mechanism": "creació exterior des de l'ala",
+      "confidence": "LOW",
+      "status": "R3_PROVISIONAL_READY",
+      "reasons": [],
+      "archetypeReasons": [],
+      "alternatives": [
+        {
+          "position": "BA",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "E i no iniciació estructural."
+        },
+        {
+          "position": "ES",
+          "state": "PLAUSIBLE",
+          "rationale": "Execució de recepció en partit Arsenal, però no rol sostingut separat de creació d'ala."
+        },
+        {
+          "position": "AP",
+          "state": "UNSUPPORTED",
+          "rationale": "No suport interior estructural."
+        },
+        {
+          "position": "P",
+          "state": "UNSUPPORTED",
+          "rationale": "No referència interior."
+        }
+      ]
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "physical": {
+        "heightCm": 199,
+        "heightRangeCm": [
+          199,
+          199
+        ],
+        "weightKg": 84,
+        "weightRangeKg": [
+          84,
+          84
+        ]
+      },
+      "grades": {
+        "BA": {
+          "grades": [
+            "E"
+          ],
+          "point": "E",
+          "status": "REVIEW_REQUIRED"
+        },
+        "ES": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        },
+        "AL": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "AP": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "P": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        }
+      },
+      "position": [
+        "AP"
+      ],
+      "positionProposal": "AP",
+      "route": "AP-DEF",
+      "archetype": "AP-13",
+      "archetypeProposal": "AP-13",
+      "mechanism": "correcció de desajustos defensius",
+      "confidence": "LOW",
+      "status": "R3_PROVISIONAL_READY",
+      "reasons": [],
+      "archetypeReasons": [],
+      "alternatives": [
+        {
+          "position": "AL",
+          "state": "PLAUSIBLE",
+          "rationale": "I28 WIDE, ajuda lateral en un dels mateixos partits; no ala sostinguda."
+        },
+        {
+          "position": "BA",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "E i falta govern de possessió."
+        },
+        {
+          "position": "ES",
+          "state": "UNSUPPORTED",
+          "rationale": "No execució exterior dominant."
+        },
+        {
+          "position": "P",
+          "state": "UNSUPPORTED",
+          "rationale": "Cobertura compartida, no referència central."
+        }
+      ]
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "physical": {
+        "heightCm": 205,
+        "heightRangeCm": [
+          205,
+          205
+        ],
+        "weightKg": 86,
+        "weightRangeKg": [
+          86,
+          86
+        ]
+      },
+      "grades": {
+        "BA": {
+          "grades": [
+            "R"
+          ],
+          "point": "R",
+          "status": "REVIEW_REQUIRED"
+        },
+        "ES": {
+          "grades": [
+            "E"
+          ],
+          "point": "E",
+          "status": "REVIEW_REQUIRED"
+        },
+        "AL": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        },
+        "AP": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        },
+        "P": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        }
+      },
+      "position": [
+        "AL"
+      ],
+      "positionProposal": "AL",
+      "route": "AL-CRE",
+      "archetype": "AL-08",
+      "archetypeProposal": "AL-08",
+      "mechanism": "creació exterior des de l'ala",
+      "confidence": "MEDIUM",
+      "status": "R3_PROVISIONAL_READY",
+      "reasons": [],
+      "archetypeReasons": [],
+      "alternatives": [
+        {
+          "position": "AP",
+          "state": "PLAUSIBLE",
+          "rationale": "I18 central, sense prova de contacte o suport interior sostingut."
+        },
+        {
+          "position": "ES",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "E; execució puntual no justifica excepció."
+        },
+        {
+          "position": "BA",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "R i no govern estructural."
+        },
+        {
+          "position": "P",
+          "state": "UNSUPPORTED",
+          "rationale": "No referència primària."
+        }
+      ]
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "physical": {
+        "heightCm": 212,
+        "heightRangeCm": [
+          212,
+          212
+        ],
+        "weightKg": 89,
+        "weightRangeKg": [
+          89,
+          90
+        ]
+      },
+      "grades": {
+        "BA": {
+          "grades": [
+            "R"
+          ],
+          "point": "R",
+          "status": "REVIEW_REQUIRED"
+        },
+        "ES": {
+          "grades": [
+            "R"
+          ],
+          "point": "R",
+          "status": "REVIEW_REQUIRED"
+        },
+        "AL": {
+          "grades": [
+            "R"
+          ],
+          "point": "R",
+          "status": "REVIEW_REQUIRED"
+        },
+        "AP": {
+          "grades": [
+            "V"
+          ],
+          "point": "V",
+          "status": "VIABLE"
+        },
+        "P": {
+          "grades": [
+            "N"
+          ],
+          "point": "N",
+          "status": "VIABLE"
+        }
+      },
+      "position": [
+        "P"
+      ],
+      "positionProposal": "P",
+      "route": "P-REF",
+      "archetype": "P-01",
+      "archetypeProposal": "P-01",
+      "mechanism": "ocupació interior de referència",
+      "confidence": "LOW",
+      "status": "R3_PROVISIONAL_READY",
+      "reasons": [],
+      "archetypeReasons": [],
+      "alternatives": [
+        {
+          "position": "AP",
+          "state": "PLAUSIBLE",
+          "rationale": "Connexió central auxiliar però no rol híbrid independent."
+        },
+        {
+          "position": "AL",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "R i no ala."
+        },
+        {
+          "position": "BA",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "R i no direcció."
+        },
+        {
+          "position": "ES",
+          "state": "PHYSICALLY_RESTRICTED",
+          "rationale": "R i no execució exterior."
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "42_original_pins",
+      "pass": true
+    },
+    {
+      "id": "9_R2_pins",
+      "pass": true
+    },
+    {
+      "id": "8_R1_pins",
+      "pass": true
+    },
+    {
+      "id": "R3_source_pins",
+      "pass": true
+    },
+    {
+      "id": "R3_deliverable_readback",
+      "pass": true
+    },
+    {
+      "id": "R2_closed",
+      "pass": true
+    },
+    {
+      "id": "R3_in_progress",
+      "pass": true
+    },
+    {
+      "id": "24_debts",
+      "pass": true
+    },
+    {
+      "id": "holdout",
+      "pass": true
+    },
+    {
+      "id": "F64",
+      "pass": true
+    },
+    {
+      "id": "replay_5",
+      "pass": true
+    },
+    {
+      "id": "replay_23",
+      "pass": true
+    },
+    {
+      "id": "no_publication",
+      "pass": true
+    },
+    {
+      "id": "40_prior_checks",
+      "pass": true
+    }
+  ],
+  "replay": [
+    {
+      "caseId": "GD-G116-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G123-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G135-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G132-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G134-01",
+      "pass": true
+    }
+  ],
+  "replayTests": [
+    {
+      "id": "normal_AL",
+      "pass": true
+    },
+    {
+      "id": "wrong_route",
+      "pass": true
+    },
+    {
+      "id": "wrong_identity",
+      "pass": true
+    },
+    {
+      "id": "missing_source",
+      "pass": true
+    },
+    {
+      "id": "unknown_height",
+      "pass": true
+    },
+    {
+      "id": "height_range_cross_grade",
+      "pass": true
+    },
+    {
+      "id": "ineligible",
+      "pass": true
+    },
+    {
+      "id": "no_sustainable_role",
+      "pass": true
+    },
+    {
+      "id": "primary_authority",
+      "pass": true
+    },
+    {
+      "id": "archetype_wrong_family",
+      "pass": true
+    },
+    {
+      "id": "missing_condition",
+      "pass": true
+    },
+    {
+      "id": "unsupported_condition",
+      "pass": true
+    },
+    {
+      "id": "contradicted_condition",
+      "pass": true
+    },
+    {
+      "id": "all_unknown",
+      "pass": true
+    },
+    {
+      "id": "no_rival",
+      "pass": true
+    },
+    {
+      "id": "fake_fit",
+      "pass": true
+    },
+    {
+      "id": "secondary_same_evidence",
+      "pass": true
+    },
+    {
+      "id": "secondary_one_episode",
+      "pass": true
+    },
+    {
+      "id": "E0_primary",
+      "pass": true
+    }
+  ],
+  "replayExtra": [
+    {
+      "id": "excluded_status",
+      "pass": true
+    },
+    {
+      "id": "hard_P_exclusion",
+      "pass": true
+    },
+    {
+      "id": "synthetic_positive_secondary",
+      "pass": true
+    },
+    {
+      "id": "secondary_bad_confidence",
+      "pass": true
+    }
+  ],
+  "decisionsWithoutExplicitDetail": [
+    "Expert-led selection, not automatic ranking. One positive primary route-core signal, stage sustainability and contextual rationale; supporting-only route remains review.",
+    "Secondary requires own core evidence, distinct observations/episode groups and two distinct episodes or season synthesis; uncalibrated candidate threshold; no tertiary in RC1.",
+    "Archetype requires one supported defining condition and remaining plausible or unknown, contradiction blocks; at least one rival compared, others NOT_REVIEWED. Confidence LOW unless all conditions supported and position MEDIUM.",
+    "Mølby conditional (eligibility, BA E/R crossing and route support-only). Weghorst P-01 chosen over P-05 because reference is more directly evidenced than sustained reorganization."
+  ],
+  "limitations": [
+    "Single evaluator supplies interpretations; runtime checks structural links, physical grades and completeness, not semantic truth or actual sustainability. No ranking or automatic identification from raw data.",
+    "Two previously recorded sources reopened for Mølby and one new source for Weghorst; supplemental qualitative context separately registered, not added to frozen R2 signals.",
+    "No real secondary selected; positive secondary control is a mutated synthetic fixture only. No independence or representative season sampling established. Confidence guards uncalibrated.",
+    "Archetype fit and numeric attributes/OVR/POT absent pending R4–R5. No authority registry or production integration yet; R6 must bind trusted inputs and handoffs. Native runner supplied, not executed; covers five outputs, six boundary and four additional controls, not entire suite. V8 replay verified all 23 structural cases and five outputs; repeats not independent.",
+    "Initial fixture assembly failed before outputs (wrong argument slice); corrected and reexecuted. No effect on committed final outputs.",
+    "No changes to v1 pins, labels, holdout, F6.4 or canonical roster. 24 preexisting debts preserved."
+  ],
+  "review": [
+    {
+      "id": "A-R3-01",
+      "title": "Motor posicional operatiu, viabilitat física i polivalència",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R3-02",
+      "title": "Motor d'arquetips, mecanismes i rivals plausibles",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R3-03",
+      "title": "Cinc propostes provisionals i cas condicional Mølby",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R3-04",
+      "title": "Proves, limitacions i autorització R4",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "next": "R4 after explicit ratification; generate complete provisional vectors for four eligible selected cases and separate conditional Mølby dossier where feasible; do not override exception."
+}
