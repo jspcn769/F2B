@@ -1,0 +1,4911 @@
+{
+  "version": "2.0-RC1",
+  "lot": "R7-EXPANSION-2",
+  "partition": "DEVELOPMENT",
+  "sourcePins": {
+    "calibration/golden-dataset/dossiers/f63-l01d-pilot-master.jsonl": "d290eab96cc347f6452359206e658caa9a3a7eed",
+    "calibration/golden-dataset/experiments/f63-e02-inputs.json": "40e030c064e89ed7941f2625d6f3353a9f732895",
+    "calibration/attribute-estimation-v2.json": "dc625c05d15226af585f158d98bc95967bd3cf8c",
+    "calibration/archetype-operational-v2.json": "cabd1f56e591db4cb760f8be4407dfa3d172f5ab",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/phase-06-3-r6-results.json": "aeb4bb64a1a7f3ceb6f7c308accf30d86bf218a9",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/position-operational-v2.json": "87169a32ac39c300cac32a2315f3d7329d24db7d",
+    "calibration/golden-dataset/experiments/f63-r7-expansion-inputs.json": "be10392a7c916ae33aa75f3f7886499f9c1b5aa1"
+  },
+  "allowlist": {
+    "DEVELOPMENT": [
+      "GD-G110-01",
+      "GD-G111-01",
+      "GD-G112-01",
+      "GD-G113-01",
+      "GD-G114-01",
+      "GD-G115-01",
+      "GD-G116-01",
+      "GD-G117-01",
+      "GD-G118-01",
+      "GD-G134-01",
+      "GD-G119-01",
+      "GD-G135-01",
+      "GD-G129-01",
+      "GD-G132-01",
+      "GD-G128-01",
+      "GD-G133-01",
+      "GD-G130-01",
+      "GD-G109-01",
+      "GD-G131-01",
+      "GD-G121-01",
+      "GD-G120-01",
+      "GD-G123-01",
+      "GD-G122-01",
+      "GD-G125-01"
+    ],
+    "SYNTHETIC_TEST": [],
+    "identities": {
+      "GD-G110-01": {
+        "name": "Herbert Wimmer",
+        "season": "1976/77",
+        "teamStage": "Borussia Mönchengladbach",
+        "caseId": "GD-G110-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G111-01": {
+        "name": "Uli Hoeneß",
+        "season": "1975/76",
+        "teamStage": "Bayern Munich",
+        "caseId": "GD-G111-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G112-01": {
+        "name": "Dieter Müller",
+        "season": "1976/77",
+        "teamStage": "1. FC Köln",
+        "caseId": "GD-G112-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G113-01": {
+        "name": "Steve Coppell",
+        "season": "1976/77",
+        "teamStage": "Manchester United",
+        "caseId": "GD-G113-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G114-01": {
+        "name": "Ray Wilkins",
+        "season": "1979/80",
+        "teamStage": "Manchester United",
+        "caseId": "GD-G114-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G115-01": {
+        "name": "Jesper Olsen",
+        "season": "1983/84",
+        "teamStage": "Ajax",
+        "caseId": "GD-G115-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G116-01": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "caseId": "GD-G116-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G117-01": {
+        "name": "Michael Laudrup",
+        "season": "1991/92",
+        "teamStage": "FC Barcelona",
+        "caseId": "GD-G117-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G118-01": {
+        "name": "Hristo Stoichkov",
+        "season": "1991/92",
+        "teamStage": "FC Barcelona",
+        "caseId": "GD-G118-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G134-01": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "caseId": "GD-G134-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G119-01": {
+        "name": "Dejan Savićević",
+        "season": "1993/94",
+        "teamStage": "AC Milan",
+        "caseId": "GD-G119-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G135-01": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "caseId": "GD-G135-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G129-01": {
+        "name": "Mousa Dembélé",
+        "season": "2016/17",
+        "teamStage": "Tottenham",
+        "caseId": "GD-G129-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G132-01": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "caseId": "GD-G132-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G128-01": {
+        "name": "Ivica Olić",
+        "season": "2009/10",
+        "teamStage": "Bayern Munich",
+        "caseId": "GD-G128-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G133-01": {
+        "name": "James Ward-Prowse",
+        "season": "2021/22",
+        "teamStage": "Southampton",
+        "caseId": "GD-G133-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G130-01": {
+        "name": "Dimitri Payet",
+        "season": "2015/16",
+        "teamStage": "West Ham",
+        "caseId": "GD-G130-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G109-01": {
+        "name": "Rainer Bonhof",
+        "season": "1977/78",
+        "teamStage": "Borussia Mönchengladbach",
+        "caseId": "GD-G109-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G131-01": {
+        "name": "Bas Dost",
+        "season": "2016/17",
+        "teamStage": "Sporting CP",
+        "caseId": "GD-G131-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G121-01": {
+        "name": "Giuseppe Signori",
+        "season": "1995/96",
+        "teamStage": "Lazio",
+        "caseId": "GD-G121-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G120-01": {
+        "name": "Roberto Baggio",
+        "season": "1992/93",
+        "teamStage": "Juventus",
+        "caseId": "GD-G120-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G123-01": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "caseId": "GD-G123-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G122-01": {
+        "name": "Demetrio Albertini",
+        "season": "1993/94",
+        "teamStage": "AC Milan",
+        "caseId": "GD-G122-01",
+        "playerId": null,
+        "membershipId": null
+      },
+      "GD-G125-01": {
+        "name": "Juninho Pernambucano",
+        "season": "2005/06",
+        "teamStage": "Lyon",
+        "caseId": "GD-G125-01",
+        "playerId": null,
+        "membershipId": null
+      }
+    }
+  },
+  "protectedReferencePolicy": {
+    "source": "calibration/reference-policy.json",
+    "sha": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "allowlist": [
+      {
+        "playerId": "PLY-FCB-2008-09-010",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+        "name": "Bojan Krkić",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 79,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-012",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+        "name": "Pedro Rodríguez",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 77,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-004",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+        "name": "Aleksandr Hleb",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 81,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-003",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+        "name": "Seydou Keita",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 83,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-007",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+        "name": "Eiður Guðjohnsen",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 81,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-WESLEY-SNEIJDER",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+        "name": "Wesley Sneijder",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 85,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-RUUD-VAN-NISTELROOY",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+        "name": "Ruud van Nistelrooy",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 85,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+        "name": "Klaas-Jan Huntelaar",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 84,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-LASSANA-DIARRA",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+        "name": "Lassana Diarra",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 82,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-JAVIER-SAVIOLA",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+        "name": "Javier Saviola",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 81,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+        "name": "Javi García",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 78,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-DANIEL-PAREJO",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+        "name": "Dani Parejo",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 76,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-JULIEN-FAUBERT",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+        "name": "Julien Faubert",
+        "season": "2008/09",
+        "field": "ovr",
+        "value": 74,
+        "decisionId": "DEC-016",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-007",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+        "name": "Eiður Guðjohnsen",
+        "season": "2008/09",
+        "field": "positions",
+        "value": [
+          "P",
+          "AP"
+        ],
+        "decisionId": "DEC-015",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-GONZALO-HIGUAIN",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+        "name": "Gonzalo Higuaín",
+        "season": "2008/09",
+        "field": "positions",
+        "value": [
+          "P",
+          "AL",
+          "AP"
+        ],
+        "decisionId": "DEC-015",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-ARJEN-ROBBEN",
+        "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+        "name": "Arjen Robben",
+        "season": "2008/09",
+        "field": "positions",
+        "value": [
+          "AL",
+          "ES"
+        ],
+        "decisionId": "DEC-015",
+        "source": "phase-00-correction-audit.json"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-009",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+        "name": "Lionel Messi",
+        "season": "2008/09",
+        "field": "positions",
+        "value": [
+          "ES"
+        ],
+        "decisionId": "DEC-009",
+        "source": "governance/DECISION_LOG.md"
+      },
+      {
+        "playerId": "PLY-FCB-2008-09-001",
+        "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+        "name": "Xavi Hernández",
+        "season": "2008/09",
+        "field": "positions",
+        "value": [
+          "BA"
+        ],
+        "decisionId": "DEC-013",
+        "source": "governance/DECISION_LOG.md"
+      }
+    ]
+  },
+  "roster": [
+    {
+      "caseId": "GD-G110-01",
+      "name": "Herbert Wimmer",
+      "season": "1976/77",
+      "team": "Borussia Mönchengladbach",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 179,
+          "weightKg": null,
+          "sourceId": "F63-L01B-110-S3",
+          "scope": "PROFILE_TERTIARY",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Cròniques i alineacions 1976/77; físic terciari.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G111-01",
+      "name": "Uli Hoeneß",
+      "season": "1975/76",
+      "team": "Bayern Munich",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "W",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Distingir banda/punta i disponibilitat.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G112-01",
+      "name": "Dieter Müller",
+      "season": "1976/77",
+      "team": "1. FC Köln",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 182,
+          "weightKg": null,
+          "sourceId": "F63-L01B-112-S3",
+          "scope": "PROFILE_TERTIARY",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CF",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Rematades, duels i pes.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G113-01",
+      "name": "Steve Coppell",
+      "season": "1976/77",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 168,
+          "weightKg": null,
+          "sourceId": "F63-L01B-113-S1",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "W",
+      "priorEvidenceCount": 1,
+      "nextResearch": [
+        "Partits ordinaris, centrades i contraevidència.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G114-01",
+      "name": "Ray Wilkins",
+      "season": "1979/80",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 173,
+          "weightKg": null,
+          "sourceId": "F63-L01B-114-S1",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Passades i rol central.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G115-01",
+      "name": "Jesper Olsen",
+      "season": "1983/84",
+      "team": "Ajax",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 168,
+          "weightKg": null,
+          "sourceId": "F63-L01B-115-S2",
+          "scope": "PROFILE_OTHER_STAGE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "W",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Accions 1983/84, excloure episodi 1982 i rol posterior.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "season": "1985/86",
+      "team": "Liverpool",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 185,
+          "weightKg": 92.06,
+          "sourceId": "F63-L01C-116-S4",
+          "scope": "GENERAL_PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        },
+        {
+          "heightCm": 188,
+          "weightKg": null,
+          "sourceId": "F63-L01C-116-S5",
+          "scope": "GENERAL_PROFILE_EXCERPT",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "CONFLICT_UNRESOLVED",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 6,
+      "nextResearch": [
+        "Partits ordinaris i evidència de passada amb intents, no sols finals.",
+        "Alçada alternativa i pes d'etapa; participació eventual de lliure en 1985/86."
+      ]
+    },
+    {
+      "caseId": "GD-G117-01",
+      "name": "Michael Laudrup",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "AM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Mecanismes de creació i rols.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G118-01",
+      "name": "Hristo Stoichkov",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "W",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Participació, físic i episodis.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 197,
+          "weightKg": 82,
+          "sourceId": "F63-L01C-134-S2",
+          "scope": "SEASON_ROSTER_UNDATED",
+          "documentDate": null,
+          "measurementDate": null
+        },
+        {
+          "heightCm": 197,
+          "weightKg": 83,
+          "sourceId": "F63-L01C-134-S6",
+          "scope": "PROFILE_HEADER_EXCERPT",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_UNDATED",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CF",
+      "priorEvidenceCount": 4,
+      "nextResearch": [
+        "Contrastar duels aeris guanyats/intents exactes de 2020/21, contacte i joc d'esquena amb episodis datats.",
+        "Defensa interior potencial no demostrada; pes d'etapa, minuts i cronologia exacta."
+      ]
+    },
+    {
+      "caseId": "GD-G119-01",
+      "name": "Dejan Savićević",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 180,
+          "weightKg": null,
+          "sourceId": "F63-L01B-119-S1",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "AM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Mostra fora de la final; creació i rol.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 184,
+          "weightKg": 77,
+          "sourceId": "F63-L01C-135-S1",
+          "scope": "DATED_ROSTER_PUBLICATION",
+          "documentDate": "2024-03-10",
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "DATED_ROSTER_NOT_MEASUREMENT",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 5,
+      "nextResearch": [
+        "Minuts, titularitats, distribució de rols i rendiment contra contextos desfavorables.",
+        "Mostra longitudinal, defensa individual i oportunitats fallides."
+      ]
+    },
+    {
+      "caseId": "GD-G129-01",
+      "name": "Mousa Dembélé",
+      "season": "2016/17",
+      "team": "Tottenham",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Progressió, sanció, físic i mostra longitudinal.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 190,
+          "weightKg": 79,
+          "sourceId": "F63-L01C-132-S1",
+          "scope": "SEASON_ROSTER_UNDATED",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_UNDATED",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "AM",
+      "priorEvidenceCount": 4,
+      "nextResearch": [
+        "Disponibilitat i absències de final de temporada sense especular causes personals.",
+        "Partits ordinaris, evidència defensiva i distribució de rols; pes datat."
+      ]
+    },
+    {
+      "caseId": "GD-G128-01",
+      "name": "Ivica Olić",
+      "season": "2009/10",
+      "team": "Bayern Munich",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CF",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Pressió, joc sense pilota, fallades i físic.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G133-01",
+      "name": "James Ward-Prowse",
+      "season": "2021/22",
+      "team": "Southampton",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 173,
+          "weightKg": 65.31,
+          "sourceId": "F63-L01B-133-S3",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 4,
+      "nextResearch": [
+        "Reconciliar minuts, intents de falta i joc en moviment.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G130-01",
+      "name": "Dimitri Payet",
+      "season": "2015/16",
+      "team": "West Ham",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 174,
+          "weightKg": 70,
+          "sourceId": "F63-L01B-130-S3",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "AM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "No harmonitzar assistències; mecanismes i accions fallides.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G109-01",
+      "name": "Rainer Bonhof",
+      "season": "1977/78",
+      "team": "Borussia Mönchengladbach",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 180,
+          "weightKg": null,
+          "sourceId": "F63-L01B-109-S2",
+          "scope": "PROFILE_TERTIARY",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Físic no terciari i mecanismes centrals.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G131-01",
+      "name": "Bas Dost",
+      "season": "2016/17",
+      "team": "Sporting CP",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CF",
+      "priorEvidenceCount": 1,
+      "nextResearch": [
+        "Rematades, duels, gols sense penal i físic.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G121-01",
+      "name": "Giuseppe Signori",
+      "season": "1995/96",
+      "team": "Lazio",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 171,
+          "weightKg": 68,
+          "sourceId": "F63-L01B-121-S1",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CF",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Mecanismes, rol i oportunitats fallides.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G120-01",
+      "name": "Roberto Baggio",
+      "season": "1992/93",
+      "team": "Juventus",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 175,
+          "weightKg": 73,
+          "sourceId": "F63-L01B-120-S1",
+          "scope": "SEASON_ROSTER_UNDATED_MEASUREMENT",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "AM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Distingir FW/AM i creació en partits ordinaris.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 183,
+          "weightKg": null,
+          "sourceId": "F63-L01C-123-S1",
+          "scope": "FEDERATION_PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        },
+        {
+          "heightCm": 183,
+          "weightKg": 73.94,
+          "sourceId": "F63-L01C-123-S2",
+          "scope": "GENERAL_PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_UNDATED",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "PARTIAL_DOCUMENTARY",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "W",
+      "priorEvidenceCount": 5,
+      "nextResearch": [
+        "Recuperar partits de lliga i rivals diferents; dades de centrades/passades i defensa de temporada.",
+        "Pes d'etapa i abast europeu; primer/últim partit de temporada."
+      ]
+    },
+    {
+      "caseId": "GD-G122-01",
+      "name": "Demetrio Albertini",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [
+        {
+          "heightCm": 180,
+          "weightKg": 75,
+          "sourceId": "F63-L01B-122-S2",
+          "scope": "PROFILE",
+          "documentDate": null,
+          "measurementDate": null
+        }
+      ],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "REPORTED_REVIEW_DEC162",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "INSUFFICIENT_MECHANISM",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 3,
+      "nextResearch": [
+        "Distribució i contenció.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    },
+    {
+      "caseId": "GD-G125-01",
+      "name": "Juninho Pernambucano",
+      "season": "2005/06",
+      "team": "Lyon",
+      "partition": "DEVELOPMENT",
+      "eligibility": "CANDIDATE_MF_FW_NOT_RATIFIED",
+      "reported": [],
+      "readiness": {
+        "identity": "DOCUMENTED_EXTERNAL_ONLY",
+        "stage": "CLUB_SEASON_DOCUMENTED_BOUNDARIES_UNRESOLVED",
+        "physical": "MISSING",
+        "role": "PARTIAL_DOCUMENTARY",
+        "opportunity": "LIMITED",
+        "functional": "EXPLORATORY_NOT_SELECTOR",
+        "positions": "BLOCKED",
+        "archetype": "BLOCKED",
+        "attributes": "BLOCKED",
+        "OVR": "BLOCKED",
+        "POT": "BLOCKED_NO_PROSPECTIVE_CUTOFF_OR_LABEL"
+      },
+      "roleHint": "CM",
+      "priorEvidenceCount": 2,
+      "nextResearch": [
+        "Volum lliga, intents estàtics i joc obert.",
+        "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "GD-G129-01",
+      "bridge": {
+        "caseId": "GD-G129-01",
+        "partition": "DEVELOPMENT",
+        "identity": {
+          "name": "Mousa Dembélé",
+          "season": "2016/17",
+          "teamStage": "Tottenham",
+          "caseId": "GD-G129-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "eligibilityRationale": "Provisional MF/FW eligibility: Migcampista central de progressió, protecció sota pressió i connexió",
+        "temporal": {
+          "stageStart": "2016-07-01",
+          "stageEnd": "2017-06-30",
+          "stageReferenceDate": "2017-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "physical": {
+          "height": {
+            "value": 185,
+            "lower": 185,
+            "upper": 185,
+            "basis": "REPORTED",
+            "unit": "cm",
+            "sourceIds": [
+              "GD-G129-01-R7-S1"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          },
+          "weight": {
+            "value": 82,
+            "lower": 82,
+            "upper": 82,
+            "basis": "REPORTED",
+            "unit": "kg",
+            "sourceIds": [
+              "GD-G129-01-R7-S1"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          }
+        },
+        "sources": [
+          {
+            "id": "GD-G129-01-R7-S0",
+            "sourceId": "GD-G129-01-R7-S0",
+            "dossierId": "GD-G129-01",
+            "url": "https://www.theguardian.com/football/blog/2016/nov/06/mousa-dembele-tottenham-mauricio-pochettino-arsenal",
+            "productionGroup": "The Guardian",
+            "locator": "L65–75",
+            "retrieval": "OPEN",
+            "publicationWindow": {
+              "start": "2016-11-06",
+              "end": "2016-11-06",
+              "precision": "DAY",
+              "basis": "Publication date"
+            },
+            "retrievedAt": "2026-11-29",
+            "verification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G129-01-R7-S1",
+            "sourceId": "GD-G129-01-R7-S1",
+            "dossierId": "GD-G129-01",
+            "url": "https://www.bdfutbol.com/es/p/j95443.html?pinc=1&temp=2016-17",
+            "productionGroup": "BDFutbol",
+            "locator": "Perfil físic",
+            "retrieval": "EXCERPT",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "EXCERPT_R7"
+          }
+        ],
+        "observations": [
+          {
+            "id": "GD-G129-01-R7-E0",
+            "sourceId": "GD-G129-01-R7-S0",
+            "fact": "Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "limitation": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "window": {
+              "start": "2016-11-06",
+              "end": "2016-11-06",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G129-01:2016-11-06",
+            "groupId": "GD-G129-01:2016-11-06",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G129-01-R7-E1",
+            "sourceId": "GD-G129-01-R7-S0",
+            "fact": "Guanya temps amb possessió i passades curtes.",
+            "limitation": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "window": {
+              "start": "2016-11-06",
+              "end": "2016-11-06",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G129-01:2016-11-06",
+            "groupId": "GD-G129-01:2016-11-06",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "annotations": [
+          {
+            "observationId": "GD-G129-01-R7-E0",
+            "primaryIndicator": "I17",
+            "contextIndicators": [],
+            "selector": "I17@SUPPORT",
+            "attributeLinks": [
+              {
+                "id": "C2",
+                "rationale": "Transfer hypothesis only: Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+                "mechanismId": null
+              },
+              {
+                "id": "A3",
+                "rationale": "Transfer hypothesis only: Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+                "mechanismId": null
+              },
+              {
+                "id": "F7",
+                "rationale": "Transfer hypothesis only: Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          },
+          {
+            "observationId": "GD-G129-01-R7-E1",
+            "primaryIndicator": "I18",
+            "contextIndicators": [],
+            "selector": "I18@SUPPORT",
+            "attributeLinks": [
+              {
+                "id": "C1",
+                "rationale": "Transfer hypothesis only: Guanya temps amb possessió i passades curtes.",
+                "mechanismId": null
+              },
+              {
+                "id": "C4",
+                "rationale": "Transfer hypothesis only: Guanya temps amb possessió i passades curtes.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Guanya temps amb possessió i passades curtes.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          }
+        ],
+        "researchLog": {
+          "reopenedSources": [],
+          "reusedSources": [],
+          "newUniqueSources": 2,
+          "queryCount": null,
+          "activeResearchSeconds": null,
+          "codingSeconds": null,
+          "stopReason": "LIMITED_STAGE_CONTEXT_FOR_PROVISIONAL_HYPOTHESIS",
+          "nextResearch": [
+            "Progressió, sanció, físic i mostra longitudinal.",
+            "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+          ]
+        },
+        "scopeLimit": "Single evaluator, limited stage sample; no independent labels."
+      },
+      "positionProposal": {
+        "caseId": "GD-G129-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "primary": {
+          "position": "AP",
+          "routeId": "AP-CON",
+          "evidenceIds": [
+            "GD-G129-01-R7-E0",
+            "GD-G129-01-R7-E1"
+          ],
+          "confidence": "LOW",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Progressió entre rivals, protecció i descàrrega curta; traducció a interior connector no literal.",
+          "sustainability": "Progressió entre rivals, protecció i descàrrega curta; traducció a interior connector no literal.",
+          "physicalRationale": "Reported height 185 cm; not stage measurement.",
+          "contextRationale": "Migcampista central de progressió, protecció sota pressió i connexió",
+          "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet."
+        },
+        "alternatives": [
+          {
+            "position": "BA",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "ES",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "AL",
+            "state": "PLAUSIBLE",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          }
+        ],
+        "secondary": null
+      },
+      "archetypeProposal": {
+        "caseId": "GD-G129-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "archetypeId": "AP-11",
+        "conditions": [
+          {
+            "id": "AP-11:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0"
+            ],
+            "rationale": "fixar defensor: Progressió entre rivals, protecció i descàrrega curta; traducció a interior connector no literal."
+          },
+          {
+            "id": "AP-11:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0"
+            ],
+            "rationale": "decidir sortida curta: Progressió entre rivals, protecció i descàrrega curta; traducció a interior connector no literal."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AP-04",
+            "rationale": "Functional alternative; not established separately."
+          }
+        ],
+        "rationale": "connexió mitjançant contacte",
+        "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet."
+      },
+      "positionSources": [],
+      "attributeProposal": {
+        "caseId": "GD-G129-01",
+        "definingFields": [
+          "C2",
+          "A3",
+          "C4"
+        ],
+        "definingRationale": "Progressió entre rivals, protecció i descàrrega curta; traducció a interior connector no literal.",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "estimates": [
+          {
+            "fieldId": "S1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 78,
+            "lower": 59,
+            "upper": 97,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S1: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 75,
+            "lower": 56,
+            "upper": 94,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S2: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 64,
+            "lower": 45,
+            "upper": 83,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S3: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 69,
+            "lower": 50,
+            "upper": 88,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S4: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 82,
+            "lower": 63,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S5: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S6: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 85,
+            "lower": 66,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F1: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 72,
+            "lower": 53,
+            "upper": 91,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F2: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 64,
+            "lower": 45,
+            "upper": 83,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F3: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 81,
+            "lower": 62,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F4: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 61,
+            "lower": 42,
+            "upper": 80,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F5: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 65,
+            "lower": 46,
+            "upper": 84,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F6: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 84,
+            "lower": 72,
+            "upper": 96,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "F7: Functional inference from Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 86,
+            "lower": 74,
+            "upper": 98,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C1: Functional inference from Guanya temps amb possessió i passades curtes.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C2",
+            "fieldClass": "DEFINING",
+            "value": 94,
+            "lower": 82,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C2: Functional inference from Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 83,
+            "lower": 64,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C3: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C4",
+            "fieldClass": "DEFINING",
+            "value": 89,
+            "lower": 77,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C4: Functional inference from Guanya temps amb possessió i passades curtes.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 82,
+            "lower": 63,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C5: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 87,
+            "lower": 68,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C6: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 75,
+            "lower": 56,
+            "upper": 94,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D1: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D2: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 78,
+            "lower": 59,
+            "upper": 97,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D3: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 59,
+            "lower": 40,
+            "upper": 78,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D4: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 80,
+            "lower": 61,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D5: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 83,
+            "lower": 64,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D6: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D7: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 68,
+            "lower": 49,
+            "upper": 87,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R1: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 73,
+            "lower": 54,
+            "upper": 92,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R2: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 78,
+            "lower": 59,
+            "upper": 97,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A1: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A2: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A3",
+            "fieldClass": "DEFINING",
+            "value": 91,
+            "lower": 79,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "A3: Functional inference from Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 70,
+            "lower": 51,
+            "upper": 89,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A4: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 83,
+            "lower": 64,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A5: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 84,
+            "lower": 65,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A6: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adaptability",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 83,
+            "lower": 64,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adaptability: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adversityResponse",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adversityResponse: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:observableCoordination",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 81,
+            "lower": 62,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:observableCoordination: Individual expert contextual hypothesis for Migcampista central de progressió, protecció sota pressió i connexió; no field-specific basketball observation.",
+            "counterEvidence": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G129-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          }
+        ]
+      },
+      "attributeContext": {
+        "caseId": "GD-G129-01",
+        "identity": {
+          "name": "Mousa Dembélé",
+          "season": "2016/17",
+          "teamStage": "Tottenham",
+          "caseId": "GD-G129-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "r3Status": "R3_PROVISIONAL_READY",
+        "observations": [
+          {
+            "id": "GD-G129-01-R7-E0",
+            "sourceId": "GD-G129-01-R7-S0",
+            "fact": "Avança entre Coquelin i Monreal i rep falta de Koscielny; costa desposseir-lo.",
+            "limitation": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "window": {
+              "start": "2016-11-06",
+              "end": "2016-11-06",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G129-01:2016-11-06",
+            "groupId": "GD-G129-01:2016-11-06",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G129-01-R7-E1",
+            "sourceId": "GD-G129-01-R7-S0",
+            "fact": "Guanya temps amb possessió i passades curtes.",
+            "limitation": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "window": {
+              "start": "2016-11-06",
+              "end": "2016-11-06",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G129-01:2016-11-06",
+            "groupId": "GD-G129-01:2016-11-06",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "temporal": {
+          "stageStart": "2016-07-01",
+          "stageEnd": "2017-06-30",
+          "stageReferenceDate": "2017-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "position": [
+          "AP"
+        ],
+        "positionHypothesis": "AP",
+        "archetype": "AP-11",
+        "sourcePolicy": "R7 linked limited stage context"
+      },
+      "supplementalSources": [],
+      "ratingProposal": {
+        "caseId": "GD-G129-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "method": "Explicit hypothetical expert milestones; no observed future peak.",
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Migcampista central de progressió, protecció sota pressió i connexió; CONSERVATIVE",
+            "constraints": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0",
+              "GD-G129-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "2018-06-30",
+                "ovr": 82,
+                "sustainable": true
+              },
+              {
+                "date": "2027-06-30",
+                "ovr": 69,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Migcampista central de progressió, protecció sota pressió i connexió; REFERENCE",
+            "constraints": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0",
+              "GD-G129-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "2020-06-30",
+                "ovr": 86,
+                "sustainable": true
+              },
+              {
+                "date": "2027-06-30",
+                "ovr": 73,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Migcampista central de progressió, protecció sota pressió i connexió; FAVORABLE",
+            "constraints": "Crònica d'un partit; no mostra rebot, tap ni joc interior de bàsquet.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G129-01-R7-E0",
+              "GD-G129-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "2020-06-30",
+                "ovr": 89,
+                "sustainable": true
+              },
+              {
+                "date": "2027-06-30",
+                "ovr": 76,
+                "sustainable": true
+              }
+            ]
+          }
+        ]
+      },
+      "strictComparison": {
+        "source": "NOT_RUN_R7",
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "NOT_RUN"
+      }
+    },
+    {
+      "caseId": "GD-G117-01",
+      "bridge": {
+        "caseId": "GD-G117-01",
+        "partition": "DEVELOPMENT",
+        "identity": {
+          "name": "Michael Laudrup",
+          "season": "1991/92",
+          "teamStage": "FC Barcelona",
+          "caseId": "GD-G117-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "eligibilityRationale": "Provisional MF/FW eligibility: Mitjapunta creador que baixa a construir i es desplaça a l'esquerra",
+        "temporal": {
+          "stageStart": "1991-07-01",
+          "stageEnd": "1992-06-30",
+          "stageReferenceDate": "1992-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "physical": {
+          "height": {
+            "value": 183,
+            "lower": 183,
+            "upper": 183,
+            "basis": "REPORTED",
+            "unit": "cm",
+            "sourceIds": [
+              "GD-G117-01-R7-S2",
+              "GD-G117-01-R7-S3"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          },
+          "weight": {
+            "value": 73,
+            "lower": 71,
+            "upper": 76,
+            "basis": "REPORTED",
+            "unit": "kg",
+            "sourceIds": [
+              "GD-G117-01-R7-S2",
+              "GD-G117-01-R7-S3"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          }
+        },
+        "sources": [
+          {
+            "id": "GD-G117-01-R7-S0",
+            "sourceId": "GD-G117-01-R7-S0",
+            "dossierId": "GD-G117-01",
+            "url": "https://theinsideforward711.wordpress.com/2020/05/23/the-beginnings-of-modern-football-1989-1992/",
+            "productionGroup": "The Inside Forward",
+            "locator": "L133–134",
+            "retrieval": "OPEN",
+            "publicationWindow": {
+              "start": "2020-05-23",
+              "end": "2020-05-23",
+              "precision": "DAY",
+              "basis": "Publication date"
+            },
+            "retrievedAt": "2026-11-29",
+            "verification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G117-01-R7-S1",
+            "sourceId": "GD-G117-01-R7-S1",
+            "dossierId": "GD-G117-01",
+            "url": "https://www.fcbarcelona.com/en/news/763947/match-report-fc-barcelona-are-european-champions-at-long-last/amp",
+            "productionGroup": "FC Barcelona",
+            "locator": "L20–30",
+            "retrieval": "OPEN",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G117-01-R7-S2",
+            "sourceId": "GD-G117-01-R7-S2",
+            "dossierId": "GD-G117-01",
+            "url": "https://fbref.com/en/players/084e434f/",
+            "productionGroup": "FBref",
+            "locator": "Perfil físic",
+            "retrieval": "EXCERPT",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "EXCERPT_R7"
+          },
+          {
+            "id": "GD-G117-01-R7-S3",
+            "sourceId": "GD-G117-01-R7-S3",
+            "dossierId": "GD-G117-01",
+            "url": "https://www.bdfutbol.com/es/j/j1966.html",
+            "productionGroup": "BDFutbol",
+            "locator": "Perfil físic",
+            "retrieval": "EXCERPT",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "EXCERPT_R7"
+          }
+        ],
+        "observations": [
+          {
+            "id": "GD-G117-01-R7-E0",
+            "sourceId": "GD-G117-01-R7-S0",
+            "fact": "Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+            "limitation": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G117-01:1992-05-20",
+            "groupId": "GD-G117-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G117-01-R7-E1",
+            "sourceId": "GD-G117-01-R7-S1",
+            "fact": "Filtra una passada a Stoichkov que acaba en rematada al pal.",
+            "limitation": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G117-01:1992-05-20",
+            "groupId": "GD-G117-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "annotations": [
+          {
+            "observationId": "GD-G117-01-R7-E0",
+            "primaryIndicator": "I16",
+            "contextIndicators": [],
+            "selector": "I16@WIDE",
+            "attributeLinks": [
+              {
+                "id": "C4",
+                "rationale": "Transfer hypothesis only: Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+                "mechanismId": null
+              },
+              {
+                "id": "C5",
+                "rationale": "Transfer hypothesis only: Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          },
+          {
+            "observationId": "GD-G117-01-R7-E1",
+            "primaryIndicator": "I04",
+            "contextIndicators": [],
+            "selector": "I04@INIT",
+            "attributeLinks": [
+              {
+                "id": "C1",
+                "rationale": "Transfer hypothesis only: Filtra una passada a Stoichkov que acaba en rematada al pal.",
+                "mechanismId": null
+              },
+              {
+                "id": "C5",
+                "rationale": "Transfer hypothesis only: Filtra una passada a Stoichkov que acaba en rematada al pal.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Filtra una passada a Stoichkov que acaba en rematada al pal.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          }
+        ],
+        "researchLog": {
+          "reopenedSources": [],
+          "reusedSources": [],
+          "newUniqueSources": 4,
+          "queryCount": null,
+          "activeResearchSeconds": null,
+          "codingSeconds": null,
+          "stopReason": "LIMITED_STAGE_CONTEXT_FOR_PROVISIONAL_HYPOTHESIS",
+          "nextResearch": [
+            "Mecanismes de creació i rols.",
+            "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+          ]
+        },
+        "scopeLimit": "Single evaluator, limited stage sample; no independent labels."
+      },
+      "positionProposal": {
+        "caseId": "GD-G117-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "primary": {
+          "position": "AL",
+          "routeId": "AL-CRE",
+          "evidenceIds": [
+            "GD-G117-01-R7-E0",
+            "GD-G117-01-R7-E1"
+          ],
+          "confidence": "LOW",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "A Wembley ajuda la sortida i connecta la passada profunda amb l'atac; creació exterior com a hipòtesi.",
+          "sustainability": "A Wembley ajuda la sortida i connecta la passada profunda amb l'atac; creació exterior com a hipòtesi.",
+          "physicalRationale": "Reported height 183 cm; not stage measurement.",
+          "contextRationale": "Mitjapunta creador que baixa a construir i es desplaça a l'esquerra",
+          "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada."
+        },
+        "alternatives": [
+          {
+            "position": "BA",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "ES",
+            "state": "PLAUSIBLE",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "AP",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          }
+        ],
+        "secondary": null
+      },
+      "archetypeProposal": {
+        "caseId": "GD-G117-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "archetypeId": "AL-08",
+        "conditions": [
+          {
+            "id": "AL-08:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0"
+            ],
+            "rationale": "assumir iniciativa: A Wembley ajuda la sortida i connecta la passada profunda amb l'atac; creació exterior com a hipòtesi."
+          },
+          {
+            "id": "AL-08:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0"
+            ],
+            "rationale": "distribuir des del perímetre: A Wembley ajuda la sortida i connecta la passada profunda amb l'atac; creació exterior com a hipòtesi."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "AL-14",
+            "rationale": "Functional alternative; not established separately."
+          }
+        ],
+        "rationale": "creació exterior des de l'ala",
+        "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada."
+      },
+      "positionSources": [],
+      "attributeProposal": {
+        "caseId": "GD-G117-01",
+        "definingFields": [
+          "C1",
+          "C4",
+          "C5"
+        ],
+        "definingRationale": "A Wembley ajuda la sortida i connecta la passada profunda amb l'atac; creació exterior com a hipòtesi.",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "estimates": [
+          {
+            "fieldId": "S1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 84,
+            "lower": 65,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S1: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 82,
+            "lower": 63,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S3: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 83,
+            "lower": 64,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S4: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 90,
+            "lower": 71,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S5: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S6: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 84,
+            "lower": 65,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F1: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 60,
+            "lower": 41,
+            "upper": 79,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 55,
+            "lower": 36,
+            "upper": 74,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F3: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 61,
+            "lower": 42,
+            "upper": 80,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F4: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 45,
+            "lower": 26,
+            "upper": 64,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F5: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 57,
+            "lower": 38,
+            "upper": 76,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F6: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F7: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C1",
+            "fieldClass": "DEFINING",
+            "value": 96,
+            "lower": 84,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C1: Functional inference from Filtra una passada a Stoichkov que acaba en rematada al pal.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 92,
+            "lower": 73,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 85,
+            "lower": 66,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C3: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C4",
+            "fieldClass": "DEFINING",
+            "value": 96,
+            "lower": 84,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C4: Functional inference from Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C5",
+            "fieldClass": "DEFINING",
+            "value": 97,
+            "lower": 85,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C5: Functional inference from Filtra una passada a Stoichkov que acaba en rematada al pal.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 90,
+            "lower": 71,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C6: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 53,
+            "lower": 34,
+            "upper": 72,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D1: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 66,
+            "lower": 47,
+            "upper": 85,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 63,
+            "lower": 44,
+            "upper": 82,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D3: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 46,
+            "lower": 27,
+            "upper": 65,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D4: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 74,
+            "lower": 55,
+            "upper": 93,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D5: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 72,
+            "lower": 53,
+            "upper": 91,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D6: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 64,
+            "lower": 45,
+            "upper": 83,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D7: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 46,
+            "lower": 27,
+            "upper": 65,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R1: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 50,
+            "lower": 31,
+            "upper": 69,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 78,
+            "lower": 59,
+            "upper": 97,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A1: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 90,
+            "lower": 71,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A2: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 67,
+            "lower": 48,
+            "upper": 86,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A3: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 62,
+            "lower": 43,
+            "upper": 81,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A4: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 81,
+            "lower": 62,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A5: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 77,
+            "lower": 58,
+            "upper": 96,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A6: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adaptability",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 91,
+            "lower": 72,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adaptability: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adversityResponse",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 82,
+            "lower": 63,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adversityResponse: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:observableCoordination",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:observableCoordination: Individual expert contextual hypothesis for Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; no field-specific basketball observation.",
+            "counterEvidence": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G117-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          }
+        ]
+      },
+      "attributeContext": {
+        "caseId": "GD-G117-01",
+        "identity": {
+          "name": "Michael Laudrup",
+          "season": "1991/92",
+          "teamStage": "FC Barcelona",
+          "caseId": "GD-G117-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "r3Status": "R3_PROVISIONAL_READY",
+        "observations": [
+          {
+            "id": "GD-G117-01-R7-E0",
+            "sourceId": "GD-G117-01-R7-S0",
+            "fact": "Es mou cap a l'esquerra a la segona part i baixa a ajudar en construcció.",
+            "limitation": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G117-01:1992-05-20",
+            "groupId": "GD-G117-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G117-01-R7-E1",
+            "sourceId": "GD-G117-01-R7-S1",
+            "fact": "Filtra una passada a Stoichkov que acaba en rematada al pal.",
+            "limitation": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G117-01:1992-05-20",
+            "groupId": "GD-G117-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "temporal": {
+          "stageStart": "1991-07-01",
+          "stageEnd": "1992-06-30",
+          "stageReferenceDate": "1992-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "position": [
+          "AL"
+        ],
+        "positionHypothesis": "AL",
+        "archetype": "AL-08",
+        "sourcePolicy": "R7 linked limited stage context"
+      },
+      "supplementalSources": [],
+      "ratingProposal": {
+        "caseId": "GD-G117-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "method": "Explicit hypothetical expert milestones; no observed future peak.",
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; CONSERVATIVE",
+            "constraints": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0",
+              "GD-G117-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1993-06-30",
+                "ovr": 87,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 74,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; REFERENCE",
+            "constraints": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0",
+              "GD-G117-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1995-06-30",
+                "ovr": 91,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 78,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Mitjapunta creador que baixa a construir i es desplaça a l'esquerra; FAVORABLE",
+            "constraints": "Una final, dues lectures del mateix episodi; no independència ni recurrència longitudinal demostrada.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G117-01-R7-E0",
+              "GD-G117-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1995-06-30",
+                "ovr": 94,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 81,
+                "sustainable": true
+              }
+            ]
+          }
+        ]
+      },
+      "strictComparison": {
+        "source": "NOT_RUN_R7",
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "NOT_RUN"
+      }
+    },
+    {
+      "caseId": "GD-G118-01",
+      "bridge": {
+        "caseId": "GD-G118-01",
+        "partition": "DEVELOPMENT",
+        "identity": {
+          "name": "Hristo Stoichkov",
+          "season": "1991/92",
+          "teamStage": "FC Barcelona",
+          "caseId": "GD-G118-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "eligibilityRationale": "Provisional MF/FW eligibility: Davanter exterior d'atac a l'espai i finalització",
+        "temporal": {
+          "stageStart": "1991-07-01",
+          "stageEnd": "1992-06-30",
+          "stageReferenceDate": "1992-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "physical": {
+          "height": {
+            "value": 178,
+            "lower": 178,
+            "upper": 178,
+            "basis": "REPORTED",
+            "unit": "cm",
+            "sourceIds": [
+              "GD-G118-01-R7-S2"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          },
+          "weight": {
+            "value": 73,
+            "lower": 73,
+            "upper": 73,
+            "basis": "REPORTED",
+            "unit": "kg",
+            "sourceIds": [
+              "GD-G118-01-R7-S2"
+            ],
+            "rationale": "Reported profiles, measurements not stage dated; alternatives retained."
+          }
+        },
+        "sources": [
+          {
+            "id": "GD-G118-01-R7-S0",
+            "sourceId": "GD-G118-01-R7-S0",
+            "dossierId": "GD-G118-01",
+            "url": "https://www.fcbarcelona.com/en/news/763947/match-report-fc-barcelona-are-european-champions-at-long-last/amp",
+            "productionGroup": "FC Barcelona",
+            "locator": "L20–30",
+            "retrieval": "OPEN",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G118-01-R7-S1",
+            "sourceId": "GD-G118-01-R7-S1",
+            "dossierId": "GD-G118-01",
+            "url": "https://elpais.com/diario/1992/05/21/deportes/706399214_850215.html",
+            "productionGroup": "El País",
+            "locator": "Crònica final",
+            "retrieval": "OPEN",
+            "publicationWindow": {
+              "start": "1992-05-21",
+              "end": "1992-05-21",
+              "precision": "DAY",
+              "basis": "Publication date"
+            },
+            "retrievedAt": "2026-11-29",
+            "verification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G118-01-R7-S2",
+            "sourceId": "GD-G118-01-R7-S2",
+            "dossierId": "GD-G118-01",
+            "url": "https://fbref.com/en/players/57773b66/Hristo-Stoichkov",
+            "productionGroup": "FBref",
+            "locator": "Perfil físic",
+            "retrieval": "EXCERPT",
+            "publicationWindow": null,
+            "retrievedAt": "2026-11-29",
+            "verification": "EXCERPT_R7"
+          }
+        ],
+        "observations": [
+          {
+            "id": "GD-G118-01-R7-E0",
+            "sourceId": "GD-G118-01-R7-S0",
+            "fact": "Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+            "limitation": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G118-01:1992-05-20",
+            "groupId": "GD-G118-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G118-01-R7-E1",
+            "sourceId": "GD-G118-01-R7-S0",
+            "fact": "Rematada de cap aturada pel porter.",
+            "limitation": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G118-01:1992-05-20",
+            "groupId": "GD-G118-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "annotations": [
+          {
+            "observationId": "GD-G118-01-R7-E0",
+            "primaryIndicator": "I09",
+            "contextIndicators": [],
+            "selector": "I09@EXEC",
+            "attributeLinks": [
+              {
+                "id": "F1",
+                "rationale": "Transfer hypothesis only: Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+                "mechanismId": null
+              },
+              {
+                "id": "S5",
+                "rationale": "Transfer hypothesis only: Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          },
+          {
+            "observationId": "GD-G118-01-R7-E1",
+            "primaryIndicator": "I10",
+            "contextIndicators": [],
+            "selector": "I10@EXEC",
+            "attributeLinks": [
+              {
+                "id": "S1",
+                "rationale": "Transfer hypothesis only: Rematada de cap aturada pel porter.",
+                "mechanismId": null
+              },
+              {
+                "id": "C6",
+                "rationale": "Transfer hypothesis only: Rematada de cap aturada pel porter.",
+                "mechanismId": null
+              }
+            ],
+            "supportTier": "E1",
+            "rationale": "Rematada de cap aturada pel porter.",
+            "polarity": "SUPPORTS",
+            "opportunity": "LIMITED"
+          }
+        ],
+        "researchLog": {
+          "reopenedSources": [],
+          "reusedSources": [],
+          "newUniqueSources": 3,
+          "queryCount": null,
+          "activeResearchSeconds": null,
+          "codingSeconds": null,
+          "stopReason": "LIMITED_STAGE_CONTEXT_FOR_PROVISIONAL_HYPOTHESIS",
+          "nextResearch": [
+            "Participació, físic i episodis.",
+            "Reverificar fonts heretades, identitat, finestra, oportunitat i independència; no imputar."
+          ]
+        },
+        "scopeLimit": "Single evaluator, limited stage sample; no independent labels."
+      },
+      "positionProposal": {
+        "caseId": "GD-G118-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "primary": {
+          "position": "ES",
+          "routeId": "ES-EXE",
+          "evidenceIds": [
+            "GD-G118-01-R7-E0",
+            "GD-G118-01-R7-E1"
+          ],
+          "confidence": "LOW",
+          "centrality": "RECURRENT_CANDIDATE",
+          "rationale": "Desmarcatge sobre passada de Laudrup i rematada al pal; finalització de cap aturada.",
+          "sustainability": "Desmarcatge sobre passada de Laudrup i rematada al pal; finalització de cap aturada.",
+          "physicalRationale": "Reported height 178 cm; not stage measurement.",
+          "contextRationale": "Davanter exterior d'atac a l'espai i finalització",
+          "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat."
+        },
+        "alternatives": [
+          {
+            "position": "BA",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "AL",
+            "state": "PLAUSIBLE",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "AP",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          },
+          {
+            "position": "P",
+            "state": "UNSUPPORTED",
+            "rationale": "Diagnostic only; distinct sustained mechanism not established."
+          }
+        ],
+        "secondary": null
+      },
+      "archetypeProposal": {
+        "caseId": "GD-G118-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "archetypeId": "ES-06",
+        "conditions": [
+          {
+            "id": "ES-06:N1",
+            "state": "SUPPORTED_TRANSFER",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0"
+            ],
+            "rationale": "llegir buit: Desmarcatge sobre passada de Laudrup i rematada al pal; finalització de cap aturada."
+          },
+          {
+            "id": "ES-06:N2",
+            "state": "PLAUSIBLE_TRANSFER",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0"
+            ],
+            "rationale": "sincronitzar tall: Desmarcatge sobre passada de Laudrup i rematada al pal; finalització de cap aturada."
+          }
+        ],
+        "rivals": [
+          {
+            "id": "ES-05",
+            "rationale": "Functional alternative; not established separately."
+          }
+        ],
+        "rationale": "desmarcatge anticipatori",
+        "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat."
+      },
+      "positionSources": [],
+      "attributeProposal": {
+        "caseId": "GD-G118-01",
+        "definingFields": [
+          "F1",
+          "S5",
+          "S1"
+        ],
+        "definingRationale": "Desmarcatge sobre passada de Laudrup i rematada al pal; finalització de cap aturada.",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "estimates": [
+          {
+            "fieldId": "S1",
+            "fieldClass": "DEFINING",
+            "value": 89,
+            "lower": 77,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "S1: Functional inference from Rematada de cap aturada pel porter.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 87,
+            "lower": 68,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 85,
+            "lower": 66,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S3: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 85,
+            "lower": 66,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S4: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S5",
+            "fieldClass": "DEFINING",
+            "value": 88,
+            "lower": 76,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "S5: Functional inference from Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "S6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 86,
+            "lower": 67,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "S6: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F1",
+            "fieldClass": "DEFINING",
+            "value": 94,
+            "lower": 82,
+            "upper": 99,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "F1: Functional inference from Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0"
+            ],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 78,
+            "lower": 59,
+            "upper": 97,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 69,
+            "lower": 50,
+            "upper": 88,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F3: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 65,
+            "lower": 46,
+            "upper": 84,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F4: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 52,
+            "lower": 33,
+            "upper": 71,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F5: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 61,
+            "lower": 42,
+            "upper": 80,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F6: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "F7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 89,
+            "lower": 70,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "F7: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 77,
+            "lower": 58,
+            "upper": 96,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C1: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 87,
+            "lower": 68,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 89,
+            "lower": 70,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C3: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C4: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "C5: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "C6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 86,
+            "lower": 74,
+            "upper": 98,
+            "supportTier": "E1",
+            "confidence": "LOW",
+            "rationale": "C6: Functional inference from Rematada de cap aturada pel porter.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E1"
+            ],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "FUNCTIONAL_INFERENCE",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 59,
+            "lower": 40,
+            "upper": 78,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D1: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 72,
+            "lower": 53,
+            "upper": 91,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 71,
+            "lower": 52,
+            "upper": 90,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D3: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 48,
+            "lower": 29,
+            "upper": 67,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D4: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 69,
+            "lower": 50,
+            "upper": 88,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D5: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 68,
+            "lower": 49,
+            "upper": 87,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D6: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "D7",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 70,
+            "lower": 51,
+            "upper": 89,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "D7: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 56,
+            "lower": 37,
+            "upper": 75,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R1: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "R2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 60,
+            "lower": 41,
+            "upper": 79,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "R2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A1",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 91,
+            "lower": 72,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A1: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A2",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A2: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A3",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 77,
+            "lower": 58,
+            "upper": 96,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A3: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A4",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 76,
+            "lower": 57,
+            "upper": 95,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A4: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A5",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 86,
+            "lower": 67,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A5: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "A6",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 88,
+            "lower": 69,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "A6: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adaptability",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 84,
+            "lower": 65,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adaptability: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:adversityResponse",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 81,
+            "lower": 62,
+            "upper": 99,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:adversityResponse: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          },
+          {
+            "fieldId": "M1:observableCoordination",
+            "fieldClass": "COMPLEMENTARY",
+            "value": 79,
+            "lower": 60,
+            "upper": 98,
+            "supportTier": "E0",
+            "confidence": "LOW",
+            "rationale": "M1:observableCoordination: Individual expert contextual hypothesis for Davanter exterior d'atac a l'espai i finalització; no field-specific basketball observation.",
+            "counterEvidence": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "evidenceIds": [],
+            "dependencies": [
+              "GD-G118-01-R7-E0"
+            ],
+            "inferenceType": "MODEL_ASSUMPTION",
+            "sourceScope": "STAGE_CONTEXT",
+            "temporalScope": "CURRENT_STAGE",
+            "methodVersion": "R7-2.0-RC1",
+            "status": "PROVISIONAL_ESTIMATE",
+            "adjudicator": "ChatGPT R7 single evaluator"
+          }
+        ]
+      },
+      "attributeContext": {
+        "caseId": "GD-G118-01",
+        "identity": {
+          "name": "Hristo Stoichkov",
+          "season": "1991/92",
+          "teamStage": "FC Barcelona",
+          "caseId": "GD-G118-01",
+          "playerId": null,
+          "membershipId": null
+        },
+        "eligibility": "ELIGIBLE",
+        "r3Status": "R3_PROVISIONAL_READY",
+        "observations": [
+          {
+            "id": "GD-G118-01-R7-E0",
+            "sourceId": "GD-G118-01-R7-S0",
+            "fact": "Ataca l'espai rere la defensa sobre passada de Laudrup i remata al pal.",
+            "limitation": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G118-01:1992-05-20",
+            "groupId": "GD-G118-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          },
+          {
+            "id": "GD-G118-01-R7-E1",
+            "sourceId": "GD-G118-01-R7-S0",
+            "fact": "Rematada de cap aturada pel porter.",
+            "limitation": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "window": {
+              "start": "1992-05-20",
+              "end": "1992-05-20",
+              "precision": "DAY",
+              "basis": "Date of documented match"
+            },
+            "lane": "CURRENT_STAGE",
+            "episodeId": "GD-G118-01:1992-05-20",
+            "groupId": "GD-G118-01:1992-05-20",
+            "sourceVerification": "OPENED_R7"
+          }
+        ],
+        "temporal": {
+          "stageStart": "1991-07-01",
+          "stageEnd": "1992-06-30",
+          "stageReferenceDate": "1992-06-30",
+          "researchAsOf": "2026-11-29",
+          "knowledgeCutoff": "2026-11-29",
+          "mode": "RETROSPECTIVE_RECONSTRUCTION",
+          "stageWindowBasis": "Season convention; not exact membership",
+          "referenceBasis": "End of season convention"
+        },
+        "position": [
+          "ES"
+        ],
+        "positionHypothesis": "ES",
+        "archetype": "ES-06",
+        "sourcePolicy": "R7 linked limited stage context"
+      },
+      "supplementalSources": [],
+      "ratingProposal": {
+        "caseId": "GD-G118-01",
+        "adjudicator": "ChatGPT R7 single evaluator",
+        "method": "Explicit hypothetical expert milestones; no observed future peak.",
+        "scenarios": [
+          {
+            "kind": "CONSERVATIVE",
+            "rationale": "Davanter exterior d'atac a l'espai i finalització; CONSERVATIVE",
+            "constraints": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0",
+              "GD-G118-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1993-06-30",
+                "ovr": 86,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 73,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "REFERENCE",
+            "rationale": "Davanter exterior d'atac a l'espai i finalització; REFERENCE",
+            "constraints": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0",
+              "GD-G118-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1995-06-30",
+                "ovr": 90,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 77,
+                "sustainable": true
+              }
+            ]
+          },
+          {
+            "kind": "FAVORABLE",
+            "rationale": "Davanter exterior d'atac a l'espai i finalització; FAVORABLE",
+            "constraints": "Una final; El País assenyala que només supera Mannini una vegada; no extrapolar percentatges ni regularitat.",
+            "counterEvidence": "No independent trajectory evidence; numbers and dates hypothetical.",
+            "evidenceIds": [
+              "GD-G118-01-R7-E0",
+              "GD-G118-01-R7-E1"
+            ],
+            "milestones": [
+              {
+                "date": "1995-06-30",
+                "ovr": 93,
+                "sustainable": true
+              },
+              {
+                "date": "2002-06-30",
+                "ovr": 80,
+                "sustainable": true
+              }
+            ]
+          }
+        ]
+      },
+      "strictComparison": {
+        "source": "NOT_RUN_R7",
+        "ovr": null,
+        "pot": null,
+        "m2": null,
+        "status": "NOT_RUN"
+      }
+    }
+  ],
+  "notes": [
+    "Second limited stage-context lot; all ratings provisional, no independent review."
+  ]
+}
