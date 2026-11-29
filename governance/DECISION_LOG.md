@@ -376,3 +376,10 @@ Observacions: sol·licita la conversió total dels cinc jugadors i pregunta si e
 - DEC-166 — A-R03 Reforma operativa de posicions, arquetips, atributs, OVR i POT: APPROVED.
 - DEC-167 — A-R04 Pla de treball R0–R8 i criteris de validació: APPROVED.
 Observacions: cap. Pla proposat blob 22901508eeddf15bceeea6065b71f95852d5575f, commit 50477385f1a02c5afdcc9f2be21d9e6817b50d4b. Autorització immediata: R0 íntegra; R1–R6 seqüencials segons revisions; R7–R8 després de revisar E02. Canal A preservat, B provisional, C independent. F6.4 i holdout intactes; no canvi de motors actius, ni publicació ni resolució automàtica de deutes.
+
+## CCS · Reforma 2.0 · R0 — aprovació explícita 2026-11-29
+- DEC-168 — A-R0-01 Baseline congelada, reexecució i límits Node: APPROVED.
+- DEC-169 — A-R0-02 Inventari de gates i separació d'integritat/suficiència/publicació: APPROVED.
+- DEC-170 — A-R0-03 ADR, mapa de migració i deutes preservats: APPROVED.
+- DEC-171 — A-R0-04 Tancament R0 amb limitacions i autorització R1: APPROVED.
+Observacions: cap. 8 lliurables R0 i 42 pins originals confrontats amb arbre Git; 48 controls R0 registrats, no reexecució en tancament. R0 CLOSED_WITH_TRACKED_DEBT; R1 autoritzada. 24 deutes preservats; Node pendent; no F6.4 ni holdout ni publicació.
