@@ -227,3 +227,6 @@ DEC-176–179; R2 CLOSED_WITH_TRACKED_DEBT. 9 lliurables i 42 pins verificats. R
 
 ## F6.3-R3 · Tancament aprovat 2026-11-29
 DEC-180–183; R3 CLOSED_WITH_TRACKED_DEBT. 8 lliurables i 42 pins verificats. R4 autoritzada; no F6.4 ni publicació.
+
+## F6.3-R4 · Estimador d'atributs 2.0-RC1 — 2026-11-29
+[Informe](F63_REFORM_ATTRIBUTE_ESTIMATION_R4.md) · [Contracte](attribute-estimation-v2.json) · [Motor](prototype/operational-attributes.mjs) · [Resultats](phase-06-3-r4-results.json) · [Entrades](golden-dataset/experiments/f63-r4-attribute-inputs.json) · [Sortides](golden-dataset/experiments/f63-r4-attribute-outputs.json). R4 REVIEW_REQUIRED; 175/175 punts provisionals, 15 components M1, 4 vectors elegibles complets i 1 condicional. 112 E0, 63 E1, zero E2/E3. Estimació experta explícita, no model calibrat; 46/46 controls funcionals/invariants, 15/15 estàtics. 42 pins originals, 8 R1, 9 R2, 8 R3, 24 deutes. Node pendent. Cap OVR/POT/M2 ni publicació; F6.4 i holdout intactes. R5 pendent ratificació.
