@@ -209,3 +209,6 @@ DEC-164–167. [Pla](CCS_2_0_REFORM_PLAN.md) · [Auditoria R0](F63_REFORM_AUDIT.
 
 ## F6.3-R0 · Tancament aprovat 2026-11-29
 DEC-168–171; 8 lliurables R0 i 42 pins originals verificats contra arbre Git. R0 CLOSED_WITH_TRACKED_DEBT, R1 autoritzada. 24 deutes i limitació Node preservats. No F6.4 ni publicació.
+
+## F6.3-R1 · Política d'evidència i autoritat 2.0-RC1 — 2026-11-29
+[Informe](F63_REFORM_POLICY_R1.md) · [Evidència](evidence-policy-v2.json) · [Temporalitat](temporal-contract-v2.json) · [Contracte B](conversion-operational-contract.json) · [Resultats](phase-06-3-r1-results.json) · [Validator](prototype/r1-policy-validator.mjs). R1 REVIEW_REQUIRED; 49/49 casos sintètics V8 i 49/49 reexecució readback (mateixos casos), 15/15 controls estàtics. 42 pins originals i 24 deutes preservats. E0/E1 amplades candidates 20/8; E3 necessita adaptador de confiança, Node pendent. R2 NOT_STARTED; F6.4 i holdout intactes; zero conversions reals i cap publicació.
