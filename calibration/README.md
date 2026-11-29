@@ -250,3 +250,6 @@ Observacions: cap. 16 pins R4 verificats (9 fonts i 7 lliurables), baseline c316
 - DEC-191 — A-R5-04 Proves, deutes, limitacions i autorització R6: APPROVED.
 Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3763a9d8a91674688efba9e1f4827ad353c90 preservada. R5 CLOSED_WITH_TRACKED_DEBT; R6 autoritzada. Quatre OVR/POT/M2 provisionals; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
  [Revisió aprovada](phase-06-3-r5-results.json).
+
+## R6 · Integració E02 — REVIEW_REQUIRED
+[Informe](F63_REFORM_INTEGRATION_R6.md) · [Cinc fitxes](F63_E02_PLAYER_PROFILES.md) · [Resultats](phase-06-3-r6-results.json) · [Orquestrador](prototype/ccs-operational-e02.mjs). 4/4 elegibles completes provisionals, 1 condicional; 175 punts; 50/50 controls V8, 25/25 comparacions exactes R2–R5, 5/5 contrastos E01 congelat, 31/31 pins. Node pendent. Cap validació empírica, 24 deutes preservats. A-R6-01–04 pendents, R7 NOT_STARTED, F6.4 i holdout intactes.
