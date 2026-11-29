@@ -418,3 +418,10 @@ Observacions: cap. 16 pins R4 verificats (9 fonts i 7 lliurables), baseline c316
 - DEC-190 — A-R5-03 Quatre valoracions provisionals i diagnòstic condicional Mølby: APPROVED.
 - DEC-191 — A-R5-04 Proves, deutes, limitacions i autorització R6: APPROVED.
 Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3763a9d8a91674688efba9e1f4827ad353c90 preservada. R5 CLOSED_WITH_TRACKED_DEBT; R6 autoritzada. Quatre OVR/POT/M2 provisionals; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
+
+## CCS · Reforma 2.0 · R6 — aprovació explícita 2026-11-29
+- DEC-192 — A-R6-01 Orquestrador integral, traçabilitat i protecció d'autoritat: APPROVED.
+- DEC-193 — A-R6-02 Cinc fitxes E02, quatre completes i Mølby condicional: APPROVED.
+- DEC-194 — A-R6-03 Contrast A/B, diagnòstics esportius i deutes abans d'escalar: APPROVED.
+- DEC-195 — A-R6-04 Proves, limitacions i autorització condicionada R7: APPROVED.
+Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compartits), baseline 552c2eed1e5404fdf5e0f7f37dad93c081d82fbe preservada. R6 CLOSED_WITH_TRACKED_DEBT; R7 autoritzada amb anàlisi de debilitats E02. 4 completes, 1 condicional; 24 deutes preservats; Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
