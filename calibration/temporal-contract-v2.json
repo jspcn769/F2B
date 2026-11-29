@@ -51,9 +51,9 @@
     "rule": "Unknown publication window allowed for B retrospective only, record limitation and retrieval <= researchAsOf. Prospective requires upper bound <= cutoff. Known retrospective publication must end <= cutoff."
   },
   "lanes": {
-    "CURRENT_STAGE": "Only observation window inside stage; retrospective later publication allowed, prospective also observation <= cutoff.",
+    "CURRENT_STAGE": "Only observation window inside stage; retrospective later publication allowed, prospective also observation <= cutoff. Observation end must not exceed stageReferenceDate; choose season-end reference explicitly for whole-season reconstruction.",
     "DEVELOPMENT": "Separate POT evidence, after reference permitted only in retrospective with cutoff and ten-year horizon; prospective may use earlier evidence, not future realization.",
-    "CONTEXT_ONLY": "Cannot drive numerical inference as sole evidence for defining fields; unknown dates and career-wide retained."
+    "CONTEXT_ONLY": "Cannot drive numerical inference as sole evidence for defining fields; unknown dates and career-wide retained. Active context linked to estimates must satisfy knowledge cutoff for mode; retain inadmissible sources in a separate archive."
   },
   "physical": "Document date != measurement date; adult profile/season roster allowed under DEC-162; general undated weight provisional; estimated weight only B explicitly inferred, no REAL input; height range crossing grade needs review.",
   "horizonYears": 10,
