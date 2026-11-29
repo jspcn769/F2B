@@ -1,0 +1,191 @@
+{
+  "runner": "V8 with export adapted; native Node runner provided but not executed",
+  "checks": [
+    {
+      "id": "complete_35",
+      "pass": true
+    },
+    {
+      "id": "missing_field",
+      "pass": true
+    },
+    {
+      "id": "duplicate_field",
+      "pass": true
+    },
+    {
+      "id": "unexpected_field",
+      "pass": true
+    },
+    {
+      "id": "M1_manual",
+      "pass": true
+    },
+    {
+      "id": "M2_manual",
+      "pass": true
+    },
+    {
+      "id": "OVR_manual",
+      "pass": true
+    },
+    {
+      "id": "authority",
+      "pass": true
+    },
+    {
+      "id": "wrong_case",
+      "pass": true
+    },
+    {
+      "id": "excluded",
+      "pass": true
+    },
+    {
+      "id": "conditional",
+      "pass": true
+    },
+    {
+      "id": "E0_defining",
+      "pass": true
+    },
+    {
+      "id": "E3_untrusted",
+      "pass": true
+    },
+    {
+      "id": "E0_high",
+      "pass": true
+    },
+    {
+      "id": "E0_no_context",
+      "pass": true
+    },
+    {
+      "id": "E0_fake_direct",
+      "pass": true
+    },
+    {
+      "id": "E1_no_evidence",
+      "pass": true
+    },
+    {
+      "id": "E1_fake_evidence",
+      "pass": true
+    },
+    {
+      "id": "context_only",
+      "pass": true
+    },
+    {
+      "id": "duplicate_evidence",
+      "pass": true
+    },
+    {
+      "id": "range_order",
+      "pass": true
+    },
+    {
+      "id": "extreme_99",
+      "pass": true
+    },
+    {
+      "id": "extreme_0",
+      "pass": true
+    },
+    {
+      "id": "noninteger",
+      "pass": true
+    },
+    {
+      "id": "E0_narrow",
+      "pass": true
+    },
+    {
+      "id": "E1_narrow",
+      "pass": true
+    },
+    {
+      "id": "defining_reclassified",
+      "pass": true
+    },
+    {
+      "id": "unknown_point",
+      "pass": true
+    },
+    {
+      "id": "unknown_with_number",
+      "pass": true
+    },
+    {
+      "id": "M1_partial",
+      "pass": true
+    },
+    {
+      "id": "M1_arithmetic",
+      "pass": true
+    },
+    {
+      "id": "confidence_not_penalty",
+      "pass": true
+    },
+    {
+      "id": "coherence_flag_only",
+      "pass": true
+    },
+    {
+      "id": "no_m2_ovr_pot",
+      "pass": true
+    },
+    {
+      "id": "catalog_35",
+      "pass": true
+    },
+    {
+      "id": "anchors_all",
+      "pass": true
+    },
+    {
+      "id": "component_anchors",
+      "pass": true
+    },
+    {
+      "id": "5_exact_replay",
+      "pass": true
+    },
+    {
+      "id": "no_mutation",
+      "pass": true
+    },
+    {
+      "id": "175_points",
+      "pass": true
+    },
+    {
+      "id": "4_eligible_1_conditional",
+      "pass": true
+    },
+    {
+      "id": "all_M1_derived",
+      "pass": true
+    },
+    {
+      "id": "all_defining_E1",
+      "pass": true
+    },
+    {
+      "id": "no_99_0",
+      "pass": true
+    },
+    {
+      "id": "all_points_in_bounds",
+      "pass": true
+    },
+    {
+      "id": "no_E2_E3_claim",
+      "pass": true
+    }
+  ],
+  "passed": 46,
+  "total": 46
+}
