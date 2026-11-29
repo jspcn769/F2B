@@ -200,3 +200,6 @@ DEC-157–160; 11 pins verificats. F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY (no
 
 ## F6.3 · L01C aprovada i L01D — 2026-11-29
 DEC-161–163; [contracte 1.0](golden-dataset/dossiers/master-dossier-contract.json). [Dataset pilot](golden-dataset/dossiers/f63-l01d-pilot-master.jsonl) · [Resultats i preflight](phase-06-3-l01d-results.json). 24/24 estructures mestres, 19 migracions documentals sense nova recerca, 14/14 controls, 5 preflights físics, 0 conversions integrals executades. F6.3 IN_PROGRESS, F6.4 NOT_STARTED; no holdout ni publicació.
+
+## F6.3 · E01 — Experimental Full Conversion · 2026-11-29
+[Resultats](phase-06-3-e01-results.json) · [Entrades](golden-dataset/experiments/f63-e01-inputs.json) · [Sortides](golden-dataset/experiments/f63-e01-outputs.json) · [Fonts](golden-dataset/sources/f63-e01-sources.json) · [Control sintètic](golden-dataset/experiments/f63-e01-synthetic-control.json). 5 casos reals, 3 sensibilitats, 5 repeticions; 42/42 controls reals i 3/3 controls sintètics. V8 adaptat, 24/24 pins de dependències consumides; no Node natiu. 0 conversions integrals reals; C1 Beckham 70–99 provisional, resta no informatius; Mølby elegibilitat pendent. Control T01: BA, BA-01, 35 atributs, OVR85/POT89/M2=89, només sintètic. No F6.4, no holdout, cap publicació o resolució de deutes.
