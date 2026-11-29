@@ -1,0 +1,2403 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R2",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-172",
+    "DEC-173",
+    "DEC-174",
+    "DEC-175"
+  ],
+  "sourcePins": {
+    "calibration/functional-matrix.json": "913d8d6345e88ea82bd0d0832ed7d6f34d532571",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/temporal-contract-v2.json": "3f7505b59c693fa16399463ce203542c525af7c6",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117",
+    "calibration/prototype/r1-policy-validator.mjs": "303c065c4e74c7bcd7a85d205bccaab1f8731ffe",
+    "calibration/phase-06-3-r1-results.json": "df339507f93042f11876fd312f7a7d96645489dd",
+    "calibration/golden-dataset/dossiers/f63-l01d-pilot-master.jsonl": "d290eab96cc347f6452359206e658caa9a3a7eed",
+    "calibration/golden-dataset/sources/f63-l01c.jsonl": "4ef5ff29dfd2bd71a76c22b6a154d049008b990b",
+    "calibration/golden-dataset/sources/f63-e01-sources.json": "ae70947f32dd148971d650d9a3d4d6220dc3b20a",
+    "calibration/golden-dataset/experiments/f63-e01-inputs.json": "3515e4e9830bcbca66389391f08ff686179eada1",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef"
+  },
+  "indicators": [
+    {
+      "id": "I01",
+      "name": "Iniciació i recepció de sortida",
+      "dimensionId": "D01",
+      "observable": "Oferir-se a la sortida, rebre i orientar la primera progressió; distingir recepció obligada de control real.",
+      "mechanism": "Recepció de sortida i iniciació",
+      "question": "Distingir recepció obligada d'iniciació recurrent; verificar qui governa la següent acció.",
+      "attributeCandidates": [
+        "C6",
+        "C4",
+        "C5"
+      ],
+      "limit": "No inferir BA del nombre de passades.",
+      "invalidProxy": "Passades totals, assistències, xA o etiqueta migcentre no basten.",
+      "selectors": [
+        "I01@INIT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I02",
+      "name": "Gestió sota pressió",
+      "dimensionId": "D01",
+      "observable": "Conservar, orientar i distribuir quan és pressionat; no simple driblatge.",
+      "mechanism": "Conservació i orientació pressionada",
+      "question": "Buscar tipus de pressió, sortida, protecció i alternatives.",
+      "attributeCandidates": [
+        "C2",
+        "C4",
+        "C6"
+      ],
+      "limit": "No equiparar control del peu i bot manual.",
+      "invalidProxy": "Passades totals, assistències, xA o etiqueta migcentre no basten.",
+      "selectors": [
+        "I02@INIT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I03",
+      "name": "Ritme i reorganització",
+      "dimensionId": "D01",
+      "observable": "Alternar acceleració i pausa, reiniciar, reorientar atacs i donar continuïtat.",
+      "mechanism": "Pausa, acceleració i reinici",
+      "question": "Comparar seqüències amb decisions de ritme i opcions alternatives.",
+      "attributeCandidates": [
+        "C4",
+        "C5"
+      ],
+      "limit": "No deduir ritme de possessió de l'equip.",
+      "invalidProxy": "Passades totals, assistències, xA o etiqueta migcentre no basten.",
+      "selectors": [
+        "I03@INIT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I04",
+      "name": "Creació distributiva",
+      "dimensionId": "D01",
+      "observable": "Obrir línies, connectar companys i generar avantatges amb passada; separar iniciació exterior i hub central.",
+      "mechanism": "Passada que obre línia",
+      "question": "Separar execució de la detecció i la selecció; exigir receptor i finestra.",
+      "attributeCandidates": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "limit": "Assistències soles no són mecanisme.",
+      "invalidProxy": "Passades totals, assistències, xA o etiqueta migcentre no basten.",
+      "selectors": [
+        "I04@INIT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I05",
+      "name": "Superació en duel",
+      "dimensionId": "D02",
+      "observable": "Regats, canvis de direcció i manipulació del defensor.",
+      "mechanism": "Superació en duel",
+      "question": "Identificar manipulació, canvis de direcció i oposició comparable.",
+      "attributeCandidates": [
+        "C2",
+        "A2",
+        "F7"
+      ],
+      "limit": "No traduir regats totals ni faltes arbitrals.",
+      "invalidProxy": "Regats totals sense context, gols o velocitat punta no acrediten creació pròpia.",
+      "selectors": [
+        "I05@EXEC",
+        "I05@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I06",
+      "name": "Ruptura amb pilota",
+      "dimensionId": "D02",
+      "observable": "Acceleració efectiva, conducció curta o llarga orientada a superar oposició.",
+      "mechanism": "Progressió amb control",
+      "question": "Distingir acceleració locomotora i control relatiu en cursa.",
+      "attributeCandidates": [
+        "C2",
+        "C3",
+        "A1"
+      ],
+      "limit": "No inferir velocitat exacta per una cursa.",
+      "invalidProxy": "Regats totals sense context, gols o velocitat punta no acrediten creació pròpia.",
+      "selectors": [
+        "I06@INIT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I07",
+      "name": "Creació d'oportunitat pròpia",
+      "dimensionId": "D02",
+      "observable": "Generar espai o angle per finalitzar sense avantatge previ garantit.",
+      "mechanism": "Creació d'espai propi",
+      "question": "Identificar gest de separació i resolució, no només gol.",
+      "attributeCandidates": [
+        "S5",
+        "C2",
+        "F1",
+        "F7"
+      ],
+      "limit": "No deduir tir exterior o tècnica específica.",
+      "invalidProxy": "Regats totals sense context, gols o velocitat punta no acrediten creació pròpia.",
+      "selectors": [
+        "I07@EXEC"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I08",
+      "name": "Ruptura i descàrrega",
+      "dimensionId": "D02",
+      "observable": "Atraure ajudes i alliberar companys després de desequilibrar.",
+      "mechanism": "Ruptura amb descàrrega",
+      "question": "Confirmar atracció de defensor i lliurament a company.",
+      "attributeCandidates": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "limit": "Distingir passada de ruptura i passada de rutina.",
+      "invalidProxy": "Regats totals sense context, gols o velocitat punta no acrediten creació pròpia.",
+      "selectors": [
+        "I08@INIT",
+        "I08@EXEC",
+        "I08@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I09",
+      "name": "Timing de desmarcatge",
+      "dimensionId": "D03",
+      "observable": "Detectar moment i trajecte de recepció, atacar espai disponible.",
+      "mechanism": "Desmarcatge amb timing",
+      "question": "Contrastar recepció en moviment i lectura d'espai lliure.",
+      "attributeCandidates": [
+        "F1",
+        "S5"
+      ],
+      "limit": "Desmarcatge no prova capacitat de rematada.",
+      "invalidProxy": "Gols, xG o percentatge de remat no equivalen a tir exterior ni a identitat ES.",
+      "selectors": [
+        "I09@EXEC",
+        "I09@SUPPORT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I10",
+      "name": "Recepció i execució",
+      "dimensionId": "D03",
+      "observable": "Control orientat i finalització ràpida segons pressió i angle.",
+      "mechanism": "Execució immediata de recepció",
+      "question": "Identificar distància, pressió, angle i preparació.",
+      "attributeCandidates": [
+        "S1",
+        "S2",
+        "S3",
+        "C6"
+      ],
+      "limit": "No mapar metres de futbol a rang de tir.",
+      "invalidProxy": "Gols, xG o percentatge de remat no equivalen a tir exterior ni a identitat ES.",
+      "selectors": [
+        "I10@EXEC",
+        "I10@SUPPORT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I11",
+      "name": "Continuïtat i reocupació",
+      "dimensionId": "D03",
+      "observable": "Moure's després de passada, mantenir línies útils i atacar segona acció.",
+      "mechanism": "Reocupació després d'acció",
+      "question": "Observar segones línies i manteniment d'opcions.",
+      "attributeCandidates": [
+        "A6",
+        "R1"
+      ],
+      "limit": "Rebot només si hi ha segona pilota i disputa.",
+      "invalidProxy": "Gols, xG o percentatge de remat no equivalen a tir exterior ni a identitat ES.",
+      "selectors": [
+        "I11@EXEC"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I12",
+      "name": "Selecció de finalització",
+      "dimensionId": "D03",
+      "observable": "Triar execució de recepció, moviment, contacte o espai lliure; no inferir rang de tir.",
+      "mechanism": "Tria de finalització",
+      "question": "Identificar alternatives i renúncies a accions forçades.",
+      "attributeCandidates": [
+        "S5",
+        "S6"
+      ],
+      "limit": "No inferir regularitat d'una acció.",
+      "invalidProxy": "Gols, xG o percentatge de remat no equivalen a tir exterior ni a identitat ES.",
+      "selectors": [
+        "I12@EXEC"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I13",
+      "name": "Amplitud funcional",
+      "dimensionId": "D04",
+      "observable": "Ocupar, obrir i connectar zones laterals i intermedis, no només posició de partida.",
+      "mechanism": "Ocupació i connexió de banda",
+      "question": "Distingir amplada sostinguda i servei lateral; precisar destí.",
+      "attributeCandidates": [
+        "C1",
+        "C5"
+      ],
+      "limit": "Etiqueta extrem no és prova d'AL.",
+      "invalidProxy": "Ser extrem, córrer molt o tenir alçada d'aler no és suficient.",
+      "selectors": [
+        "I13@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I14",
+      "name": "Atac de profunditat",
+      "dimensionId": "D04",
+      "observable": "Atacar espais llargs amb o sense pilota i explotar desajustos.",
+      "mechanism": "Profunditat i desajust",
+      "question": "Separar desmarcatge, conducció i finalització en cursa.",
+      "attributeCandidates": [
+        "F1",
+        "C3",
+        "A1"
+      ],
+      "limit": "No confondre distància de cursa i velocitat.",
+      "invalidProxy": "Ser extrem, córrer molt o tenir alçada d'aler no és suficient.",
+      "selectors": [
+        "I14@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I15",
+      "name": "Transició d'ala",
+      "dimensionId": "D04",
+      "observable": "Progressar i finalitzar o connectar a camp obert des de carrils amplis.",
+      "mechanism": "Transició en carril ampli",
+      "question": "Observar progressió, lliurament i finalització amb oposició.",
+      "attributeCandidates": [
+        "C3",
+        "C4",
+        "F1"
+      ],
+      "limit": "No atribuir tota la transició a un jugador.",
+      "invalidProxy": "Ser extrem, córrer molt o tenir alçada d'aler no és suficient.",
+      "selectors": [
+        "I15@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I16",
+      "name": "Connexió exterior-interior auxiliar",
+      "dimensionId": "D04",
+      "observable": "Entrar a zones centrals i tornar a l'ala de manera sostenible; distingir funció auxiliar d'interior estructural.",
+      "mechanism": "Connexió auxiliar exterior-central",
+      "question": "Identificar retorn a ala i responsabilitat, no posició inicial.",
+      "attributeCandidates": [
+        "C4",
+        "C5",
+        "A6"
+      ],
+      "limit": "No acreditar rol interior sostingut per una entrada.",
+      "invalidProxy": "Ser extrem, córrer molt o tenir alçada d'aler no és suficient.",
+      "selectors": [
+        "I16@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I17",
+      "name": "Protecció i estabilitat sota contacte",
+      "dimensionId": "D05",
+      "observable": "Conservar avantatge en duels, sostenir posició i donar suport.",
+      "mechanism": "Protecció sota contacte",
+      "question": "Identificar cos, equilibri, control i resultat amb oposició.",
+      "attributeCandidates": [
+        "F4",
+        "A3",
+        "C2",
+        "F7"
+      ],
+      "limit": "No deduir força de pes o talla.",
+      "invalidProxy": "Pes, etiqueta de pivot futbolístic o passades llargues no acrediten AP.",
+      "selectors": [
+        "I17@SUPPORT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I18",
+      "name": "Connexió central i descàrrega",
+      "dimensionId": "D05",
+      "observable": "Oferir suport, rebre entre línies i connectar accions des de zona central.",
+      "mechanism": "Recepció i descàrrega central",
+      "question": "Precisar gest, pressió, receptor i continuïtat.",
+      "attributeCandidates": [
+        "C1",
+        "C4",
+        "C6",
+        "F4"
+      ],
+      "limit": "No convertir migcentre futbolístic en AP automàtic.",
+      "invalidProxy": "Pes, etiqueta de pivot futbolístic o passades llargues no acrediten AP.",
+      "selectors": [
+        "I18@SUPPORT",
+        "I18@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I19",
+      "name": "Arribada i suport de segona línia",
+      "dimensionId": "D05",
+      "observable": "Incorporar-se amb oportunitat, disputar espais i mantenir equilibri.",
+      "mechanism": "Arribada de segona línia",
+      "question": "Distingir arribada, disputa i reocupació amb oportunitat.",
+      "attributeCandidates": [
+        "F1",
+        "R1",
+        "A6"
+      ],
+      "limit": "No equiparar arribades a rebots.",
+      "invalidProxy": "Pes, etiqueta de pivot futbolístic o passades llargues no acrediten AP.",
+      "selectors": [
+        "I19@SUPPORT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I20",
+      "name": "Treball interior sense pilota",
+      "dimensionId": "D05",
+      "observable": "Crear espai per companys, sostenir cobertures de suport i reocupar zones; inferència F2B de bloqueig no literal.",
+      "mechanism": "Suport central sense pilota",
+      "question": "Distingir creació d'espai, cobertura i responsabilitat.",
+      "attributeCandidates": [
+        "D6",
+        "A6"
+      ],
+      "limit": "No inferir bloqueig tècnic F2B.",
+      "invalidProxy": "Pes, etiqueta de pivot futbolístic o passades llargues no acrediten AP.",
+      "selectors": [
+        "I20@SUPPORT"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I21",
+      "name": "Ocupació i fixació central",
+      "dimensionId": "D06",
+      "observable": "Condicionar rivals des de zona central, mantenir referència i crear espai.",
+      "mechanism": "Fixació i reocupació central",
+      "question": "Confirmar si atrau marca, manté referència i allibera espai.",
+      "attributeCandidates": [
+        "F4",
+        "F7",
+        "C6"
+      ],
+      "limit": "No deduir contacte només de la zona.",
+      "invalidProxy": "Davanter centre, gols, talla o joc aeri sols no fan P; D06 alt no anul·la exclusió P.",
+      "selectors": [
+        "I21@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I22",
+      "name": "Finalització de referència",
+      "dimensionId": "D06",
+      "observable": "Rebre o atacar zona central per resoldre en contacte, de cara, d'esquena o en moviment.",
+      "mechanism": "Resolució de referència",
+      "question": "Identificar orientació, moviment, angle i contacte.",
+      "attributeCandidates": [
+        "S1",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "limit": "Ganxo/fadeaway només inferència feble amb gest pertinent.",
+      "invalidProxy": "Davanter centre, gols, talla o joc aeri sols no fan P; D06 alt no anul·la exclusió P.",
+      "selectors": [
+        "I22@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I23",
+      "name": "Associació com a referència",
+      "dimensionId": "D06",
+      "observable": "Protegir i descarregar com a node central, no només arribar des de fora.",
+      "mechanism": "Associació com a node central",
+      "question": "Identificar protecció, descàrrega, recepció i destinatari.",
+      "attributeCandidates": [
+        "F4",
+        "C1",
+        "C4",
+        "C6"
+      ],
+      "limit": "No confondre passada simple amb hub recurrent.",
+      "invalidProxy": "Davanter centre, gols, talla o joc aeri sols no fan P; D06 alt no anul·la exclusió P.",
+      "selectors": [
+        "I23@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I24",
+      "name": "Responsabilitat central defensiva",
+      "dimensionId": "D06",
+      "observable": "Sostenir contenció i ocupació central com a referència defensiva, distingir cobertura auxiliar.",
+      "mechanism": "Responsabilitat central defensiva",
+      "question": "Precisar si és referència primària o cobertura auxiliar.",
+      "attributeCandidates": [
+        "D1",
+        "D6",
+        "R2"
+      ],
+      "limit": "Elegibilitat MF/FW preservada; no transformar defensa exclòs.",
+      "invalidProxy": "Davanter centre, gols, talla o joc aeri sols no fan P; D06 alt no anul·la exclusió P.",
+      "selectors": [
+        "I24@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I25",
+      "name": "Contenció de primera línia",
+      "dimensionId": "D07",
+      "observable": "Orientar el portador, defensar espai immediat i impedir progressió.",
+      "mechanism": "Contenció de primera línia",
+      "question": "Observar distància, orientació, oponent i resultat.",
+      "attributeCandidates": [
+        "D2",
+        "D3"
+      ],
+      "limit": "Pressió col·lectiva no prova defensa individual.",
+      "invalidProxy": "Entrades totals o pressions no indiquen automàticament defensa exterior; distingir iniciador rival, receptor i ala.",
+      "selectors": [
+        "I25@FIRST_LINE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I26",
+      "name": "Persecució i recuperació exterior",
+      "dimensionId": "D07",
+      "observable": "Seguir oponents, recuperar posició i pressionar en moviment.",
+      "mechanism": "Persecució i recuperació",
+      "question": "Distingir seguir receptor, recuperar posició i despossessió.",
+      "attributeCandidates": [
+        "D2",
+        "D3",
+        "A6"
+      ],
+      "limit": "No donar robatori per simple retorn.",
+      "invalidProxy": "Entrades totals o pressions no indiquen automàticament defensa exterior; distingir iniciador rival, receptor i ala.",
+      "selectors": [
+        "I26@RECEIVER"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I27",
+      "name": "Intercepció i lectura exterior",
+      "dimensionId": "D07",
+      "observable": "Anticipar línies i accions de recuperació sense confondre volum amb efectivitat.",
+      "mechanism": "Intercepció i negació de receptor",
+      "question": "Identificar anticipació, línia i oportunitat.",
+      "attributeCandidates": [
+        "D5",
+        "D3"
+      ],
+      "limit": "No duplicar lectura i recuperació com evidències independents.",
+      "invalidProxy": "Entrades totals o pressions no indiquen automàticament defensa exterior; distingir iniciador rival, receptor i ala.",
+      "selectors": [
+        "I27@FIRST_LINE",
+        "I27@RECEIVER"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I28",
+      "name": "Cobertura exterior i d'ala",
+      "dimensionId": "D07",
+      "observable": "Tancar espais, ajudes laterals i retorn segons responsabilitat.",
+      "mechanism": "Ajuda lateral i cobertura d'ala",
+      "question": "Confirmar tancament d'espai i coordinació.",
+      "attributeCandidates": [
+        "D6",
+        "D2",
+        "A6"
+      ],
+      "limit": "No assignar contenció individual sense duel.",
+      "invalidProxy": "Entrades totals o pressions no indiquen automàticament defensa exterior; distingir iniciador rival, receptor i ala.",
+      "selectors": [
+        "I28@RECEIVER",
+        "I28@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I29",
+      "name": "Contenció de contacte",
+      "dimensionId": "D08",
+      "observable": "Resistir, disputar i recuperar posició en zones de contacte.",
+      "mechanism": "Contenció central amb contacte",
+      "question": "Observar base, disputa i recuperació d'espai.",
+      "attributeCandidates": [
+        "D1",
+        "A3"
+      ],
+      "limit": "No inferir protecció de cistella literal.",
+      "invalidProxy": "Alçada, salt estimat, entrades o recuperacions totals no acrediten rebot o tap.",
+      "selectors": [
+        "I29@SUPPORT",
+        "I29@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I30",
+      "name": "Cobertura central i ajudes",
+      "dimensionId": "D08",
+      "observable": "Tancar espais interiors, compensar companys i anticipar arribades.",
+      "mechanism": "Cobertura central i compensació",
+      "question": "Identificar company, espai, canal i adaptació.",
+      "attributeCandidates": [
+        "D6",
+        "D5",
+        "D1"
+      ],
+      "limit": "D1 només si existeix contenció pròxima; no per cobertura sola.",
+      "invalidProxy": "Alçada, salt estimat, entrades o recuperacions totals no acrediten rebot o tap.",
+      "selectors": [
+        "I30@WIDE",
+        "I30@SUPPORT",
+        "I30@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I31",
+      "name": "Disputa aèria i segona pilota",
+      "dimensionId": "D08",
+      "observable": "Timing, lectura, posició i coordinació en duels aeris o recuperació de segones accions.",
+      "mechanism": "Disputa aèria i segona pilota",
+      "question": "Separar salt, guany de posició, captura i possessió.",
+      "attributeCandidates": [
+        "A4",
+        "R1",
+        "R2",
+        "F2",
+        "F3"
+      ],
+      "limit": "Capçalera o duel aeri no és rebot ni esmaixada.",
+      "invalidProxy": "Alçada, salt estimat, entrades o recuperacions totals no acrediten rebot o tap.",
+      "selectors": [
+        "I31@WIDE"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I32",
+      "name": "Protecció d'espai central",
+      "dimensionId": "D08",
+      "observable": "Interrompre progressions i protegir zona de referència; no traduir directament a taps.",
+      "mechanism": "Protecció d'accés central",
+      "question": "Buscar intervenció sobre trajectòria imminent, timing i zona.",
+      "attributeCandidates": [
+        "D1",
+        "D4",
+        "D6"
+      ],
+      "limit": "Tap només transferència parcial; no equivalència literal.",
+      "invalidProxy": "Alçada, salt estimat, entrades o recuperacions totals no acrediten rebot o tap.",
+      "selectors": [
+        "I32@CENTRAL_REF"
+      ],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I33",
+      "name": "Mobilitat exterior",
+      "dimensionId": "D09",
+      "observable": "Acceleració, agilitat, canvi de ritme i coordinació en espai ampli o reduït.",
+      "mechanism": "Mobilitat i reorientació",
+      "question": "Separar esprint, canvi de ritme i control motor.",
+      "attributeCandidates": [
+        "A1",
+        "A2",
+        "C3"
+      ],
+      "limit": "No usar talla ni velocitat punta com a vector.",
+      "invalidProxy": "Pes, alçada, BMI o una velocitat punta no són un perfil físic.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I34",
+      "name": "Contacte i estabilitat",
+      "dimensionId": "D09",
+      "observable": "Força funcional, equilibri i control corporal sota oposició.",
+      "mechanism": "Estabilitat i força funcional",
+      "question": "Observar producció/resistència de força i tècnica.",
+      "attributeCandidates": [
+        "A3",
+        "F4"
+      ],
+      "limit": "Pes estimat no és força.",
+      "invalidProxy": "Pes, alçada, BMI o una velocitat punta no són un perfil físic.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I35",
+      "name": "Mobilitat interior i capacitat aèria",
+      "dimensionId": "D09",
+      "observable": "Desplaçament en contacte, coordinació i timing aeri; no inventar envergadura.",
+      "mechanism": "Impuls i mobilitat interior",
+      "question": "Separar carrera, impuls curt, contacte i coordinació.",
+      "attributeCandidates": [
+        "A4",
+        "F2",
+        "F3"
+      ],
+      "limit": "No estimar cm de salt ni envergadura.",
+      "invalidProxy": "Pes, alçada, BMI o una velocitat punta no són un perfil físic.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I36",
+      "name": "Sostenibilitat física",
+      "dimensionId": "D09",
+      "observable": "Resistència i repetibilitat de l'esforç en les tasques estudiades, no minuts sols.",
+      "mechanism": "Repetibilitat de càrrega",
+      "question": "Buscar períodes diferents i recuperació després d'esforç.",
+      "attributeCandidates": [
+        "A5",
+        "A6"
+      ],
+      "limit": "Minuts i distància total sols no basten.",
+      "invalidProxy": "Pes, alçada, BMI o una velocitat punta no són un perfil físic.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I37",
+      "name": "Lectura i selecció",
+      "dimensionId": "D10",
+      "observable": "Reconèixer avantatges, risc i alternativa adequada.",
+      "mechanism": "Selecció entre alternatives",
+      "question": "Identificar opcions disponibles i decisió, no resultat sol.",
+      "attributeCandidates": [
+        "C4",
+        "S5",
+        "C5"
+      ],
+      "limit": "No puntuar intel·ligència general.",
+      "invalidProxy": "Fama, edat, lideratge, OVR o una acció brillant no demostren lectura ni polivalència.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I38",
+      "name": "Adaptació sota pressió",
+      "dimensionId": "D10",
+      "observable": "Ajustar decisions quan desapareix l'opció inicial o canvia l'oposició.",
+      "mechanism": "Reajust sota oposició",
+      "question": "Buscar canvi d'opció després d'interrupció i adaptació.",
+      "attributeCandidates": [
+        "C4",
+        "C2",
+        "M1"
+      ],
+      "limit": "M1 requereix component específic i no decisió aïllada.",
+      "invalidProxy": "Fama, edat, lideratge, OVR o una acció brillant no demostren lectura ni polivalència.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I39",
+      "name": "Regularitat de responsabilitat",
+      "dimensionId": "D10",
+      "observable": "Mantenir funcions en diferents contextos i moments; no confondre minuts i capacitat.",
+      "mechanism": "Regularitat en responsabilitat",
+      "question": "Comparar contextos diferents; separar rol i execució.",
+      "attributeCandidates": [
+        "S6",
+        "D7",
+        "A5"
+      ],
+      "limit": "No deduir qualitat per minuts o titularitat.",
+      "invalidProxy": "Fama, edat, lideratge, OVR o una acció brillant no demostren lectura ni polivalència.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    },
+    {
+      "id": "I40",
+      "name": "Adaptació funcional documentada",
+      "dimensionId": "D10",
+      "observable": "Assumir altres responsabilitats amb evidència repetida, no només etiqueta tàctica puntual.",
+      "mechanism": "Adaptació funcional repetida",
+      "question": "Contrastar funcions diferents documentades i sostenibilitat.",
+      "attributeCandidates": [
+        "M1",
+        "A6"
+      ],
+      "limit": "No usar polivalència o fama com a mentalitat.",
+      "invalidProxy": "Fama, edat, lideratge, OVR o una acció brillant no demostren lectura ni polivalència.",
+      "selectors": [],
+      "transferMode": "CONDITIONAL_CANDIDATE_NOT_AUTOMATIC"
+    }
+  ],
+  "attributes": [
+    {
+      "id": "S1",
+      "name": "Tir de prop",
+      "category": "Tir",
+      "construct": "Control de la trajectòria i tacte del llançament curt en proximitat, sense exigir penetració o esmaixada",
+      "footballEvidence": "Definició curta amb tocs ajustats, remat de proximitat orientat lluny del defensor o porter",
+      "transfer": "Transferir calibratge de distància i orientació sota pressió; no assumir tècnica manual",
+      "opportunities": "Separar recepció franca de finalització amb oposició i angle difícil",
+      "counterEvidence": "Repetides resolucions curtes mal orientades amb oportunitat comparable",
+      "boundary": "S1/F1: el primer valora tir curt sense requerir progressió; S1/F5: el ganxo té gest específic",
+      "qualityCriteria": "Precisió, tacte, adaptació angular i control del contacte",
+      "indicators": [
+        "I10",
+        "I22"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#S1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tocs curts imprecisos fins i tot en situacions netes"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs curts equilibrats amb espai"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i angle davant pressió ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol tirs curts difícils amb contacte i angles diversos"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i trajectòria en finestres mínimes"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "S2",
+      "name": "Tir de mitja distància",
+      "category": "Tir",
+      "construct": "Capacitat de convertir llançaments de mitja distància des de parada, recepció o elevació convencional",
+      "footballEvidence": "Resolució des de distància intermèdia amb preparació curta, canvi d'angle i precisió repetible",
+      "transfer": "Transferir control de trajectòria i resolució a distància intermèdia, no metres futbolístics a zones F2B",
+      "opportunities": "Comparar preparació, pressió, angle i qualitat d'opció; no volum de xuts",
+      "counterEvidence": "Pèrdua recurrent de precisió davant tancament comparable",
+      "boundary": "S2/F6: distància versus tècnica específica d'esquena; S2/S3: entorn de distància F2B diferent",
+      "qualityCriteria": "Control de distància, estabilitat i precisió sota pressió",
+      "indicators": [
+        "I10"
+      ],
+      "supplementalMechanisms": [
+        "K-LONG"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#S2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla trajectòria intermèdia en situació neta"
+        },
+        {
+          "value": 70,
+          "description": "Converteix tirs intermedis preparats i equilibrats"
+        },
+        {
+          "value": 80,
+          "description": "Manté precisió amb preparació curta i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Genera i converteix separació intermèdia sota pressió diversa"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de distància i equilibri en tirs intermedis difícils"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "S3",
+      "name": "Tir de tres",
+      "category": "Tir",
+      "construct": "Capacitat de convertir llançaments més enllà de la línia exterior F2B",
+      "footballEvidence": "Xuts llunyans precisos, trajectòries controlades, resolucions repetides amb espai i sota pressió",
+      "transfer": "Transferir calibratge de força, precisió i estabilitat a distància; la tècnica de tres és contrafactual",
+      "opportunities": "Mostra de xuts pertinents, distingir pilota aturada, joc obert i pressió",
+      "counterEvidence": "Manca recurrent de control a distància amb oportunitat suficient",
+      "boundary": "S3/S5: encert potencial no elecció de tir; S3/S2: domini a distàncies diferents",
+      "qualityCriteria": "Rang funcional, precisió i manteniment de tècnica amb oposició",
+      "indicators": [
+        "I10"
+      ],
+      "supplementalMechanisms": [
+        "K-LONG"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#S3",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Control exterior molt deficient amb espai"
+        },
+        {
+          "value": 70,
+          "description": "Tir exterior funcional en recepció franca"
+        },
+        {
+          "value": 80,
+          "description": "Rang i precisió sostinguts en recepció i alguna creació"
+        },
+        {
+          "value": 92,
+          "description": "Rang exterior excepcional amb preparació curta i oposició"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria exterior en contextos variats i exigents"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "S4",
+      "name": "Tir lliure",
+      "category": "Tir",
+      "construct": "Execució d'un llançament estàndard sense oposició activa amb rutina repetible",
+      "footballEvidence": "Pilota aturada repetible, precisió en execucions reglades i manteniment de rutina sota pressió",
+      "transfer": "Transferir control i consistència d'una acció tancada; penal i falta no equivalen a tir lliure",
+      "opportunities": "Separar tipus de pilota aturada, dificultat, pressió i mostra",
+      "counterEvidence": "Variabilitat persistent de rutina i direcció en accions tancades comparables",
+      "boundary": "S4/F7: convertir oportunitat reglada versus generar-la; S4/S6: consistència específica versus general",
+      "qualityCriteria": "Repetibilitat i precisió de gest en condicions estandarditzades",
+      "indicators": [],
+      "supplementalMechanisms": [
+        "K-STATIC"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#S4",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Rutina i trajectòria molt inestables sense oposició"
+        },
+        {
+          "value": 70,
+          "description": "Rutina funcional repetible en condicions estàndard"
+        },
+        {
+          "value": 80,
+          "description": "Precisió estable amb pressió situacional diversa"
+        },
+        {
+          "value": 92,
+          "description": "Control excepcional de rutina i precisió sota pressió"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de precisió i repetibilitat en execució reglada"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "S5",
+      "name": "Selecció de tir",
+      "category": "Tir",
+      "construct": "Qualitat de l'elecció de llançament segons espai, oposició, temps i alternatives",
+      "footballEvidence": "Selecció de xut, renúncia a xut forçat i aprofitament de finestres clares",
+      "transfer": "Transferir decisió relativa a alternatives; no equiparar xG brut amb criteri",
+      "opportunities": "Observar alternatives realment accessibles i instrucció tàctica",
+      "counterEvidence": "Repetides decisions forçades amb opcions millors disponibles",
+      "boundary": "S5/S3: decisió versus execució; S5/C4: elecció de tir versus elecció de passada",
+      "qualityCriteria": "Valoració de risc, temps, oposició i alternatives",
+      "indicators": [
+        "I07",
+        "I09",
+        "I12",
+        "I37"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#S5",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Escull reiteradament tirs clarament desfavorables"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix opcions netes i evita tirs evidentment forçats"
+        },
+        {
+          "value": 80,
+          "description": "Pondera oposició, temps i alternatives en situacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres breus i renuncia amb criteri a tirs atractius però pobres"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari davant alternatives subtils i pressió extrema"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "S6",
+      "name": "Regularitat ofensiva",
+      "category": "Tir",
+      "construct": "Estabilitat de l'execució ofensiva pròpia en situacions representatives repetides",
+      "footballEvidence": "Variabilitat de control, resolució i decisions ofensives en diversos partits i contextos",
+      "transfer": "Transferir repetibilitat ajustada per rol, dificultat i mostra; no punts per partit",
+      "opportunities": "Necessita múltiples finestres temporals comparables; separar canvis de rol i lesió",
+      "counterEvidence": "Oscil·lacions recurrents no explicades per oposició, oportunitat o forma documentada",
+      "boundary": "S6/S5: estabilitat versus qualitat de decisió; S6/A5: consistència versus fatiga física",
+      "qualityCriteria": "Dispersió contextualitzada, estabilitat i recuperació d'errors",
+      "indicators": [
+        "I12",
+        "I39"
+      ],
+      "supplementalMechanisms": [
+        "K-REPEAT"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#S6",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat extrema no explicada en oportunitats comparables"
+        },
+        {
+          "value": 70,
+          "description": "Manté un nivell propi bàsicament estable en finestres similars"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat del nivell propi amb diversitat contextual moderada"
+        },
+        {
+          "value": 92,
+          "description": "Variabilitat residual excepcionalment baixa sota contextos exigents"
+        },
+        {
+          "value": 97,
+          "description": "Repetibilitat extraordinària del nivell propi en mostres àmplies i diverses"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F1",
+      "name": "Safata en penetració",
+      "category": "Finalització",
+      "construct": "Finalització de penetració amb control de pilota, angle i protecció en moviment",
+      "footballEvidence": "Arribada en cursa, definició amb contacte i ajust de toc després de desbordament",
+      "transfer": "Transferir coordinació en moviment, protecció i resolució angular; no inferir mà dominant",
+      "opportunities": "Comparar velocitat, contacte, angle, oposició i control de recepció",
+      "counterEvidence": "Pèrdua recurrent de control o resolució en penetracions representativament similars",
+      "boundary": "F1/S1: finalització lligada a progressió; F1/F2: tacte versus elevació per sobre del cèrcol",
+      "qualityCriteria": "Control en carrera, protecció, adaptació d'angle i precisió",
+      "indicators": [
+        "I07",
+        "I09",
+        "I14",
+        "I15",
+        "I19",
+        "I22"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#F1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o angle fins i tot en penetració neta"
+        },
+        {
+          "value": 70,
+          "description": "Finalitza penetracions clares amb control"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta trajectòria i protecció sota ajuda ordinària"
+        },
+        {
+          "value": 92,
+          "description": "Resol penetracions difícils amb contacte i angles canviants"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del tacte i control en penetracions molt exigents"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F2",
+      "name": "Esmaixada en cursa",
+      "category": "Finalització",
+      "construct": "Capacitat de culminar elevant-se en moviment i coordinant impuls, recepció i finalització",
+      "footballEvidence": "Salt amb carrera, sincronització amb trajectòria, remat aeri dinàmic i control corporal",
+      "transfer": "Transferir impuls dinàmic i coordinació vertical; no assumir que l'alçada permet esmaixar",
+      "opportunities": "Observar carrera, impuls, contacte, recepció i viabilitat física; separar falta d'ocasió",
+      "counterEvidence": "Dificultat repetida de sincronitzar impuls i acció en cursa amb oportunitat",
+      "boundary": "F2/F3: impuls amb carrera versus des de posició establerta; F2/A4: tècnica aplicada versus capacitat vertical",
+      "qualityCriteria": "Coordinació en cursa, control de recepció i impuls aplicat",
+      "indicators": [
+        "I22",
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#F2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls i recepció dinàmics descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Coordina esmaixada amb carrera en situació franca viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls i pilota amb trajectòries variables i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Culmina amb elevació dinàmica sota contacte i finestres exigents"
+        },
+        {
+          "value": 97,
+          "description": "Coordinació extraordinària d'impuls, recepció i culminació dinàmica"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F3",
+      "name": "Esmaixada en estàtic",
+      "category": "Finalització",
+      "construct": "Capacitat de culminar amb elevació des d'una posició establerta i poc recorregut d'impuls",
+      "footballEvidence": "Remat aeri des de disputa estàtica, reacció vertical curta i control en contacte",
+      "transfer": "Transferir producció d'impuls curt i estabilitat en espai reduït; no inferir tècnica manual",
+      "opportunities": "Separar impuls estàtic de carrera, contacte i alçada efectiva d'accés",
+      "counterEvidence": "Dificultat recurrent d'elevar-se o coordinar-se amb poc espai disponible",
+      "boundary": "F3/F2: impuls curt versus carrera; F3/A4: acció aplicada versus salt",
+      "qualityCriteria": "Impuls curt, estabilitat i coordinació en recepció interior",
+      "indicators": [
+        "I22",
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#F3",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Impuls curt i control descoordinats en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Culmina elevació estàtica en espai franc viable"
+        },
+        {
+          "value": 80,
+          "description": "Coordina impuls curt i control amb contacte moderat"
+        },
+        {
+          "value": 92,
+          "description": "Culmina elevació estàtica amb espai mínim i oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de culminació elevada amb impuls curt i pressió"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F4",
+      "name": "Control al pal baix",
+      "category": "Finalització",
+      "construct": "Control de pilota i posició d'avantatge al pal baix sota pressió de contacte",
+      "footballEvidence": "Joc d'esquena, protecció amb cos, gir i retenció en zona congestionada",
+      "transfer": "Transferir ús del cos, base de suport i control sota contacte; el peu de pivot reglamentari és inferència",
+      "opportunities": "Oportunitats reals d'esquena i pressió, no només mida o rol interior",
+      "counterEvidence": "Pèrdues repetides de posició o pilota davant contacte comparable",
+      "boundary": "F4/F5/F6: control preparatori versus tècniques de tir; F4/A3: ús funcional versus força",
+      "qualityCriteria": "Protecció, equilibri, gir i conservació de l'avantatge",
+      "indicators": [
+        "I17",
+        "I18",
+        "I21",
+        "I23",
+        "I34"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#F4",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control o base amb pressió mínima d'esquena"
+        },
+        {
+          "value": 70,
+          "description": "Conserva posició i prepara sortida amb contacte ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Protegeix, gira i conserva avantatge sota pressió diversa"
+        },
+        {
+          "value": 92,
+          "description": "Domina control i preparació de sortides davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari d'espai, base i pilota al pal baix"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F5",
+      "name": "Ganxo al pal baix",
+      "category": "Finalització",
+      "construct": "Capacitat contrafactual de finalitzar amb ganxo protegit lateralment des del pal baix",
+      "footballEvidence": "Resolució orientada lateralment amb cos entre rival i trajectòria, tacte en gir curt",
+      "transfer": "Transferència feble: coordinació lateral i protecció només sustenten hipòtesi de gest",
+      "opportunities": "Requereix evidència funcional específica i ancoratge F4.5; sense proxy discriminant, abstenció",
+      "counterEvidence": "Dificultat documentada de coordinar gir lateral, tacte i protecció amb oportunitat",
+      "boundary": "F5/F4: acabar versus preparar; F5/F6: extensió lateral versus separació cap enrere",
+      "qualityCriteria": "Tacte, orientació lateral i protecció; incertesa tècnica alta",
+      "indicators": [
+        "I22"
+      ],
+      "supplementalMechanisms": [
+        "K-ROTATE"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#F5",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No coordina extensió lateral protegida en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa ganxo protegit en situació favorable"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta tacte i extensió lateral davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Converteix ganxos amb angles i contacte exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari del ganxo protegit en contextos difícils"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F6",
+      "name": "Tir en suspensió enrere al pal baix",
+      "category": "Finalització",
+      "construct": "Capacitat contrafactual de convertir una suspensió amb separació cap enrere des del pal baix",
+      "footballEvidence": "Resolucions després de gir i desequilibri controlat, creació d'espai contra marca propera",
+      "transfer": "Transferència feble: equilibri i precisió en separació enrere no demostren gest de bàsquet",
+      "opportunities": "Cal observar mecànica funcional discriminant; no deduir de mida, gols o tir genèric",
+      "counterEvidence": "Pèrdua repetida de precisió en gir i separació sota pressió comparable",
+      "boundary": "F6/S2: gest específic després de gir versus distància; F6/F5: separació enrere versus extensió lateral",
+      "qualityCriteria": "Equilibri en retrocés, separació i precisió; incertesa tècnica alta",
+      "indicators": [
+        "I22"
+      ],
+      "supplementalMechanisms": [
+        "K-ROTATE"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#F6",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No controla gir i separació enrere en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Executa suspensió enrere al pal baix amb espai favorable"
+        },
+        {
+          "value": 80,
+          "description": "Manté equilibri i trajectòria davant oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Crea separació i converteix sota contacte exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de gir, separació i precisió en retrocés"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "F7",
+      "name": "Forçar faltes",
+      "category": "Finalització",
+      "construct": "Capacitat de generar contactes reglamentàriament sancionables en accions ofensives legítimes",
+      "footballEvidence": "Faltes rebudes amb mecanisme observable de desbordament, protecció i atracció de contacte",
+      "transfer": "Transferir generació d'avantatge que obliga el rival a defensar tard; arbitratge diferent",
+      "opportunities": "Separar faltes rebudes per rol, volum, criteri arbitral i oportunitats",
+      "counterEvidence": "Contacte recurrent que no crea avantatge o acaba en falta ofensiva",
+      "boundary": "F7/S4: generar oportunitat versus convertir-la; F7/A3: ús de contacte versus força",
+      "qualityCriteria": "Control del contacte, ritme i capacitat de forçar resposta defensiva",
+      "indicators": [
+        "I05",
+        "I07",
+        "I17",
+        "I21"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#F7",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "No crea avantatge amb contacte legítim en ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Genera contacte sancionable mitjançant avantatge ofensiu clar"
+        },
+        {
+          "value": 80,
+          "description": "Atrau contacte amb protecció i canvis de ritme diversos"
+        },
+        {
+          "value": 92,
+          "description": "Força respostes tardanes legítimament sota oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de trajectòria i ritme per generar faltes legítimes"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C1",
+      "name": "Precisió de passada",
+      "category": "Creació",
+      "construct": "Precisió i control del lliurament de pilota cap al receptor o espai intencionat",
+      "footballEvidence": "Passades amb destinació observable, ajust a receptor en moviment i pressió",
+      "transfer": "Transferir precisió espacial i temporal; no copiar percentatge de passades ni tècnica de peu",
+      "opportunities": "Comparar distància, pressió, risc i moviment del receptor",
+      "counterEvidence": "Errors recurrents de lliurament amb destinació clara i dificultat comparable",
+      "boundary": "C1/C4/C5: execució versus selecció versus detecció",
+      "qualityCriteria": "Precisió, força, temps i adaptació al receptor",
+      "indicators": [
+        "I04",
+        "I08",
+        "I13",
+        "I18",
+        "I23"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Lliuraments imprecisos fins i tot amb destinació clara"
+        },
+        {
+          "value": 70,
+          "description": "Passades precises en distàncies i pressió ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta força, trajectòria i moment a receptors mòbils"
+        },
+        {
+          "value": 92,
+          "description": "Executa passades complexes amb precisió sota pressió alta"
+        },
+        {
+          "value": 97,
+          "description": "Precisió extraordinària en finestres estretes i trajectòries diverses"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C2",
+      "name": "Maneig de pilota",
+      "category": "Creació",
+      "construct": "Control de pilota durant maneig actiu, protecció i canvis de mà/direcció contrafactuals",
+      "footballEvidence": "Conducció ajustada, regat, protecció i control en pressió",
+      "transfer": "Transferir control dinàmic i coordinació; tècnica de bot manual no observada directament",
+      "opportunities": "Separar control en espai, oposició, velocitat i risc; no només regats reeixits",
+      "counterEvidence": "Pèrdues recurrents de control davant pressió comparable",
+      "boundary": "C2/C3: control versus velocitat de progressió; C2/C6: control actiu versus recepció",
+      "qualityCriteria": "Seguretat, adaptabilitat, protecció i control sota pressió",
+      "indicators": [
+        "I02",
+        "I05",
+        "I06",
+        "I07",
+        "I17",
+        "I38"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd control actiu amb pressió mínima"
+        },
+        {
+          "value": 70,
+          "description": "Manté control i protecció en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Manipula pilota amb seguretat sota pressió i espais reduïts"
+        },
+        {
+          "value": 92,
+          "description": "Domina control actiu i adaptació davant oposició exigent"
+        },
+        {
+          "value": 97,
+          "description": "Control extraordinari de pilota en espais i pressions extremes"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C3",
+      "name": "Velocitat amb pilota",
+      "category": "Creació",
+      "construct": "Velocitat funcional de progressió mentre es manté el control de pilota",
+      "footballEvidence": "Conducció ràpida amb tocs controlats, progressió en transició o espai obert",
+      "transfer": "Transferir pèrdua relativa de velocitat sota control i estabilitat; no copiar km/h a nota",
+      "opportunities": "Comparar recorregut, espai, pressió i control; diferenciar acceleració sense pilota",
+      "counterEvidence": "Disminució gran de ritme o pèrdues recurrents quan condueix ràpid",
+      "boundary": "C3/A1: progressió amb control versus velocitat lliure; C3/C2: velocitat aplicada versus domini",
+      "qualityCriteria": "Ritme amb control, estabilitat i eficiència de progressió",
+      "indicators": [
+        "I06",
+        "I14",
+        "I15",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C3",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Progressió amb control molt lenta o inestable"
+        },
+        {
+          "value": 70,
+          "description": "Progressa a ritme funcional mantenint control"
+        },
+        {
+          "value": 80,
+          "description": "Manté ritme elevat amb control i oposició moderada"
+        },
+        {
+          "value": 92,
+          "description": "Progressió molt ràpida i estable sota pressió exigent"
+        },
+        {
+          "value": 97,
+          "description": "Velocitat funcional extraordinària amb control en contextos diversos"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C4",
+      "name": "Criteri de passada",
+      "category": "Creació",
+      "construct": "Qualitat de la selecció de passada entre opcions detectades i disponibles",
+      "footballEvidence": "Selecció de passada, pausa, acceleració de joc, gestió de risc i alternatives",
+      "transfer": "Transferir judici de decisió entre opcions reals; assistència final no prova criteri",
+      "opportunities": "Reconstruir opcions i temps disponibles, instrucció i conseqüències",
+      "counterEvidence": "Tria recurrent d'alternatives pitjors amb informació i temps suficients",
+      "boundary": "C4/C5: triar versus detectar; C4/C1: elecció versus execució",
+      "qualityCriteria": "Adequació de risc, moment i priorització",
+      "indicators": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I08",
+        "I15",
+        "I16",
+        "I18",
+        "I23",
+        "I37",
+        "I38"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C4",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Tria reiteradament passades pobres entre opcions detectades"
+        },
+        {
+          "value": 70,
+          "description": "Escull receptor i moment adequats en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Gestiona risc i prioritats entre alternatives complexes"
+        },
+        {
+          "value": 92,
+          "description": "Escull opcions d'alt valor amb pressió temporal i tàctica"
+        },
+        {
+          "value": 97,
+          "description": "Judici extraordinari de passada entre alternatives subtils i exigents"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C5",
+      "name": "Visió de passada",
+      "category": "Creació",
+      "construct": "Capacitat de detectar opcions de passada i anticipar finestres abans que siguin evidents",
+      "footballEvidence": "Escaneig previ, detecció de receptors ocults, anticipació de desmarcatges i canvis d'orientació",
+      "transfer": "Transferir percepció i anticipació d'espai i temps; no deduir només d'assistències",
+      "opportunities": "Necessita oportunitats amb alternatives visibles i no trivials; distingir visió de decisió",
+      "counterEvidence": "Omissió recurrent d'opcions detectables amb temps i orientació adequats",
+      "boundary": "C5/C4/C1: percebre, decidir i executar són constructes diferents",
+      "qualityCriteria": "Amplitud perceptiva, anticipació i detecció de finestres",
+      "indicators": [
+        "I01",
+        "I03",
+        "I04",
+        "I08",
+        "I13",
+        "I16",
+        "I37"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C5",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet opcions de passada evidents amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Detecta opcions accessibles i anticipa moviments simples"
+        },
+        {
+          "value": 80,
+          "description": "Detecta receptors no trivials i finestres anticipades"
+        },
+        {
+          "value": 92,
+          "description": "Identifica finestres ocultes i anticipa moviments complexos"
+        },
+        {
+          "value": 97,
+          "description": "Percepció extraordinària d'opcions subtils abans que es materialitzin"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "C6",
+      "name": "Mans",
+      "category": "Creació",
+      "construct": "Capacitat de rebre, assegurar i preparar la pilota per a l'acció següent",
+      "footballEvidence": "Primer toc, amortiment, control de recepció difícil i orientació sota pressió",
+      "transfer": "Transferir coordinació percepció–control i preparació; no assumir literalment habilitat manual",
+      "opportunities": "Comparar qualitat de servei, pressió, angle i moviment del receptor",
+      "counterEvidence": "Errors recurrents de control inicial amb serveis manejables",
+      "boundary": "C6/C2: recepció i assegurament versus control actiu prolongat",
+      "qualityCriteria": "Seguretat inicial, adaptació i continuïtat",
+      "indicators": [
+        "I01",
+        "I02",
+        "I10",
+        "I18",
+        "I21",
+        "I23"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#C6",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Falla controls inicials manejables amb poca pressió"
+        },
+        {
+          "value": 70,
+          "description": "Assegura recepcions ordinàries i prepara continuïtat"
+        },
+        {
+          "value": 80,
+          "description": "Controla serveis difícils en moviment i pressió moderada"
+        },
+        {
+          "value": 92,
+          "description": "Assegura recepcions molt exigents amb orientació funcional"
+        },
+        {
+          "value": 97,
+          "description": "Control inicial extraordinari davant trajectòries i contactes diversos"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D1",
+      "name": "Defensa interior",
+      "category": "Defensa",
+      "construct": "Capacitat de defensar accions interiors amb posició, contacte legítim i control d'espai",
+      "footballEvidence": "Defensa de zona central, duel amb cos, negació d'espai i protecció d'accés",
+      "transfer": "Transferir ocupació d'espai i contenció de proximitat; no copiar posició futbolística",
+      "opportunities": "Oportunitats de contenció interior, responsabilitat i suport de companys",
+      "counterEvidence": "Cedeix repetidament posició o accés central en duels comparables",
+      "boundary": "D1/D4: dificultar accés i resolució versus bloquejar tir; D1/D6: execució versus lectura d'ajuda",
+      "qualityCriteria": "Posició, contenció, ús del cos i control de zona",
+      "indicators": [
+        "I24",
+        "I29",
+        "I30",
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Cedeix espai interior fins i tot en contenció favorable"
+        },
+        {
+          "value": 70,
+          "description": "Manté posició i dificulta accés interior ordinari"
+        },
+        {
+          "value": 80,
+          "description": "Controla espai i contacte davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega accés interior sota oposició exigent sense dependre del tap"
+        },
+        {
+          "value": 97,
+          "description": "Contenció interior extraordinària davant amenaces complexes"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D2",
+      "name": "Defensa perimetral",
+      "category": "Defensa",
+      "construct": "Capacitat de contenir i orientar adversari exterior sense perdre equilibri ni accés defensiu",
+      "footballEvidence": "Contenció individual, orientació del rival, ajust lateral i tancament en espai obert",
+      "transfer": "Transferir control de distància i direcció sota amenaça; regles de contacte diferents",
+      "opportunities": "Comparar rival, espai, ajuda disponible i responsabilitat",
+      "counterEvidence": "Superació recurrent per mala orientació o distància en duels comparables",
+      "boundary": "D2/D3: negar progressió versus recuperar; D2/A2: aplicació defensiva versus mobilitat",
+      "qualityCriteria": "Distància, orientació, equilibri i contenció",
+      "indicators": [
+        "I25",
+        "I26",
+        "I28"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd orientació i distància en duels favorables"
+        },
+        {
+          "value": 70,
+          "description": "Conté i orienta adversaris en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta distància i recupera lateralment davant amenaces diverses"
+        },
+        {
+          "value": 92,
+          "description": "Nega progressió exterior sota canvis de ritme exigents"
+        },
+        {
+          "value": 97,
+          "description": "Contenció perimetral extraordinària davant amenaces diverses i difícils"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D3",
+      "name": "Robatori",
+      "category": "Defensa",
+      "construct": "Capacitat d'executar recuperació directa de pilota mitjançant intervenció defensiva legítima",
+      "footballEvidence": "Entrades i despossessions, timing de pressió i intervenció sobre pilota",
+      "transfer": "Transferir timing i execució de recuperació; no sumar totes les recuperacions com robatoris",
+      "opportunities": "Distingir recuperació directa, intercepció, error rival i pilota lliure",
+      "counterEvidence": "Intents reiterats que fallen o concedeixen avantatge amb oportunitat similar",
+      "boundary": "D3/D5: recuperar executant intervenció versus anticipar línia; D3/D2: acció de recuperació versus contenció",
+      "qualityCriteria": "Timing, precisió, control de risc i recuperació efectiva",
+      "indicators": [
+        "I25",
+        "I26",
+        "I27"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D3",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions directes mal sincronitzades amb ocasions clares"
+        },
+        {
+          "value": 70,
+          "description": "Recupera pilota amb intervencions legítimes en ocasions favorables"
+        },
+        {
+          "value": 80,
+          "description": "Executa recuperacions precises amb risc controlat sota pressió"
+        },
+        {
+          "value": 92,
+          "description": "Recupera directament en finestres breus davant control rival exigent"
+        },
+        {
+          "value": 97,
+          "description": "Timing i execució extraordinaris de recuperació directa legítima"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D4",
+      "name": "Tap",
+      "category": "Defensa",
+      "construct": "Capacitat contrafactual d'interceptar o desviar el llançament rival abans que arribi al cèrcol, legalment",
+      "footballEvidence": "Intervencions sobre remat o trajectòria imminent, timing vertical i coordinació en disputa",
+      "transfer": "Transferència parcial: anticipació i sincronització defensiva; legalitat i gest manual F2B inferits",
+      "opportunities": "Separar bloqueig de trajectòria, duel aeri i simple altura; considerar viabilitat",
+      "counterEvidence": "Mala sincronització recurrent davant intents de resolució amb oportunitat",
+      "boundary": "D4/D1: acció específica sobre llançament versus contenció global; D4/A4: aplicació versus elevació",
+      "qualityCriteria": "Timing, abast funcional i control de la intervenció",
+      "indicators": [
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D4",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Intervencions sobre tir descoordinades en tasca viable"
+        },
+        {
+          "value": 70,
+          "description": "Sincronitza desviació legal en oportunitats favorables"
+        },
+        {
+          "value": 80,
+          "description": "Ajusta abast i timing davant llançaments diversos"
+        },
+        {
+          "value": 92,
+          "description": "Intervé legalment sobre tirs difícils sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de sincronització i control de taps viables"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D5",
+      "name": "Lectura de línies de passada",
+      "category": "Defensa",
+      "construct": "Capacitat de percebre i anticipar línies de passada rivals i ajustar-se per negar-les",
+      "footballEvidence": "Intercepcions anticipades, negació de receptor i tancament de canals de passada",
+      "transfer": "Transferir lectura d'intencions i espais; intercepció comptada no prova procés",
+      "opportunities": "Observar moviments previs i alternatives rivals, no sols resultat",
+      "counterEvidence": "Arriba tard repetidament a línies detectables o abandona cobertura sense justificació",
+      "boundary": "D5/D3: lectura de línia versus recuperació executada; D5/D6: canal de passada versus cobertura estructural",
+      "qualityCriteria": "Anticipació, posició preventiva i lectura de trajectòries",
+      "indicators": [
+        "I27",
+        "I30"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D5",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet línies de passada detectables amb oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa línies accessibles i nega receptors clars"
+        },
+        {
+          "value": 80,
+          "description": "Llegeix trajectòries i moviments rivals no trivials"
+        },
+        {
+          "value": 92,
+          "description": "Nega finestres subtils abans de l'execució rival"
+        },
+        {
+          "value": 97,
+          "description": "Anticipació extraordinària de canals de passada complexos"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D6",
+      "name": "Lectura de les ajudes",
+      "category": "Defensa",
+      "construct": "Capacitat de reconèixer i seleccionar ajudes, cobertures i rotacions davant amenaces col·lectives",
+      "footballEvidence": "Cobertures, permutes, tancament d'espais i correcció de desajustos",
+      "transfer": "Transferir lectura defensiva col·lectiva i responsabilitat; no confondre disciplina general amb tota la capacitat",
+      "opportunities": "Reconstruir responsabilitats, companys, amenaça i alternatives de cobertura",
+      "counterEvidence": "Ajudes tardanes o innecessàries repetides que obren avantatges rivals",
+      "boundary": "D6/D1: lectura i decisió d'ajuda versus execució interior; D6/D5: rotació col·lectiva versus línia concreta",
+      "qualityCriteria": "Priorització, anticipació, timing i adaptació col·lectiva",
+      "indicators": [
+        "I20",
+        "I24",
+        "I28",
+        "I30",
+        "I32"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#D6",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Ajudes tardanes o inadequades en situacions clares"
+        },
+        {
+          "value": 70,
+          "description": "Reconeix ajuda necessària i retorna en situacions ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Prioritza amenaces i ajusta rotacions complexes"
+        },
+        {
+          "value": 92,
+          "description": "Llegeix i selecciona cobertures exigents sota pressió temporal"
+        },
+        {
+          "value": 97,
+          "description": "Lectura extraordinària de desajustos i responsabilitats col·lectives"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "D7",
+      "name": "Regularitat defensiva",
+      "category": "Defensa",
+      "construct": "Estabilitat de la qualitat d'execució i decisió defensiva en situacions comparables repetides",
+      "footballEvidence": "Continuïtat de disciplina, contenció, retorn i cobertures al llarg de partits",
+      "transfer": "Transferir consistència ajustada per rol, dificultat i oportunitat; no equiparar minuts amb regularitat",
+      "opportunities": "Necessita mostres temporals i contextos comparables; separar lesió i canvi de funció",
+      "counterEvidence": "Omissions o errors defensius recurrents i variables sense explicació contextual",
+      "boundary": "D7/D6: estabilitat versus lectura; D7/A6: qualitat recurrent versus disposició a esforçar-se",
+      "qualityCriteria": "Variabilitat contextualitzada i manteniment de qualitat defensiva",
+      "indicators": [
+        "I39"
+      ],
+      "supplementalMechanisms": [
+        "K-REPEAT"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#D7",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Variabilitat defensiva extrema no explicada en context comparable"
+        },
+        {
+          "value": 70,
+          "description": "Manté el nivell propi en responsabilitats ordinàries repetides"
+        },
+        {
+          "value": 80,
+          "description": "Estabilitat defensiva en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Repetibilitat excepcional del nivell propi en tasques exigents"
+        },
+        {
+          "value": 97,
+          "description": "Estabilitat extraordinària de decisions i execució defensives contextualitzades"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "R1",
+      "name": "Rebot ofensiu",
+      "category": "Rebot",
+      "construct": "Capacitat de recuperar i assegurar una possessió després d'un tir fallat del propi equip, mitjançant anticipació, ocupació, disputa i control",
+      "footballEvidence": "Atac de segones pilotes i rebutjos després de remat propi o d'un company; anticipació de trajectòria i guany d'espai davant rival",
+      "transfer": "Transferir lectura de segona pilota, posicionament i disputa; no equiparar rebot futbolístic, remats de cap o duels aeris a rebots ofensius F2B",
+      "opportunities": "Comparar disponibilitat real de segones pilotes, rol d'atac al rebot versus balanç, oposició, trajectòria i zona",
+      "counterEvidence": "Cedeix reiteradament posició o perd captures manejables en oportunitats ofensives representatives",
+      "boundary": "R1/R2: context de possessió i responsabilitat diferents; R1/A4/A3: captura aplicada versus facilitadors físics; R1/C6: obtenir possessió disputada versus assegurar recepció",
+      "qualityCriteria": "Lectura de trajectòria, anticipació, posicionament, disputa i assegurament",
+      "indicators": [
+        "I11",
+        "I19",
+        "I31"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#R1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd captures ofensives manejables i posició favorable"
+        },
+        {
+          "value": 70,
+          "description": "Anticipa i assegura rebots ofensius accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Guanya posició i captura sota disputa diversa"
+        },
+        {
+          "value": 92,
+          "description": "Genera segones possessions en trajectòries i oposició exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de lectura, disputa i assegurament ofensiu"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "R2",
+      "name": "Rebot defensiu",
+      "category": "Rebot",
+      "construct": "Capacitat d'acabar la possessió defensiva recuperant i assegurant la pilota després d'un tir fallat del rival",
+      "footballEvidence": "Protecció de zona i recuperació de rebutjos rivals; bloqueig d'accés del rival a la segona pilota i assegurament",
+      "transfer": "Transferir responsabilitat de finalització defensiva i control de segones pilotes; distingir rebuig sense possessió de recuperació assegurada",
+      "opportunities": "Comparar responsabilitat de tancament, posició inicial, companys, trajectòria i oposició; no atribuir captures lliures a domini disputat",
+      "counterEvidence": "Perd reiteradament el tancament o la pilota accessible permetent segones oportunitats rivals",
+      "boundary": "R2/R1: assegurar final de possessió rival versus prolongar pròpia; R2/D1/D4: recuperació posterior a tir versus contenció o intervenció sobre tir",
+      "qualityCriteria": "Tancament, lectura, disputa, control i consistència davant pressió",
+      "indicators": [
+        "I24",
+        "I31"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#R2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Perd tancaments i captures defensives favorables"
+        },
+        {
+          "value": 70,
+          "description": "Tanca rival i assegura rebots accessibles"
+        },
+        {
+          "value": 80,
+          "description": "Controla tancament i captura amb trajectòries diverses"
+        },
+        {
+          "value": 92,
+          "description": "Finalitza possessions rivals sota disputa exigent"
+        },
+        {
+          "value": 97,
+          "description": "Domini extraordinari de tancament, lectura i assegurament defensiu"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A1",
+      "name": "Velocitat",
+      "category": "Atletisme",
+      "construct": "Capacitat de desplaçament lineal ràpid sense pilota, amb acceleració i velocitat assolible en recorreguts representatius",
+      "footballEvidence": "Temps d'esprint, velocitat registrada, acceleració observable i separació lineal en carrera",
+      "transfer": "Transferir capacitat locomotora documentada; normalitzar unitats i protocol; no aplicar km/h a nota sense ancoratge F4.5 ni convertir velocitat futbolística en velocitat F2B exacta",
+      "opportunities": "Distingir distància, superfície, sortida, fatiga, protocol i oportunitat; màxima registrada no sempre és màxima possible",
+      "counterEvidence": "Temps comparativament lents o incapacitat recurrent de generar separació lineal en condicions comparables",
+      "boundary": "A1/A2: velocitat lineal versus reorientació; A1/C3: sense pilota versus mantenint control; acceleració i punta poden divergir, registrar ambdues",
+      "qualityCriteria": "Acceleració, velocitat assolible i manteniment en recorregut pertinent",
+      "indicators": [
+        "I06",
+        "I14",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Desplaçament lineal molt limitat en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Acceleració i velocitat funcionals en recorreguts pertinents"
+        },
+        {
+          "value": 80,
+          "description": "Genera separació lineal elevada en recorreguts diversos"
+        },
+        {
+          "value": 92,
+          "description": "Acceleració i velocitat excepcionals en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de desplaçament lineal, amb subcomponents documentats"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A2",
+      "name": "Agilitat",
+      "category": "Atletisme",
+      "construct": "Capacitat de frenar, reorientar i accelerar el cos amb control i equilibri davant canvis de trajectòria",
+      "footballEvidence": "Canvis de direcció amb i sense pilota, ajustos laterals, frenades i reaccions motrius davant estímuls",
+      "transfer": "Transferir control locomotor i reorientació; separar resposta perceptiva de capacitat física i regat de tècnica específica",
+      "opportunities": "Comparar angles, velocitat inicial, espai, càrrega, estímul i fatiga; distingir circuit preprogramat de reacció",
+      "counterEvidence": "Pèrdua recurrent d'equilibri o retard en frenada i reacceleració davant tasques comparables",
+      "boundary": "A2/A1: reorientació versus velocitat lineal; A2/C2/D2: facilitador físic versus aplicació amb pilota o contenció; no inferir agilitat de regats totals",
+      "qualityCriteria": "Desacceleració, equilibri, reacceleració i control de canvis angulars",
+      "indicators": [
+        "I05",
+        "I33"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A2",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Frenada i reorientació molt limitades en tasques comparables"
+        },
+        {
+          "value": 70,
+          "description": "Canvia direcció mantenint control en tasques ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Frena i reaccelera amb equilibri sota angles diversos"
+        },
+        {
+          "value": 92,
+          "description": "Reorientació excepcional amb velocitat inicial i estímuls exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini locomotor extraordinari de frenada, ajust i reacceleració"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A3",
+      "name": "Força",
+      "category": "Atletisme",
+      "construct": "Capacitat física de generar i resistir força rellevant per al contacte, estabilitat i desplaçament corporal",
+      "footballEvidence": "Mesures de força si existeixen, duels físics amb mecànica observable, estabilitat davant contacte i capacitat de mantenir base",
+      "transfer": "Transferir capacitat de producció i resistència de força; diferenciar força relativa i absoluta, palanques i tècnica; +7 kg no implica força addicional quantificada",
+      "opportunities": "Comparar massa, postura, tipus de càrrega, contacte, oposició i tècnica; duels guanyats no són prova única",
+      "counterEvidence": "Desplaçament recurrent o incapacitat de resistir càrrega comparable no explicada per postura o tècnica",
+      "boundary": "A3/F4: força versus control tècnic al pal baix; A3/R1/R2/D1: facilitador versus responsabilitat aplicada",
+      "qualityCriteria": "Força absoluta i relativa contextualitzades, estabilitat i capacitat de resistir càrrega",
+      "indicators": [
+        "I17",
+        "I29",
+        "I34"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A3",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Producció o resistència de força molt limitada en tasca comparable"
+        },
+        {
+          "value": 70,
+          "description": "Força funcional en càrregues esportives ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Genera i resisteix força elevada en càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Força excepcional amb estabilitat davant càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Producció i resistència de força extraordinàries contextualitzades"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A4",
+      "name": "Salt vertical",
+      "category": "Atletisme",
+      "construct": "Capacitat física de produir elevació vertical del cos mitjançant impuls, independentment de la tècnica de finalització",
+      "footballEvidence": "Mesures de salt amb protocol, elevació observable en disputas aèries i coordinació d'impuls",
+      "transfer": "Transferir capacitat d'impuls vertical; no deduir centímetres de vídeo sense escala ni confondre altura de contacte amb desplaçament vertical",
+      "opportunities": "Distingir salt amb carrera, sense carrera, unilateral/bilateral, superfície, fatiga i mesura d'abast",
+      "counterEvidence": "Elevació repetidament limitada en condicions comparables amb oportunitat; controlar tècnica i càrrega",
+      "boundary": "A4/F2/F3: elevació física versus gest aplicat; A4/D4/R1/R2: impuls versus timing, posició i resultat; alçada no és salt",
+      "qualityCriteria": "Magnitud d'elevació, producció d'impuls i repetibilitat sota protocol",
+      "indicators": [
+        "I31",
+        "I35"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A4",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Elevació vertical molt limitada en protocol pertinent"
+        },
+        {
+          "value": 70,
+          "description": "Elevació funcional en protocol documentat"
+        },
+        {
+          "value": 80,
+          "description": "Elevació elevada i repetible amb impuls pertinent"
+        },
+        {
+          "value": 92,
+          "description": "Elevació excepcional en protocols comparables"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària d'elevació vertical documentada"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A5",
+      "name": "Resistència",
+      "category": "Atletisme",
+      "construct": "Capacitat de sostenir i recuperar rendiment físic durant períodes d'activitat intermitent representativa",
+      "footballEvidence": "Proves físiques, repetició d'esprints, manteniment de ritme i recuperació contextualitzada al llarg de períodes de joc",
+      "transfer": "Transferir tolerància a càrrega intermitent; no igualar 90 minuts futbolístics a minuts F2B ni copiar distància total",
+      "opportunities": "Controlar ritme, rol, substitucions, minuts, intensitat, descans i estat físic; separar càrrega externa i resposta",
+      "counterEvidence": "Caiguda física recurrent sota càrrega comparable no explicada per instrucció, lesió o ritme",
+      "boundary": "A5/A6: poder sostenir activitat versus disposició a executar-la; A5/S6/D7: fatiga física versus estabilitat de qualitat tècnica/tàctica",
+      "qualityCriteria": "Manteniment de rendiment, recuperació i tolerància a esforç repetit",
+      "indicators": [
+        "I36",
+        "I39"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A5",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Caiguda física marcada sota càrrega intermitent moderada"
+        },
+        {
+          "value": 70,
+          "description": "Sosté càrrega ordinària i recupera funcionalment"
+        },
+        {
+          "value": 80,
+          "description": "Manté rendiment físic sota sèries i càrregues diverses"
+        },
+        {
+          "value": 92,
+          "description": "Tolerància i recuperació excepcionals sota càrregues exigents"
+        },
+        {
+          "value": 97,
+          "description": "Sosteniment extraordinari de rendiment intermitent contextualitzat"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "A6",
+      "name": "Esforç",
+      "category": "Atletisme",
+      "construct": "Disposició funcional observable a executar i reiterar esforços útils exigits per la responsabilitat esportiva",
+      "footballEvidence": "Intensitat funcional, treball sense pilota, retorn i continuïtat en accions de suport documentades",
+      "transfer": "Transferir patró d'esforç esportiu observable; no inferir motivació íntima, caràcter moral ni esforç a partir de distància sola",
+      "opportunities": "Reconstruir instrucció, responsabilitat, oportunitat, fatiga i limitació física; no penalitzar estalvi tàctic d'energia",
+      "counterEvidence": "Omissions repetides d'esforç funcional exigible amb oportunitat i capacitat, sense explicació contextual",
+      "boundary": "A6/A5: esforç observable versus capacitat de sostenir-lo; A6/D7/S6: esforç versus qualitat estable; A6/M1: activitat física versus resposta mental/col·lectiva específica",
+      "qualityCriteria": "Recurrència d'esforç útil, resposta a responsabilitat i context de càrrega",
+      "indicators": [
+        "I11",
+        "I16",
+        "I19",
+        "I20",
+        "I26",
+        "I28",
+        "I36",
+        "I40"
+      ],
+      "supplementalMechanisms": [],
+      "anchorRef": "phase-04-5-anchors.json#A6",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Omet reiteradament esforços útils exigibles amb capacitat i oportunitat"
+        },
+        {
+          "value": 70,
+          "description": "Executa esforços útils exigibles en responsabilitats ordinàries"
+        },
+        {
+          "value": 80,
+          "description": "Reitera suports, retorns i esforços útils en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Esforç funcional excepcionalment recurrent sota responsabilitats exigents"
+        },
+        {
+          "value": 97,
+          "description": "Referència extraordinària de continuïtat d'esforç útil contextualitzat"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    },
+    {
+      "id": "M1",
+      "name": "Intangibles",
+      "category": "Mentals i potencial",
+      "construct": "Capacitat mental i col·lectiva residual estrictament delimitada: adaptació a canvis de responsabilitat, resposta funcional a adversitat i coordinació comunicativa observable no cobertes per altres atributs",
+      "footballEvidence": "Episodis documentats de reorganització, adaptació tàctica no reduïble a una decisió específica, comunicació observable i resposta esportiva a adversitat",
+      "transfer": "Transferir adaptabilitat i coordinació funcional; no convertir reputació, capitania o èxit col·lectiu en valor mental; no usar M1 com a residu d'incertesa",
+      "opportunities": "Necessita situacions diverses amb responsabilitat observable; separar oportunitat de lideratge i context col·lectiu; valorar subconstructes sense fórmula anticipada",
+      "counterEvidence": "Dificultat recurrent d'ajust o coordinació en situacions representatives, amb evidència directa i alternatives contextuals descartades",
+      "boundary": "M1/C4/D6/S5: no duplicar decisions específiques; M1/A6: resposta mental/col·lectiva versus esforç; M1/S6/D7: adaptació versus estabilitat d'execució; M1/M2: actual versus projecció",
+      "qualityCriteria": "Adaptabilitat, resposta funcional a adversitat i coordinació comunicativa; no agregar sense regla F4.5",
+      "indicators": [
+        "I38",
+        "I40"
+      ],
+      "supplementalMechanisms": [
+        "K-M1"
+      ],
+      "anchorRef": "phase-04-5-anchors.json#M1",
+      "anchors": [
+        {
+          "value": 30,
+          "description": "Dificultat recurrent d'adaptació, resposta i coordinació observables"
+        },
+        {
+          "value": 70,
+          "description": "Ajust funcional ordinari dels tres components quan hi ha oportunitat"
+        },
+        {
+          "value": 80,
+          "description": "Adaptació, resposta i coordinació sòlides en contextos diversos"
+        },
+        {
+          "value": 92,
+          "description": "Domini conjunt excepcional dels tres components en situacions exigents"
+        },
+        {
+          "value": 97,
+          "description": "Domini conjunt extraordinari amb evidència específica dels tres components"
+        }
+      ],
+      "rule": "A mapped mechanism only licenses review. Field-specific inference and evidence link mandatory; no numerical score in R2."
+    }
+  ],
+  "supplementalMechanisms": [
+    {
+      "id": "K-STATIC",
+      "name": "Execució estàtica reglada",
+      "attributes": [
+        "S4"
+      ],
+      "question": "Rutina, precisió i variabilitat de faltes/penals en oportunitats comparables?",
+      "limit": "Penal i falta no equivalen a tir lliure; ni una execució prova regularitat."
+    },
+    {
+      "id": "K-LONG",
+      "name": "Control de trajectòria a distància",
+      "attributes": [
+        "S2",
+        "S3"
+      ],
+      "question": "Precisió i preparació en xuts amb distàncies/pressions diferents?",
+      "limit": "No equivalència de metres, percentatge o gest de mà."
+    },
+    {
+      "id": "K-ROTATE",
+      "name": "Tacte i separació amb gir",
+      "attributes": [
+        "F5",
+        "F6"
+      ],
+      "question": "Existeix gir curt lateral o separació enrere amb control?",
+      "limit": "Transferència feble; no inventar tècnica de bàsquet."
+    },
+    {
+      "id": "K-REPEAT",
+      "name": "Variabilitat entre oportunitats",
+      "attributes": [
+        "S6",
+        "D7"
+      ],
+      "question": "Hi ha oportunitats comparables amb èxits i fallades en diferents contextos?",
+      "limit": "No convertir volum, minuts o resultat col·lectiu."
+    },
+    {
+      "id": "K-M1",
+      "name": "Adaptació, adversitat i coordinació",
+      "attributes": [
+        "M1"
+      ],
+      "question": "Quin dels tres components és observat, com i en quin context?",
+      "limit": "No inferir caràcter ni reputació; tres subcomponents separats."
+    }
+  ],
+  "m1": {
+    "components": [
+      "adaptability",
+      "adversityResponse",
+      "observableCoordination"
+    ],
+    "rule": "Separate mechanism annotation per component; no global M1 point here."
+  },
+  "m2": {
+    "mode": "DEFERRED_R5",
+    "rule": "POT alias, never input to current rating."
+  },
+  "rules": [
+    "Primary indicator at most one per observation; other links contextual, not new independent observations.",
+    "Attribute candidates are prompts, not evidence that the field is demonstrated; only human-coded field link with specific rationale can become a signal.",
+    "E2 describes documented mechanism, not a verified basketball capacity; downstream translation is E1 candidate unless strict authority applies.",
+    "No role/capacity/execution imputed from occurrence. Unknown null. No numeric ratings, position, arquetip or POT in R2.",
+    "Same match group across records and publishers; unknown production dependence not independent; aggregates no invented episode.",
+    "Negative observation only constrains a specific claim, not role zero without representative opportunity.",
+    "No legacy ratings, labels, holdout or canonical writes."
+  ],
+  "researchProtocol": {
+    "budgetStatus": "CANDIDATE_FOR_R7_MEASUREMENT",
+    "packets": [
+      {
+        "id": "P1",
+        "goal": "Identitat, elegibilitat, club i temporada, físic reportat",
+        "maxDirectedQueries": 3
+      },
+      {
+        "id": "P2",
+        "goal": "Rol i mecanismes dominants, informe d'etapa i oportunitat",
+        "maxDirectedQueries": 4
+      },
+      {
+        "id": "P3",
+        "goal": "Mecanismes diferencials i alternativa funcional",
+        "maxDirectedQueries": 3
+      },
+      {
+        "id": "P4",
+        "goal": "Contraevidència, conflictes materials, fonts alternatives",
+        "maxDirectedQueries": 2
+      }
+    ],
+    "normalBudget": {
+      "maxDirectedQueries": 12,
+      "maxOpenedSources": 8,
+      "softActiveMinutes": 15
+    },
+    "escalation": "One targeted extension only if eligibility/identity or physical/defining mechanism remains unresolved; log reason, not force completeness. E0 residuals do not trigger individual searches.",
+    "stop": "When role and defining mechanisms are defensible, physical gate is resolvable, and material contradictions documented. Stop at budget with explicit review if not; no forced score.",
+    "metrics": [
+      "queryCount",
+      "openedSourceCount",
+      "failedAccessCount",
+      "reusedSources",
+      "activeResearchSeconds",
+      "codingSeconds",
+      "unresolvedDefiningFields",
+      "stopReason"
+    ],
+    "notes": "Budgets are proposals, not measured duration or hard cap on necessary review. Prior research reused and elapsed times not reconstructed."
+  },
+  "publication": false
+}
