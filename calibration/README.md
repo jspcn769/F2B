@@ -242,3 +242,11 @@ Observacions: cap. 16 pins R4 verificats (9 fonts i 7 lliurables), baseline c316
 
 ## R5 · OVR, POT i M2 operatius — REVIEW_REQUIRED
 [Informe](F63_REFORM_OPERATIONAL_RATINGS_R5.md) · [Resultats](phase-06-3-r5-results.json) · [Motor](prototype/operational-ratings.mjs). 4/4 elegibles amb OVR/POT/M2 provisionals; Mølby condicional, sense valoració seleccionada. 49/49 controls V8; Node pendent, escenaris experts retrospectius i incertesa elevada. A-R5-01–04 pendents; R6 NOT_STARTED. 24 deutes preservats, cap publicació ni F6.4.
+
+## R5 — aprovació explícita 2026-11-29
+- DEC-188 — A-R5-01 Motor OVR operatiu, pesos congelats, transformació i diagnòstics: APPROVED.
+- DEC-189 — A-R5-02 POT per tres escenaris, temporalitat, incertesa i M2 derivat: APPROVED.
+- DEC-190 — A-R5-03 Quatre valoracions provisionals i diagnòstic condicional Mølby: APPROVED.
+- DEC-191 — A-R5-04 Proves, deutes, limitacions i autorització R6: APPROVED.
+Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3763a9d8a91674688efba9e1f4827ad353c90 preservada. R5 CLOSED_WITH_TRACKED_DEBT; R6 autoritzada. Quatre OVR/POT/M2 provisionals; Mølby condicional, 24 deutes, Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
+ [Revisió aprovada](phase-06-3-r5-results.json).
