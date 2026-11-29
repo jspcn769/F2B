@@ -124,6 +124,15 @@
     "latestIteration": "L01D",
     "latestResults": "calibration/phase-06-3-l01d-results.json",
     "masterDossiers": 24,
-    "masterContractStatus": "APPROVED"
+    "masterContractStatus": "APPROVED",
+    "experimentalConversion": {
+      "lot": "E01",
+      "status": "REVIEW_REQUIRED_EXPERIMENT_EXECUTED",
+      "results": "calibration/phase-06-3-e01-results.json",
+      "realCases": 5,
+      "realFullConversions": 0,
+      "syntheticPositiveControl": "PASS",
+      "reviewBeforeScaling": true
+    }
   }
 }
