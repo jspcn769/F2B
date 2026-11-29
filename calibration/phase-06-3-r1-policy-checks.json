@@ -1,5 +1,5 @@
 {
-  "runner": "V8 original new R1 validator with export syntax adapted; synthetic only",
+  "runner": "V8 with export syntax adapted; synthetic cases only",
   "tests": [
     {
       "id": "retrospective_season_unknown_publication",
@@ -47,8 +47,10 @@
       "id": "career_context_not_defining",
       "expected": "STAGE_SUPPORT_REQUIRED",
       "errors": [
+        "PHYSICAL_INFERENCE:weight",
         "C1:STAGE_SUPPORT_REQUIRED",
-        "C5:STAGE_SUPPORT_REQUIRED"
+        "C5:STAGE_SUPPORT_REQUIRED",
+        "R1:E0_CONTEXT_REQUIRED"
       ],
       "pass": true
     },
@@ -73,6 +75,34 @@
       "expected": "TEMPORAL_ORDER",
       "errors": [
         "TEMPORAL_ORDER"
+      ],
+      "pass": true
+    },
+    {
+      "id": "midstage_reference",
+      "expected": "OUTSIDE_STAGE",
+      "errors": [
+        "S1:OUTSIDE_STAGE"
+      ],
+      "pass": true
+    },
+    {
+      "id": "prospective_context_future",
+      "expected": "FUTURE_OR_UNKNOWN_PUBLICATION",
+      "errors": [
+        "S1:FUTURE_OR_UNKNOWN_PUBLICATION",
+        "PHYSICAL_INFERENCE:weight",
+        "C1:STAGE_SUPPORT_REQUIRED",
+        "C5:STAGE_SUPPORT_REQUIRED",
+        "R1:E0_CONTEXT_REQUIRED"
+      ],
+      "pass": true
+    },
+    {
+      "id": "retrospective_after_cutoff",
+      "expected": "AFTER_CUTOFF",
+      "errors": [
+        "S1:AFTER_CUTOFF"
       ],
       "pass": true
     },
@@ -109,6 +139,14 @@
       "pass": true
     },
     {
+      "id": "e0_unlinked_context",
+      "expected": "E0_CONTEXT_REQUIRED",
+      "errors": [
+        "R1:E0_CONTEXT_REQUIRED"
+      ],
+      "pass": true
+    },
+    {
       "id": "e1_missing_source",
       "expected": "MISSING_SOURCE_LINK",
       "errors": [
@@ -130,6 +168,14 @@
       "expected": "INFERENCE_TYPE",
       "errors": [
         "C5:INFERENCE_TYPE"
+      ],
+      "pass": true
+    },
+    {
+      "id": "e1_narrow",
+      "expected": "RANGE_TOO_NARROW",
+      "errors": [
+        "C5:RANGE_TOO_NARROW"
       ],
       "pass": true
     },
@@ -275,18 +321,84 @@
       "expected": "HORIZON",
       "errors": [
         "S1:HORIZON",
+        "PHYSICAL_INFERENCE:weight",
         "C1:STAGE_SUPPORT_REQUIRED",
-        "C5:STAGE_SUPPORT_REQUIRED"
+        "C5:STAGE_SUPPORT_REQUIRED",
+        "R1:E0_CONTEXT_REQUIRED"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_missing_source",
+      "expected": "PHYSICAL_REPORTED_SOURCE",
+      "errors": [
+        "PHYSICAL_REPORTED_SOURCE:height"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_inferred_height",
+      "expected": "PHYSICAL_INFERENCE",
+      "errors": [
+        "PHYSICAL_INFERENCE:height"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_inferred_weight_no_range",
+      "expected": "PHYSICAL_INFERENCE",
+      "errors": [
+        "PHYSICAL_INFERENCE:weight"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_unknown",
+      "expected": null,
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "physical_unknown_not_zero",
+      "expected": "PHYSICAL_UNKNOWN",
+      "errors": [
+        "PHYSICAL_UNKNOWN:height"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_range",
+      "expected": "PHYSICAL_RANGE",
+      "errors": [
+        "PHYSICAL_RANGE:weight"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_wrong_unit",
+      "expected": "PHYSICAL_FIELD",
+      "errors": [
+        "PHYSICAL_FIELD:height"
+      ],
+      "pass": true
+    },
+    {
+      "id": "physical_unlinked_source",
+      "expected": "PHYSICAL_SOURCE_LINK",
+      "errors": [
+        "PHYSICAL_SOURCE_LINK:height"
       ],
       "pass": true
     }
   ],
-  "passed": 36,
-  "total": 36,
+  "passed": 49,
+  "total": 49,
+  "earlierIteration": 36,
   "limitations": [
-    "No actual source authentication, no strict E3 authority verification; R1 structural validator intentionally rejects self-asserted E3.",
-    "No position/physical/archetype, rating or development engine implementation yet; R2–R6.",
-    "Date-window containment tested; exact calendar month validation and membership uncertainty need future implementation. No full stage dates means structural review in this prototype.",
-    "No native Node runner executed."
+    "Structural validation only, not source authentication, semantics, authority verification or actual player conversion.",
+    "E3 rejected pending trusted A-result adapter; no self-certified evidence.",
+    "R1 requires concrete supported stage window to generate a draft; unresolved window is review, context archive may retain partial dates. Month precision calendar-bound checking and source-to-measurement verification remain R2 tasks.",
+    "No physical grade adjudication, position, archetype, rating or development engine implementation yet; R2–R6.",
+    "Native Node runner supplied, not executed."
   ]
 }
