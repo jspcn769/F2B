@@ -221,3 +221,6 @@ DEC-172–175; R1 CLOSED_WITH_TRACKED_DEBT. Contractes RC1 ratificats per regist
 
 ## F6.3-R2 · Tancament aprovat 2026-11-29
 DEC-176–179; R2 CLOSED_WITH_TRACKED_DEBT. 9 lliurables i 42 pins verificats. R3 autoritzada; no F6.4 ni publicació.
+
+## F6.3-R3 · Posicions i arquetips operatius 2.0-RC1 — 2026-11-29
+[Informe](F63_REFORM_POSITION_ARCHETYPE_R3.md) · [Posicions](position-operational-v2.json) · [Arquetips](archetype-operational-v2.json) · [Resultats](phase-06-3-r3-results.json) · [Propostes](golden-dataset/experiments/f63-r3-proposals.json) · [Sortides](golden-dataset/experiments/f63-r3-outputs.json). R3 REVIEW_REQUIRED; 4/5 posicions i arquetips provisionals, 1 condicional Mølby, 0 secundàries. 40/40 controls operatius i 14/14 estàtics; 42 pins originals, 8 R1, 9 R2, 24 deutes. Node pendent; no F6.4 ni holdout ni cànon. R4 pendent ratificació.
