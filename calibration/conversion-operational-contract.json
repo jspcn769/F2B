@@ -1,0 +1,133 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R1",
+  "status": "REVIEW_REQUIRED",
+  "authority": {
+    "callerForbidden": [
+      "approved",
+      "authority",
+      "publication",
+      "override",
+      "selected",
+      "canonicalWrite"
+    ],
+    "trustedRegistryOnly": true,
+    "noAutomaticPromotion": true,
+    "protectedFields": "compare only; no write, no new protected value; field-scoped decisions cannot be inherited by other fields",
+    "holdout": "No reading or conversion of quarantined candidates; allowlist of authorized development IDs required at R6 integration; R1 examples synthetic only"
+  },
+  "publication": false,
+  "mode": "OPERATIONAL_PROPOSAL",
+  "channels": {
+    "A": {
+      "name": "DOCUMENTAL_STRICT",
+      "engine": "convertCCS",
+      "authority": "Existing v1 protected-field and strict gates",
+      "mutation": false
+    },
+    "B": {
+      "name": "EXPERT_COMPUTATIONAL",
+      "engine": "convertOperational (future R6)",
+      "status": "PROVISIONAL_OPERATIONAL",
+      "authority": "None; field estimates are not protected values",
+      "mutation": false
+    },
+    "C": {
+      "name": "INDEPENDENT_REFERENCE",
+      "access": "Quarantined from A/B generation; F6.4+ separately authorized",
+      "authority": "Independent ratification only",
+      "mutation": false
+    }
+  },
+  "identity": {
+    "required": [
+      "name",
+      "season",
+      "teamStage",
+      "playerId",
+      "membershipId",
+      "caseId"
+    ],
+    "forms": [
+      "exact canonical playerId and membershipId with caseId null",
+      "provisional caseId with both canonical IDs null"
+    ],
+    "eligibility": [
+      "ELIGIBLE",
+      "EXCLUDED",
+      "REVIEW_REQUIRED"
+    ],
+    "rule": "No automatic eligibility from F2B or position; mixed stage MF/FW vs DF/GK must adjudicate; conditional proposal isolated and cannot count as eligible complete."
+  },
+  "statuses": {
+    "PROVISIONAL_OPERATIONAL": "Complete provisional B dossier; no certification",
+    "PARTIAL_OPERATIONAL": "Some fields estimated, material blocker prevents complete dossier",
+    "CONDITIONAL_OPERATIONAL": "Explicit unresolved hypothesis; not eligible complete",
+    "EXCLUDED": "Verified ineligible",
+    "REVIEW_REQUIRED": "Identity, material conflict, invalid evidence, physical restriction or authority dispute"
+  },
+  "fieldEstimate": {
+    "required": [
+      "fieldId",
+      "fieldClass",
+      "value",
+      "lower",
+      "upper",
+      "supportTier",
+      "confidence",
+      "rationale",
+      "evidenceIds",
+      "inferenceType",
+      "sourceScope",
+      "temporalScope",
+      "dependencies",
+      "methodVersion",
+      "status",
+      "adjudicator"
+    ],
+    "status": [
+      "PROVISIONAL_ESTIMATE",
+      "REVIEW_REQUIRED"
+    ],
+    "rule": "Integer values 0–99 for capabilities; point within conditional bounds; E0 allowed only complementary/residual and never extreme, no false facts. For a null unresolved field use null point/bounds and UNKNOWN confidence, no hidden default. R3/R4 define per-position and per-attribute semantics."
+  },
+  "physical": {
+    "reported": "REAL source record or null, retain alternatives",
+    "operationalWeight": "B-only estimate allowed with context, range and rationale; not a measured weight",
+    "derivation": "+15 cm, +7 kg; ranges propagated; no automatic force/speed/jump from size",
+    "hardGate": "P below 195 cm F2B excluded. 195–197 inclusive E; other E/R and unknown height require review, no automatic exception."
+  },
+  "precedence": [
+    "Scoped explicit approval",
+    "Approved normative rule",
+    "Existing protected field exact scope",
+    "Independent reference (C, after authorization)",
+    "Documentary diagnostic A",
+    "Operational proposal B"
+  ],
+  "precedenceNote": "CCS-U27 remains authoritative; this list describes channels, not a new order overriding individual decisions. Conflict of applicable approvals stops field; no auto merge/mean; B can be retained as separate discrepancy but cannot replace approved field.",
+  "pipeline": [
+    "identity+eligibility",
+    "temporal and source normalization",
+    "evidence bridge R2",
+    "position/archetype proposals R3",
+    "35 attribute estimates R4",
+    "OVR/POT/M2 derived R5",
+    "integration R6"
+  ],
+  "ratingRules": "35 weighted capacities; M2=POT; no manual global OVR, no OVR/POT outside approved domain, no POT below OVR; no automatic promotion from B to A/C; preserve A formula and pins.",
+  "sourcePins": {
+    "calibration/universal-rules.json": "3120f5b986049c5fa8a71644fa22c93d1ff4693b",
+    "calibration/golden-dataset/dossiers/master-dossier-contract.json": "594beba9d971ca92c2c70a87411d24cd657e4905",
+    "calibration/position-assignment-contract.json": "959014901e33941efd2fac87350b0f27d922a385",
+    "calibration/ccs-input-contract.json": "9811c330a12bc355a7ec8124826ca22f9d62e7af",
+    "calibration/ccs-output-contract.json": "c06350968ceb787bbb7906a30635e428c95ea602",
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/phase-06-2-config.json": "50bde6d106b11335695535ee312bc19516ae2859",
+    "calibration/phase-06-3-r0-results.json": "d9e4de0ad24ce320c6e6fa8d6762d86378682c07",
+    "calibration/CCS_2_0_REFORM_PLAN.md": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df"
+  }
+}
