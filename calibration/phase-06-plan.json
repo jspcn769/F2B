@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.2_REVIEW_REQUIRED",
+  "execution": "F6.3_R0_REVIEW_REQUIRED",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -133,6 +133,61 @@
       "realFullConversions": 0,
       "syntheticPositiveControl": "PASS",
       "reviewBeforeScaling": true
+    },
+    "reform": {
+      "program": "F6.3-R CCS 2.0",
+      "authority": [
+        "DEC-164",
+        "DEC-165",
+        "DEC-166",
+        "DEC-167"
+      ],
+      "plan": "calibration/CCS_2_0_REFORM_PLAN.md",
+      "status": "R0_REVIEW_REQUIRED",
+      "scalingPaused": true,
+      "phases": [
+        {
+          "id": "R0",
+          "status": "REVIEW_REQUIRED",
+          "results": "calibration/phase-06-3-r0-results.json",
+          "resultSHA": "0b16f21cbb4528bd99c9513ea2a1058b6b7b37ad"
+        },
+        {
+          "id": "R1",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R2",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R3",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R4",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R5",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R6",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R7",
+          "status": "NOT_STARTED"
+        },
+        {
+          "id": "R8",
+          "status": "NOT_STARTED"
+        }
+      ],
+      "next": "R1 subject to R0 review",
+      "holdout": "QUARANTINED",
+      "publication": false
     }
   }
 }
