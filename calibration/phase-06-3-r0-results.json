@@ -1,0 +1,1118 @@
+{
+  "phase": "R0",
+  "program": "F6.3-R CCS 2.0",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167"
+  ],
+  "baseCommit": "50477385f1a02c5afdcc9f2be21d9e6817b50d4b",
+  "approvedPlanSHA": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df",
+  "treeSha": "b89428a4ade7e3b6461a99d5ed79b3336f02f908",
+  "replayPath": "calibration/golden-dataset/experiments/f63-r0-baseline-replay.json",
+  "replaySHA": "0cd52fdfb791e8030a4be9dafbb9168859300cef",
+  "replay": {
+    "realBase": 5,
+    "repeat": 5,
+    "variants": 3,
+    "synthetic": 3,
+    "replayChecks": 26,
+    "replayPassed": 26,
+    "invariantChecks": 11,
+    "invariantPassed": 11,
+    "pinsMatched": 42,
+    "consumedPins": 24
+  },
+  "stats": {
+    "gates": 41,
+    "byClass": {
+      "INTEGRITY": 18,
+      "SUFFICIENCY": 19,
+      "PUBLICATION": 4
+    },
+    "byDisposition": {
+      "PRESERVE": 22,
+      "EXTEND_B": 11,
+      "BYPASS_B_ONLY": 8
+    },
+    "uniqueGateSources": 27,
+    "migrations": 8,
+    "mappedDebts": 24,
+    "mapChecks": 11,
+    "mapChecksPassed": 11
+  },
+  "checks": [
+    {
+      "id": "unique_gate_ids",
+      "pass": true
+    },
+    {
+      "id": "gate_sources_exist",
+      "pass": true
+    },
+    {
+      "id": "migration_sources_exist",
+      "pass": true
+    },
+    {
+      "id": "no_new_path_collision",
+      "pass": true
+    },
+    {
+      "id": "three_gate_classes",
+      "pass": true
+    },
+    {
+      "id": "only_sufficiency_relaxed",
+      "pass": true
+    },
+    {
+      "id": "eight_migration_phases",
+      "pass": true
+    },
+    {
+      "id": "all_debts_mapped",
+      "pass": true
+    },
+    {
+      "id": "all_baseline_checks",
+      "pass": true
+    },
+    {
+      "id": "all_original_pins_unchanged",
+      "pass": true
+    },
+    {
+      "id": "holdout_config_quarantined",
+      "pass": true
+    }
+  ],
+  "gates": [
+    {
+      "id": "R0-G01",
+      "phase": "F1",
+      "class": "INTEGRITY",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U01–02/U10–11/U17–19",
+      "current": "No equivalència literal futbol-bàsquet, fama ni proxy; posició, arquetip i valoració separats.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R2",
+      "acceptance": "Prohibir nota derivada directament de gols, talla, fama o arquetip.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G02",
+      "phase": "F1",
+      "class": "INTEGRITY",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U03–04; DEC-001/035",
+      "current": "Només MF/FW; híbrids per funció principal d'etapa.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R6",
+      "acceptance": "Mølby: adjudicar etapa o variant condicional, mai elegibilitat automàtica.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G03",
+      "phase": "F1",
+      "class": "INTEGRITY",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U05–07/U20/U25",
+      "current": "Fets REAL, interpretació F2B i SIM separats; null no zero; confiança no qualitat; no biaix per època.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R4",
+      "acceptance": "E0/E1 no són observacions; confiança no resta OVR.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G04",
+      "phase": "F1",
+      "class": "INTEGRITY",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U08–09/12–14",
+      "current": "Derivació +15 cm/+7 kg, precisió, no força/salt de talla; viabilitat abans de posició.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R3",
+      "acceptance": "Pes estimat només B i rang; no arrodonir per evitar restricció.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G05",
+      "phase": "F1",
+      "class": "INTEGRITY",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U15–16/U21–24/U26–27",
+      "current": "Etapa, disponibilitat, independència de plantilla, excepcions i precedència.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R3/R5",
+      "acceptance": "No canviar rol per plantilla; excepcions ratificades; etapa exacta.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G06",
+      "phase": "F1",
+      "class": "PUBLICATION",
+      "path": "calibration/universal-rules.json",
+      "locator": "CCS-U06/U23/U25–27",
+      "current": "No publicació definitiva de camps no resolts; decisions individuals protegides.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R8",
+      "acceptance": "B només provisional, cap override ni herència.",
+      "sourceSHA": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+    },
+    {
+      "id": "R0-G07",
+      "phase": "F6.3",
+      "class": "SUFFICIENCY",
+      "path": "calibration/golden-dataset/dossiers/master-dossier-contract.json",
+      "locator": "rules.source/temporal/translation/admissibility",
+      "current": "Fets amb data i mecanisme; finestra insuficient o sense selector no entra al canal estricte.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R1/R2",
+      "acceptance": "Admetre temporada/interval i data publicació desconeguda en reconstrucció, no en predicció.",
+      "sourceSHA": "594beba9d971ca92c2c70a87411d24cd657e4905"
+    },
+    {
+      "id": "R0-G08",
+      "phase": "F6.3",
+      "class": "SUFFICIENCY",
+      "path": "calibration/golden-dataset/dossiers/master-dossier-contract.json",
+      "locator": "rules.physical; DEC-162",
+      "current": "Perfil adult i roster poden ser admissibles; discrepàncies no resoltes.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R1/R3",
+      "acceptance": "Valor provisional justificat més rang; alternatives de talla que canvien grau obliguen revisió.",
+      "sourceSHA": "594beba9d971ca92c2c70a87411d24cd657e4905"
+    },
+    {
+      "id": "R0-G09",
+      "phase": "F2",
+      "class": "INTEGRITY",
+      "path": "calibration/physical-matrix.json",
+      "locator": "ranges/exceptionPolicy",
+      "current": "P <180 cm real (195 F2B) X; 180–182 inclòs E; altres E/R requereixen ratificació; U revisió.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R3",
+      "acceptance": "Cap X; E/R candidat amb revisió, no publicació; no triar talla per encaix.",
+      "sourceSHA": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e"
+    },
+    {
+      "id": "R0-G10",
+      "phase": "F2",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/position-assignment.mjs",
+      "locator": "L5–39",
+      "current": "Contracte identitat, clau de selector, enllaços, rang ordinal, duplicats i evidència de role=0.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R2/R3",
+      "acceptance": "Validar metadades i evidència negativa; no fabricació de grups.",
+      "sourceSHA": "8d3e7cb480cfd0b4134e33a99303abdf53987151"
+    },
+    {
+      "id": "R0-G11",
+      "phase": "F2",
+      "class": "SUFFICIENCY",
+      "path": "calibration/functional-matrix.json",
+      "locator": "scales/evidenceContract",
+      "current": "40 indicadors, 10 dimensions; centralitat 0–4, capacitat i execució separades; context i traducció.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R2",
+      "acceptance": "Síntesi d'etapa E2/E1 amb enllaços a mecanismes; no reinterpretar ordinal com qualitat.",
+      "sourceSHA": "913d8d6345e88ea82bd0d0832ed7d6f34d532571"
+    },
+    {
+      "id": "R0-G12",
+      "phase": "F2",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/position-scoring.mjs",
+      "locator": "L17–50",
+      "current": "Role MEDIUM rebaixa un esglaó; unknown [0,100]; ruta max parell independent 75/25; mínim lower 65 i marge 8.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R3",
+      "acceptance": "Mantenir diagnòstic A; proposta B per rol, viabilitat, mecanisme i alternatives, no abaixar 65/8.",
+      "sourceSHA": "4ebe3687d291e3369a02f241c2517097ea3beb41"
+    },
+    {
+      "id": "R0-G13",
+      "phase": "F2",
+      "class": "SUFFICIENCY",
+      "path": "calibration/position-assignment-contract.json",
+      "locator": "exploratory/expert; L70 assignPosition",
+      "current": "Nucli qualificat roleLower>=2; líder únic per senyal; expert requereix nucli positiu per posició.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R3",
+      "acceptance": "B pot usar evidència d'etapa E2/E1 i declarar discrepància; E0 no defineix posició.",
+      "sourceSHA": "959014901e33941efd2fac87350b0f27d922a385"
+    },
+    {
+      "id": "R0-G14",
+      "phase": "F2",
+      "class": "SUFFICIENCY",
+      "path": "calibration/position-versatility.json",
+      "locator": "secondary/tertiary",
+      "current": "Secundària lower60/gap40, 2 grups/episodis; terciària 65/35, 3 grups, 2 episodis/selectors; capacity/execution>=2; ordre robust.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R3",
+      "acceptance": "Una principal suficient per fitxa; secundària sostenible amb suport propi; tercera excepcional ratificada.",
+      "sourceSHA": "35b863e3a6ed63ec4dfaf1249423599ee657dc36"
+    },
+    {
+      "id": "R0-G15",
+      "phase": "F2",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/position-versatility.mjs",
+      "locator": "L2,61–83",
+      "current": "Alternativa pendent bloqueja llista; grups reservats, ordre i terciària pendents.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R3",
+      "acceptance": "No esperar certesa de totes les alternatives per generar proposta principal B.",
+      "sourceSHA": "5e6f99e27d3abef07475d69ccefc2aa564a2d089"
+    },
+    {
+      "id": "R0-G16",
+      "phase": "F2",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/position-assignment.mjs",
+      "locator": "L39,53–76",
+      "current": "Referència protegida exacta; prohibició autoritat inventada i posició X.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R3",
+      "acceptance": "Comparació de proposta B amb protecció sense sobreescriptura.",
+      "sourceSHA": "8d3e7cb480cfd0b4134e33a99303abdf53987151"
+    },
+    {
+      "id": "R0-G17",
+      "phase": "F3",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/archetype-assignment.mjs",
+      "locator": "L20–21",
+      "current": "Requereix handoff F2 aprovat/provisional estricte; si no, POSITION_GATE.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R3",
+      "acceptance": "Handoff B versionat i marcat provisional; no simular estat A.",
+      "sourceSHA": "189983e6ecf4006800f69d245e3a983a99715ea2"
+    },
+    {
+      "id": "R0-G18",
+      "phase": "F3",
+      "class": "SUFFICIENCY",
+      "path": "calibration/phase-03-6-config.json",
+      "locator": "policy.minimumIndependentEpisodes/Groups; everyNuclearCondition; everySameFamilyRivalReviewed",
+      "current": "2 episodis/grups per selector, tots els nuclis i 14 rivals de família resolts.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R3",
+      "acceptance": "Proposta de mecanisme nuclear i rival prioritari; alternatives documentades, no E0 definitori.",
+      "sourceSHA": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5"
+    },
+    {
+      "id": "R0-G19",
+      "phase": "F3",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/archetype-assignment.mjs",
+      "locator": "L58–76",
+      "current": "Canal expert també necessita nucli SUPPORTED i enllaços; no resol abstenció de A.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R3",
+      "acceptance": "Nou canal expert B amb síntesi, no reetiquetar dades per passar el motor.",
+      "sourceSHA": "189983e6ecf4006800f69d245e3a983a99715ea2"
+    },
+    {
+      "id": "R0-G20",
+      "phase": "F3",
+      "class": "INTEGRITY",
+      "path": "calibration/phase-03-5-fit.json",
+      "locator": "fit weights; F3.6 policy",
+      "current": "Fit 60/30/10 diagnòstic, no determina identitat o qualitat; 75 arquetips.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R3",
+      "acceptance": "Mateixa família principal, no arquetip nou, fit no decideix per si sol.",
+      "sourceSHA": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284"
+    },
+    {
+      "id": "R0-G21",
+      "phase": "F4",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/attribute-assignment-1.0.1.mjs",
+      "locator": "L43–52",
+      "current": "35 capacitats, rang 0–99, scope, metadades, duplicats i independència; data vàlida.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R4",
+      "acceptance": "Conservar integritat; B usa contracte temporal nou, no dates inventades.",
+      "sourceSHA": "27302e45c1b8208904fa884471c60cd4343f214f"
+    },
+    {
+      "id": "R0-G22",
+      "phase": "F4",
+      "class": "SUFFICIENCY",
+      "path": "calibration/phase-04-6-config.json",
+      "locator": "policy; L53–75 rateAttributes",
+      "current": "2 episodis/grups, MEDIUM+, ADEQUATE, comparació no CONTEXT; LOWER/UPPER/POINT per punt.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R4",
+      "acceptance": "Estimacions E2/E1/E0 segons ancoratges i justificació; A unchanged.",
+      "sourceSHA": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a"
+    },
+    {
+      "id": "R0-G23",
+      "phase": "F4",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/attribute-assignment-1.0.1.mjs",
+      "locator": "L69–84",
+      "current": "Expert exigeix evidència usable independent; quan cp null, selected=cp; conflicte bloqueja.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R4",
+      "acceptance": "Vector B separat; cap falsejament de confiança ni estat PROVISIONAL_ESTIMATE d'A.",
+      "sourceSHA": "27302e45c1b8208904fa884471c60cd4343f214f"
+    },
+    {
+      "id": "R0-G24",
+      "phase": "F4",
+      "class": "SUFFICIENCY",
+      "path": "calibration/phase-04-6-config.json",
+      "locator": "m1.method",
+      "current": "M1 exigeix 3 components puntuals i mitjana igual.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R4",
+      "acceptance": "Estimar tres components separats, rang; conservar agregació, no reputació.",
+      "sourceSHA": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a"
+    },
+    {
+      "id": "R0-G25",
+      "phase": "F4",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/attribute-assignment-1.0.1.mjs",
+      "locator": "L27,65–66,85–93",
+      "current": "Extrems 0/99 requereixen autoritat; protecció de camps; M2 diferit; no inventar habilitats.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R4",
+      "acceptance": "E0 no extrema, no autoritat; M2 només POT.",
+      "sourceSHA": "27302e45c1b8208904fa884471c60cd4343f214f"
+    },
+    {
+      "id": "R0-G26",
+      "phase": "F5",
+      "class": "INTEGRITY",
+      "path": "calibration/phase-05-3-weights.json",
+      "locator": "35×5 weightsBP",
+      "current": "175 pesos positius, 10000 BP per posició; M2 exclòs.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R5",
+      "acceptance": "Reutilitzar mateixos pesos, tests 5 vectors, no bonificació arquetip.",
+      "sourceSHA": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2"
+    },
+    {
+      "id": "R0-G27",
+      "phase": "F5",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/ovr-assignment.mjs",
+      "locator": "L32,38–44",
+      "current": "Handoff F2 estricte i 35 punts seleccionats MEDIUM/HIGH; incomplet -> interval/no punt.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R5",
+      "acceptance": "OVR B calculat de vector complet estimat, estat propi i interval; A conserva 35.",
+      "sourceSHA": "3b324c73f28a28eee3d93e306f697ecc38ad9433"
+    },
+    {
+      "id": "R0-G28",
+      "phase": "F5",
+      "class": "INTEGRITY",
+      "path": "calibration/phase-05-4-config.json",
+      "locator": "selected/models/policy",
+      "current": "Transformació per trams, half-up una vegada, rang 0–97, 0/95/96 contrast i 97 ratificació; no 98/99.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R5",
+      "acceptance": "No retallar extrems silenciosament; reutilitzar transform/weights; no nota manual global.",
+      "sourceSHA": "526b1a778cb44368e01be082a24a2e73185a0952"
+    },
+    {
+      "id": "R0-G29",
+      "phase": "F5",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/ovr-assignment.mjs",
+      "locator": "L47",
+      "current": "Expert OVR amb 2 IDs usables i coincidència computacional; discrepància o abstenció bloqueja.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R5",
+      "acceptance": "Comparar A/B sense seleccionar A automàticament ni mitjana.",
+      "sourceSHA": "3b324c73f28a28eee3d93e306f697ecc38ad9433"
+    },
+    {
+      "id": "R0-G30",
+      "phase": "F5",
+      "class": "INTEGRITY",
+      "path": "calibration/phase-05-5-config.json",
+      "locator": "modes/horizon/policy",
+      "current": "POT>=OVR, 10 anys des de referència històrica, tres escenaris ordenats; pic futur no predicció; M2 alias.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R5",
+      "acceptance": "Separar referenceDate, cutoff, researchAsOf; preservar mode i horitzó; no edat automàtica.",
+      "sourceSHA": "d26cb9d333bdc98111852ca2dea795d04aa2dc39"
+    },
+    {
+      "id": "R0-G31",
+      "phase": "F5",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/pot-assignment.mjs",
+      "locator": "L23–40,49",
+      "current": "OVR resolt, fites completes fins stop, >=2 grups per fita, dates exactes, expert no substitueix A.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R5",
+      "acceptance": "Trajectòries simplificades plausibles i justificades, no dates fictícies; si només reconstrucció, marcar retrospectiu.",
+      "sourceSHA": "1bf95fb1079a70bd3a48065f11550f774f4b7c26"
+    },
+    {
+      "id": "R0-G32",
+      "phase": "F5",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/pot-assignment.mjs",
+      "locator": "L14–22,44–50",
+      "current": "Contracte temps/rang, ordre escenaris, extrems, alias derivat i legacy separat.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R5",
+      "acceptance": "Cap 97 sense autoritat, POT>=OVR, M2=POT; legacy no sobreescrit.",
+      "sourceSHA": "1bf95fb1079a70bd3a48065f11550f774f4b7c26"
+    },
+    {
+      "id": "R0-G33",
+      "phase": "INTEGRATION",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/ccs-authority.mjs",
+      "locator": "L1–14; ccs-input-contract.json",
+      "current": "Scope canònic o caseId exclusius, mode REAL_REVIEW/SYNTHETIC_TEST, autoritat externa no acceptada.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R6",
+      "acceptance": "Nou mode B amb identitat provisional i frontera d'autoritat pròpia; cap bypass d'allowlist.",
+      "sourceSHA": "bffc7b2bc524d436f428b35ecd7a2ec34d3a34bb"
+    },
+    {
+      "id": "R0-G34",
+      "phase": "INTEGRATION",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/ccs-conversion.mjs",
+      "locator": "L19–27",
+      "current": "Dates publicació/observació exactes; kind i scope; asOf barreja temps de recerca amb referència POT.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R1/R2/R5",
+      "acceptance": "Contracte de tres dates i precisió de finestra, no data imputada; validar abast de temporada.",
+      "sourceSHA": "6766a365d5ca7ff188f38600804f062664780eab"
+    },
+    {
+      "id": "R0-G35",
+      "phase": "INTEGRATION",
+      "class": "SUFFICIENCY",
+      "path": "calibration/prototype/ccs-conversion.mjs",
+      "locator": "L31–49",
+      "current": "Elegibilitat no resolta atura F4; F2 gate F3/OVR, F4 gate OVR, OVR gate POT; dossier requereix candidat F3.",
+      "disposition": "BYPASS_B_ONLY",
+      "targetPhase": "R6",
+      "acceptance": "A intacte; B orquestrador separat, branca condicional Mølby; cap fitxa canònica si bloqueig material.",
+      "sourceSHA": "6766a365d5ca7ff188f38600804f062664780eab"
+    },
+    {
+      "id": "R0-G36",
+      "phase": "INTEGRATION",
+      "class": "INTEGRITY",
+      "path": "calibration/prototype/ccs-load.mjs",
+      "locator": "L1–9",
+      "current": "42 pins Git verificats pel loader natiu, dependències confiança; pin manifest immutable.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R0/R6",
+      "acceptance": "V2 té manifest propi, A pins intactes; native runner pendent.",
+      "sourceSHA": "f2f0c765baac7f6717bb24f1a2a5c707848b2090"
+    },
+    {
+      "id": "R0-G37",
+      "phase": "INTEGRATION",
+      "class": "PUBLICATION",
+      "path": "calibration/ccs-output-contract.json",
+      "locator": "states/publication/canonicalRating",
+      "current": "Només read-only; estats A i selected; cap escriptura de cànon.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R1/R6/R8",
+      "acceptance": "B PROVISIONAL_OPERATIONAL no equival APPROVED_FIELD; publicar internament dossier de laboratori, no fitxa canònica.",
+      "sourceSHA": "c06350968ceb787bbb7906a30635e428c95ea602"
+    },
+    {
+      "id": "R0-G38",
+      "phase": "F6",
+      "class": "PUBLICATION",
+      "path": "calibration/phase-06-2-config.json",
+      "locator": "holdout/gates",
+      "current": "Holdout candidat QUARANTINED, cleared=0; F6.4 label independent, no reutilització.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R6/R7/R8",
+      "acceptance": "Prohibir recerca/etiquetes holdout i ús de B com referència; particions no alterades.",
+      "sourceSHA": "50bde6d106b11335695535ee312bc19516ae2859"
+    },
+    {
+      "id": "R0-G39",
+      "phase": "F6",
+      "class": "SUFFICIENCY",
+      "path": "calibration/GOLDEN_DATASET_PLAN.md",
+      "locator": "F6.3 dossier; sample development pilot",
+      "current": "Recerca exhaustiva referència; cost no instrumentat en E01.",
+      "disposition": "EXTEND_B",
+      "targetPhase": "R2/R7",
+      "acceptance": "Separar recerca operativa adaptativa de dossier de validació; registrar temps, cost i criteri de parada.",
+      "sourceSHA": "b35cb397a0de4d4fe82b029ac821e918ce604b5d"
+    },
+    {
+      "id": "R0-G40",
+      "phase": "GOVERNANCE",
+      "class": "PUBLICATION",
+      "path": "calibration/phase-05-7-consolidation.json",
+      "locator": "precedence; DEC-145–148",
+      "current": "Ratificació per registre, RC1 històric immutable; F7/F8 gate.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R8",
+      "acceptance": "Versions i substitucions explícites per abast; no modificar fitxers RC1 silenciosament.",
+      "sourceSHA": "539cc063036d532ce479d5c4f0a31074e89b984b"
+    },
+    {
+      "id": "R0-G41",
+      "phase": "GOVERNANCE",
+      "class": "INTEGRITY",
+      "path": "calibration/phase-05-validation-debt.json",
+      "locator": "24 debt records",
+      "current": "16 heretats +8 workstreams residuals; OPEN/PARTIAL, no independència estadística.",
+      "disposition": "PRESERVE",
+      "targetPhase": "R0–R8",
+      "acceptance": "Mapar deutes a fases, no marcar resolts per aprovar pla.",
+      "sourceSHA": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf"
+    }
+  ],
+  "migrations": [
+    {
+      "phase": "R1",
+      "sourceFiles": [
+        {
+          "path": "calibration/universal-rules.json",
+          "sha": "3120f5b986049c5fa8a71644fa22c93d1ff4693b"
+        },
+        {
+          "path": "calibration/golden-dataset/dossiers/master-dossier-contract.json",
+          "sha": "594beba9d971ca92c2c70a87411d24cd657e4905"
+        },
+        {
+          "path": "calibration/position-assignment-contract.json",
+          "sha": "959014901e33941efd2fac87350b0f27d922a385"
+        },
+        {
+          "path": "calibration/ccs-input-contract.json",
+          "sha": "9811c330a12bc355a7ec8124826ca22f9d62e7af"
+        },
+        {
+          "path": "calibration/ccs-output-contract.json",
+          "sha": "c06350968ceb787bbb7906a30635e428c95ea602"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/evidence-policy-v2.json",
+        "calibration/temporal-contract-v2.json",
+        "calibration/conversion-operational-contract.json"
+      ],
+      "rule": "DEC-164/165; extension only; E0–E3 per field; temporal separation; no publication.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R2",
+      "sourceFiles": [
+        {
+          "path": "calibration/functional-matrix.json",
+          "sha": "913d8d6345e88ea82bd0d0832ed7d6f34d532571"
+        },
+        {
+          "path": "calibration/position-scoring.json",
+          "sha": "fc3152198a7ebcd9e14fa360889a45196269f164"
+        },
+        {
+          "path": "calibration/golden-dataset/dossiers/master-dossier-contract.json",
+          "sha": "594beba9d971ca92c2c70a87411d24cd657e4905"
+        },
+        {
+          "path": "calibration/phase-04-2-attributes.json",
+          "sha": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4"
+        },
+        {
+          "path": "calibration/phase-04-3-attributes.json",
+          "sha": "c91ff6de06e2c4783b224fac043099d826bf3efb"
+        },
+        {
+          "path": "calibration/phase-04-4-attributes.json",
+          "sha": "658b9d27f3d64ecba281a58d6f4f7dbba2238652"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/evidence-bridge-v2.json",
+        "calibration/evidence-bridge-schema-v2.json",
+        "calibration/prototype/evidence-bridge.mjs"
+      ],
+      "rule": "40 indicators and 35 attributes; source windows, dependence, search stop and trace; no unverified automatic inference.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R3",
+      "sourceFiles": [
+        {
+          "path": "calibration/physical-matrix.json",
+          "sha": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e"
+        },
+        {
+          "path": "calibration/position-scoring.json",
+          "sha": "fc3152198a7ebcd9e14fa360889a45196269f164"
+        },
+        {
+          "path": "calibration/position-versatility.json",
+          "sha": "35b863e3a6ed63ec4dfaf1249423599ee657dc36"
+        },
+        {
+          "path": "calibration/position-assignment-contract.json",
+          "sha": "959014901e33941efd2fac87350b0f27d922a385"
+        },
+        {
+          "path": "calibration/phase-03-6-config.json",
+          "sha": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5"
+        },
+        {
+          "path": "calibration/phase-03-5-fit.json",
+          "sha": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284"
+        },
+        {
+          "path": "calibration/prototype/position-assignment.mjs",
+          "sha": "8d3e7cb480cfd0b4134e33a99303abdf53987151"
+        },
+        {
+          "path": "calibration/prototype/archetype-assignment.mjs",
+          "sha": "189983e6ecf4006800f69d245e3a983a99715ea2"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/position-operational-v2.json",
+        "calibration/archetype-operational-v2.json",
+        "calibration/prototype/operational-position.mjs",
+        "calibration/prototype/operational-archetype.mjs"
+      ],
+      "rule": "B proposal with gate A preserved; family 75; physical X forbidden.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R4",
+      "sourceFiles": [
+        {
+          "path": "calibration/phase-04-2-attributes.json",
+          "sha": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4"
+        },
+        {
+          "path": "calibration/phase-04-3-attributes.json",
+          "sha": "c91ff6de06e2c4783b224fac043099d826bf3efb"
+        },
+        {
+          "path": "calibration/phase-04-4-attributes.json",
+          "sha": "658b9d27f3d64ecba281a58d6f4f7dbba2238652"
+        },
+        {
+          "path": "calibration/phase-04-5-anchors.json",
+          "sha": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3"
+        },
+        {
+          "path": "calibration/phase-04-6-config.json",
+          "sha": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a"
+        },
+        {
+          "path": "calibration/prototype/attribute-assignment-1.0.1.mjs",
+          "sha": "27302e45c1b8208904fa884471c60cd4343f214f"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/attribute-estimation-v2.json",
+        "calibration/prototype/operational-attributes.mjs"
+      ],
+      "rule": "35 capacities and 3 M1 subcomponents, per-field value/range/support/trace; no fake high confidence.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R5",
+      "sourceFiles": [
+        {
+          "path": "calibration/phase-05-3-weights.json",
+          "sha": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2"
+        },
+        {
+          "path": "calibration/phase-05-4-config.json",
+          "sha": "526b1a778cb44368e01be082a24a2e73185a0952"
+        },
+        {
+          "path": "calibration/phase-05-5-config.json",
+          "sha": "d26cb9d333bdc98111852ca2dea795d04aa2dc39"
+        },
+        {
+          "path": "calibration/prototype/ovr-assignment.mjs",
+          "sha": "3b324c73f28a28eee3d93e306f697ecc38ad9433"
+        },
+        {
+          "path": "calibration/prototype/pot-assignment.mjs",
+          "sha": "1bf95fb1079a70bd3a48065f11550f774f4b7c26"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/operational-ratings-v2.json",
+        "calibration/prototype/operational-ratings.mjs"
+      ],
+      "rule": "Same 175 weights, knots and rounding; separate operational wrapper; simplified three POT trajectories.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R6",
+      "sourceFiles": [
+        {
+          "path": "calibration/prototype/ccs-conversion.mjs",
+          "sha": "6766a365d5ca7ff188f38600804f062664780eab"
+        },
+        {
+          "path": "calibration/prototype/ccs-authority.mjs",
+          "sha": "bffc7b2bc524d436f428b35ecd7a2ec34d3a34bb"
+        },
+        {
+          "path": "calibration/prototype/ccs-load.mjs",
+          "sha": "f2f0c765baac7f6717bb24f1a2a5c707848b2090"
+        },
+        {
+          "path": "calibration/phase-05-6-source-pins.json",
+          "sha": "6662fb3dc3b85482c10bebb842b4640222547caa"
+        },
+        {
+          "path": "calibration/golden-dataset/experiments/f63-e01-inputs.json",
+          "sha": "3515e4e9830bcbca66389391f08ff686179eada1"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/prototype/convert-operational.mjs",
+        "calibration/phase-06-3-e02-source-pins.json",
+        "calibration/phase-06-3-e02-results.json",
+        "calibration/golden-dataset/experiments/f63-e02-inputs.json",
+        "calibration/golden-dataset/experiments/f63-e02-outputs.json"
+      ],
+      "rule": "5 development cases, A/B trace and regression, Mølby conditional if unresolved.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R7",
+      "sourceFiles": [
+        {
+          "path": "calibration/phase-06-2-config.json",
+          "sha": "50bde6d106b11335695535ee312bc19516ae2859"
+        },
+        {
+          "path": "calibration/golden-dataset/dossiers/f63-l01d-pilot-master.jsonl",
+          "sha": "d290eab96cc347f6452359206e658caa9a3a7eed"
+        },
+        {
+          "path": "calibration/phase-06-3-l01d-results.json",
+          "sha": "6212c799d97095a6c7bc8a772d870bc9da9d41f0"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/phase-06-3-r7-results.json",
+        "calibration/golden-dataset/experiments/f63-r7-operational.jsonl"
+      ],
+      "rule": "Only after E02 review; 24 pilot, cost, coverage, independence and sensitivity; no holdout.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    },
+    {
+      "phase": "R8",
+      "sourceFiles": [
+        {
+          "path": "calibration/phase-06-plan.json",
+          "sha": "4ba552e1255a2591686901f854119708dea7c1f8"
+        },
+        {
+          "path": "calibration/phase-05-7-consolidation.json",
+          "sha": "539cc063036d532ce479d5c4f0a31074e89b984b"
+        },
+        {
+          "path": "calibration/phase-05-validation-debt.json",
+          "sha": "697ff1e58b8a82ae0b4f99c02b736374cd254dcf"
+        },
+        {
+          "path": "calibration/README.md",
+          "sha": "08f2c90c02d30dbf5310c70051d498d0b1cbe68b"
+        }
+      ],
+      "proposedNewFiles": [
+        "calibration/CCS_2_0_SYSTEM.md",
+        "calibration/phase-06-3-r8-review.json"
+      ],
+      "rule": "Versioned consolidation and F7/F8 plan, no premature publication; update governance log by explicit review.",
+      "mode": "EXTEND_VERSIONED_NOT_REPLACE_A",
+      "status": "PLANNED"
+    }
+  ],
+  "debtMap": [
+    {
+      "id": "D26-01",
+      "status": "OPEN",
+      "title": "Cobertura i encert empíric",
+      "workstream": "R3/R7/F6.6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D26-02",
+      "status": "OPEN",
+      "title": "Evidència i rivals",
+      "workstream": "R2/R3",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D26-03",
+      "status": "OPEN",
+      "title": "Incertesa i marge",
+      "workstream": "R3/R7",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D26-04",
+      "status": "OPEN",
+      "title": "Polivalència",
+      "workstream": "R3",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D26-05",
+      "status": "OPEN",
+      "title": "Físic i excepcions",
+      "workstream": "R1/R3",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D26-06",
+      "status": "OPEN",
+      "title": "Independència",
+      "workstream": "R1/F6.4",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D36-01",
+      "status": "OPEN",
+      "title": "Calibratge de llindars, cobertura i abstenció",
+      "workstream": "R3/R7/F6.6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D36-02",
+      "status": "OPEN",
+      "title": "Independència real i traducció funcional",
+      "workstream": "R2/R3",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D36-03",
+      "status": "PARTIAL",
+      "title": "Integració i execució de runners",
+      "workstream": "R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D36-04",
+      "status": "OPEN",
+      "title": "Protecció d'etiquetes individuals d'arquetip",
+      "workstream": "R1/R3",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-01",
+      "status": "OPEN",
+      "title": "Contrast empíric dels ancoratges i llindars",
+      "workstream": "R4/R7/F6.6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-02",
+      "status": "OPEN",
+      "title": "Traçabilitat i interpretació de casos",
+      "workstream": "R2/R4",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-03",
+      "status": "PARTIAL",
+      "title": "Execució Node i integració completa",
+      "workstream": "R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-04",
+      "status": "OPEN",
+      "title": "Autoritat i procedència",
+      "workstream": "R1/R4",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-05",
+      "status": "OPEN",
+      "title": "Temporalitat i projecció",
+      "workstream": "R1/R5",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D46-06",
+      "status": "OPEN",
+      "title": "Robustesa de contractes i incertesa",
+      "workstream": "R4/R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-01",
+      "status": "OPEN",
+      "title": "Calibratge OVR i especialització",
+      "workstream": "R5/R7/F6.6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-02",
+      "status": "OPEN",
+      "title": "POT, trajectòries i sostenibilitat",
+      "workstream": "R5/R7",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-03",
+      "status": "OPEN",
+      "title": "Autoritat, extrems i identitat d'etapa",
+      "workstream": "R1/R5/R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-04",
+      "status": "OPEN",
+      "title": "Traçabilitat semàntica i cobertura documental",
+      "workstream": "R2/R4",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-05",
+      "status": "OPEN",
+      "title": "Node CLI, pins i integració executable",
+      "workstream": "R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-06",
+      "status": "OPEN",
+      "title": "Temporalitat actual, disponibilitat i forma",
+      "workstream": "R1/R5",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-07",
+      "status": "OPEN",
+      "title": "Incertesa, doble canal i robustesa de contractes",
+      "workstream": "R3/R4/R5/R6",
+      "resolution": "NOT_CLOSED"
+    },
+    {
+      "id": "D57-08",
+      "status": "OPEN",
+      "title": "Migració i publicació operativa M2/POT",
+      "workstream": "R8/F8",
+      "resolution": "NOT_CLOSED"
+    }
+  ],
+  "adr": {
+    "id": "ADR-CCS-02-R0",
+    "status": "PROPOSED_IMPLEMENTATION_BOUNDARY",
+    "decision": "Immutable A, versioned B operational contract and C independent; new adapters use shared mathematical helpers without forging A statuses; migrate only by explicit approval; no v1 mutations.",
+    "alternativesRejected": [
+      "Lower all existing thresholds globally (breaks baseline, invalidates controls)",
+      "Use expert guesses as REAL evidence (false provenance)",
+      "Replace formula with direct global OVR/POT guess (loses vector trace)",
+      "Generate B and treat it as Golden reference (circular)"
+    ],
+    "constraints": [
+      "No source path changes without versioned review",
+      "No default numeric value for missing fact",
+      "No direct or indirect approved field overwrite",
+      "No canonical or holdout exposure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "R0-F01",
+      "severity": "HIGH",
+      "finding": "Strict F4 point requires LOWER+UPPER+POINT qualified with 2 groups/episodes for each anchor; expert proposal cannot populate selected when cp abstains. 34 direct capacities +3 M1 components =37 construct ratings; minimal 222 coded comparison records for all points, reusing sources/episodes across distinct constructs only with explicit dependence; not 222 distinct sources."
+    },
+    {
+      "id": "R0-F02",
+      "severity": "HIGH",
+      "finding": "Strict F3 requires all nuclear conditions and every rival resolved. Minimum 32–34 qualifying records for candidate 2–3 nuclear conditions plus 14 rivals with at least one contradicted condition each (2 per condition; assuming no conflicts). More may be needed. No strict position handoff in E01."
+    },
+    {
+      "id": "R0-F03",
+      "severity": "HIGH",
+      "finding": "Medium role=2 produces lower role=1 ->20; sole core 75% ->15. E01 Beckham lower 15 while unknown rivals retain upper up to100. Lowering only threshold65 will not cure margin8."
+    },
+    {
+      "id": "R0-F04",
+      "severity": "HIGH",
+      "finding": "F5 qualityIndex only point if weighted coverage=10000 BP and F2 accepted; F4 experts are not selected if cp abstains. B needs separate vector contract; no fake A status."
+    },
+    {
+      "id": "R0-F05",
+      "severity": "HIGH",
+      "finding": "CCS asOf currently serves research cutoff and POT reference date; E01 2026-11-29 is research date, not historical season reference. Separate stage reference/researchAsOf/cutoff and validate observation windows; no use of post-stage career as current OVR."
+    },
+    {
+      "id": "R0-F06",
+      "severity": "MEDIUM",
+      "finding": "Existing A code checks dates and declared scope but not independent semantic verification of season, source, opportunity, eligibility; B bridge needs explicit review and trust boundary."
+    },
+    {
+      "id": "R0-F07",
+      "severity": "MEDIUM",
+      "finding": "F3 is a gate for dossier completion, not mathematical OVR input; order actual A F1→F2→F4→F3→OVR→POT. B may propose arquetip earlier but must preserve separate constructs."
+    },
+    {
+      "id": "R0-F08",
+      "severity": "MEDIUM",
+      "finding": "Node v22.16.0 present in local container but github.com DNS unavailable; connector code cannot be mounted directly. V8 replay actual modules; full Node suite and byte-hash verification deferred. Native runner supplied but not executed."
+    }
+  ],
+  "limits": [
+    "Audit covers semantic integrity, sufficiency and publication gates in scoped F1–F5 runtime/contracts and F6 boundary; not line-by-line proof of every historical helper/test or source claim.",
+    "42 Git blob IDs verified against tree; 24 consumed pins verified and actual V8 execution; no local byte hashes or native Node suite.",
+    "Prior 310/310 and 3365/3365 results remain historical, not rerun here.",
+    "No new player source research, labels, thresholds, active code, catalog changes or empirical accuracy claim.",
+    "R1–R8 destination filenames are proposed; review R0 before activating."
+  ],
+  "review": [
+    {
+      "id": "A-R0-01",
+      "title": "Baseline congelada, reexecució i límits Node",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R0-02",
+      "title": "Inventari de gates i separació d'integritat/suficiència/publicació",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R0-03",
+      "title": "ADR, mapa de migració i deutes preservats",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R0-04",
+      "title": "Tancament R0 amb limitacions i autorització R1",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ]
+}
