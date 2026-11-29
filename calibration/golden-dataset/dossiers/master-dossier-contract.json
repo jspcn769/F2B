@@ -1,6 +1,6 @@
 {
-  "version": "1.0-RC1",
-  "status": "REVIEW_REQUIRED",
+  "version": "1.0",
+  "status": "APPROVED",
   "scope": "F6.3 documentary template; not F6.4 label rubric",
   "requiredSections": [
     "identity",
@@ -14,17 +14,21 @@
   ],
   "rules": {
     "source": "sourceId, productionGroup, retrieval, locator, publication/document date, access date; same provider/episode not independent by duplication",
-    "physical": "Separate profile, season roster, dated document, actual dated measurement; preserve alternatives. Never invent conversion input or force stage measurement as sole gate unless ratified; propose field-specific adequacy review.",
+    "physical": "Adult height from reliable documented profile and weight from reliable season roster may be admissible with explicit uncertainty. Document date is not measurement date. General undated weight is provisional; preserve conflicts and ranges. No invented measurements or forced canonical assignment. Evaluate reliability by source/field.",
     "temporal": "Calendar/competition scoped stats, first/last stage evidence where available, no future career leakage; prospective requires cutoff",
     "observation": "One primaryKey per observation; shared episodeId for same match; no repeated action counted as new independent sample; exclude mixed-window stats from stage values",
     "translation": "Five contract fields, null if absent. Descriptive only until representative opportunity, positive core, and field-specific CCS gates. No mapping football role directly to F2B position.",
-    "admissibility": "Documentary evidence may support a mechanism but is not a label. Field readiness separate: identity, stage, physical, opportunity, role, position, archetype, attributes, OVR, POT. Unknown null. Do not equate missing to zero; distinguish date of publication from measurement date.",
+    "admissibility": "Documentary evidence may support a mechanism but is not a label. Field readiness separate: identity, stage, physical, opportunity, role, position, archetype, attributes, OVR, POT. Unknown null. Do not equate missing to zero; distinguish date of publication from measurement date. Missing stage-dated clinical measurement alone is not a universal blocker. Do not waive identity, eligibility, representative evidence, cutoff or rating contract.",
     "authority": "No promotion of canonical identity, labels, ratings or overrides; no holdout, no post-stage POT."
   },
-  "proposedReview": [
-    "Accept template and field readiness approach",
-    "Decide whether corroborated roster or general adult height can qualify for physical gate; weight distinct",
-    "Define minimum representative episode protocol by field/era, do not impose arbitrary same count",
-    "Resolve canonical linking and time budget before scaling"
-  ]
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      "DEC-161",
+      "DEC-162",
+      "DEC-163"
+    ],
+    "priorContractSHA": "71f4aab23d04362153fba132dd501780122c5f72",
+    "scope": "Documentary method, not empirical certification or label authority; F6.4 not authorized."
+  }
 }
