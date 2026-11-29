@@ -253,3 +253,11 @@ Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3
 
 ## R6 · Integració E02 — REVIEW_REQUIRED
 [Informe](F63_REFORM_INTEGRATION_R6.md) · [Cinc fitxes](F63_E02_PLAYER_PROFILES.md) · [Resultats](phase-06-3-r6-results.json) · [Orquestrador](prototype/ccs-operational-e02.mjs). 4/4 elegibles completes provisionals, 1 condicional; 175 punts; 50/50 controls V8, 25/25 comparacions exactes R2–R5, 5/5 contrastos E01 congelat, 31/31 pins. Node pendent. Cap validació empírica, 24 deutes preservats. A-R6-01–04 pendents, R7 NOT_STARTED, F6.4 i holdout intactes.
+
+## R6 — aprovació explícita 2026-11-29
+- DEC-192 — A-R6-01 Orquestrador integral, traçabilitat i protecció d'autoritat: APPROVED.
+- DEC-193 — A-R6-02 Cinc fitxes E02, quatre completes i Mølby condicional: APPROVED.
+- DEC-194 — A-R6-03 Contrast A/B, diagnòstics esportius i deutes abans d'escalar: APPROVED.
+- DEC-195 — A-R6-04 Proves, limitacions i autorització condicionada R7: APPROVED.
+Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compartits), baseline 552c2eed1e5404fdf5e0f7f37dad93c081d82fbe preservada. R6 CLOSED_WITH_TRACKED_DEBT; R7 autoritzada amb anàlisi de debilitats E02. 4 completes, 1 condicional; 24 deutes preservats; Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
+ [Revisió aprovada](phase-06-3-r6-results.json).
