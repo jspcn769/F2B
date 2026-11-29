@@ -1,0 +1,67 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R2",
+  "status": "REVIEW_REQUIRED",
+  "input": {
+    "required": [
+      "caseId",
+      "partition",
+      "identity",
+      "temporal",
+      "eligibility",
+      "physical",
+      "sources",
+      "observations",
+      "annotations",
+      "researchLog"
+    ],
+    "sourceFields": [
+      "id",
+      "sourceId",
+      "dossierId",
+      "url",
+      "productionGroup",
+      "locator",
+      "retrieval",
+      "publicationDate",
+      "retrievedAt",
+      "verification"
+    ],
+    "observationFields": [
+      "id",
+      "sourceId",
+      "lane",
+      "window",
+      "groupId",
+      "episodeId",
+      "fact",
+      "limitation"
+    ],
+    "annotationFields": [
+      "observationId",
+      "primaryIndicator",
+      "contextIndicators",
+      "selector",
+      "attributeLinks",
+      "supportTier",
+      "rationale",
+      "polarity",
+      "opportunity"
+    ],
+    "rule": "Only approved development case IDs or synthetic fixtures; stage/source scope linked. Raw observations retained separately from annotations. Attribute link = {id,rationale}, candidate not score."
+  },
+  "output": {
+    "indicatorVector": "40 rows, role/capacity/execution/preference null until reviewed; mechanism signals and grouped sources",
+    "attributeVector": "35 rows, value/lower/upper null; explicit field signal and trace; candidate relations not auto promoted",
+    "routeDiagnostic": "15 routes, primary/context hits only, no recommendation",
+    "m2": "Deferred",
+    "publication": false
+  },
+  "constraints": [
+    "Stage window can be declared competition calendar convention; never assert exact membership. Retrospective unknown publication allowed.",
+    "Context-only or mixed-window records cannot become selector/attribute evidence.",
+    "No E0/E3 annotation in R2; E0 downstream estimates, E3 trusted A later.",
+    "Distinct actual match dates grouped by case and day; no independence inferred from count.",
+    "No field rating inferred from annotation or missing value."
+  ]
+}
