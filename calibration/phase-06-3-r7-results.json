@@ -1,0 +1,99 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R7",
+  "status": "IN_PROGRESS",
+  "authority": [
+    "DEC-192",
+    "DEC-193",
+    "DEC-194",
+    "DEC-195"
+  ],
+  "publication": false,
+  "sourcePins": {
+    "calibration/golden-dataset/experiments/f63-e02-outputs.json": "423858e1be2dee8d739e461982b3aef3851d83ef",
+    "calibration/golden-dataset/experiments/f63-r7-expansion-outputs.json": "42c07b6a189088ceebe98bdcd2149dae8d0c1098",
+    "calibration/golden-dataset/experiments/f63-r7-expansion2-outputs.json": "c9047f4df81a4d68ff7178ba7a363c72bb6566c9",
+    "calibration/golden-dataset/experiments/f63-r7-expansion-inputs.json": "be10392a7c916ae33aa75f3f7886499f9c1b5aa1",
+    "calibration/golden-dataset/experiments/f63-r7-expansion2-inputs.json": "98ca7a17b7da72b11777d3d51bbc4ecbe98404bc",
+    "calibration/phase-06-3-r6-results.json": "aeb4bb64a1a7f3ceb6f7c308accf30d86bf218a9",
+    "calibration/golden-dataset/experiments/f63-r7-results.json": "7bc1af2be006fceaffc1d213a6897eab02467b7b",
+    "calibration/golden-dataset/experiments/f63-r7-incidents.json": "f5c0e7ac1b8bf5bd0b22c030b802f887481c38c0"
+  },
+  "metrics": {
+    "roster": 24,
+    "executed": 14,
+    "complete": 13,
+    "newComplete": 9,
+    "conditional": 1,
+    "pending": 10,
+    "eligibleResolved": 13,
+    "eligibleCompleteRate": 1,
+    "wholeLotRate": 0.5416666666666666,
+    "targetComplete": 23,
+    "targetMet": false,
+    "attributePoints": 490,
+    "tiers": {
+      "E0": 388,
+      "E1": 102,
+      "E2": 0,
+      "E3": 0
+    },
+    "meanE0BP": 7595.923076923077,
+    "meanNewE0BP": 8411.222222222223,
+    "majorityE0": 12,
+    "newChecksPassed": 45,
+    "newChecksTotal": 45,
+    "canonicalWrites": 0,
+    "integrityViolations": 0,
+    "newSourceRecords": 33,
+    "newSourceRecordsReported": 29,
+    "byDecade": {
+      "1970": {
+        "total": 6,
+        "complete": 0,
+        "conditional": 0,
+        "pending": 6
+      },
+      "1980": {
+        "total": 2,
+        "complete": 0,
+        "conditional": 1,
+        "pending": 1
+      },
+      "1990": {
+        "total": 7,
+        "complete": 5,
+        "conditional": 0,
+        "pending": 2
+      },
+      "2000": {
+        "total": 2,
+        "complete": 1,
+        "conditional": 0,
+        "pending": 1
+      },
+      "2010": {
+        "total": 4,
+        "complete": 4,
+        "conditional": 0,
+        "pending": 0
+      },
+      "2020": {
+        "total": 3,
+        "complete": 3,
+        "conditional": 0,
+        "pending": 0
+      }
+    },
+    "reviewerDisagreement": null,
+    "elapsedResearchSeconds": null,
+    "costByEra": null,
+    "strictComparisonNew": "NOT_RUN",
+    "node": "NOT_EXECUTED"
+  },
+  "report": "calibration/F63_REFORM_PILOT_R7.md",
+  "results": "calibration/golden-dataset/experiments/f63-r7-results.json",
+  "incidents": "calibration/golden-dataset/experiments/f63-r7-incidents.json",
+  "closure": "NOT_READY",
+  "next": "R7 remains open; complete ten pending dossiers, revisit Mølby and diagnose E0 before closure; R8 not started."
+}
