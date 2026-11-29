@@ -363,3 +363,9 @@ Pla 1.0 aprovat; 180 jugadors/220 expedients objectiu orientatiu, particions per
 - DEC-159 — A62-03 Casos límit, lot pilot, reserves i protocol de fonts: APPROVED.
 - DEC-160 — A62-04 Traçabilitat, deutes i autorització F6.3: APPROVED.
 Observacions: cap. 11 lliurables RC1 verificats i preservats; 23/23 controls estàtics registrats (no reexecució). F6.2 CLOSED_WITH_TRACKED_DEBT; F6.3 READY, exclusivament primer lot de 24 expedients de desenvolupament. Holdout en quarantena; 24 deutes preservats; cap publicació.
+
+## CCS · Fase 6.3-L01C — aprovació explícita 2026-11-29
+- DEC-161 — A63C-01 Arquitectura mestra i suficiència per camp: APPROVED.
+- DEC-162 — A63C-02 Acceptació de dades físiques documentades amb incertesa explícita: APPROVED.
+- DEC-163 — A63C-03 Cobertura, limitacions i protocol d'ampliació: APPROVED.
+Observacions: sol·licita la conversió total dels cinc jugadors i pregunta si el sistema està preparat. Autoritza aplicar el model als 19 restants, sense iniciar F6.4. Cap ratificació individual, canvi de motor o publicació; 24 deutes preservats.
