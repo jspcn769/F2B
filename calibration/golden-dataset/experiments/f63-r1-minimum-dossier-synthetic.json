@@ -1,0 +1,114 @@
+{
+  "mode": "OPERATIONAL_PROPOSAL",
+  "partition": "SYNTHETIC_TEST",
+  "identity": {
+    "name": "Synthetic R1 fixture",
+    "season": "1985/86",
+    "teamStage": "Synthetic club",
+    "playerId": null,
+    "membershipId": null,
+    "caseId": "R1-SYN-01"
+  },
+  "eligibility": "ELIGIBLE",
+  "eligibilityRationale": "Stipulated midfielder, synthetic only",
+  "conditional": false,
+  "temporal": {
+    "stageStart": "1985-07-01",
+    "stageEnd": "1986-06-30",
+    "stageReferenceDate": "1986-06-30",
+    "researchAsOf": "2026-11-29",
+    "knowledgeCutoff": "2026-11-29",
+    "mode": "RETROSPECTIVE_RECONSTRUCTION",
+    "stageWindowBasis": "Synthetic season convention",
+    "referenceBasis": "Synthetic end-of-season reference"
+  },
+  "evidence": [
+    {
+      "id": "S1",
+      "sourceId": "SYNTHETIC-REPORT",
+      "productionGroup": "SYN",
+      "locator": "fixture section 1",
+      "retrieval": "SYNTHETIC_FIXTURE",
+      "retrievedAt": "2026-11-29",
+      "kind": "SYNTHETIC",
+      "lane": "CURRENT_STAGE",
+      "observation": "Stipulated season distribution mechanism",
+      "limitation": "No real source; not actual event or player",
+      "observationWindow": {
+        "start": "1985-07-01",
+        "end": "1986-06-30",
+        "precision": "SEASON",
+        "basis": "Stipulated season window"
+      },
+      "publicationWindow": null,
+      "episodeId": null,
+      "groupId": null
+    }
+  ],
+  "estimates": [
+    {
+      "fieldId": "C1",
+      "fieldClass": "DEFINING",
+      "value": 82,
+      "lower": 74,
+      "upper": 90,
+      "supportTier": "E2",
+      "confidence": "MEDIUM",
+      "rationale": "Synthetic documented context, not a real rating",
+      "evidenceIds": [
+        "S1"
+      ],
+      "inferenceType": "DOCUMENTED_CONTEXT",
+      "sourceScope": "SYNTHETIC",
+      "temporalScope": "CURRENT_STAGE",
+      "dependencies": [
+        "S1"
+      ],
+      "methodVersion": "R1-RC1",
+      "status": "PROVISIONAL_ESTIMATE",
+      "adjudicator": "Synthetic evaluator"
+    },
+    {
+      "fieldId": "C5",
+      "fieldClass": "COMPLEMENTARY",
+      "value": 77,
+      "lower": 66,
+      "upper": 86,
+      "supportTier": "E1",
+      "confidence": "LOW",
+      "rationale": "Stipulated transfer inference with alternative interpretation",
+      "evidenceIds": [
+        "S1"
+      ],
+      "inferenceType": "FUNCTIONAL_INFERENCE",
+      "sourceScope": "SYNTHETIC",
+      "temporalScope": "CURRENT_STAGE",
+      "dependencies": [
+        "S1"
+      ],
+      "methodVersion": "R1-RC1",
+      "status": "PROVISIONAL_ESTIMATE",
+      "adjudicator": "Synthetic evaluator"
+    },
+    {
+      "fieldId": "R1",
+      "fieldClass": "RESIDUAL",
+      "value": 43,
+      "lower": 25,
+      "upper": 65,
+      "supportTier": "E0",
+      "confidence": "LOW",
+      "rationale": "Synthetic profile-dependent assumption; no claim of observed capacity",
+      "evidenceIds": [],
+      "inferenceType": "MODEL_ASSUMPTION",
+      "sourceScope": "SYNTHETIC",
+      "temporalScope": "CURRENT_STAGE",
+      "dependencies": [
+        "Synthetic role context"
+      ],
+      "methodVersion": "R1-RC1",
+      "status": "PROVISIONAL_ESTIMATE",
+      "adjudicator": "Synthetic evaluator"
+    }
+  ]
+}
