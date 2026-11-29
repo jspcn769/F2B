@@ -1,0 +1,606 @@
+{
+  "phase": "R2",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-172",
+    "DEC-173",
+    "DEC-174",
+    "DEC-175"
+  ],
+  "sourcePins": {
+    "calibration/functional-matrix.json": "913d8d6345e88ea82bd0d0832ed7d6f34d532571",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/phase-04-2-attributes.json": "46d173a5000b8a3d0e1a1857e04070e6c6d8eec4",
+    "calibration/phase-04-3-attributes.json": "c91ff6de06e2c4783b224fac043099d826bf3efb",
+    "calibration/phase-04-4-attributes.json": "658b9d27f3d64ecba281a58d6f4f7dbba2238652",
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/temporal-contract-v2.json": "3f7505b59c693fa16399463ce203542c525af7c6",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117",
+    "calibration/prototype/r1-policy-validator.mjs": "303c065c4e74c7bcd7a85d205bccaab1f8731ffe",
+    "calibration/phase-06-3-r1-results.json": "df339507f93042f11876fd312f7a7d96645489dd",
+    "calibration/golden-dataset/dossiers/f63-l01d-pilot-master.jsonl": "d290eab96cc347f6452359206e658caa9a3a7eed",
+    "calibration/golden-dataset/sources/f63-l01c.jsonl": "4ef5ff29dfd2bd71a76c22b6a154d049008b990b",
+    "calibration/golden-dataset/sources/f63-e01-sources.json": "ae70947f32dd148971d650d9a3d4d6220dc3b20a",
+    "calibration/golden-dataset/experiments/f63-e01-inputs.json": "3515e4e9830bcbca66389391f08ff686179eada1",
+    "calibration/golden-dataset/manifests/reserves-and-pilot.json": "423a0f5c832db2f2d8604e994cfd0e05e953d7ef"
+  },
+  "deliverablePins": {
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/evidence-bridge-schema-v2.json": "6b373df3b9186d31019ef84fd8798cf063be2693",
+    "calibration/prototype/evidence-bridge.mjs": "d7aa1904a628209f89df1dd6464aa8f83d10710f",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/phase-06-3-r2-test-cases.json": "af5e60e77629ad2284a3994f420a311b9639bdfb",
+    "calibration/prototype/test-r2-evidence-bridge.mjs": "4785deb8eb472643654709bf856b5b780fc13e17",
+    "calibration/prototype/evidence-research-planner.mjs": "dea5c3de66f04959dffe54b09642d100e1543c1d",
+    "calibration/golden-dataset/experiments/f63-r2-research-plans.json": "aaf07fb716e4d6bbf4a1ff2eeccec3a63a95c5b4"
+  },
+  "summary": {
+    "cases": 5,
+    "observations": 30,
+    "annotations": 18,
+    "indicatorSignals": 24,
+    "primaryIndicatorSignals": 14,
+    "attributeSignals": 19,
+    "episodeGroups": 10,
+    "aggregateAnnotations": 2,
+    "reopenedUniqueSources": 6,
+    "sourceRecords": 23,
+    "testCases": 31,
+    "testPassed": 31,
+    "invariantCases": 10,
+    "invariantPassed": 10,
+    "indicators": 40,
+    "attributes": 35,
+    "conditionalLinks": 118,
+    "supplementalMechanisms": 5,
+    "routes": 15,
+    "ready": 4,
+    "conditional": 1,
+    "plannerChecks": 10,
+    "plannerPassed": 10,
+    "plannedQueries": 9,
+    "staticControls": 16,
+    "staticPassed": 16,
+    "originalPins": 42,
+    "r1Pins": 8,
+    "debtsPreserved": 24,
+    "numericConversions": 0,
+    "holdoutCleared": 0
+  },
+  "individual": [
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "status": "CONDITIONAL_BRIDGE_READY",
+      "counts": {
+        "observations": 7,
+        "annotations": 3,
+        "indicatorSignals": 3,
+        "primaryIndicators": 2,
+        "attributeSignals": 3,
+        "datedEpisodeGroups": 3,
+        "aggregateAnnotations": 0
+      },
+      "primary": [
+        "I04",
+        "I06"
+      ],
+      "attributeSignals": [
+        "S3",
+        "S4",
+        "C2"
+      ],
+      "routeSignals": [],
+      "nextResearch": [
+        "Recuperar alineacions i responsabilitat principal",
+        "Informes d'organització a la temporada, no perfil general"
+      ]
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "status": "BRIDGE_READY",
+      "counts": {
+        "observations": 7,
+        "annotations": 5,
+        "indicatorSignals": 3,
+        "primaryIndicators": 3,
+        "attributeSignals": 4,
+        "datedEpisodeGroups": 2,
+        "aggregateAnnotations": 0
+      },
+      "primary": [
+        "I04",
+        "I10",
+        "I13"
+      ],
+      "attributeSignals": [
+        "S3",
+        "S4",
+        "C1",
+        "C5"
+      ],
+      "routeSignals": [
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [
+            "I10@EXEC"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [
+            "I10@EXEC"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [
+            "I13@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [
+            "I13@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "nextResearch": [
+        "Mostra de rol defensiu i pilota aturada",
+        "Distingir creació lateral i control primari"
+      ]
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "status": "BRIDGE_READY",
+      "counts": {
+        "observations": 5,
+        "annotations": 4,
+        "indicatorSignals": 5,
+        "primaryIndicators": 3,
+        "attributeSignals": 4,
+        "datedEpisodeGroups": 3,
+        "aggregateAnnotations": 0
+      },
+      "primary": [
+        "I20",
+        "I28",
+        "I30"
+      ],
+      "attributeSignals": [
+        "S4",
+        "D5",
+        "D6",
+        "A6"
+      ],
+      "routeSignals": [
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [
+            "I28@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [
+            "I20@SUPPORT"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [
+            "I20@SUPPORT"
+          ],
+          "supportHits": [
+            "I30@SUPPORT"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "nextResearch": [
+        "Mecanismes de creació amb pilota",
+        "Mostra de rol defensiu en partits ordinaris"
+      ]
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "status": "BRIDGE_READY",
+      "counts": {
+        "observations": 4,
+        "annotations": 3,
+        "indicatorSignals": 5,
+        "primaryIndicators": 3,
+        "attributeSignals": 5,
+        "datedEpisodeGroups": 1,
+        "aggregateAnnotations": 2
+      },
+      "primary": [
+        "I10",
+        "I13",
+        "I18"
+      ],
+      "attributeSignals": [
+        "S1",
+        "S4",
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "routeSignals": [
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [
+            "I10@EXEC"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [
+            "I10@EXEC"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "nextResearch": [
+        "Mostra de duel i creació pròpia",
+        "Contacte interior i defensa sense pilota"
+      ]
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "status": "BRIDGE_READY",
+      "counts": {
+        "observations": 7,
+        "annotations": 3,
+        "indicatorSignals": 8,
+        "primaryIndicators": 3,
+        "attributeSignals": 3,
+        "datedEpisodeGroups": 1,
+        "aggregateAnnotations": 0
+      },
+      "primary": [
+        "I21",
+        "I22",
+        "I23"
+      ],
+      "attributeSignals": [
+        "S1",
+        "F4",
+        "C1"
+      ],
+      "routeSignals": [
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [
+            "I21@CENTRAL_REF",
+            "I22@CENTRAL_REF"
+          ],
+          "supportHits": [
+            "I23@CENTRAL_REF"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [
+            "I23@CENTRAL_REF",
+            "I21@CENTRAL_REF"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "nextResearch": [
+        "Contrastar mecanismes en altres partits",
+        "No equiparar joc aeri i rebot; recuperar defensa i duels"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "v1_pins",
+      "pass": true
+    },
+    {
+      "id": "r1_contracts_preserved",
+      "pass": true
+    },
+    {
+      "id": "r2_source_pins",
+      "pass": true
+    },
+    {
+      "id": "r2_deliverables",
+      "pass": true
+    },
+    {
+      "id": "r1_closed",
+      "pass": true
+    },
+    {
+      "id": "r2_in_progress",
+      "pass": true
+    },
+    {
+      "id": "holdout_quarantined",
+      "pass": true
+    },
+    {
+      "id": "f64_not_started",
+      "pass": true
+    },
+    {
+      "id": "24_debts",
+      "pass": true
+    },
+    {
+      "id": "authorized_pilot",
+      "pass": true
+    },
+    {
+      "id": "five_exact_replay",
+      "pass": true
+    },
+    {
+      "id": "31_tests_replay",
+      "pass": true
+    },
+    {
+      "id": "five_plans_replay",
+      "pass": true
+    },
+    {
+      "id": "prior_invariants",
+      "pass": true
+    },
+    {
+      "id": "planner_checks",
+      "pass": true
+    },
+    {
+      "id": "no_numeric_or_publication",
+      "pass": true
+    }
+  ],
+  "replay": [
+    {
+      "caseId": "GD-G116-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G123-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G135-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G132-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G134-01",
+      "pass": true
+    }
+  ],
+  "replayTests": [
+    {
+      "id": "valid_single_source",
+      "pass": true
+    },
+    {
+      "id": "holdout_declared",
+      "pass": true
+    },
+    {
+      "id": "unknown_case",
+      "pass": true
+    },
+    {
+      "id": "identity_scope",
+      "pass": true
+    },
+    {
+      "id": "excluded",
+      "pass": true
+    },
+    {
+      "id": "caller_authority",
+      "pass": true
+    },
+    {
+      "id": "legacy",
+      "pass": true
+    },
+    {
+      "id": "rating_injection",
+      "pass": true
+    },
+    {
+      "id": "unknown_indicator",
+      "pass": true
+    },
+    {
+      "id": "unknown_attr",
+      "pass": true
+    },
+    {
+      "id": "unmapped_attr",
+      "pass": true
+    },
+    {
+      "id": "wrong_selector",
+      "pass": true
+    },
+    {
+      "id": "duplicate_annotation",
+      "pass": true
+    },
+    {
+      "id": "duplicate_source",
+      "pass": true
+    },
+    {
+      "id": "other_player_source",
+      "pass": true
+    },
+    {
+      "id": "duplicate_observation",
+      "pass": true
+    },
+    {
+      "id": "unlinked_observation",
+      "pass": true
+    },
+    {
+      "id": "context_only",
+      "pass": true
+    },
+    {
+      "id": "future_stage",
+      "pass": true
+    },
+    {
+      "id": "fake_episode",
+      "pass": true
+    },
+    {
+      "id": "negative_no_opportunity",
+      "pass": true
+    },
+    {
+      "id": "e0_as_evidence",
+      "pass": true
+    },
+    {
+      "id": "e3_self_certified",
+      "pass": true
+    },
+    {
+      "id": "physical_fake_source",
+      "pass": true
+    },
+    {
+      "id": "fake_aggregate_episode",
+      "pass": true
+    },
+    {
+      "id": "season_window_admitted",
+      "pass": true
+    },
+    {
+      "id": "conditional_mixed_role",
+      "pass": true
+    },
+    {
+      "id": "authorized_case_wrong_club",
+      "pass": true
+    },
+    {
+      "id": "authorized_case_wrong_season",
+      "pass": true
+    },
+    {
+      "id": "future_physical_source_publication",
+      "pass": true
+    },
+    {
+      "id": "future_physical_source_retrieval",
+      "pass": true
+    }
+  ],
+  "replayPlans": [
+    {
+      "caseId": "GD-G116-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G123-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G135-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G132-01",
+      "pass": true
+    },
+    {
+      "caseId": "GD-G134-01",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Manual semantic coding with deterministic structural adapter; no automatic NLP extraction, source authentication or LLM generation pipeline. Mapping links guide review, not ratings.",
+    "Six previously recorded source URLs reopened; remaining sources inherited and flagged, no claim of independent production or complete representative samples. No new unique source acquisition.",
+    "Research/coding elapsed time unknown; no cost-reduction claim. Nine proposed search queries not executed. Budget 12 queries/8 opens/15 active minutes and packet allocations candidate; planner enforces global thresholds, not per-packet quotas; one extension suggested for review, not executed automatically.",
+    "Competition season boundaries declared conventions, not exact membership; 2019/20 end extended to August. Mølby mixed eligibility remains unresolved. Current adapter is development caseId-only with externally supplied authorized identity list; no production authorization or source authenticity.",
+    "19 of 175 player-attribute slots have specific signals, not ratings; 24 of 200 player-indicator slots have signals, including contextual links. All role/capacity/execution and attribute points null pending R3/R4. No automatic transfer from map.",
+    "31 structural cases, 10 invariants, 10 planner checks, 16 static controls. Replay of same cases not independent. V8 with imports/exports adapted; Node runner supplied, not executed. Planner controls executed in V8, native runner covers bridge only.",
+    "No F6.4, no labels/predictions, no holdout, no active v1 changes, no canonical writes."
+  ],
+  "review": [
+    {
+      "id": "A-R2-01",
+      "title": "Catàleg de 40 indicadors, 35 capacitats i relacions condicionals",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R2-02",
+      "title": "Contracte, adaptador i recerca adaptativa",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R2-03",
+      "title": "Cinc vectors experimentals, traçabilitat i limitacions",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R2-04",
+      "title": "Proves, tancament R2 i autorització R3",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "next": "R3 after explicit ratification; provisional position and archetype proposals using actual stage synthesis plus physical gate. R4 handles estimated attribute values and M1 components."
+}
