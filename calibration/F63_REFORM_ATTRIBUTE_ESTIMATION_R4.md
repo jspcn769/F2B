@@ -32,3 +32,6 @@
 - A-R4-02 — Motor operatiu, intervals, coherència i M1 derivat: PENDING_USER_APPROVAL
 - A-R4-03 — Cinc vectors complets provisionals, distribució E0/E1 i cas condicional: PENDING_USER_APPROVAL
 - A-R4-04 — Proves, limitacions i autorització R5: PENDING_USER_APPROVAL
+
+## Ratificació 2026-11-29
+A-R4-01–04 APPROVED (DEC-184–187), observacions cap. R4 CLOSED_WITH_TRACKED_DEBT; R5 READY. 16 pins verificats; no reexecució ni ratificació individual. Baseline de resultats: `c316bb2e8f0d36cd3c5910a38abc61110b02de07`.
