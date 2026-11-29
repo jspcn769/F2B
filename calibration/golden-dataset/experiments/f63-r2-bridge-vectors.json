@@ -1,0 +1,5336 @@
+{
+  "outputs": [
+    {
+      "status": "CONDITIONAL_BRIDGE_READY",
+      "identity": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G116-01"
+      },
+      "eligibility": "REVIEW_REQUIRED",
+      "physical": {
+        "height": {
+          "value": 185,
+          "lower": 185,
+          "upper": 188,
+          "basis": "REPORTED",
+          "unit": "cm",
+          "sourceIds": [
+            "F63-L01C-116-S4",
+            "F63-L01C-116-S5"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        },
+        "weight": {
+          "value": 92.06,
+          "lower": 92.06,
+          "upper": 92.06,
+          "basis": "REPORTED",
+          "unit": "kg",
+          "sourceIds": [
+            "F63-L01C-116-S4"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        }
+      },
+      "indicatorVector": [
+        {
+          "id": "I01",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I02",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I03",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I04",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-C-E1",
+              "sourceId": "F63-L01C-116-S1",
+              "episodeId": "GD-G116-01:1986-05-10",
+              "groupId": "GD-G116-01:1986-05-10",
+              "productionGroup": "Liverpool FC",
+              "scope": {
+                "start": "1986-05-10",
+                "end": "1986-05-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E1",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Contribució a creació, sense reconstruir passada o decisió; mecanisme encara parcial.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Relat retrospectiu; no seqüències completes ni oportunitats fallides."
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I06",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-R2-1",
+              "sourceId": "E01-116-S01",
+              "episodeId": "GD-G116-01:1985-11-26",
+              "groupId": "GD-G116-01:1985-11-26",
+              "productionGroup": "The Guardian / Gregg Bakowski",
+              "scope": {
+                "start": "1985-11-26",
+                "end": "1985-11-26",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Ruptura situacional, no iniciació estructural.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Relat retrospectiu d'una acció excepcional; no velocitat, freqüència ni rang de tir acreditats."
+            }
+          ]
+        },
+        {
+          "id": "I07",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-R2-1",
+              "sourceId": "E01-116-S01",
+              "episodeId": "GD-G116-01:1985-11-26",
+              "groupId": "GD-G116-01:1985-11-26",
+              "productionGroup": "The Guardian / Gregg Bakowski",
+              "scope": {
+                "start": "1985-11-26",
+                "end": "1985-11-26",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Ruptura situacional, no iniciació estructural.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Relat retrospectiu d'una acció excepcional; no velocitat, freqüència ni rang de tir acreditats."
+            }
+          ]
+        },
+        {
+          "id": "I08",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I09",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I10",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I11",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I12",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I13",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I14",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I15",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I16",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I17",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I18",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I19",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I20",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I21",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I22",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I23",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I24",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I25",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I26",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I27",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I28",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I29",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I30",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I31",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I32",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I33",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I34",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I35",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I36",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I37",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I38",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I39",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I40",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "attributeVector": [
+        {
+          "id": "S1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-R2-1",
+              "sourceId": "E01-116-S01",
+              "episodeId": "GD-G116-01:1985-11-26",
+              "groupId": "GD-G116-01:1985-11-26",
+              "productionGroup": "The Guardian / Gregg Bakowski",
+              "scope": {
+                "start": "1985-11-26",
+                "end": "1985-11-26",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Ruptura situacional, no iniciació estructural.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Relat retrospectiu d'una acció excepcional; no velocitat, freqüència ni rang de tir acreditats.",
+              "fieldRationale": "Hipòtesi de control de trajectòria a distància, no encert F2B.",
+              "mechanismId": "K-LONG"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-C-E4",
+              "sourceId": "F63-L01C-116-S3",
+              "episodeId": "GD-G116-01:1986-03-05",
+              "groupId": "GD-G116-01:1986-03-05",
+              "productionGroup": "Jan Mølby (interview); LFChistory",
+              "scope": {
+                "start": "1986-03-05",
+                "end": "1986-03-05",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "NEUTRAL",
+              "opportunity": "LIMITED",
+              "rationale": "Fallada específica; no inferir incapacitat.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No estimar percentatge global amb aquest episodi.",
+              "fieldRationale": "Execució fallida de penal, només contrast contextual de precisió estàtica.",
+              "mechanismId": "K-STATIC"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G116-01-R2-1",
+              "sourceId": "E01-116-S01",
+              "episodeId": "GD-G116-01:1985-11-26",
+              "groupId": "GD-G116-01:1985-11-26",
+              "productionGroup": "The Guardian / Gregg Bakowski",
+              "scope": {
+                "start": "1985-11-26",
+                "end": "1985-11-26",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Ruptura situacional, no iniciació estructural.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Relat retrospectiu d'una acció excepcional; no velocitat, freqüència ni rang de tir acreditats.",
+              "fieldRationale": "Control durant progressió, no tècnica manual.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "M1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "routeDiagnostic": [
+        {
+          "id": "BA-ORG",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-DEF",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-RUP",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-DEF",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-ANO",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-DEF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "counts": {
+        "observations": 7,
+        "annotations": 3,
+        "indicatorSignals": 3,
+        "primaryIndicators": 2,
+        "attributeSignals": 3,
+        "datedEpisodeGroups": 3,
+        "aggregateAnnotations": 0
+      },
+      "m2": null,
+      "position": null,
+      "archetype": null,
+      "ovr": null,
+      "pot": null,
+      "publication": false,
+      "errors": []
+    },
+    {
+      "status": "BRIDGE_READY",
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01"
+      },
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "height": {
+          "value": 183,
+          "lower": 183,
+          "upper": 183,
+          "basis": "REPORTED",
+          "unit": "cm",
+          "sourceIds": [
+            "F63-L01C-123-S1",
+            "F63-L01C-123-S2"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        },
+        "weight": {
+          "value": 73.94,
+          "lower": 73.94,
+          "upper": 73.94,
+          "basis": "REPORTED",
+          "unit": "kg",
+          "sourceIds": [
+            "F63-L01C-123-S2"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        }
+      },
+      "indicatorVector": [
+        {
+          "id": "I01",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I02",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I03",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I04",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-C-E1",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Creació lateral amb destinació observable.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Receptor i defensa influeixen en resultat; un únic partit."
+            },
+            {
+              "observationId": "GD-G123-01-C-E3",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Distribució de banda, no direcció global.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No hi ha intents totals ni mostra fora d'aquest partit."
+            },
+            {
+              "observationId": "GD-G123-01-R2-1",
+              "sourceId": "E01-123-S01",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "groupId": "GD-G123-01:1999-04-14",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-04-14",
+                "end": "1999-04-14",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Segon partit, mateix editor; no independència de producció certificada.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "La rematada falla; un partit seleccionat, no mostra representativa."
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I06",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I07",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I08",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I09",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I10",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-R2-2",
+              "sourceId": "E01-123-S01",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "groupId": "GD-G123-01:1999-04-14",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-04-14",
+                "end": "1999-04-14",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Execució assistida puntual.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Una resolució no acredita precisió repetible ni equivalència de distància."
+            }
+          ]
+        },
+        {
+          "id": "I11",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I12",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I13",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-C-E1",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Creació lateral amb destinació observable.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Receptor i defensa influeixen en resultat; un únic partit."
+            },
+            {
+              "observationId": "GD-G123-01-C-E3",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Distribució de banda, no direcció global.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No hi ha intents totals ni mostra fora d'aquest partit."
+            },
+            {
+              "observationId": "GD-G123-01-R2-1",
+              "sourceId": "E01-123-S01",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "groupId": "GD-G123-01:1999-04-14",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-04-14",
+                "end": "1999-04-14",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Segon partit, mateix editor; no independència de producció certificada.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "La rematada falla; un partit seleccionat, no mostra representativa."
+            }
+          ]
+        },
+        {
+          "id": "I14",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I15",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I16",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I17",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I18",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I19",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I20",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I21",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I22",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I23",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I24",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I25",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I26",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I27",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I28",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I29",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I30",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I31",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I32",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I33",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I34",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I35",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I36",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I37",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I38",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I39",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I40",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "attributeVector": [
+        {
+          "id": "S1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-R2-2",
+              "sourceId": "E01-123-S01",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "groupId": "GD-G123-01:1999-04-14",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-04-14",
+                "end": "1999-04-14",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Execució assistida puntual.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Una resolució no acredita precisió repetible ni equivalència de distància.",
+              "fieldRationale": "Només hipòtesi de trajectòria a distància.",
+              "mechanismId": "K-LONG"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-C-E4",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "NEUTRAL",
+              "opportunity": "LIMITED",
+              "rationale": "Contrast d'una execució.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No acreditar defensa individual ni qualitat global de tir.",
+              "fieldRationale": "Fallada en pilota aturada; no percentatge global.",
+              "mechanismId": "K-STATIC"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-C-E1",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Creació lateral amb destinació observable.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Receptor i defensa influeixen en resultat; un únic partit.",
+              "fieldRationale": "Lliurament a receptor mòbil, amb resultat divergent.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G123-01-C-E3",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Distribució de banda, no direcció global.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No hi ha intents totals ni mostra fora d'aquest partit.",
+              "fieldRationale": "Canvi de joc i servei a receptor.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G123-01-R2-1",
+              "sourceId": "E01-123-S01",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "groupId": "GD-G123-01:1999-04-14",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-04-14",
+                "end": "1999-04-14",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Segon partit, mateix editor; no independència de producció certificada.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "La rematada falla; un partit seleccionat, no mostra representativa.",
+              "fieldRationale": "Servei ajustat a receptor, resultat no equival a qualitat de passada.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G123-01-C-E3",
+              "sourceId": "F63-L01C-123-S3",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "groupId": "GD-G123-01:1999-03-03",
+              "productionGroup": "The Guardian",
+              "scope": {
+                "start": "1999-03-03",
+                "end": "1999-03-03",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Distribució de banda, no direcció global.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "No hi ha intents totals ni mostra fora d'aquest partit.",
+              "fieldRationale": "Hipòtesi de lectura de finestres; alternatives desconegudes.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "M1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "routeDiagnostic": [
+        {
+          "id": "BA-ORG",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-DEF",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-RUP",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [
+            "I10@EXEC"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [
+            "I10@EXEC"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-DEF",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [
+            "I13@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [
+            "I13@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-ANO",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-DEF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "counts": {
+        "observations": 7,
+        "annotations": 5,
+        "indicatorSignals": 3,
+        "primaryIndicators": 3,
+        "attributeSignals": 4,
+        "datedEpisodeGroups": 2,
+        "aggregateAnnotations": 0
+      },
+      "m2": null,
+      "position": null,
+      "archetype": null,
+      "ovr": null,
+      "pot": null,
+      "publication": false,
+      "errors": []
+    },
+    {
+      "status": "BRIDGE_READY",
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01"
+      },
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "height": {
+          "value": 184,
+          "lower": 184,
+          "upper": 184,
+          "basis": "REPORTED",
+          "unit": "cm",
+          "sourceIds": [
+            "F63-L01C-135-S1"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        },
+        "weight": {
+          "value": 77,
+          "lower": 77,
+          "upper": 77,
+          "basis": "REPORTED",
+          "unit": "kg",
+          "sourceIds": [
+            "F63-L01C-135-S1"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        }
+      },
+      "indicatorVector": [
+        {
+          "id": "I01",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I02",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I03",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I04",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I05",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I06",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I07",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I08",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I09",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I10",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I11",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I12",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I13",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I14",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I15",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I16",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I17",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I18",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I19",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I20",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E2",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Suport compartit, mateixa finestra.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Un partit de resultat favorable; no generalitzar."
+            }
+          ]
+        },
+        {
+          "id": "I21",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I22",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I23",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I24",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I25",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I26",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E1",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Cobertura i recuperació dins una seqüència; no contenció individual automàtica.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Observador analitza estructura col·lectiva; no confondre recuperació amb robatori F2B."
+            }
+          ]
+        },
+        {
+          "id": "I27",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E3",
+              "sourceId": "F63-L01C-135-S4",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "groupId": "GD-G135-01:2024-05-22",
+              "productionGroup": "UEFA technical observer Wayne Allison",
+              "scope": {
+                "start": "2024-05-22",
+                "end": "2024-05-22",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Parell central en final; no atribuir efecte col·lectiu íntegre.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Segon partit, mateix organisme UEFA però observador diferent; no inferir qualitat universal."
+            }
+          ]
+        },
+        {
+          "id": "I28",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E1",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Cobertura i recuperació dins una seqüència; no contenció individual automàtica.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Observador analitza estructura col·lectiva; no confondre recuperació amb robatori F2B."
+            },
+            {
+              "observationId": "GD-G135-01-C-E2",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Suport compartit, mateixa finestra.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Un partit de resultat favorable; no generalitzar."
+            }
+          ]
+        },
+        {
+          "id": "I29",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I30",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E3",
+              "sourceId": "F63-L01C-135-S4",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "groupId": "GD-G135-01:2024-05-22",
+              "productionGroup": "UEFA technical observer Wayne Allison",
+              "scope": {
+                "start": "2024-05-22",
+                "end": "2024-05-22",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Parell central en final; no atribuir efecte col·lectiu íntegre.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Segon partit, mateix organisme UEFA però observador diferent; no inferir qualitat universal."
+            }
+          ]
+        },
+        {
+          "id": "I31",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I32",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I33",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I34",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I35",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I36",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I37",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I38",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I39",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I40",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "attributeVector": [
+        {
+          "id": "S1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E4",
+              "sourceId": "F63-L01C-135-S2",
+              "episodeId": "GD-G135-01:2024-02-11",
+              "groupId": "GD-G135-01:2024-02-11",
+              "productionGroup": "Atalanta (statistical upstream unknown)",
+              "scope": {
+                "start": "2024-02-11",
+                "end": "2024-02-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Indici de precisió estàtica, no freqüència.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "El club descriu que trenca una sequera de gols de falta des de desembre 2020; no prova freqüència elevada.",
+              "fieldRationale": "Execució reglada reeixida, amb sequera prèvia.",
+              "mechanismId": "K-STATIC"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E3",
+              "sourceId": "F63-L01C-135-S4",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "groupId": "GD-G135-01:2024-05-22",
+              "productionGroup": "UEFA technical observer Wayne Allison",
+              "scope": {
+                "start": "2024-05-22",
+                "end": "2024-05-22",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Parell central en final; no atribuir efecte col·lectiu íntegre.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Segon partit, mateix organisme UEFA però observador diferent; no inferir qualitat universal.",
+              "fieldRationale": "Negació d'opcions de passada.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "D6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E1",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Cobertura i recuperació dins una seqüència; no contenció individual automàtica.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Observador analitza estructura col·lectiva; no confondre recuperació amb robatori F2B.",
+              "fieldRationale": "Ajuda lateral després de pèrdua.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G135-01-C-E2",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Suport compartit, mateixa finestra.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Un partit de resultat favorable; no generalitzar.",
+              "fieldRationale": "Cobertura i responsabilitat sense pilota.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G135-01-C-E3",
+              "sourceId": "F63-L01C-135-S4",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "groupId": "GD-G135-01:2024-05-22",
+              "productionGroup": "UEFA technical observer Wayne Allison",
+              "scope": {
+                "start": "2024-05-22",
+                "end": "2024-05-22",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Parell central en final; no atribuir efecte col·lectiu íntegre.",
+              "verification": "INHERITED_NOT_REVERIFIED",
+              "limitation": "Segon partit, mateix organisme UEFA però observador diferent; no inferir qualitat universal.",
+              "fieldRationale": "Coordinació amb company.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "D7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G135-01-C-E1",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Cobertura i recuperació dins una seqüència; no contenció individual automàtica.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Observador analitza estructura col·lectiva; no confondre recuperació amb robatori F2B.",
+              "fieldRationale": "Esforç observable de retorn, no motivació.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G135-01-C-E2",
+              "sourceId": "F63-L01C-135-S3",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "groupId": "GD-G135-01:2024-04-11",
+              "productionGroup": "UEFA technical observer David James",
+              "scope": {
+                "start": "2024-04-11",
+                "end": "2024-04-11",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Suport compartit, mateixa finestra.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Un partit de resultat favorable; no generalitzar.",
+              "fieldRationale": "Moviment de suport documentat.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "M1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "routeDiagnostic": [
+        {
+          "id": "BA-ORG",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-DEF",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-RUP",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-DEF",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [
+            "I28@WIDE"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [
+            "I20@SUPPORT"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [
+            "I20@SUPPORT"
+          ],
+          "supportHits": [
+            "I30@SUPPORT"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-ANO",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-DEF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "counts": {
+        "observations": 5,
+        "annotations": 4,
+        "indicatorSignals": 5,
+        "primaryIndicators": 3,
+        "attributeSignals": 4,
+        "datedEpisodeGroups": 3,
+        "aggregateAnnotations": 0
+      },
+      "m2": null,
+      "position": null,
+      "archetype": null,
+      "ovr": null,
+      "pot": null,
+      "publication": false,
+      "errors": []
+    },
+    {
+      "status": "BRIDGE_READY",
+      "identity": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01"
+      },
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "height": {
+          "value": 190,
+          "lower": 190,
+          "upper": 190,
+          "basis": "REPORTED",
+          "unit": "cm",
+          "sourceIds": [
+            "F63-L01C-132-S1"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        },
+        "weight": {
+          "value": 79,
+          "lower": 79,
+          "upper": 79,
+          "basis": "REPORTED",
+          "unit": "kg",
+          "sourceIds": [
+            "F63-L01C-132-S1"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        }
+      },
+      "indicatorVector": [
+        {
+          "id": "I01",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I02",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I03",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I04",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-1",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Síntesi d'etapa, suport operatiu permès sense data exacta.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Informe parcial de temporada; no dia de cada acció ni responsabilitat de base."
+            },
+            {
+              "observationId": "GD-G132-01-R2-2",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Amplitud i connexió, no equivalència automàtica AL.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No usar percentatges sense denominador; mateixa producció que informe anterior."
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I06",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I07",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I08",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I09",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I10",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-C-E3",
+              "sourceId": "F63-L01C-132-S3",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "groupId": "GD-G132-01:2020-03-10",
+              "productionGroup": "UEFA reporters and observer",
+              "scope": {
+                "start": "2020-03-10",
+                "end": "2020-03-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Separar rematada assistida i pilota aturada; no extrapolar quatre gols.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit excepcional, defenses rivals absents; no mostra típica."
+            }
+          ]
+        },
+        {
+          "id": "I11",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I12",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I13",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-2",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Amplitud i connexió, no equivalència automàtica AL.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No usar percentatges sense denominador; mateixa producció que informe anterior."
+            }
+          ]
+        },
+        {
+          "id": "I14",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I15",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I16",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-1",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Síntesi d'etapa, suport operatiu permès sense data exacta.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Informe parcial de temporada; no dia de cada acció ni responsabilitat de base."
+            },
+            {
+              "observationId": "GD-G132-01-R2-2",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Amplitud i connexió, no equivalència automàtica AL.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No usar percentatges sense denominador; mateixa producció que informe anterior."
+            }
+          ]
+        },
+        {
+          "id": "I17",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I18",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-1",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Síntesi d'etapa, suport operatiu permès sense data exacta.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Informe parcial de temporada; no dia de cada acció ni responsabilitat de base."
+            }
+          ]
+        },
+        {
+          "id": "I19",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I20",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I21",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I22",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I23",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I24",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I25",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I26",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I27",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I28",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I29",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I30",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I31",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I32",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I33",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I34",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I35",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I36",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I37",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I38",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I39",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I40",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "attributeVector": [
+        {
+          "id": "S1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-C-E3",
+              "sourceId": "F63-L01C-132-S3",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "groupId": "GD-G132-01:2020-03-10",
+              "productionGroup": "UEFA reporters and observer",
+              "scope": {
+                "start": "2020-03-10",
+                "end": "2020-03-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Separar rematada assistida i pilota aturada; no extrapolar quatre gols.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit excepcional, defenses rivals absents; no mostra típica.",
+              "fieldRationale": "Rematada propera i adaptació d'angle, mostra singular.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-C-E3",
+              "sourceId": "F63-L01C-132-S3",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "groupId": "GD-G132-01:2020-03-10",
+              "productionGroup": "UEFA reporters and observer",
+              "scope": {
+                "start": "2020-03-10",
+                "end": "2020-03-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Separar rematada assistida i pilota aturada; no extrapolar quatre gols.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit excepcional, defenses rivals absents; no mostra típica.",
+              "fieldRationale": "Dos penals en el mateix partit; només mecanisme estàtic.",
+              "mechanismId": "K-STATIC"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-2",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Amplitud i connexió, no equivalència automàtica AL.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No usar percentatges sense denominador; mateixa producció que informe anterior.",
+              "fieldRationale": "Lliurament contextual a company; no percentatge F2B.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-1",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Síntesi d'etapa, suport operatiu permès sense data exacta.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Informe parcial de temporada; no dia de cada acció ni responsabilitat de base.",
+              "fieldRationale": "Decisió de connexió segons necessitat, alternatives parcials.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G132-01-R2-1",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Síntesi d'etapa, suport operatiu permès sense data exacta.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Informe parcial de temporada; no dia de cada acció ni responsabilitat de base.",
+              "fieldRationale": "Lectura d'espai per connectar línies.",
+              "mechanismId": null
+            },
+            {
+              "observationId": "GD-G132-01-R2-2",
+              "sourceId": "F63-L01C-132-S4",
+              "episodeId": null,
+              "groupId": null,
+              "productionGroup": "Yara El-Shaboury; Wyscout data for heat maps",
+              "scope": {
+                "start": "2019-07-01",
+                "end": "2020-04-06",
+                "precision": "SEASON",
+                "basis": "Declared competition season window, report through stated date; not exact membership"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Amplitud i connexió, no equivalència automàtica AL.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No usar percentatges sense denominador; mateixa producció que informe anterior.",
+              "fieldRationale": "Diferenciació de finestres segons zona.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "M1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "routeDiagnostic": [
+        {
+          "id": "BA-ORG",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-DEF",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-RUP",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [
+            "I10@EXEC"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [
+            "I10@EXEC"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-DEF",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-ANO",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-DEF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "counts": {
+        "observations": 4,
+        "annotations": 3,
+        "indicatorSignals": 5,
+        "primaryIndicators": 3,
+        "attributeSignals": 5,
+        "datedEpisodeGroups": 1,
+        "aggregateAnnotations": 2
+      },
+      "m2": null,
+      "position": null,
+      "archetype": null,
+      "ovr": null,
+      "pot": null,
+      "publication": false,
+      "errors": []
+    },
+    {
+      "status": "BRIDGE_READY",
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01"
+      },
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "height": {
+          "value": 197,
+          "lower": 197,
+          "upper": 197,
+          "basis": "REPORTED",
+          "unit": "cm",
+          "sourceIds": [
+            "F63-L01C-134-S2",
+            "F63-L01C-134-S6"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        },
+        "weight": {
+          "value": 82,
+          "lower": 82,
+          "upper": 83,
+          "basis": "REPORTED",
+          "unit": "kg",
+          "sourceIds": [
+            "F63-L01C-134-S2",
+            "F63-L01C-134-S6"
+          ],
+          "rationale": "Reported candidate selection from L01D, first retained value; no measured date; alternatives preserved; review in R3."
+        }
+      },
+      "indicatorVector": [
+        {
+          "id": "I01",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I02",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I03",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I04",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I05",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I06",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I07",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I08",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I09",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-2",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Fixació i reocupació de referència.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Mateix partit i producció; no duel aeri ni rebot acreditat."
+            }
+          ]
+        },
+        {
+          "id": "I10",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-3",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Finalització de referència puntual.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No atribuir al jugador la pressió del company; no consta tècnica manual."
+            }
+          ]
+        },
+        {
+          "id": "I11",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-2",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Fixació i reocupació de referència.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Mateix partit i producció; no duel aeri ni rebot acreditat."
+            }
+          ]
+        },
+        {
+          "id": "I12",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I13",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I14",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I15",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I16",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I17",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-1",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Node central d'associació.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit concret, no capacitat manual ni força quantificada."
+            }
+          ]
+        },
+        {
+          "id": "I18",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-1",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "CONTEXT",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Node central d'associació.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit concret, no capacitat manual ni força quantificada."
+            }
+          ]
+        },
+        {
+          "id": "I19",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I20",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I21",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-2",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Fixació i reocupació de referència.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Mateix partit i producció; no duel aeri ni rebot acreditat."
+            }
+          ]
+        },
+        {
+          "id": "I22",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-3",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Finalització de referència puntual.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No atribuir al jugador la pressió del company; no consta tècnica manual."
+            }
+          ]
+        },
+        {
+          "id": "I23",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-1",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "PRIMARY",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Node central d'associació.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit concret, no capacitat manual ni força quantificada."
+            }
+          ]
+        },
+        {
+          "id": "I24",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I25",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I26",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I27",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I28",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I29",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I30",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I31",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I32",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I33",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I34",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I35",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I36",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I37",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I38",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I39",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "I40",
+          "role": null,
+          "capacity": null,
+          "execution": null,
+          "preference": "UNKNOWN",
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "attributeVector": [
+        {
+          "id": "S1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-3",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Finalització de referència puntual.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "No atribuir al jugador la pressió del company; no consta tècnica manual.",
+              "fieldRationale": "Resolució central, angle i distància concrets encara limitats.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "S6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-1",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Node central d'associació.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit concret, no capacitat manual ni força quantificada.",
+              "fieldRationale": "Protecció i connexió d'esquena, no peu de pivot reglamentari.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "F5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "F7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "SIGNAL_ONLY",
+          "signals": [
+            {
+              "observationId": "GD-G134-01-R2-1",
+              "sourceId": "E01-134-S01",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "groupId": "GD-G134-01:2021-04-10",
+              "productionGroup": "TheMastermindSite / Rhys Desmond",
+              "scope": {
+                "start": "2021-04-10",
+                "end": "2021-04-10",
+                "precision": "DAY",
+                "basis": "Documented dated match or publication"
+              },
+              "documentaryTier": "E2",
+              "transferTier": "E1_CANDIDATE",
+              "kind": "ATTRIBUTE_LINK",
+              "polarity": "SUPPORTS",
+              "opportunity": "LIMITED",
+              "rationale": "Node central d'associació.",
+              "verification": "REOPENED_R2_SELECTED_CLAIMS",
+              "limitation": "Partit concret, no capacitat manual ni força quantificada.",
+              "fieldRationale": "Descàrrega a receptor en combinació.",
+              "mechanismId": null
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "C6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "D7",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "R2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A2",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A3",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A4",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A5",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "A6",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        },
+        {
+          "id": "M1",
+          "value": null,
+          "lower": null,
+          "upper": null,
+          "status": "UNKNOWN",
+          "signals": []
+        }
+      ],
+      "routeDiagnostic": [
+        {
+          "id": "BA-ORG",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-DEF",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "BA-RUP",
+          "position": "BA",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-CRE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-EXE",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "ES-DEF",
+          "position": "ES",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-PRO",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-CRE",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AL-DEF",
+          "position": "AL",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-CON",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-DEF",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "AP-ANO",
+          "position": "AP",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-REF",
+          "position": "P",
+          "coreHits": [
+            "I21@CENTRAL_REF",
+            "I22@CENTRAL_REF"
+          ],
+          "supportHits": [
+            "I23@CENTRAL_REF"
+          ],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-ASS",
+          "position": "P",
+          "coreHits": [
+            "I23@CENTRAL_REF",
+            "I21@CENTRAL_REF"
+          ],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "id": "P-DEF",
+          "position": "P",
+          "coreHits": [],
+          "supportHits": [],
+          "status": "DIAGNOSTIC_ONLY"
+        }
+      ],
+      "counts": {
+        "observations": 7,
+        "annotations": 3,
+        "indicatorSignals": 8,
+        "primaryIndicators": 3,
+        "attributeSignals": 3,
+        "datedEpisodeGroups": 1,
+        "aggregateAnnotations": 0
+      },
+      "m2": null,
+      "position": null,
+      "archetype": null,
+      "ovr": null,
+      "pot": null,
+      "publication": false,
+      "errors": []
+    }
+  ],
+  "summary": {
+    "cases": 5,
+    "observations": 30,
+    "annotations": 18,
+    "indicatorSignals": 24,
+    "primaryIndicatorSignals": 14,
+    "attributeSignals": 19,
+    "episodeGroups": 10,
+    "aggregateAnnotations": 2,
+    "reopenedUniqueSources": 6,
+    "sourceRecords": 23,
+    "testCases": 27,
+    "testPassed": 27,
+    "invariantCases": 10,
+    "invariantPassed": 10
+  }
+}
