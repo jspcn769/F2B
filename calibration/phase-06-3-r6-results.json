@@ -3,7 +3,7 @@
   "program": "F6.3-R CCS 2.0",
   "version": "2.0-RC1",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -421,22 +421,26 @@
     {
       "id": "A-R6-01",
       "title": "Orquestrador integral, traçabilitat i protecció d'autoritat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-192"
     },
     {
       "id": "A-R6-02",
       "title": "Cinc fitxes E02, quatre completes i Mølby condicional",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-193"
     },
     {
       "id": "A-R6-03",
       "title": "Contrast A/B, diagnòstics esportius i deutes abans d'escalar",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-194"
     },
     {
       "id": "A-R6-04",
       "title": "Proves, limitacions i autorització condicionada R7",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-195"
     }
   ],
   "decisionsWithoutExplicitDetail": [
@@ -454,5 +458,38 @@
     "L'allowlist d'autoritat es contrasta per nom i temporada i es bloquegen IDs canònics en E02; no és un gestor d'autoritat universal. Per F7 cal autenticar decisions i reconciliar identitats de fitxes reals.",
     "24 deutes preservats. No canvis de pesos, fórmules, dades canòniques, main, F6.4 ni holdout."
   ],
-  "next": "R7 NOT_STARTED; explicit E02 review and authorization required. F6.4 NOT_STARTED."
+  "next": "R7 READY",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      {
+        "id": "DEC-192",
+        "reviewId": "A-R6-01",
+        "title": "Orquestrador integral, traçabilitat i protecció d'autoritat",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-193",
+        "reviewId": "A-R6-02",
+        "title": "Cinc fitxes E02, quatre completes i Mølby condicional",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-194",
+        "reviewId": "A-R6-03",
+        "title": "Contrast A/B, diagnòstics esportius i deutes abans d'escalar",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-195",
+        "reviewId": "A-R6-04",
+        "title": "Proves, limitacions i autorització condicionada R7",
+        "status": "APPROVED"
+      }
+    ],
+    "observations": "Cap",
+    "baselineSHA": "552c2eed1e5404fdf5e0f7f37dad93c081d82fbe",
+    "pinsVerified": 36,
+    "notes": "Aprovació metodològica, no ratificació individual ni validació empírica. R7 autoritzada amb revisió de debilitats E02; 24 deutes preservats."
+  }
 }
