@@ -13,7 +13,8 @@
       "sources",
       "observations",
       "annotations",
-      "researchLog"
+      "researchLog",
+      "eligibilityRationale"
     ],
     "sourceFields": [
       "id",
@@ -23,7 +24,7 @@
       "productionGroup",
       "locator",
       "retrieval",
-      "publicationDate",
+      "publicationWindow",
       "retrievedAt",
       "verification"
     ],
@@ -48,7 +49,7 @@
       "polarity",
       "opportunity"
     ],
-    "rule": "Only approved development case IDs or synthetic fixtures; stage/source scope linked. Raw observations retained separately from annotations. Attribute link = {id,rationale}, candidate not score."
+    "rule": "Only approved development case IDs or synthetic fixtures; stage/source scope linked. Raw observations retained separately from annotations. Attribute link = {id,rationale}, candidate not score. External trusted allowlist binds exact caseId and identity tuple, not caller assertion. All source metadata, including physical-only records, must pass temporal validation; current R2 adapter supports provisional caseId forms only."
   },
   "output": {
     "indicatorVector": "40 rows, role/capacity/execution/preference null until reviewed; mechanism signals and grouped sources",
