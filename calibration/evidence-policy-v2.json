@@ -75,7 +75,7 @@
       "id": "E0",
       "label": "Estimació de referència provisional",
       "nature": "MODEL_ASSUMPTION",
-      "minimum": "Explicit contextual reference or expert assumption and wide conditional range; method/version, rationale and dependence on profile; no invented observation or generic constant.",
+      "minimum": "Explicit contextual reference or expert assumption and wide conditional range; method/version, rationale and dependence on profile; no invented observation or generic constant. At least one linked current-stage context record in dependencies (not direct evidence for capacity).",
       "confidence": [
         "LOW"
       ],
@@ -134,7 +134,8 @@
     "One relevant documented source may suffice for E2 in B; no general two-episode minimum. E1 grounded in explicit E2/E3 or documented facts, not in an E0 or other ungrounded estimate.",
     "Career-wide evidence is context only unless stage linkage separately demonstrated. Mixed-stage aggregate cannot be used as stage statistic.",
     "Preserve material conflicts and alternative interpretations. Missing tracking/video is not a gate. Unknown is null, not zero.",
-    "Confidence measures knowledge, never performance; no confidence penalty to OVR. E0/E1 cannot be treated as certified evidence or independent validation labels."
+    "Confidence measures knowledge, never performance; no confidence penalty to OVR. E0/E1 cannot be treated as certified evidence or independent validation labels.",
+    "Active CONTEXT_ONLY records must respect knowledge cutoff; inadmissible career/future records remain outside active draft."
   ],
   "research": {
     "minimumIdentity": "Name, season, teamStage, caseId or exact canonical pair",
