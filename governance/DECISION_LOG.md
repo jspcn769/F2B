@@ -369,3 +369,10 @@ Observacions: cap. 11 lliurables RC1 verificats i preservats; 23/23 controls est
 - DEC-162 — A63C-02 Acceptació de dades físiques documentades amb incertesa explícita: APPROVED.
 - DEC-163 — A63C-03 Cobertura, limitacions i protocol d'ampliació: APPROVED.
 Observacions: sol·licita la conversió total dels cinc jugadors i pregunta si el sistema està preparat. Autoritza aplicar el model als 19 restants, sense iniciar F6.4. Cap ratificació individual, canvi de motor o publicació; 24 deutes preservats.
+
+## CCS · Pla director de reforma 2.0 — aprovació explícita 2026-11-29
+- DEC-164 — A-R01 Nova filosofia i arquitectura de tres canals: APPROVED.
+- DEC-165 — A-R02 Relaxació documental, inferències i nivells E0–E3: APPROVED.
+- DEC-166 — A-R03 Reforma operativa de posicions, arquetips, atributs, OVR i POT: APPROVED.
+- DEC-167 — A-R04 Pla de treball R0–R8 i criteris de validació: APPROVED.
+Observacions: cap. Pla proposat blob 22901508eeddf15bceeea6065b71f95852d5575f, commit 50477385f1a02c5afdcc9f2be21d9e6817b50d4b. Autorització immediata: R0 íntegra; R1–R6 seqüencials segons revisions; R7–R8 després de revisar E02. Canal A preservat, B provisional, C independent. F6.4 i holdout intactes; no canvi de motors actius, ni publicació ni resolució automàtica de deutes.
