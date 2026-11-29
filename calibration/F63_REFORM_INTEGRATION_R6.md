@@ -33,3 +33,6 @@
 - A-R6-03 — Contrast A/B, diagnòstics esportius i deutes abans d'escalar: PENDING_USER_APPROVAL
 - A-R6-04 — Proves, limitacions i autorització condicionada R7: PENDING_USER_APPROVAL
 R7 NO INICIADA. Proposta: revisar E02 i acordar criteris de diagnòstic abans d'aplicar el motor als 19 casos restants. No equiparar revisió metodològica a aprovació de notes individuals.
+
+## Ratificació 2026-11-29
+A-R6-01–04 APPROVED (DEC-192–195), observacions cap. R6 CLOSED_WITH_TRACKED_DEBT; R7 READY. 36 pins únics verificats; no reexecució ni ratificació individual. Baseline `552c2eed1e5404fdf5e0f7f37dad93c081d82fbe`.
