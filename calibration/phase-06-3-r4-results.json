@@ -1,0 +1,716 @@
+{
+  "phase": "R4",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-180",
+    "DEC-181",
+    "DEC-182",
+    "DEC-183"
+  ],
+  "sourcePins": {
+    "calibration/phase-04-5-anchors.json": "4d7048be2099248f2c08dc088fadbcd7e8a0aec3",
+    "calibration/phase-04-6-config.json": "d63460ec8f5d049f969ea02fa3e9d88f7ccf458a",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/phase-06-3-r3-results.json": "6e3c71811196f42bedcabbf0185a56f7154dfd58",
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2"
+  },
+  "deliverablePins": {
+    "calibration/attribute-estimation-v2.json": "dc625c05d15226af585f158d98bc95967bd3cf8c",
+    "calibration/prototype/operational-attributes.mjs": "f183218ab4f7335a137aa7eaa77ee3c20aa66c06",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-inputs.json": "d93ba2bc0b2294da5c0d346bcf7edad7ca12e67b",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-outputs.json": "1d71168a286871331c142072d76009e813917086",
+    "calibration/prototype/r4-attribute-checks.mjs": "13871123bf7026dc5122ef5d3bae3142b166e76b",
+    "calibration/phase-06-3-r4-test-results.json": "6c7de222f72b63e567dde721287d86706eeb75fe",
+    "calibration/prototype/test-r4-operational-attributes.mjs": "07a98d3254a6acfd895032a7eb7e686d15066d90"
+  },
+  "summary": {
+    "cases": 5,
+    "complete": 5,
+    "eligibleComplete": 4,
+    "conditional": 1,
+    "points": 175,
+    "componentPoints": 15,
+    "tierCounts": {
+      "E0": 112,
+      "E1": 63,
+      "E2": 0,
+      "E3": 0
+    },
+    "coherenceFlags": 0,
+    "supplementalRecords": 11,
+    "uniqueUrls": 10,
+    "constructReviewDowngrades": 11,
+    "fields": 35,
+    "m1Components": 3,
+    "structuralAndInvariantChecks": 46,
+    "passed": 46,
+    "staticControls": 15,
+    "staticPassed": 15,
+    "originalPins": 42,
+    "r1Pins": 8,
+    "r2Pins": 9,
+    "r3Pins": 8,
+    "debtsPreserved": 24,
+    "canonicalWrites": 0,
+    "holdoutCleared": 0,
+    "ratingsOVR": 0,
+    "ratingsPOT": 0
+  },
+  "individual": [
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "status": "CONDITIONAL_ATTRIBUTE_VECTOR",
+      "eligibleComplete": false,
+      "coverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 26,
+          "E1": 9,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "definingFields": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "m1": {
+        "value": 71,
+        "lower": 55,
+        "upper": 88,
+        "components": [
+          {
+            "id": "M1:adaptability",
+            "value": 74,
+            "tier": "E1"
+          },
+          {
+            "id": "M1:adversityResponse",
+            "value": 68,
+            "tier": "E0"
+          },
+          {
+            "id": "M1:observableCoordination",
+            "value": 72,
+            "tier": "E0"
+          }
+        ]
+      },
+      "top": [
+        [
+          "C1",
+          91,
+          "E1"
+        ],
+        [
+          "C5",
+          89,
+          "E1"
+        ],
+        [
+          "C4",
+          87,
+          "E1"
+        ],
+        [
+          "S4",
+          86,
+          "E1"
+        ],
+        [
+          "S3",
+          83,
+          "E1"
+        ]
+      ],
+      "coherenceFlags": []
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "status": "PROVISIONAL_ATTRIBUTE_VECTOR",
+      "eligibleComplete": true,
+      "coverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 22,
+          "E1": 13,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "definingFields": [
+        "C1",
+        "C4",
+        "C5",
+        "S3",
+        "S4"
+      ],
+      "m1": {
+        "value": 76,
+        "lower": 60,
+        "upper": 93,
+        "components": [
+          {
+            "id": "M1:adaptability",
+            "value": 81,
+            "tier": "E1"
+          },
+          {
+            "id": "M1:adversityResponse",
+            "value": 73,
+            "tier": "E0"
+          },
+          {
+            "id": "M1:observableCoordination",
+            "value": 75,
+            "tier": "E0"
+          }
+        ]
+      },
+      "top": [
+        [
+          "C1",
+          94,
+          "E1"
+        ],
+        [
+          "C5",
+          92,
+          "E1"
+        ],
+        [
+          "S4",
+          90,
+          "E1"
+        ],
+        [
+          "C4",
+          89,
+          "E1"
+        ],
+        [
+          "S3",
+          88,
+          "E1"
+        ]
+      ],
+      "coherenceFlags": []
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "status": "PROVISIONAL_ATTRIBUTE_VECTOR",
+      "eligibleComplete": true,
+      "coverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 18,
+          "E1": 17,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "definingFields": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "S2",
+        "S3"
+      ],
+      "m1": {
+        "value": 76,
+        "lower": 59,
+        "upper": 93,
+        "components": [
+          {
+            "id": "M1:adaptability",
+            "value": 84,
+            "tier": "E1"
+          },
+          {
+            "id": "M1:adversityResponse",
+            "value": 71,
+            "tier": "E0"
+          },
+          {
+            "id": "M1:observableCoordination",
+            "value": 73,
+            "tier": "E0"
+          }
+        ]
+      },
+      "top": [
+        [
+          "S2",
+          88,
+          "E1"
+        ],
+        [
+          "C2",
+          88,
+          "E1"
+        ],
+        [
+          "C5",
+          88,
+          "E1"
+        ],
+        [
+          "S3",
+          87,
+          "E1"
+        ],
+        [
+          "S1",
+          86,
+          "E1"
+        ]
+      ],
+      "coherenceFlags": []
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "status": "PROVISIONAL_ATTRIBUTE_VECTOR",
+      "eligibleComplete": true,
+      "coverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 26,
+          "E1": 9,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "definingFields": [
+        "S1",
+        "F4",
+        "C6"
+      ],
+      "m1": {
+        "value": 73,
+        "lower": 56,
+        "upper": 89,
+        "components": [
+          {
+            "id": "M1:adaptability",
+            "value": 76,
+            "tier": "E1"
+          },
+          {
+            "id": "M1:adversityResponse",
+            "value": 70,
+            "tier": "E0"
+          },
+          {
+            "id": "M1:observableCoordination",
+            "value": 72,
+            "tier": "E0"
+          }
+        ]
+      },
+      "top": [
+        [
+          "F4",
+          88,
+          "E1"
+        ],
+        [
+          "S1",
+          87,
+          "E1"
+        ],
+        [
+          "C6",
+          85,
+          "E1"
+        ],
+        [
+          "S5",
+          83,
+          "E1"
+        ],
+        [
+          "F1",
+          81,
+          "E1"
+        ]
+      ],
+      "coherenceFlags": []
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "status": "PROVISIONAL_ATTRIBUTE_VECTOR",
+      "eligibleComplete": true,
+      "coverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 20,
+          "E1": 15,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "definingFields": [
+        "D5",
+        "D6",
+        "A6",
+        "S3",
+        "C4"
+      ],
+      "m1": {
+        "value": 77,
+        "lower": 60,
+        "upper": 94,
+        "components": [
+          {
+            "id": "M1:adaptability",
+            "value": 84,
+            "tier": "E1"
+          },
+          {
+            "id": "M1:adversityResponse",
+            "value": 73,
+            "tier": "E0"
+          },
+          {
+            "id": "M1:observableCoordination",
+            "value": 74,
+            "tier": "E0"
+          }
+        ]
+      },
+      "top": [
+        [
+          "D6",
+          88,
+          "E1"
+        ],
+        [
+          "A6",
+          88,
+          "E1"
+        ],
+        [
+          "S3",
+          87,
+          "E1"
+        ],
+        [
+          "C4",
+          87,
+          "E1"
+        ],
+        [
+          "D5",
+          86,
+          "E1"
+        ]
+      ],
+      "coherenceFlags": []
+    }
+  ],
+  "controls": [
+    {
+      "id": "42_v1_pins",
+      "pass": true
+    },
+    {
+      "id": "8_R1",
+      "pass": true
+    },
+    {
+      "id": "9_R2",
+      "pass": true
+    },
+    {
+      "id": "8_R3",
+      "pass": true
+    },
+    {
+      "id": "R4_source_pins",
+      "pass": true
+    },
+    {
+      "id": "R4_deliverables",
+      "pass": true
+    },
+    {
+      "id": "R3_closed",
+      "pass": true
+    },
+    {
+      "id": "R4_active",
+      "pass": true
+    },
+    {
+      "id": "24_debts",
+      "pass": true
+    },
+    {
+      "id": "holdout",
+      "pass": true
+    },
+    {
+      "id": "F64",
+      "pass": true
+    },
+    {
+      "id": "46_replay",
+      "pass": true
+    },
+    {
+      "id": "source_links",
+      "pass": true
+    },
+    {
+      "id": "no_promotion",
+      "pass": true
+    },
+    {
+      "id": "tier_total",
+      "pass": true
+    }
+  ],
+  "replay": [
+    {
+      "id": "complete_35",
+      "pass": true
+    },
+    {
+      "id": "missing_field",
+      "pass": true
+    },
+    {
+      "id": "duplicate_field",
+      "pass": true
+    },
+    {
+      "id": "unexpected_field",
+      "pass": true
+    },
+    {
+      "id": "M1_manual",
+      "pass": true
+    },
+    {
+      "id": "M2_manual",
+      "pass": true
+    },
+    {
+      "id": "OVR_manual",
+      "pass": true
+    },
+    {
+      "id": "authority",
+      "pass": true
+    },
+    {
+      "id": "wrong_case",
+      "pass": true
+    },
+    {
+      "id": "excluded",
+      "pass": true
+    },
+    {
+      "id": "conditional",
+      "pass": true
+    },
+    {
+      "id": "E0_defining",
+      "pass": true
+    },
+    {
+      "id": "E3_untrusted",
+      "pass": true
+    },
+    {
+      "id": "E0_high",
+      "pass": true
+    },
+    {
+      "id": "E0_no_context",
+      "pass": true
+    },
+    {
+      "id": "E0_fake_direct",
+      "pass": true
+    },
+    {
+      "id": "E1_no_evidence",
+      "pass": true
+    },
+    {
+      "id": "E1_fake_evidence",
+      "pass": true
+    },
+    {
+      "id": "context_only",
+      "pass": true
+    },
+    {
+      "id": "duplicate_evidence",
+      "pass": true
+    },
+    {
+      "id": "range_order",
+      "pass": true
+    },
+    {
+      "id": "extreme_99",
+      "pass": true
+    },
+    {
+      "id": "extreme_0",
+      "pass": true
+    },
+    {
+      "id": "noninteger",
+      "pass": true
+    },
+    {
+      "id": "E0_narrow",
+      "pass": true
+    },
+    {
+      "id": "E1_narrow",
+      "pass": true
+    },
+    {
+      "id": "defining_reclassified",
+      "pass": true
+    },
+    {
+      "id": "unknown_point",
+      "pass": true
+    },
+    {
+      "id": "unknown_with_number",
+      "pass": true
+    },
+    {
+      "id": "M1_partial",
+      "pass": true
+    },
+    {
+      "id": "M1_arithmetic",
+      "pass": true
+    },
+    {
+      "id": "confidence_not_penalty",
+      "pass": true
+    },
+    {
+      "id": "coherence_flag_only",
+      "pass": true
+    },
+    {
+      "id": "no_m2_ovr_pot",
+      "pass": true
+    },
+    {
+      "id": "catalog_35",
+      "pass": true
+    },
+    {
+      "id": "anchors_all",
+      "pass": true
+    },
+    {
+      "id": "component_anchors",
+      "pass": true
+    },
+    {
+      "id": "5_exact_replay",
+      "pass": true
+    },
+    {
+      "id": "no_mutation",
+      "pass": true
+    },
+    {
+      "id": "175_points",
+      "pass": true
+    },
+    {
+      "id": "4_eligible_1_conditional",
+      "pass": true
+    },
+    {
+      "id": "all_M1_derived",
+      "pass": true
+    },
+    {
+      "id": "all_defining_E1",
+      "pass": true
+    },
+    {
+      "id": "no_99_0",
+      "pass": true
+    },
+    {
+      "id": "all_points_in_bounds",
+      "pass": true
+    },
+    {
+      "id": "no_E2_E3_claim",
+      "pass": true
+    }
+  ],
+  "decisionsWithoutExplicitDetail": [
+    "Pilot exact point values are manually authored expert hypotheses, not numerical inference by a trained/calibrated estimator. Deterministic engine validates anchors, bounds and provenance and derives M1.",
+    "Default pilot ranges 38 points E0 and 24 E1, wider than approved minimums 20/8; no statistical confidence interval. E0 may be high/low contextually but no defining fields, extreme 0/99 or evidence claims.",
+    "All numerical cross-sport transfers treated E1 or E0; no E2 or E3 point claimed. 11 weak transfer links downgraded to E0 with wider bounds, points retained.",
+    "Five player-specific defining sets declared, including offensive differentiators for Koopmeiners; they remain candidate classifications.",
+    "M1 uses three separately proposed components, 15 new descriptive component anchors, same arithmetic average and half-up rounding; weakest tier and confidence propagate. Missing component gives null point and diagnostic bounds with [0,99] unknown contribution.",
+    "Ten paired-construct comparisons flag differences >=25 points for review, not hard caps. Zero flags in pilot does not establish semantic coherence."
+  ],
+  "limitations": [
+    "Single evaluator, 112/175 E0 points (64%); residual assumptions are not validated abilities. 63/175 E1 points are inferences, not direct basketball observations; no E2/E3 point. Ratings not independent Golden labels.",
+    "11 supplemental source records (10 URLs): 9 opened records across 8 URLs, 1 stage-specific excerpt with failed 404 opening and 1 inherited R3 source not reopened. Additional attempts to open Mølby career page and German Weghorst analysis failed; neither used as new observation. Source independence not established. R2 records preserved, some inherited not reverified.",
+    "The supplemental source layer stores scope and retrieval caveats; some observations use whole season bounds as declared scope, not exact event date. Source authenticity, semantic relevance, provenance of contexts and field class cannot be proven by R4 structural validation. Trusted R6 integration required.",
+    "Mølby complete conditional attributes, not eligible complete and no selected position. No OVR/POT/M2 output. No automatic third position or archetype changes.",
+    "46 checks reexecuted after readback (same checks, not independent); V8 execution, native Node runner provided but not executed. No empirical accuracy/cost reduction or holdout exposure.",
+    "All 24 earlier debts preserved. No canonical write or F6.4."
+  ],
+  "review": [
+    {
+      "id": "A-R4-01",
+      "title": "Catàleg de 35 capacitats, ancoratges i estimació contextual",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R4-02",
+      "title": "Motor operatiu, intervals, coherència i M1 derivat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R4-03",
+      "title": "Cinc vectors complets provisionals, distribució E0/E1 i cas condicional",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R4-04",
+      "title": "Proves, limitacions i autorització R5",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "next": "R5 after explicit ratification: use frozen weights and transformation to compute four provisional OVR values and conditional sensitivity if authorized, propagate ranges, three POT trajectories with temporal distinction, M2=POT; no canonical changes."
+}
