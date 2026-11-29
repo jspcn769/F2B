@@ -1,0 +1,458 @@
+{
+  "phase": "R6",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-188",
+    "DEC-189",
+    "DEC-190",
+    "DEC-191"
+  ],
+  "sourcePins": {
+    "calibration/golden-dataset/experiments/f63-e02-inputs.json": "40e030c064e89ed7941f2625d6f3353a9f732895",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/position-operational-v2.json": "87169a32ac39c300cac32a2315f3d7329d24db7d",
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/archetype-operational-v2.json": "cabd1f56e591db4cb760f8be4407dfa3d172f5ab",
+    "calibration/attribute-estimation-v2.json": "dc625c05d15226af585f158d98bc95967bd3cf8c",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/operational-ratings-v2.json": "1343f0c30f57b94a33500ca29c2e54ab63e5321b",
+    "calibration/prototype/r1-policy-validator.mjs": "303c065c4e74c7bcd7a85d205bccaab1f8731ffe",
+    "calibration/prototype/evidence-bridge.mjs": "d7aa1904a628209f89df1dd6464aa8f83d10710f",
+    "calibration/prototype/operational-position.mjs": "eb39ed94d6c81950a0078197816e71df553df2d0",
+    "calibration/prototype/operational-archetype.mjs": "5d6d89082ba10750600cb27dbf833c18150b1099",
+    "calibration/prototype/operational-attributes.mjs": "f183218ab4f7335a137aa7eaa77ee3c20aa66c06",
+    "calibration/prototype/ovr-assignment.mjs": "3b324c73f28a28eee3d93e306f697ecc38ad9433",
+    "calibration/prototype/operational-ratings.mjs": "fb399eedc7221cd02b19087c9674088ff60e9222",
+    "calibration/prototype/ccs-operational-e02.mjs": "ce44e053f15e0c2610f74085aa3ad5ffea70294d",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r3-proposals.json": "f84456efebdd78e553ba709eecb61651bad4111b",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-inputs.json": "d93ba2bc0b2294da5c0d346bcf7edad7ca12e67b",
+    "calibration/golden-dataset/experiments/f63-r5-rating-inputs.json": "52590d3c6b7cc0e95be2d47fcafb72d5473f8fff",
+    "calibration/phase-06-3-r5-results.json": "e8b1388d3dc7dd6f191658c25de4299689edf6e3",
+    "calibration/reference-policy.json": "44cfa3022ad18afaee13071c7f4a541891ab9bef",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-outputs.json": "1d71168a286871331c142072d76009e813917086",
+    "calibration/golden-dataset/experiments/f63-r5-rating-outputs.json": "5002f77e861f21419510ee2cc9389739975c20f4"
+  },
+  "deliverablePins": {
+    "calibration/operational-integration-v2.json": "f4cd55b4e01171aaf6cfb81ba4b3446cb7b14d09",
+    "calibration/prototype/ccs-operational-e02.mjs": "ce44e053f15e0c2610f74085aa3ad5ffea70294d",
+    "calibration/prototype/test-r6-e02.mjs": "f0549bd9f72a5cd8cd74954cc5a87619ae4b8a8a",
+    "calibration/golden-dataset/experiments/f63-e02-inputs.json": "40e030c064e89ed7941f2625d6f3353a9f732895",
+    "calibration/golden-dataset/experiments/f63-e02-outputs.json": "423858e1be2dee8d739e461982b3aef3851d83ef",
+    "calibration/F63_E02_PLAYER_PROFILES.md": "04d5163d7fe9c6fedaabe0666bf66f228f3682a3",
+    "calibration/phase-06-3-r6-test-results.json": "34db910c75163a77368b4683a01c7e7035b7b5e9"
+  },
+  "summary": {
+    "cases": 5,
+    "eligible": 4,
+    "eligibleComplete": 4,
+    "conditional": 1,
+    "selectedPositions": 4,
+    "selectedArchetypes": 4,
+    "attributeVectors": 5,
+    "attributePoints": 175,
+    "tiers": {
+      "E0": 112,
+      "E1": 63,
+      "E2": 0,
+      "E3": 0
+    },
+    "ovr": 4,
+    "pot": 4,
+    "m2": 4,
+    "strictOVR": 0,
+    "strictPOT": 0,
+    "strictComplete": 0,
+    "checksPassed": 50,
+    "checksTotal": 50,
+    "exactStageComparisons": 25,
+    "strictComparison": 5,
+    "sourcePinsVerified": 31,
+    "deliverableReadback": 7,
+    "debtsPreserved": 24,
+    "canonicalWrites": 0,
+    "holdoutCleared": 0
+  },
+  "individual": [
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "season": "1985/86",
+      "team": "Liverpool",
+      "status": "CONDITIONAL_ONLY",
+      "eligibility": "REVIEW_REQUIRED",
+      "physical": {
+        "heightCm": 200,
+        "heightRangeCm": [
+          200,
+          203
+        ],
+        "weightKg": 99.06,
+        "weightRangeKg": [
+          99.06,
+          99.06
+        ]
+      },
+      "position": [],
+      "positionHypothesis": "BA",
+      "archetype": null,
+      "archetypeHypothesis": "BA-02",
+      "archetypeConfidence": "LOW",
+      "points": 35,
+      "tiers": {
+        "E0": 26,
+        "E1": 9,
+        "E2": 0,
+        "E3": 0
+      },
+      "m1": 71,
+      "ovr": null,
+      "ovrRange": null,
+      "pot": null,
+      "potRange": null,
+      "m2": null,
+      "weightedE0": null,
+      "conditional": {
+        "status": "DIAGNOSTIC_ONLY",
+        "reason": "ELIGIBILITY_OR_POSITION_UNRESOLVED",
+        "hypothesis": {
+          "position": "BA",
+          "index": 73.9762,
+          "unrounded": 77.16906,
+          "value": 77,
+          "lower": 57,
+          "upper": 93,
+          "status": "PROVISIONAL_OPERATIONAL",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5436,
+            "E1": 4564,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 36.1347,
+            "E1": 37.8415,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000
+        }
+      },
+      "flags": [
+        "ELIGIBILITY_PENDING",
+        "POSITION_PENDING",
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "sourceScope": {
+        "r2": 5,
+        "r3": 2,
+        "r4": 1,
+        "observations": 6,
+        "independenceEstablished": false
+      }
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "heightCm": 198,
+        "heightRangeCm": [
+          198,
+          198
+        ],
+        "weightKg": 80.94,
+        "weightRangeKg": [
+          80.94,
+          80.94
+        ]
+      },
+      "position": [
+        "AL"
+      ],
+      "positionHypothesis": "AL",
+      "archetype": "AL-08",
+      "archetypeHypothesis": "AL-08",
+      "archetypeConfidence": "LOW",
+      "points": 35,
+      "tiers": {
+        "E0": 22,
+        "E1": 13,
+        "E2": 0,
+        "E3": 0
+      },
+      "m1": 76,
+      "ovr": 74,
+      "ovrRange": [
+        54,
+        91
+      ],
+      "pot": 79,
+      "potRange": [
+        55,
+        96
+      ],
+      "m2": 79,
+      "weightedE0": 5761,
+      "conditional": null,
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "sourceScope": {
+        "r2": 6,
+        "r3": 0,
+        "r4": 3,
+        "observations": 10,
+        "independenceEstablished": false
+      }
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "heightCm": 199,
+        "heightRangeCm": [
+          199,
+          199
+        ],
+        "weightKg": 84,
+        "weightRangeKg": [
+          84,
+          84
+        ]
+      },
+      "position": [
+        "AP"
+      ],
+      "positionHypothesis": "AP",
+      "archetype": "AP-13",
+      "archetypeHypothesis": "AP-13",
+      "archetypeConfidence": "LOW",
+      "points": 35,
+      "tiers": {
+        "E0": 20,
+        "E1": 15,
+        "E2": 0,
+        "E3": 0
+      },
+      "m1": 77,
+      "ovr": 78,
+      "ovrRange": [
+        58,
+        94
+      ],
+      "pot": 82,
+      "potRange": [
+        59,
+        96
+      ],
+      "m2": 82,
+      "weightedE0": 5974,
+      "conditional": null,
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "sourceScope": {
+        "r2": 4,
+        "r3": 0,
+        "r4": 2,
+        "observations": 7,
+        "independenceEstablished": false
+      }
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "heightCm": 205,
+        "heightRangeCm": [
+          205,
+          205
+        ],
+        "weightKg": 86,
+        "weightRangeKg": [
+          86,
+          86
+        ]
+      },
+      "position": [
+        "AL"
+      ],
+      "positionHypothesis": "AL",
+      "archetype": "AL-08",
+      "archetypeHypothesis": "AL-08",
+      "archetypeConfidence": "MEDIUM",
+      "points": 35,
+      "tiers": {
+        "E0": 18,
+        "E1": 17,
+        "E2": 0,
+        "E3": 0
+      },
+      "m1": 76,
+      "ovr": 78,
+      "ovrRange": [
+        59,
+        93
+      ],
+      "pot": 80,
+      "potRange": [
+        59,
+        96
+      ],
+      "m2": 80,
+      "weightedE0": 4168,
+      "conditional": null,
+      "flags": [
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "sourceScope": {
+        "r2": 3,
+        "r3": 0,
+        "r4": 3,
+        "observations": 7,
+        "independenceEstablished": false
+      }
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "physical": {
+        "heightCm": 212,
+        "heightRangeCm": [
+          212,
+          212
+        ],
+        "weightKg": 89,
+        "weightRangeKg": [
+          89,
+          90
+        ]
+      },
+      "position": [
+        "P"
+      ],
+      "positionHypothesis": "P",
+      "archetype": "P-01",
+      "archetypeHypothesis": "P-01",
+      "archetypeConfidence": "LOW",
+      "points": 35,
+      "tiers": {
+        "E0": 26,
+        "E1": 9,
+        "E2": 0,
+        "E3": 0
+      },
+      "m1": 73,
+      "ovr": 75,
+      "ovrRange": [
+        54,
+        93
+      ],
+      "pot": 77,
+      "potRange": [
+        54,
+        96
+      ],
+      "m2": 77,
+      "weightedE0": 7143,
+      "conditional": null,
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "sourceScope": {
+        "r2": 5,
+        "r3": 1,
+        "r4": 2,
+        "observations": 6,
+        "independenceEstablished": false
+      }
+    }
+  ],
+  "review": [
+    {
+      "id": "A-R6-01",
+      "title": "Orquestrador integral, traçabilitat i protecció d'autoritat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R6-02",
+      "title": "Cinc fitxes E02, quatre completes i Mølby condicional",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R6-03",
+      "title": "Contrast A/B, diagnòstics esportius i deutes abans d'escalar",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R6-04",
+      "title": "Proves, limitacions i autorització condicionada R7",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "decisionsWithoutExplicitDetail": [
+    "R6 E02 read-only orchestrator scoped to five frozen cases; blocks canonical IDs and protected name/season collisions rather than claiming universal authority.",
+    "No OVR adjustment to match reputation; retain original values, flag sporting discrepancies for review before R7.",
+    "E0 weighted majority threshold 50%, OVR interval width >=25 and positional sensitivity >=5 used only as diagnostics, not acceptance gates.",
+    "R7 should explicitly review specialist compression, positional selection and evidence quality; no automatic expansion."
+  ],
+  "limitations": [
+    "S'executen les funcions originals recuperades de GitHub amb adaptació de sintaxi ESM en V8, no un checkout Node. El clon local falla per DNS; runner Node escrit amb comprovació de SHA Git i comparació de sortides, encara no executat.",
+    "Els 25 contrastos de sortida són regressions contra les mateixes propostes congelades, no contrast empíric. El canal A és comparació amb E01 congelat; no s'ha reexecutat.",
+    "No nova investigació de fonts ni etiquetatge independent; els cinc expedients són desenvolupament. Validació de referències i dates estructural, no autenticació de la veracitat o independència. R7 no autoritzada fins revisió E02.",
+    "35 atributs per cas, 112 E0/63 E1, zero E2/E3; pes E0 majoritari en tres dels quatre elegibles i intervals OVR amplis en tots quatre. POT són fites expertes, no prediccions estadístiques.",
+    "Mølby no elegible resolt: hipòtesi BA-02 i OVR diagnòstic 77, cap posició/arquetip/OVR/POT/M2 seleccionats.",
+    "L'allowlist d'autoritat es contrasta per nom i temporada i es bloquegen IDs canònics en E02; no és un gestor d'autoritat universal. Per F7 cal autenticar decisions i reconciliar identitats de fitxes reals.",
+    "24 deutes preservats. No canvis de pesos, fórmules, dades canòniques, main, F6.4 ni holdout."
+  ],
+  "next": "R7 NOT_STARTED; explicit E02 review and authorization required. F6.4 NOT_STARTED."
+}
