@@ -3,7 +3,7 @@
   "program": "F6.3-R CCS 2.0",
   "version": "2.0-RC1",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -584,23 +584,42 @@
     {
       "id": "A-R2-01",
       "title": "Catàleg de 40 indicadors, 35 capacitats i relacions condicionals",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-176",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R2-02",
       "title": "Contracte, adaptador i recerca adaptativa",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-177",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R2-03",
       "title": "Cinc vectors experimentals, traçabilitat i limitacions",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-178",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R2-04",
       "title": "Proves, tancament R2 i autorització R3",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-179",
+      "approvedAt": "2026-11-29"
     }
   ],
-  "next": "R3 after explicit ratification; provisional position and archetype proposals using actual stage synthesis plus physical gate. R4 handles estimated attribute values and M1 components."
+  "next": "R3 after explicit ratification; provisional position and archetype proposals using actual stage synthesis plus physical gate. R4 handles estimated attribute values and M1 components.",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      "DEC-176",
+      "DEC-177",
+      "DEC-178",
+      "DEC-179"
+    ],
+    "originalResultSHA": "58545b06e80ed33fc94234494b36fc23ab975f24",
+    "scope": "R2 RC1 accepted; manual coding and candidate budgets, no empirical calibration. R3 authorized. Nine deliverables and 42 v1 pins verified; no holdout."
+  }
 }

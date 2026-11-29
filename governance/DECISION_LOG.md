@@ -390,3 +390,10 @@ Observacions: cap. 8 lliurables R0 i 42 pins originals confrontats amb arbre Git
 - DEC-174 — A-R1-03 Temporalitat, físic i admissibilitat documental: APPROVED.
 - DEC-175 — A-R1-04 Contractes, proves, limitacions i autorització R2: APPROVED.
 Observacions: cap. 8 lliurables R1 i 42 pins originals verificats. R1 CLOSED_WITH_TRACKED_DEBT; R2 autoritzada. Contractes RC1 preservats amb aprovació per registre, amplades provisionals 20/8 subjectes a contrast; Node i adaptador E3 pendents. No F6.4 ni holdout ni publicació.
+
+## CCS · Reforma 2.0 · R2 — aprovació explícita 2026-11-29
+- DEC-176 — A-R2-01 Catàleg de 40 indicadors, 35 capacitats i relacions condicionals: APPROVED.
+- DEC-177 — A-R2-02 Contracte, adaptador i recerca adaptativa: APPROVED.
+- DEC-178 — A-R2-03 Cinc vectors experimentals, traçabilitat i limitacions: APPROVED.
+- DEC-179 — A-R2-04 Proves, tancament R2 i autorització R3: APPROVED.
+Observacions: cap. 9 lliurables R2 i 42 pins originals verificats. R2 CLOSED_WITH_TRACKED_DEBT; R3 autoritzada. Codificació manual, pressupostos candidats i Node pendent preservats. No F6.4 ni holdout ni publicació.
