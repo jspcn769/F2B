@@ -2,7 +2,7 @@
   "phase": 6,
   "version": "1.0",
   "status": "APPROVED",
-  "execution": "F6.3_R5_READY",
+  "execution": "F6.3_R5_REVIEW_REQUIRED",
   "authority": "DEC-145–148",
   "sourceApproval": {
     "date": "2026-11-29",
@@ -143,7 +143,7 @@
         "DEC-167"
       ],
       "plan": "calibration/CCS_2_0_REFORM_PLAN.md",
-      "status": "R5_READY",
+      "status": "R5_REVIEW_REQUIRED",
       "scalingPaused": true,
       "phases": [
         {
@@ -242,7 +242,14 @@
         },
         {
           "id": "R5",
-          "status": "READY"
+          "status": "REVIEW_REQUIRED",
+          "results": "calibration/phase-06-3-r5-results.json",
+          "resultSHA": "c8b3763a9d8a91674688efba9e1f4827ad353c90",
+          "ovr": 4,
+          "pot": 4,
+          "m2": 4,
+          "conditional": 1,
+          "checksPassed": 49
         },
         {
           "id": "R6",
@@ -257,7 +264,7 @@
           "status": "NOT_STARTED"
         }
       ],
-      "next": "R5 authorized; R6 subject to explicit R5 ratification",
+      "next": "R6 subject to explicit R5 ratification",
       "holdout": "QUARANTINED",
       "publication": false
     }
