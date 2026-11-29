@@ -1,0 +1,1368 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R7",
+  "status": "IN_PROGRESS",
+  "authority": [
+    "DEC-192",
+    "DEC-193",
+    "DEC-194",
+    "DEC-195"
+  ],
+  "publication": false,
+  "holdout": "QUARANTINED",
+  "sourcePins": {
+    "calibration/golden-dataset/experiments/f63-e02-outputs.json": "423858e1be2dee8d739e461982b3aef3851d83ef",
+    "calibration/golden-dataset/experiments/f63-r7-expansion-outputs.json": "42c07b6a189088ceebe98bdcd2149dae8d0c1098",
+    "calibration/golden-dataset/experiments/f63-r7-expansion2-outputs.json": "c9047f4df81a4d68ff7178ba7a363c72bb6566c9",
+    "calibration/golden-dataset/experiments/f63-r7-expansion-inputs.json": "be10392a7c916ae33aa75f3f7886499f9c1b5aa1",
+    "calibration/golden-dataset/experiments/f63-r7-expansion2-inputs.json": "98ca7a17b7da72b11777d3d51bbc4ecbe98404bc",
+    "calibration/phase-06-3-r6-results.json": "aeb4bb64a1a7f3ceb6f7c308accf30d86bf218a9"
+  },
+  "metrics": {
+    "roster": 24,
+    "executed": 14,
+    "complete": 13,
+    "newComplete": 9,
+    "conditional": 1,
+    "pending": 10,
+    "eligibleResolved": 13,
+    "eligibleCompleteRate": 1,
+    "wholeLotRate": 0.5416666666666666,
+    "targetComplete": 23,
+    "targetMet": false,
+    "attributePoints": 490,
+    "tiers": {
+      "E0": 388,
+      "E1": 102,
+      "E2": 0,
+      "E3": 0
+    },
+    "meanE0BP": 7595.923076923077,
+    "meanNewE0BP": 8411.222222222223,
+    "majorityE0": 12,
+    "newChecksPassed": 45,
+    "newChecksTotal": 45,
+    "canonicalWrites": 0,
+    "integrityViolations": 0,
+    "newSourceRecords": 33,
+    "newSourceRecordsReported": 29,
+    "byDecade": {
+      "1970": {
+        "total": 6,
+        "complete": 0,
+        "conditional": 0,
+        "pending": 6
+      },
+      "1980": {
+        "total": 2,
+        "complete": 0,
+        "conditional": 1,
+        "pending": 1
+      },
+      "1990": {
+        "total": 7,
+        "complete": 5,
+        "conditional": 0,
+        "pending": 2
+      },
+      "2000": {
+        "total": 2,
+        "complete": 1,
+        "conditional": 0,
+        "pending": 1
+      },
+      "2010": {
+        "total": 4,
+        "complete": 4,
+        "conditional": 0,
+        "pending": 0
+      },
+      "2020": {
+        "total": 3,
+        "complete": 3,
+        "conditional": 0,
+        "pending": 0
+      }
+    },
+    "reviewerDisagreement": null,
+    "elapsedResearchSeconds": null,
+    "costByEra": null,
+    "strictComparisonNew": "NOT_RUN",
+    "node": "NOT_EXECUTED"
+  },
+  "rows": [
+    {
+      "caseId": "GD-G110-01",
+      "name": "Herbert Wimmer",
+      "season": "1976/77",
+      "team": "Borussia Mönchengladbach",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Final 1977, substitució per lesió; mostra insuficient per separar oportunitat i rendiment; pes no verificat.",
+      "sourceAttempt": "https://www.theguardian.com/football/1977/may/26/newsstory.sport",
+      "next": "Partits sans de 1976/77, responsabilitat i físic.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G111-01",
+      "name": "Uli Hoeneß",
+      "season": "1975/76",
+      "team": "Bayern Munich",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Alineació final 1976, sense codificació de desmarcatge ni rol de banda/punta; físic pendent.",
+      "sourceAttempt": "https://datencenter.dfb.de/en/data-center/champions-league/1975-1976/final/bayern-munich-as-saint-etienne-648923",
+      "next": "Cròniques d'accions i físic; no confondre alineació amb mecanisme.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G112-01",
+      "name": "Dieter Müller",
+      "season": "1976/77",
+      "team": "1. FC Köln",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Gols i final de copa acreditables, però recepció/contacte no codificats; 182 cm originals és límit P excepcional; pes pendent.",
+      "sourceAttempt": "https://datencenter.dfb.de/datencenter/dfb-pokal/1976-1977/finale/1-fc-koeln-hertha-bsc-562064",
+      "next": "Recuperar rematades, duels i contrast ES/AP/P.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G113-01",
+      "name": "Steve Coppell",
+      "season": "1976/77",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Gol de semifinal i perfils físics divergents; falta codificació de centrades i execució 1976/77; excloure final 1976.",
+      "sourceAttempt": "https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=1977-04-23",
+      "next": "Contrastar perfil físic, centrades i oportunitats fallides.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G114-01",
+      "name": "Ray Wilkins",
+      "season": "1979/80",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Perfil 173 cm i pes reportat; no hi ha prou accions d'iniciació de 1979/80 codificades.",
+      "sourceAttempt": "https://www.mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/player_profile_sql.php?dir=desc&sel_surname=wilkins_ray&sort=opp",
+      "next": "Cròniques de distribució d'etapa.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G115-01",
+      "name": "Jesper Olsen",
+      "season": "1983/84",
+      "team": "Ajax",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Registre 1983/84 de participació; accions de 1982 o abril 1983 fora de finestra; pes no verificat.",
+      "sourceAttempt": "https://www.statscrew.com/worldfootball/stats/p-olsenjes001",
+      "next": "Codificar desbordaments i recepció 1983/84, verificar pes.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "season": "1985/86",
+      "team": "Liverpool",
+      "partition": "DEVELOPMENT",
+      "status": "CONDITIONAL_ONLY",
+      "eligibility": "REVIEW_REQUIRED",
+      "lot": "E02",
+      "position": [],
+      "archetype": null,
+      "ovr": null,
+      "ovrInterval": null,
+      "pot": null,
+      "m2": null,
+      "weightBPByTier": null,
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 26,
+          "E1": 9,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 5,
+        "r3": 2,
+        "r4": 1,
+        "observations": 6,
+        "independenceEstablished": false
+      },
+      "diagnostic": [],
+      "flags": [
+        "ELIGIBILITY_PENDING",
+        "POSITION_PENDING",
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": "Elegibilitat i posició BA pendents; no seleccionat."
+    },
+    {
+      "caseId": "GD-G117-01",
+      "name": "Michael Laudrup",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-2",
+      "position": [
+        "AL"
+      ],
+      "archetype": "AL-08",
+      "ovr": 81,
+      "ovrInterval": [
+        58,
+        94
+      ],
+      "pot": 91,
+      "m2": 91,
+      "weightBPByTier": {
+        "E0": 9063,
+        "E1": 937,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 32,
+          "E1": 3,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 4,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 80.3502,
+          "unrounded": 85.28016,
+          "value": 85,
+          "lower": 62,
+          "upper": 95,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8835,
+            "E1": 1165,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 69.1322,
+            "E1": 11.218,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 4
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G118-01",
+      "name": "Hristo Stoichkov",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-2",
+      "position": [
+        "ES"
+      ],
+      "archetype": "ES-06",
+      "ovr": 86,
+      "ovrInterval": [
+        64,
+        95
+      ],
+      "pot": 90,
+      "m2": 90,
+      "weightBPByTier": {
+        "E0": 8301,
+        "E1": 1699,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 31,
+          "E1": 4,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 3,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 78.9633,
+          "unrounded": 83.65229000000001,
+          "value": 84,
+          "lower": 61,
+          "upper": 95,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8454,
+            "E1": 1546,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 65.0776,
+            "E1": 13.8857,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "E02",
+      "position": [
+        "P"
+      ],
+      "archetype": "P-01",
+      "ovr": 75,
+      "ovrInterval": [
+        54,
+        93
+      ],
+      "pot": 77,
+      "m2": 77,
+      "weightBPByTier": {
+        "E0": 7143,
+        "E1": 2857,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 26,
+          "E1": 9,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 5,
+        "r3": 1,
+        "r4": 2,
+        "observations": 6,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AP",
+          "index": 71.213,
+          "unrounded": 73.5769,
+          "value": 74,
+          "lower": 54,
+          "upper": 92,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 7075,
+            "E1": 2925,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 47.3428,
+            "E1": 23.8702,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -1
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G119-01",
+      "name": "Dejan Savićević",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "AL"
+      ],
+      "archetype": "AL-08",
+      "ovr": 78,
+      "ovrInterval": [
+        56,
+        94
+      ],
+      "pot": 86,
+      "m2": 86,
+      "weightBPByTier": {
+        "E0": 8688,
+        "E1": 1312,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 31,
+          "E1": 4,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 4,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 78.2843,
+          "unrounded": 82.76959000000001,
+          "value": 83,
+          "lower": 60,
+          "upper": 95,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8301,
+            "E1": 1699,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 63.0466,
+            "E1": 15.2377,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 5
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "E02",
+      "position": [
+        "AP"
+      ],
+      "archetype": "AP-13",
+      "ovr": 78,
+      "ovrInterval": [
+        58,
+        94
+      ],
+      "pot": 82,
+      "m2": 82,
+      "weightBPByTier": {
+        "E0": 5974,
+        "E1": 4026,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 20,
+          "E1": 15,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 4,
+        "r3": 0,
+        "r4": 2,
+        "observations": 7,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 76.4783,
+          "unrounded": 80.42179,
+          "value": 80,
+          "lower": 60,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5387,
+            "E1": 4613,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 38.5997,
+            "E1": 37.8786,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G129-01",
+      "name": "Mousa Dembélé",
+      "season": "2016/17",
+      "team": "Tottenham",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-2",
+      "position": [
+        "AP"
+      ],
+      "archetype": "AP-11",
+      "ovr": 82,
+      "ovrInterval": [
+        60,
+        95
+      ],
+      "pot": 86,
+      "m2": 86,
+      "weightBPByTier": {
+        "E0": 8474,
+        "E1": 1526,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 30,
+          "E1": 5,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 2,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 79.2573,
+          "unrounded": 84.03449,
+          "value": 84,
+          "lower": 61,
+          "upper": 95,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8407,
+            "E1": 1593,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 65.1077,
+            "E1": 14.1496,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "E02",
+      "position": [
+        "AL"
+      ],
+      "archetype": "AL-08",
+      "ovr": 78,
+      "ovrInterval": [
+        59,
+        93
+      ],
+      "pot": 80,
+      "m2": 80,
+      "weightBPByTier": {
+        "E0": 4168,
+        "E1": 5832,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 18,
+          "E1": 17,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 3,
+        "r3": 0,
+        "r4": 3,
+        "observations": 7,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AP",
+          "index": 71.1193,
+          "unrounded": 73.45509,
+          "value": 73,
+          "lower": 55,
+          "upper": 91,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5296,
+            "E1": 4704,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 32.7354,
+            "E1": 38.3839,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -5
+        }
+      ],
+      "flags": [
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G128-01",
+      "name": "Ivica Olić",
+      "season": "2009/10",
+      "team": "Bayern Munich",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "ES"
+      ],
+      "archetype": "ES-05",
+      "ovr": 81,
+      "ovrInterval": [
+        58,
+        95
+      ],
+      "pot": 82,
+      "m2": 82,
+      "weightBPByTier": {
+        "E0": 8908,
+        "E1": 1092,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 31,
+          "E1": 4,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 3,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 75.0862,
+          "unrounded": 78.61206000000001,
+          "value": 79,
+          "lower": 56,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8899,
+            "E1": 1101,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 65.6783,
+            "E1": 9.4079,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G133-01",
+      "name": "James Ward-Prowse",
+      "season": "2021/22",
+      "team": "Southampton",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "BA"
+      ],
+      "archetype": "BA-01",
+      "ovr": 80,
+      "ovrInterval": [
+        59,
+        94
+      ],
+      "pot": 84,
+      "m2": 84,
+      "weightBPByTier": {
+        "E0": 7136,
+        "E1": 2864,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 29,
+          "E1": 6,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 6,
+        "r3": 0,
+        "r4": 0,
+        "observations": 3,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 74.3683,
+          "unrounded": 77.67879,
+          "value": 78,
+          "lower": 56,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 7962,
+            "E1": 2038,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 57.0596,
+            "E1": 17.3087,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G130-01",
+      "name": "Dimitri Payet",
+      "season": "2015/16",
+      "team": "West Ham",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "AL"
+      ],
+      "archetype": "AL-08",
+      "ovr": 75,
+      "ovrInterval": [
+        55,
+        92
+      ],
+      "pot": 83,
+      "m2": 83,
+      "weightBPByTier": {
+        "E0": 7564,
+        "E1": 2436,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 28,
+          "E1": 7,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 3,
+        "r3": 0,
+        "r4": 0,
+        "observations": 3,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 76.2605,
+          "unrounded": 80.13864999999998,
+          "value": 80,
+          "lower": 59,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 6845,
+            "E1": 3155,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 48.2004,
+            "E1": 28.0601,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 5
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G109-01",
+      "name": "Rainer Bonhof",
+      "season": "1977/78",
+      "team": "Borussia Mönchengladbach",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Gol documentat de març 1978; falta mostra de distribució i responsabilitat central; pes no verificat.",
+      "sourceAttempt": "https://www.sportschau.de/tor-des-monats/archiv/chronik70er/bonhof-erzielt-tor-des-monats-maerz-1978%2Cmaerz78tdm-sp-100.html",
+      "next": "Recuperar seqüències centrals i perfil físic.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G131-01",
+      "name": "Bas Dost",
+      "season": "2016/17",
+      "team": "Sporting CP",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "P"
+      ],
+      "archetype": "P-01",
+      "ovr": 76,
+      "ovrInterval": [
+        54,
+        94
+      ],
+      "pot": 82,
+      "m2": 82,
+      "weightBPByTier": {
+        "E0": 9266,
+        "E1": 734,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 33,
+          "E1": 2,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 6,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AP",
+          "index": 71.4119,
+          "unrounded": 73.83547,
+          "value": 74,
+          "lower": 52,
+          "upper": 93,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 9279,
+            "E1": 721,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 64.9993,
+            "E1": 6.4126,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -2
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G121-01",
+      "name": "Giuseppe Signori",
+      "season": "1995/96",
+      "team": "Lazio",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Penals i finalització documentables, però acció definidora d'ES i recepció no prou codificades; físic heretat.",
+      "sourceAttempt": "https://www.sslazio.it/it/news/storia/laziostory-signori-supera-chinaglia",
+      "next": "Contrastar desmarcatge, recepció i finalització d'oportunitats fallides.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G120-01",
+      "name": "Roberto Baggio",
+      "season": "1992/93",
+      "team": "Juventus",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "R7-EXPANSION-1",
+      "position": [
+        "ES"
+      ],
+      "archetype": "ES-05",
+      "ovr": 83,
+      "ovrInterval": [
+        60,
+        95
+      ],
+      "pot": 89,
+      "m2": 89,
+      "weightBPByTier": {
+        "E0": 8301,
+        "E1": 1699,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 31,
+          "E1": 4,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 2,
+        "r3": 0,
+        "r4": 0,
+        "observations": 2,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "AL",
+          "index": 74.6921,
+          "unrounded": 78.09973,
+          "value": 78,
+          "lower": 56,
+          "upper": 94,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 8501,
+            "E1": 1499,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 61.1964,
+            "E1": 13.4957,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": -5
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "partition": "DEVELOPMENT",
+      "status": "PROVISIONAL_COMPLETE",
+      "eligibility": "ELIGIBLE",
+      "lot": "E02",
+      "position": [
+        "AL"
+      ],
+      "archetype": "AL-08",
+      "ovr": 74,
+      "ovrInterval": [
+        54,
+        91
+      ],
+      "pot": 79,
+      "m2": 79,
+      "weightBPByTier": {
+        "E0": 5761,
+        "E1": 4239,
+        "E2": 0,
+        "E3": 0
+      },
+      "attributeCoverage": {
+        "points": 35,
+        "tiers": {
+          "E0": 22,
+          "E1": 13,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "sourceScope": {
+        "r2": 6,
+        "r3": 0,
+        "r4": 3,
+        "observations": 10,
+        "independenceEstablished": false
+      },
+      "diagnostic": [
+        {
+          "position": "ES",
+          "index": 75.2178,
+          "unrounded": 78.78314,
+          "value": 79,
+          "lower": 58,
+          "upper": 93,
+          "status": "DIAGNOSTIC_ONLY",
+          "reasons": [],
+          "weightBPByTier": {
+            "E0": 5219,
+            "E1": 4781,
+            "E2": 0,
+            "E3": 0
+          },
+          "indexContributionByTier": {
+            "E0": 35.5055,
+            "E1": 39.7123,
+            "E2": 0,
+            "E3": 0
+          },
+          "confidence": "LOW",
+          "coverageBP": 10000,
+          "difference": 5
+        }
+      ],
+      "flags": [
+        "ARCHETYPE_LOW_CONFIDENCE",
+        "E0_MAJORITY_WEIGHT",
+        "WIDE_OVR_ENVELOPE",
+        "POSITION_SENSITIVITY_5_PLUS",
+        "POT_EXPERT_HYPOTHESIS",
+        "NO_INDEPENDENT_GOLDEN_LABEL"
+      ],
+      "reason": null
+    },
+    {
+      "caseId": "GD-G122-01",
+      "name": "Demetrio Albertini",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Organització del mig del camp a la final 1994, però seqüències pròpies d'iniciació i contenció no codificades; físic heretat.",
+      "sourceAttempt": "https://www.uefa.com/uefachampionsleague/news/0125-0e6a11f19623-2e29440f5997-1000--milan-find-perfect-pitch-in-dream-final/",
+      "next": "Codificar passades d'iniciació i canvi de costat.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    },
+    {
+      "caseId": "GD-G125-01",
+      "name": "Juninho Pernambucano",
+      "season": "2005/06",
+      "team": "Lyon",
+      "partition": "DEVELOPMENT",
+      "status": "PENDING_RESEARCH_OR_CODING",
+      "eligibility": "UNRESOLVED",
+      "reason": "Faltes directes 2005/06 i intents fallits documentables; falta mecanisme de joc obert per seleccionar BA o ES.",
+      "sourceAttempt": "https://www.uefa.com/uefachampionsleague/news/01b2-0e6d65fc4647-b5a0bb928927-1000--juninho-strike-leaves-lyon-on-top/",
+      "next": "Codificar iniciació, passada o recepció en joc obert i perfil físic.",
+      "ovr": null,
+      "pot": null,
+      "m2": null,
+      "position": null,
+      "archetype": null
+    }
+  ],
+  "incidents": [
+    {
+      "id": "R7-I01",
+      "severity": "BLOCKS_SCALE",
+      "finding": "E0 domina OVR en 12 de 13 completes; les nou noves superen 70% E0.",
+      "action": "Revisió per atribut/pes i segona codificació independent; no canviar pesos ara."
+    },
+    {
+      "id": "R7-I02",
+      "severity": "BLOCKS_SCALE",
+      "finding": "E0 +/-5 amb M1 fix altera OVR fins a sis punts en cada sentit; alternatives posicionals fins a cinc punts en els casos nous.",
+      "action": "Contrastar sensibilitat per camp i posició amb oportunitats negatives; no seleccionar per OVR."
+    },
+    {
+      "id": "R7-I03",
+      "severity": "BLOCKS_SCALE",
+      "finding": "Compressió i possibles distorsions entre especialistes, creadors i finalitzadors: Beckham 74, Laudrup 81, Baggio 83, Olić 81, Stoichkov 86; no hi ha etiqueta externa que acrediti error o correcció.",
+      "action": "Revisar mecanismes i ancoratges per atribut; contrast cec de nivell i comparabilitat d'èpoques."
+    },
+    {
+      "id": "R7-I04",
+      "severity": "BLOCKS_SCALE",
+      "finding": "Els nou POT són trajectòries hipotètiques de l'avaluador, no projeccions empíriques; Laudrup 81→91 requereix justificació independent.",
+      "action": "Segon avaluador, escenaris temporals i límits d'edat revisats; no ajustar a posteriori."
+    },
+    {
+      "id": "R7-I05",
+      "severity": "BLOCKS_CLOSE",
+      "finding": "10 expedients nous no han arribat a l'execució; Mølby segueix condicional. No són 11 abstencions del motor.",
+      "action": "Completar recerca/codificació i executar; documentar excepcions genuïnes."
+    },
+    {
+      "id": "R7-I06",
+      "severity": "BLOCKS_EMPIRICAL_VALIDATION",
+      "finding": "Un únic avaluador; temps, cost per era i discrepància entre revisors no mesurats. Node natiu pendent; no s'ha reexecutat A per als altres 19.",
+      "action": "Instrumentar temps i costos, doble revisió i execució Node abans de declarar viabilitat."
+    },
+    {
+      "id": "R7-I07",
+      "severity": "REVIEW",
+      "finding": "Algunes inferències E1 i condicions d'arquetip provenen d'un sol episodi. Savićević C2 i Ward-Prowse abast de temporada requereixen comprovació semàntica; frase d'edat de Payet al primer input conté una interrogació residual. No elevar E1 a observació ni corregir pins aprovats en silenci.",
+      "action": "Revisar traçabilitat i text en una revisió explícita, conservar el lot congelat."
+    }
+  ],
+  "next": "R7 remains open; complete ten pending dossiers, revisit Mølby and diagnose E0 before closure; R8 not started."
+}
