@@ -1,0 +1,263 @@
+{
+  "phase": "R5",
+  "program": "F6.3-R CCS 2.0",
+  "version": "2.0-RC1",
+  "date": "2026-11-29",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-184",
+    "DEC-185",
+    "DEC-186",
+    "DEC-187"
+  ],
+  "sourcePins": {
+    "calibration/phase-05-3-weights.json": "3a34c796492cf4176e0552a0e4faf19f4a70b8d2",
+    "calibration/phase-05-4-config.json": "526b1a778cb44368e01be082a24a2e73185a0952",
+    "calibration/phase-05-5-config.json": "d26cb9d333bdc98111852ca2dea795d04aa2dc39",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-outputs.json": "1d71168a286871331c142072d76009e813917086",
+    "calibration/golden-dataset/experiments/f63-r3-outputs.json": "80da172c572795e04c669fa5df8fce3b48676a93",
+    "calibration/golden-dataset/experiments/f63-r4-attribute-inputs.json": "d93ba2bc0b2294da5c0d346bcf7edad7ca12e67b",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/phase-06-3-r4-results.json": "8dacbc7d39df4967dce72e3155fa657a17a32969",
+    "calibration/prototype/ovr-assignment.mjs": "3b324c73f28a28eee3d93e306f697ecc38ad9433"
+  },
+  "deliverablePins": {
+    "calibration/operational-ratings-v2.json": "1343f0c30f57b94a33500ca29c2e54ab63e5321b",
+    "calibration/prototype/operational-ratings.mjs": "fb399eedc7221cd02b19087c9674088ff60e9222",
+    "calibration/prototype/test-r5-operational-ratings.mjs": "2c6fbd422ed2a29d29688c92626b34e87dbb69e6",
+    "calibration/golden-dataset/experiments/f63-r5-rating-inputs.json": "52590d3c6b7cc0e95be2d47fcafb72d5473f8fff",
+    "calibration/golden-dataset/experiments/f63-r5-rating-outputs.json": "5002f77e861f21419510ee2cc9389739975c20f4",
+    "calibration/phase-06-3-r5-test-results.json": "10517a8452c48cc21d4a46cf99817d6bce570c69"
+  },
+  "summary": {
+    "cases": 5,
+    "ovr": 4,
+    "pot": 4,
+    "m2": 4,
+    "conditional": 1,
+    "checksPassed": 49,
+    "checksTotal": 49,
+    "sourcePinsVerified": 9,
+    "deliverableReadback": 6,
+    "debtsPreserved": 24,
+    "canonicalWrites": 0,
+    "holdoutCleared": 0,
+    "strictOVR": 0,
+    "strictPOT": 0
+  },
+  "individual": [
+    {
+      "caseId": "GD-G116-01",
+      "name": "Jan Mølby",
+      "season": "1985/86",
+      "position": null,
+      "ovr": null,
+      "ovrRange": null,
+      "pot": null,
+      "potRange": null,
+      "m2": null,
+      "scenarios": [],
+      "weightedE0": null,
+      "weightedE1": null,
+      "diagnostic": [],
+      "conditional": {
+        "position": "BA",
+        "index": 73.9762,
+        "unrounded": 77.16906,
+        "value": 77,
+        "lower": 57,
+        "upper": 93,
+        "status": "PROVISIONAL_OPERATIONAL",
+        "reasons": [],
+        "weightBPByTier": {
+          "E0": 5436,
+          "E1": 4564,
+          "E2": 0,
+          "E3": 0
+        },
+        "indexContributionByTier": {
+          "E0": 36.1347,
+          "E1": 37.8415,
+          "E2": 0,
+          "E3": 0
+        },
+        "confidence": "LOW",
+        "coverageBP": 10000
+      },
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "position": "AL",
+      "ovr": 74,
+      "ovrRange": [
+        54,
+        91
+      ],
+      "pot": 79,
+      "potRange": [
+        55,
+        96
+      ],
+      "m2": 79,
+      "scenarios": [
+        75,
+        79,
+        83
+      ],
+      "weightedE0": 5761,
+      "weightedE1": 4239,
+      "diagnostic": [
+        {
+          "position": "ES",
+          "value": 79,
+          "difference": 5
+        }
+      ],
+      "conditional": null,
+      "status": "PROVISIONAL_OPERATIONAL"
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "position": "AP",
+      "ovr": 78,
+      "ovrRange": [
+        58,
+        94
+      ],
+      "pot": 82,
+      "potRange": [
+        59,
+        96
+      ],
+      "m2": 82,
+      "scenarios": [
+        79,
+        82,
+        86
+      ],
+      "weightedE0": 5974,
+      "weightedE1": 4026,
+      "diagnostic": [
+        {
+          "position": "AL",
+          "value": 80,
+          "difference": 2
+        }
+      ],
+      "conditional": null,
+      "status": "PROVISIONAL_OPERATIONAL"
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "position": "AL",
+      "ovr": 78,
+      "ovrRange": [
+        59,
+        93
+      ],
+      "pot": 80,
+      "potRange": [
+        59,
+        96
+      ],
+      "m2": 80,
+      "scenarios": [
+        78,
+        80,
+        83
+      ],
+      "weightedE0": 4168,
+      "weightedE1": 5832,
+      "diagnostic": [
+        {
+          "position": "AP",
+          "value": 73,
+          "difference": -5
+        }
+      ],
+      "conditional": null,
+      "status": "PROVISIONAL_OPERATIONAL"
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "position": "P",
+      "ovr": 75,
+      "ovrRange": [
+        54,
+        93
+      ],
+      "pot": 77,
+      "potRange": [
+        54,
+        96
+      ],
+      "m2": 77,
+      "scenarios": [
+        75,
+        77,
+        80
+      ],
+      "weightedE0": 7143,
+      "weightedE1": 2857,
+      "diagnostic": [
+        {
+          "position": "AP",
+          "value": 74,
+          "difference": -1
+        }
+      ],
+      "conditional": null,
+      "status": "PROVISIONAL_OPERATIONAL"
+    }
+  ],
+  "decisionsWithoutExplicitDetail": [
+    "POT hypotheses use stage-context only with 10-year horizon; no post-stage facts used; no fixed age formula.",
+    "E0 weighted diagnostics and transformed endpoint envelope, no confidence discount; all 35 weights preserved.",
+    "No selected OVR/POT/M2 for conditional Mølby; BA hypothesis diagnostic only.",
+    "Provisional POT accepts contextual expert scenario even without independent future evidence; not the strict F5.5 channel; R6 trust validation and independent F6.4 labels outstanding."
+  ],
+  "limitations": [
+    "Un únic avaluador ha proposat els punts R4 i les fites POT R5. No són etiquetes independents ni prediccions calibrades.",
+    "POT: només context d'etapa heretat de R4, no nova verificació de fonts ni trajectòria posterior. Les fites numèriques absolutes i les dates de les fites són hipòtesis expertes; no observacions ni trajectòries confirmades. La independència no està establerta; Weghorst només té un registre contextual seleccionat. Cal contrast específic abans de ratificar notes individuals.",
+    "Els intervals són envolupants no probabilístiques, no intervals de confiança; E0 ponderat elevat, no penalització automàtica.",
+    "Motor RC1 restringit a vectors provisionals de R4; pins verificats, però autenticació semàntica de fonts i protecció de camps aprovats a l'orquestrador R6/F7 pendents; no pot publicar ni seleccionar valor canònic.",
+    "49 controls executats al runtime V8 amb transformació equivalent; runner natiu Node preparat, no executat. Replay de la mateixa implementació no és prova independent. No prova de qualitat empírica.",
+    "24 deutes heretats preservats, F6.4 no iniciada, holdout en quarantena, cap actualització de fitxes ni main."
+  ],
+  "review": [
+    {
+      "id": "A-R5-01",
+      "title": "Motor OVR operatiu, pesos congelats, transformació i diagnòstics",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R5-02",
+      "title": "POT per tres escenaris, temporalitat, incertesa i M2 derivat",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R5-03",
+      "title": "Quatre valoracions provisionals i diagnòstic condicional Mølby",
+      "status": "PENDING_USER_APPROVAL"
+    },
+    {
+      "id": "A-R5-04",
+      "title": "Proves, deutes, limitacions i autorització R6",
+      "status": "PENDING_USER_APPROVAL"
+    }
+  ],
+  "next": "R6 NOT_STARTED until A-R5-01–04 ratified; E02 full integration, no scaling or publication."
+}
