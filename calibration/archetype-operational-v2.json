@@ -1,0 +1,1178 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R3",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-176",
+    "DEC-177",
+    "DEC-178",
+    "DEC-179"
+  ],
+  "sourcePins": {
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/position-identities.json": "af4d2070e5e95fcac5f2f4484ae3fe2a8c97f03d",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/position-versatility.json": "35b863e3a6ed63ec4dfaf1249423599ee657dc36",
+    "calibration/phase-03-6-config.json": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+    "calibration/phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/phase-06-3-r2-results.json": "dff57a343e80ad5db607af14498021cdf34ec980",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117"
+  },
+  "publication": false,
+  "identities": [
+    {
+      "id": "BA-01",
+      "position": "BA",
+      "mechanism": "govern global de la possessió",
+      "conditions": [
+        {
+          "id": "BA-01:N1",
+          "label": "orientar costat"
+        },
+        {
+          "id": "BA-01:N2",
+          "label": "reiniciar davant bloqueig"
+        }
+      ]
+    },
+    {
+      "id": "BA-02",
+      "position": "BA",
+      "mechanism": "creació directa per passada",
+      "conditions": [
+        {
+          "id": "BA-02:N1",
+          "label": "anticipar receptor"
+        },
+        {
+          "id": "BA-02:N2",
+          "label": "variar angle i moment"
+        }
+      ]
+    },
+    {
+      "id": "BA-03",
+      "position": "BA",
+      "mechanism": "regulació temporal",
+      "conditions": [
+        {
+          "id": "BA-03:N1",
+          "label": "accelerar o frenar segons context"
+        },
+        {
+          "id": "BA-03:N2",
+          "label": "gestionar reinici"
+        }
+      ]
+    },
+    {
+      "id": "BA-04",
+      "position": "BA",
+      "mechanism": "lectura d'acció coordinada de dos",
+      "conditions": [
+        {
+          "id": "BA-04:N1",
+          "label": "identificar resposta rival"
+        },
+        {
+          "id": "BA-04:N2",
+          "label": "escollir portador o continuador"
+        }
+      ]
+    },
+    {
+      "id": "BA-05",
+      "position": "BA",
+      "mechanism": "penetració i descàrrega",
+      "conditions": [
+        {
+          "id": "BA-05:N1",
+          "label": "superar primera línia"
+        },
+        {
+          "id": "BA-05:N2",
+          "label": "fixar ajuda i descarregar"
+        }
+      ]
+    },
+    {
+      "id": "BA-06",
+      "position": "BA",
+      "mechanism": "anotació principal des del base",
+      "conditions": [
+        {
+          "id": "BA-06:N1",
+          "label": "assumir finalització"
+        },
+        {
+          "id": "BA-06:N2",
+          "label": "variar recursos anotadors"
+        }
+      ]
+    },
+    {
+      "id": "BA-07",
+      "position": "BA",
+      "mechanism": "alternança funcional BA–ES",
+      "conditions": [
+        {
+          "id": "BA-07:N1",
+          "label": "dirigir trams"
+        },
+        {
+          "id": "BA-07:N2",
+          "label": "jugar de receptor i finalitzador en altres"
+        }
+      ]
+    },
+    {
+      "id": "BA-08",
+      "position": "BA",
+      "mechanism": "ruptura amb finalització al cèrcol",
+      "conditions": [
+        {
+          "id": "BA-08:N1",
+          "label": "superar marcador"
+        },
+        {
+          "id": "BA-08:N2",
+          "label": "acabar a prop"
+        }
+      ]
+    },
+    {
+      "id": "BA-09",
+      "position": "BA",
+      "mechanism": "iniciació de transició",
+      "conditions": [
+        {
+          "id": "BA-09:N1",
+          "label": "detectar sortida"
+        },
+        {
+          "id": "BA-09:N2",
+          "label": "avançar o distribuir ràpid"
+        }
+      ]
+    },
+    {
+      "id": "BA-10",
+      "position": "BA",
+      "mechanism": "fabricació de tir amb bot",
+      "conditions": [
+        {
+          "id": "BA-10:N1",
+          "label": "crear distància"
+        },
+        {
+          "id": "BA-10:N2",
+          "label": "frenar i tirar"
+        }
+      ]
+    },
+    {
+      "id": "BA-11",
+      "position": "BA",
+      "mechanism": "deformació defensiva per abast",
+      "conditions": [
+        {
+          "id": "BA-11:N1",
+          "label": "amenaçar lluny"
+        },
+        {
+          "id": "BA-11:N2",
+          "label": "explotar tancaments amb creació"
+        }
+      ]
+    },
+    {
+      "id": "BA-12",
+      "position": "BA",
+      "mechanism": "contenció del manejador",
+      "conditions": [
+        {
+          "id": "BA-12:N1",
+          "label": "orientar portador"
+        },
+        {
+          "id": "BA-12:N2",
+          "label": "recuperar posició"
+        }
+      ]
+    },
+    {
+      "id": "BA-13",
+      "position": "BA",
+      "mechanism": "recuperació activa sobre possessió rival",
+      "conditions": [
+        {
+          "id": "BA-13:N1",
+          "label": "anticipar passada o exposició"
+        },
+        {
+          "id": "BA-13:N2",
+          "label": "tancar trampa"
+        }
+      ]
+    },
+    {
+      "id": "BA-14",
+      "position": "BA",
+      "mechanism": "direcció sota contacte",
+      "conditions": [
+        {
+          "id": "BA-14:N1",
+          "label": "protegir pilota"
+        },
+        {
+          "id": "BA-14:N2",
+          "label": "trobar sortida malgrat contacte"
+        }
+      ]
+    },
+    {
+      "id": "BA-15",
+      "position": "BA",
+      "mechanism": "continuïtat de l'avantatge",
+      "conditions": [
+        {
+          "id": "BA-15:N1",
+          "label": "rebre després de ruptura"
+        },
+        {
+          "id": "BA-15:N2",
+          "label": "passada extra o reinici curt"
+        }
+      ]
+    },
+    {
+      "id": "ES-01",
+      "position": "ES",
+      "mechanism": "ruptura i resolució posterior",
+      "conditions": [
+        {
+          "id": "ES-01:N1",
+          "label": "trencar primera línia"
+        },
+        {
+          "id": "ES-01:N2",
+          "label": "decidir tir o passada"
+        }
+      ]
+    },
+    {
+      "id": "ES-02",
+      "position": "ES",
+      "mechanism": "amenaça exterior selectiva de recepció",
+      "conditions": [
+        {
+          "id": "ES-02:N1",
+          "label": "rebre preparat"
+        },
+        {
+          "id": "ES-02:N2",
+          "label": "amenaçar tir exterior"
+        }
+      ]
+    },
+    {
+      "id": "ES-03",
+      "position": "ES",
+      "mechanism": "segona iniciativa",
+      "conditions": [
+        {
+          "id": "ES-03:N1",
+          "label": "assumir bot quan cedeix director"
+        },
+        {
+          "id": "ES-03:N2",
+          "label": "seleccionar segona acció"
+        }
+      ]
+    },
+    {
+      "id": "ES-04",
+      "position": "ES",
+      "mechanism": "duel individual de conducció",
+      "conditions": [
+        {
+          "id": "ES-04:N1",
+          "label": "finta i canvi de direcció"
+        },
+        {
+          "id": "ES-04:N2",
+          "label": "superar emparellament"
+        }
+      ]
+    },
+    {
+      "id": "ES-05",
+      "position": "ES",
+      "mechanism": "resolució immediata de recepció",
+      "conditions": [
+        {
+          "id": "ES-05:N1",
+          "label": "preparar cos"
+        },
+        {
+          "id": "ES-05:N2",
+          "label": "acabar abans del tancament"
+        }
+      ]
+    },
+    {
+      "id": "ES-06",
+      "position": "ES",
+      "mechanism": "desmarcatge anticipatori",
+      "conditions": [
+        {
+          "id": "ES-06:N1",
+          "label": "llegir buit"
+        },
+        {
+          "id": "ES-06:N2",
+          "label": "sincronitzar tall"
+        }
+      ]
+    },
+    {
+      "id": "ES-07",
+      "position": "ES",
+      "mechanism": "execució de transició",
+      "conditions": [
+        {
+          "id": "ES-07:N1",
+          "label": "ocupar carril"
+        },
+        {
+          "id": "ES-07:N2",
+          "label": "rebre i acabar"
+        }
+      ]
+    },
+    {
+      "id": "ES-08",
+      "position": "ES",
+      "mechanism": "amenaça exterior de volum sostingut",
+      "conditions": [
+        {
+          "id": "ES-08:N1",
+          "label": "buscar finestres repetides"
+        },
+        {
+          "id": "ES-08:N2",
+          "label": "llançar davant seguiment"
+        }
+      ]
+    },
+    {
+      "id": "ES-09",
+      "position": "ES",
+      "mechanism": "contacte defensiu favorable",
+      "conditions": [
+        {
+          "id": "ES-09:N1",
+          "label": "atacar trajectòria"
+        },
+        {
+          "id": "ES-09:N2",
+          "label": "provocar resposta sancionable"
+        }
+      ]
+    },
+    {
+      "id": "ES-10",
+      "position": "ES",
+      "mechanism": "combinació curta amb moviment",
+      "conditions": [
+        {
+          "id": "ES-10:N1",
+          "label": "passar i moure's"
+        },
+        {
+          "id": "ES-10:N2",
+          "label": "retornar o trobar tercer"
+        }
+      ]
+    },
+    {
+      "id": "ES-11",
+      "position": "ES",
+      "mechanism": "explotació de carril baix",
+      "conditions": [
+        {
+          "id": "ES-11:N1",
+          "label": "tallar o entrar per fons"
+        },
+        {
+          "id": "ES-11:N2",
+          "label": "acabar angle curt"
+        }
+      ]
+    },
+    {
+      "id": "ES-12",
+      "position": "ES",
+      "mechanism": "negació exterior sostinguda",
+      "conditions": [
+        {
+          "id": "ES-12:N1",
+          "label": "perseguir recepció"
+        },
+        {
+          "id": "ES-12:N2",
+          "label": "contenir entrada preferida"
+        }
+      ]
+    },
+    {
+      "id": "ES-13",
+      "position": "ES",
+      "mechanism": "anticipació de línia de passada",
+      "conditions": [
+        {
+          "id": "ES-13:N1",
+          "label": "llegir ruta"
+        },
+        {
+          "id": "ES-13:N2",
+          "label": "saltar a passada"
+        }
+      ]
+    },
+    {
+      "id": "ES-14",
+      "position": "ES",
+      "mechanism": "finalització de segona acció",
+      "conditions": [
+        {
+          "id": "ES-14:N1",
+          "label": "activar ruta després de primera acció"
+        },
+        {
+          "id": "ES-14:N2",
+          "label": "acabar en rotació"
+        }
+      ]
+    },
+    {
+      "id": "ES-15",
+      "position": "ES",
+      "mechanism": "pluralitat funcional sostinguda",
+      "conditions": [
+        {
+          "id": "ES-15:N1",
+          "label": "creació secundària"
+        },
+        {
+          "id": "ES-15:N2",
+          "label": "anotació i defensa acreditades"
+        }
+      ]
+    },
+    {
+      "id": "AL-01",
+      "position": "AL",
+      "mechanism": "amenaça de profunditat",
+      "conditions": [
+        {
+          "id": "AL-01:N1",
+          "label": "tall llarg o diagonal"
+        },
+        {
+          "id": "AL-01:N2",
+          "label": "forçar protecció anticipada"
+        }
+      ]
+    },
+    {
+      "id": "AL-02",
+      "position": "AL",
+      "mechanism": "progressió amb pilota sota contacte",
+      "conditions": [
+        {
+          "id": "AL-02:N1",
+          "label": "conduir distància mitjana o llarga"
+        },
+        {
+          "id": "AL-02:N2",
+          "label": "protegir trajectòria"
+        }
+      ]
+    },
+    {
+      "id": "AL-03",
+      "position": "AL",
+      "mechanism": "finalització aèria exterior",
+      "conditions": [
+        {
+          "id": "AL-03:N1",
+          "label": "sincronitzar salt"
+        },
+        {
+          "id": "AL-03:N2",
+          "label": "finalitzar recepció aèria"
+        }
+      ]
+    },
+    {
+      "id": "AL-04",
+      "position": "AL",
+      "mechanism": "anotació multivia des de l'ala",
+      "conditions": [
+        {
+          "id": "AL-04:N1",
+          "label": "finalitzar recepció"
+        },
+        {
+          "id": "AL-04:N2",
+          "label": "crear amb bot"
+        },
+        {
+          "id": "AL-04:N3",
+          "label": "atacar interior"
+        }
+      ]
+    },
+    {
+      "id": "AL-05",
+      "position": "AL",
+      "mechanism": "duel físic localitzat",
+      "conditions": [
+        {
+          "id": "AL-05:N1",
+          "label": "fixar amb cos"
+        },
+        {
+          "id": "AL-05:N2",
+          "label": "superar amb peus"
+        }
+      ]
+    },
+    {
+      "id": "AL-06",
+      "position": "AL",
+      "mechanism": "ampliació de transició des de l'ala",
+      "conditions": [
+        {
+          "id": "AL-06:N1",
+          "label": "córrer ala"
+        },
+        {
+          "id": "AL-06:N2",
+          "label": "oferir recepció intermèdia o finalització"
+        }
+      ]
+    },
+    {
+      "id": "AL-07",
+      "position": "AL",
+      "mechanism": "atac de segona línia",
+      "conditions": [
+        {
+          "id": "AL-07:N1",
+          "label": "detectar desplaçament"
+        },
+        {
+          "id": "AL-07:N2",
+          "label": "atacar segona via"
+        }
+      ]
+    },
+    {
+      "id": "AL-08",
+      "position": "AL",
+      "mechanism": "creació exterior des de l'ala",
+      "conditions": [
+        {
+          "id": "AL-08:N1",
+          "label": "assumir iniciativa"
+        },
+        {
+          "id": "AL-08:N2",
+          "label": "distribuir des del perímetre"
+        }
+      ]
+    },
+    {
+      "id": "AL-09",
+      "position": "AL",
+      "mechanism": "ruptura immediata després de recepció",
+      "conditions": [
+        {
+          "id": "AL-09:N1",
+          "label": "orientar recepció"
+        },
+        {
+          "id": "AL-09:N2",
+          "label": "atacar primer interval"
+        }
+      ]
+    },
+    {
+      "id": "AL-10",
+      "position": "AL",
+      "mechanism": "ocupació funcional del carril exterior",
+      "conditions": [
+        {
+          "id": "AL-10:N1",
+          "label": "ocupar cantonada o banda"
+        },
+        {
+          "id": "AL-10:N2",
+          "label": "donar sortida curta"
+        }
+      ]
+    },
+    {
+      "id": "AL-11",
+      "position": "AL",
+      "mechanism": "aportació de dos sentits",
+      "conditions": [
+        {
+          "id": "AL-11:N1",
+          "label": "assumir marca recurrent"
+        },
+        {
+          "id": "AL-11:N2",
+          "label": "complir funció ofensiva útil"
+        }
+      ]
+    },
+    {
+      "id": "AL-12",
+      "position": "AL",
+      "mechanism": "anticipació de rebot exterior",
+      "conditions": [
+        {
+          "id": "AL-12:N1",
+          "label": "llegir trajectòria"
+        },
+        {
+          "id": "AL-12:N2",
+          "label": "arribar a captura"
+        }
+      ]
+    },
+    {
+      "id": "AL-13",
+      "position": "AL",
+      "mechanism": "contacte multifase",
+      "conditions": [
+        {
+          "id": "AL-13:N1",
+          "label": "sostenir recepció disputada"
+        },
+        {
+          "id": "AL-13:N2",
+          "label": "intervenir en rebot i ajuda"
+        }
+      ]
+    },
+    {
+      "id": "AL-14",
+      "position": "AL",
+      "mechanism": "desbordament amb lectura de segona ajuda",
+      "conditions": [
+        {
+          "id": "AL-14:N1",
+          "label": "superar marcador"
+        },
+        {
+          "id": "AL-14:N2",
+          "label": "manipular segona ajuda"
+        }
+      ]
+    },
+    {
+      "id": "AL-15",
+      "position": "AL",
+      "mechanism": "adaptació funcional plural",
+      "conditions": [
+        {
+          "id": "AL-15:N1",
+          "label": "executar papers diversos"
+        },
+        {
+          "id": "AL-15:N2",
+          "label": "ajustar-se a quintet"
+        }
+      ]
+    },
+    {
+      "id": "AP-01",
+      "position": "AP",
+      "mechanism": "domini de contacte al quatre",
+      "conditions": [
+        {
+          "id": "AP-01:N1",
+          "label": "segellar defensor"
+        },
+        {
+          "id": "AP-01:N2",
+          "label": "mantenir posició"
+        }
+      ]
+    },
+    {
+      "id": "AP-02",
+      "position": "AP",
+      "mechanism": "activitat sostinguda de suport",
+      "conditions": [
+        {
+          "id": "AP-02:N1",
+          "label": "ajudar i recuperar"
+        },
+        {
+          "id": "AP-02:N2",
+          "label": "córrer suport i balanç"
+        }
+      ]
+    },
+    {
+      "id": "AP-03",
+      "position": "AP",
+      "mechanism": "recuperació interior anticipada",
+      "conditions": [
+        {
+          "id": "AP-03:N1",
+          "label": "anticipar passada curta"
+        },
+        {
+          "id": "AP-03:N2",
+          "label": "atacar pilota exposada"
+        }
+      ]
+    },
+    {
+      "id": "AP-04",
+      "position": "AP",
+      "mechanism": "organització des de pal alt",
+      "conditions": [
+        {
+          "id": "AP-04:N1",
+          "label": "rebre al colze"
+        },
+        {
+          "id": "AP-04:N2",
+          "label": "seleccionar i distribuir acció"
+        }
+      ]
+    },
+    {
+      "id": "AP-05",
+      "position": "AP",
+      "mechanism": "arribada de segona onada",
+      "conditions": [
+        {
+          "id": "AP-05:N1",
+          "label": "llegir primera amenaça"
+        },
+        {
+          "id": "AP-05:N2",
+          "label": "arribar al buit"
+        }
+      ]
+    },
+    {
+      "id": "AP-06",
+      "position": "AP",
+      "mechanism": "creació per blocatge i moviment posterior",
+      "conditions": [
+        {
+          "id": "AP-06:N1",
+          "label": "ajustar angle"
+        },
+        {
+          "id": "AP-06:N2",
+          "label": "triar continuació, obertura o repetició"
+        }
+      ]
+    },
+    {
+      "id": "AP-07",
+      "position": "AP",
+      "mechanism": "protecció de zona com a segon interior",
+      "conditions": [
+        {
+          "id": "AP-07:N1",
+          "label": "tancar ajuda"
+        },
+        {
+          "id": "AP-07:N2",
+          "label": "recuperar espai interior"
+        }
+      ]
+    },
+    {
+      "id": "AP-08",
+      "position": "AP",
+      "mechanism": "anotació híbrida del quatre",
+      "conditions": [
+        {
+          "id": "AP-08:N1",
+          "label": "atacar de cara"
+        },
+        {
+          "id": "AP-08:N2",
+          "label": "explotar marca interior"
+        }
+      ]
+    },
+    {
+      "id": "AP-09",
+      "position": "AP",
+      "mechanism": "responsabilitat central de rebot",
+      "conditions": [
+        {
+          "id": "AP-09:N1",
+          "label": "bloquejar rival"
+        },
+        {
+          "id": "AP-09:N2",
+          "label": "capturar a dues cistelles"
+        }
+      ]
+    },
+    {
+      "id": "AP-10",
+      "position": "AP",
+      "mechanism": "mobilitat interior i cobertura de cinc",
+      "conditions": [
+        {
+          "id": "AP-10:N1",
+          "label": "tancar espais"
+        },
+        {
+          "id": "AP-10:N2",
+          "label": "canviar i recuperar"
+        }
+      ]
+    },
+    {
+      "id": "AP-11",
+      "position": "AP",
+      "mechanism": "connexió mitjançant contacte",
+      "conditions": [
+        {
+          "id": "AP-11:N1",
+          "label": "fixar defensor"
+        },
+        {
+          "id": "AP-11:N2",
+          "label": "decidir sortida curta"
+        }
+      ]
+    },
+    {
+      "id": "AP-12",
+      "position": "AP",
+      "mechanism": "arribada de potència",
+      "conditions": [
+        {
+          "id": "AP-12:N1",
+          "label": "entrar amb impuls"
+        },
+        {
+          "id": "AP-12:N2",
+          "label": "acabar amb oposició"
+        }
+      ]
+    },
+    {
+      "id": "AP-13",
+      "position": "AP",
+      "mechanism": "correcció de desajustos defensius",
+      "conditions": [
+        {
+          "id": "AP-13:N1",
+          "label": "ajustar cobertura"
+        },
+        {
+          "id": "AP-13:N2",
+          "label": "tornar a assignació"
+        }
+      ]
+    },
+    {
+      "id": "AP-14",
+      "position": "AP",
+      "mechanism": "espaiat exterior des del quatre",
+      "conditions": [
+        {
+          "id": "AP-14:N1",
+          "label": "amenaçar tir de cara"
+        },
+        {
+          "id": "AP-14:N2",
+          "label": "modificar posició de marca"
+        }
+      ]
+    },
+    {
+      "id": "AP-15",
+      "position": "AP",
+      "mechanism": "pluralitat funcional del quatre",
+      "conditions": [
+        {
+          "id": "AP-15:N1",
+          "label": "executar papers diferents"
+        },
+        {
+          "id": "AP-15:N2",
+          "label": "mantenir contribució interior"
+        }
+      ]
+    },
+    {
+      "id": "P-01",
+      "position": "P",
+      "mechanism": "ocupació interior de referència",
+      "conditions": [
+        {
+          "id": "P-01:N1",
+          "label": "ocupar pintura"
+        },
+        {
+          "id": "P-01:N2",
+          "label": "oferir recepció recurrent"
+        }
+      ]
+    },
+    {
+      "id": "P-02",
+      "position": "P",
+      "mechanism": "finalització interior sota contacte",
+      "conditions": [
+        {
+          "id": "P-02:N1",
+          "label": "protegir pilota"
+        },
+        {
+          "id": "P-02:N2",
+          "label": "acabar malgrat contacte"
+        }
+      ]
+    },
+    {
+      "id": "P-03",
+      "position": "P",
+      "mechanism": "verticalitat interior",
+      "conditions": [
+        {
+          "id": "P-03:N1",
+          "label": "oferir diana alta"
+        },
+        {
+          "id": "P-03:N2",
+          "label": "capturar o acabar en alçada"
+        }
+      ]
+    },
+    {
+      "id": "P-04",
+      "position": "P",
+      "mechanism": "domini físic de posició com a cinc",
+      "conditions": [
+        {
+          "id": "P-04:N1",
+          "label": "segellar abans de rebre"
+        },
+        {
+          "id": "P-04:N2",
+          "label": "sostenir posició i bloqueig"
+        }
+      ]
+    },
+    {
+      "id": "P-05",
+      "position": "P",
+      "mechanism": "organització interior com a cinc",
+      "conditions": [
+        {
+          "id": "P-05:N1",
+          "label": "rebre com a node"
+        },
+        {
+          "id": "P-05:N2",
+          "label": "distribuir i reorganitzar"
+        }
+      ]
+    },
+    {
+      "id": "P-06",
+      "position": "P",
+      "mechanism": "descàrrega interior immediata",
+      "conditions": [
+        {
+          "id": "P-06:N1",
+          "label": "rebre en superioritat"
+        },
+        {
+          "id": "P-06:N2",
+          "label": "trobar sortida ràpida"
+        }
+      ]
+    },
+    {
+      "id": "P-07",
+      "position": "P",
+      "mechanism": "finalització de continuació",
+      "conditions": [
+        {
+          "id": "P-07:N1",
+          "label": "coordinar blocatge"
+        },
+        {
+          "id": "P-07:N2",
+          "label": "continuar i acabar"
+        }
+      ]
+    },
+    {
+      "id": "P-08",
+      "position": "P",
+      "mechanism": "anotació d'esquena al pal baix",
+      "conditions": [
+        {
+          "id": "P-08:N1",
+          "label": "protegir d'esquena"
+        },
+        {
+          "id": "P-08:N2",
+          "label": "girar o fintar per acabar"
+        }
+      ]
+    },
+    {
+      "id": "P-09",
+      "position": "P",
+      "mechanism": "mobilitat del cinc fora de pintura",
+      "conditions": [
+        {
+          "id": "P-09:N1",
+          "label": "sortir i recuperar zona"
+        },
+        {
+          "id": "P-09:N2",
+          "label": "intervenir fora de pintura"
+        }
+      ]
+    },
+    {
+      "id": "P-10",
+      "position": "P",
+      "mechanism": "rebot ofensiu com a mecanisme",
+      "conditions": [
+        {
+          "id": "P-10:N1",
+          "label": "atacar captura ofensiva"
+        },
+        {
+          "id": "P-10:N2",
+          "label": "prolongar possessió"
+        }
+      ]
+    },
+    {
+      "id": "P-11",
+      "position": "P",
+      "mechanism": "protecció primària del cèrcol",
+      "conditions": [
+        {
+          "id": "P-11:N1",
+          "label": "ocupar última barrera"
+        },
+        {
+          "id": "P-11:N2",
+          "label": "llegir penetració i tall"
+        }
+      ]
+    },
+    {
+      "id": "P-12",
+      "position": "P",
+      "mechanism": "pressió interior en transició",
+      "conditions": [
+        {
+          "id": "P-12:N1",
+          "label": "córrer carril central"
+        },
+        {
+          "id": "P-12:N2",
+          "label": "oferir diana primerenca"
+        }
+      ]
+    },
+    {
+      "id": "P-13",
+      "position": "P",
+      "mechanism": "espaiat exterior del cinc",
+      "conditions": [
+        {
+          "id": "P-13:N1",
+          "label": "amenaçar tir exterior"
+        },
+        {
+          "id": "P-13:N2",
+          "label": "forçar sortida del protector"
+        }
+      ]
+    },
+    {
+      "id": "P-14",
+      "position": "P",
+      "mechanism": "suport estructural del quintet",
+      "conditions": [
+        {
+          "id": "P-14:N1",
+          "label": "blocar i segellar rebot"
+        },
+        {
+          "id": "P-14:N2",
+          "label": "cobrir i coordinar"
+        }
+      ]
+    },
+    {
+      "id": "P-15",
+      "position": "P",
+      "mechanism": "pluralitat funcional del cinc",
+      "conditions": [
+        {
+          "id": "P-15:N1",
+          "label": "executar responsabilitats diverses de cinc"
+        },
+        {
+          "id": "P-15:N2",
+          "label": "adaptar cobertura i atac"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "mode": "EXPERT_MECHANISM_PROPOSAL",
+    "family": "Only same family as proposed primary; all 15 available, not all must be ruled out.",
+    "conditionStates": [
+      "SUPPORTED_TRANSFER",
+      "PLAUSIBLE_TRANSFER",
+      "UNKNOWN",
+      "CONTRADICTED"
+    ],
+    "minimum": "All defining conditions explicitly reviewed for selected archetype. At least one SUPPORTED_TRANSFER linked to primary signal; others may be plausible/unknown (LOW confidence). Contradicted defining condition blocks selection. No E0 defining mechanism.",
+    "rivals": "At least one same-family credible rival compared explicitly; unreviewed rivals remain NOT_REVIEWED, not excluded.",
+    "fit": "No attribute fit computed before R4; existing 60/30/10 diagnostic not changed; never infer OVR.",
+    "conditional": "When position is review/conditional, archet hypothesis may be recorded but not selected.",
+    "authority": "No auto promotion or label overwrite; archetype proposal is not independent reference."
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "version": "2.0-RC1",
+  "phase": "R3",
+  "status": "REVIEW_REQUIRED",
+  "authority": [
+    "DEC-164",
+    "DEC-165",
+    "DEC-166",
+    "DEC-167",
+    "DEC-176",
+    "DEC-177",
+    "DEC-178",
+    "DEC-179"
+  ],
+  "sourcePins": {
+    "calibration/physical-matrix.json": "949eeb1d8e22bc69ec37c4ce15be2767c82f409e",
+    "calibration/position-identities.json": "af4d2070e5e95fcac5f2f4484ae3fe2a8c97f03d",
+    "calibration/position-scoring.json": "fc3152198a7ebcd9e14fa360889a45196269f164",
+    "calibration/position-versatility.json": "35b863e3a6ed63ec4dfaf1249423599ee657dc36",
+    "calibration/phase-03-6-config.json": "b0c9d1b0c7dfb48a4f22b5904bad9772ad363dd5",
+    "calibration/phase-03-4-comparison.json": "64ec358d5ff514d4ba9de931074215b8c7ad7e74",
+    "calibration/phase-03-5-fit.json": "22cf8bb6177711dc14a1bcd1c49f53b0683ae284",
+    "calibration/evidence-bridge-v2.json": "17acdbf8d4d3bb57f118a618c8e1eee1a70608f9",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-inputs.json": "5dc7bc8871b1e913f8d16a0ed7bfa333710f0382",
+    "calibration/golden-dataset/experiments/f63-r2-bridge-vectors.json": "2d8a3423eb08b915a8bea982f884af9665a5c7ca",
+    "calibration/phase-06-3-r2-results.json": "dff57a343e80ad5db607af14498021cdf34ec980",
+    "calibration/phase-06-3-e01-results.json": "43f8f64c132a695ff72b164203a057357fa17c5d",
+    "calibration/evidence-policy-v2.json": "79b7be14086c6b818d5d99b61848754ea034d7ac",
+    "calibration/conversion-operational-contract.json": "978c9f0be1d4966905d2046643c0651ef1dc7117"
+  },
+  "publication": false,
+  "positions": [
+    {
+      "code": "BA",
+      "name": "Base",
+      "identity": "Exterior amb identitat vinculada a la iniciació, gestió o continuïtat del joc i/o defensa de la primera línia, amb adequació física i funcional al rol de base.",
+      "core": [
+        "Iniciar i reorganitzar possessions o facilitar-ne la continuïtat",
+        "Gestionar pilota, ritme i decisions sota pressió segons rol",
+        "Operar en espais exteriors i gestionar la primera línia defensiva segons perfil"
+      ],
+      "counterSignals": [
+        "Creació concentrada només en finalització pròpia sense gestió sostenible",
+        "Identitat de contacte, cobertura i connexió interior predominant",
+        "Només dirigir possessions esporàdicament"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Escolta",
+      "identity": "Exterior amb identitat vinculada a l'execució, creació d'avantatge individual o col·lectiu i/o neutralització exterior; la direcció global no és necessàriament el seu eix principal.",
+      "core": [
+        "Atacar o explotar avantatges des del perímetre i espais de recepció",
+        "Crear tir, penetrar, finalitzar, moure's sense pilota o connectar com a exterior",
+        "Defensar exteriors o intercepcions segons especialitat"
+      ],
+      "counterSignals": [
+        "Direcció i reorganització són identitat central sostinguda (BA)",
+        "Impacte d'ala amb profunditat, contacte i cobertura de múltiples zones predomina (AL)",
+        "Identitat interior i contacte central predominen"
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Aler",
+      "identity": "Jugador d'ala que connecta perímetre i profunditat, amb impacte exterior i capacitat funcional/física d'explotar amplitud, mobilitat, contacte o cobertura d'espais; pot ser especialista o creador.",
+      "core": [
+        "Operar des d'ales i espais de profunditat amb o sense pilota",
+        "Explotar avantatges en transició, atac de cara o contacte segons perfil",
+        "Cobrir i connectar espais exteriors i interiors auxiliars segons capacitat"
+      ],
+      "counterSignals": [
+        "Identitat d'exterior de recepció, combinació o desequilibri curt sense funció d'ala suficient (ES)",
+        "Responsabilitat interior, cobertura central i contacte sostinguts (AP)",
+        "Ancoratge interior predominant (P)"
+      ]
+    },
+    {
+      "code": "AP",
+      "name": "Ala-pivot",
+      "identity": "Interior híbrid o ala de naturalesa interior que aporta contacte, connexió, cobertura, rebot o anotació entre espais centrals i intermedis sense necessitat de ser la referència interior única.",
+      "core": [
+        "Disputar o connectar espais interiors i intermedis",
+        "Aportar contacte, cobertura, bloqueigs, rebot o organització interior segons perfil",
+        "Mantenir mobilitat i capacitat d'enllaç entre línies segons estil"
+      ],
+      "counterSignals": [
+        "Identitat de direcció exterior predominant (BA)",
+        "Atac d'ala i amplitud sense funció interior sostenible (AL)",
+        "Referència interior primària sostinguda (P)"
+      ]
+    },
+    {
+      "code": "P",
+      "name": "Pivot",
+      "identity": "Referència interior natural que estructura, ocupa o defensa l'espai central amb capacitat sostenible de finalització, contacte, bloqueig, rebot, associació o protecció; no exigeix domini de totes elles.",
+      "core": [
+        "Funcionar com a referència de zona interior ofensiva i/o defensiva",
+        "Sostenir responsabilitats interiors segons perfil, amb viabilitat física",
+        "Generar o neutralitzar avantatges a prop de cistella, mitjançant contacte, ocupació, moviment o connexió"
+      ],
+      "counterSignals": [
+        "Alçada sense mecanismes interiors transferibles",
+        "Identitat de connexió/cobertura interior auxiliar sense referència central (AP)",
+        "Identitat d'ala exterior, atac de cara i profunditat sense referència interior sostenible (AL)"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "BA-ORG",
+      "position": "BA",
+      "core": [
+        "I01@INIT",
+        "I03@INIT"
+      ],
+      "support": [
+        "I02@INIT",
+        "I04@INIT"
+      ]
+    },
+    {
+      "id": "BA-DEF",
+      "position": "BA",
+      "core": [
+        "I25@FIRST_LINE"
+      ],
+      "support": [
+        "I27@FIRST_LINE",
+        "I01@INIT",
+        "I02@INIT"
+      ]
+    },
+    {
+      "id": "BA-RUP",
+      "position": "BA",
+      "core": [
+        "I02@INIT",
+        "I03@INIT"
+      ],
+      "support": [
+        "I06@INIT",
+        "I08@INIT"
+      ]
+    },
+    {
+      "id": "ES-CRE",
+      "position": "ES",
+      "core": [
+        "I05@EXEC",
+        "I07@EXEC"
+      ],
+      "support": [
+        "I08@EXEC",
+        "I10@EXEC"
+      ]
+    },
+    {
+      "id": "ES-EXE",
+      "position": "ES",
+      "core": [
+        "I09@EXEC",
+        "I10@EXEC"
+      ],
+      "support": [
+        "I11@EXEC",
+        "I12@EXEC"
+      ]
+    },
+    {
+      "id": "ES-DEF",
+      "position": "ES",
+      "core": [
+        "I26@RECEIVER",
+        "I27@RECEIVER"
+      ],
+      "support": [
+        "I28@RECEIVER"
+      ]
+    },
+    {
+      "id": "AL-PRO",
+      "position": "AL",
+      "core": [
+        "I13@WIDE",
+        "I14@WIDE"
+      ],
+      "support": [
+        "I15@WIDE",
+        "I16@WIDE"
+      ]
+    },
+    {
+      "id": "AL-CRE",
+      "position": "AL",
+      "core": [
+        "I13@WIDE",
+        "I16@WIDE"
+      ],
+      "support": [
+        "I05@WIDE",
+        "I08@WIDE"
+      ]
+    },
+    {
+      "id": "AL-DEF",
+      "position": "AL",
+      "core": [
+        "I16@WIDE",
+        "I28@WIDE"
+      ],
+      "support": [
+        "I30@WIDE",
+        "I31@WIDE"
+      ]
+    },
+    {
+      "id": "AP-CON",
+      "position": "AP",
+      "core": [
+        "I17@SUPPORT",
+        "I18@SUPPORT"
+      ],
+      "support": [
+        "I19@SUPPORT",
+        "I20@SUPPORT"
+      ]
+    },
+    {
+      "id": "AP-DEF",
+      "position": "AP",
+      "core": [
+        "I19@SUPPORT",
+        "I20@SUPPORT"
+      ],
+      "support": [
+        "I29@SUPPORT",
+        "I30@SUPPORT"
+      ]
+    },
+    {
+      "id": "AP-ANO",
+      "position": "AP",
+      "core": [
+        "I17@SUPPORT",
+        "I19@SUPPORT"
+      ],
+      "support": [
+        "I09@SUPPORT",
+        "I10@SUPPORT"
+      ]
+    },
+    {
+      "id": "P-REF",
+      "position": "P",
+      "core": [
+        "I21@CENTRAL_REF",
+        "I22@CENTRAL_REF"
+      ],
+      "support": [
+        "I23@CENTRAL_REF"
+      ]
+    },
+    {
+      "id": "P-ASS",
+      "position": "P",
+      "core": [
+        "I21@CENTRAL_REF",
+        "I23@CENTRAL_REF"
+      ],
+      "support": [
+        "I18@CENTRAL_REF"
+      ]
+    },
+    {
+      "id": "P-DEF",
+      "position": "P",
+      "core": [
+        "I24@CENTRAL_REF"
+      ],
+      "support": [
+        "I29@CENTRAL_REF",
+        "I30@CENTRAL_REF",
+        "I32@CENTRAL_REF"
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "B01",
+      "positions": [
+        "BA",
+        "ES"
+      ],
+      "distinction": "Direcció/continuïtat de possessions vs execució/desequilibri exterior",
+      "question": "Qui sosté la gestió quan l'atac es reinicia? La creació serveix principalment dirigir o executar avantatge?"
+    },
+    {
+      "id": "B02",
+      "positions": [
+        "BA",
+        "AL"
+      ],
+      "distinction": "Identitat de gestió exterior vs identitat d'ala amb creació",
+      "question": "La direcció és estructural o sorgeix d'atacar des d'ala? Pot sostenir primera línia?"
+    },
+    {
+      "id": "B03",
+      "positions": [
+        "BA",
+        "AP"
+      ],
+      "distinction": "Gestió exterior vs connexió, contacte i cobertura interior",
+      "question": "On i com genera equilibri? Pot sostenir responsabilitat exterior o interior?"
+    },
+    {
+      "id": "B04",
+      "positions": [
+        "BA",
+        "P"
+      ],
+      "distinction": "Iniciació exterior vs referència central",
+      "question": "És organitzador exterior o hub interior? No confondre assistències amb BA."
+    },
+    {
+      "id": "B05",
+      "positions": [
+        "ES",
+        "AL"
+      ],
+      "distinction": "Execució exterior vs identitat d'ala amb profunditat i amplitud funcional",
+      "question": "Com genera avantatge: desequilibri exterior/recepció o atac d'ala amb profunditat, cobertura i contacte?"
+    },
+    {
+      "id": "B06",
+      "positions": [
+        "ES",
+        "AP"
+      ],
+      "distinction": "Exterior executor/defensor vs interior híbrid",
+      "question": "Les disputes i connexions interiors són sostenibles i centrals o complementàries?"
+    },
+    {
+      "id": "B07",
+      "positions": [
+        "ES",
+        "P"
+      ],
+      "distinction": "Execució exterior vs referència interior",
+      "question": "Com i on fixa o supera defensors? No convertir qualsevol golejador en P."
+    },
+    {
+      "id": "B08",
+      "positions": [
+        "AL",
+        "AP"
+      ],
+      "distinction": "Ala exterior/profunditat vs connexió i cobertura interior",
+      "question": "Responsabilitat interior estructural o auxiliar? Capacitat de contacte no és suficient."
+    },
+    {
+      "id": "B09",
+      "positions": [
+        "AL",
+        "P"
+      ],
+      "distinction": "Impacte d'ala vs referència interior",
+      "question": "És referència central o atacant que entra a zona?"
+    },
+    {
+      "id": "B10",
+      "positions": [
+        "AP",
+        "P"
+      ],
+      "distinction": "Interior híbrid/connector vs referència interior primària",
+      "question": "Pot sostenir funció de referència interior com a identitat natural o és principalment connexió/cobertura?"
+    }
+  ],
+  "physicalMatrix": "physical-matrix.json",
+  "policy": {
+    "mode": "EXPERT_PROPOSAL_VALIDATED_BY_RULES",
+    "minimum": "At least one primary SUPPORTS signal E1/E2 linked to route indicator; route context explicitly interpreted; supporting-only route may be retained as hypothesis, not selected.",
+    "centrality": "STRUCTURAL_CANDIDATE, RECURRENT_CANDIDATE, SITUATIONAL, UNKNOWN; never claim measured frequency or infer role ordinal.",
+    "primary": "One expert proposal with route, rationale, sustainability, physical rationale, plausible rival contrast, and evidence. N/V with defensible mechanism may be provisionally selected even if A abstains. E/R/U or intersected grade -> review; X prohibited. No automatic height-driven assignment.",
+    "secondary": "Optional, distinct mechanism supported by own primary signal and disjoint observation and dated episode groups from primary. Must be N/V with sustained functional rationale; single isolated execution is situational unless other stage synthesis substantiates role. No automatic second.",
+    "tertiary": "Not emitted by RC1; separate ratification required.",
+    "comparison": "Keep all five candidates with physical grades and strict E01 diagnostic. No recalibration of 65/8 or v1 penalties. No numerical ranking from counts.",
+    "conditional": "Unresolved eligibility or physical exception prevents selected primary; keep proposed hypothesis separate. Unknown height -> review, no fallback.",
+    "protection": "Read-only. Existing approved labels not used as input or inherited. Trusted registry comparison and production authorization deferred R6; no publication."
+  }
+}
