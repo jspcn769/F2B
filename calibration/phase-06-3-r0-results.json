@@ -2,7 +2,7 @@
   "phase": "R0",
   "program": "F6.3-R CCS 2.0",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -1029,7 +1029,7 @@
   ],
   "adr": {
     "id": "ADR-CCS-02-R0",
-    "status": "PROPOSED_IMPLEMENTATION_BOUNDARY",
+    "status": "APPROVED_IMPLEMENTATION_BOUNDARY",
     "decision": "Immutable A, versioned B operational contract and C independent; new adapters use shared mathematical helpers without forging A statuses; migrate only by explicit approval; no v1 mutations.",
     "alternativesRejected": [
       "Lower all existing thresholds globally (breaks baseline, invalidates controls)",
@@ -1097,22 +1097,53 @@
     {
       "id": "A-R0-01",
       "title": "Baseline congelada, reexecució i límits Node",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-168",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R0-02",
       "title": "Inventari de gates i separació d'integritat/suficiència/publicació",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-169",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R0-03",
       "title": "ADR, mapa de migració i deutes preservats",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-170",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "A-R0-04",
       "title": "Tancament R0 amb limitacions i autorització R1",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-171",
+      "approvedAt": "2026-11-29"
     }
-  ]
+  ],
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      "DEC-168",
+      "DEC-169",
+      "DEC-170",
+      "DEC-171"
+    ],
+    "observations": null,
+    "originalResultSHA": "0b16f21cbb4528bd99c9513ea2a1058b6b7b37ad",
+    "verifiedDeliverables": {
+      "calibration/CCS_2_0_REFORM_PLAN.md": "189a31d01668f0e4ea465ad80dc6bb4e4deb35df",
+      "calibration/F63_REFORM_AUDIT.md": "818ce5a9a98e45da3b122a585441533dad2d8719",
+      "calibration/phase-06-3-r0-results.json": "0b16f21cbb4528bd99c9513ea2a1058b6b7b37ad",
+      "calibration/golden-dataset/experiments/f63-r0-baseline-replay.json": "0cd52fdfb791e8030a4be9dafbb9168859300cef",
+      "calibration/prototype/replay-f63-e01-baseline.mjs": "fc55a5a5e629adf6c1785f2cb24041fe3c07900c",
+      "calibration/phase-06-plan.json": "8c24dd25594ac420fc035556850ee69272b2006e",
+      "calibration/README.md": "fbc4d8aaff99d6ba75c20cc6f8158b96d5b23503",
+      "governance/DECISION_LOG.md": "781cac1a1eed6b32fe45754615665fc41216f7f4"
+    },
+    "verifiedOriginalPins": 42,
+    "scope": "R0 audit and architecture approved; R1 authorized. No new replay or Node execution in closure; 24 debts preserved."
+  }
 }
