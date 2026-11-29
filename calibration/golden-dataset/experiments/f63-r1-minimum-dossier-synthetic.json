@@ -104,11 +104,35 @@
       "sourceScope": "SYNTHETIC",
       "temporalScope": "CURRENT_STAGE",
       "dependencies": [
-        "Synthetic role context"
+        "S1"
       ],
       "methodVersion": "R1-RC1",
       "status": "PROVISIONAL_ESTIMATE",
       "adjudicator": "Synthetic evaluator"
     }
-  ]
+  ],
+  "physical": {
+    "height": {
+      "value": 180,
+      "lower": 180,
+      "upper": 180,
+      "basis": "REPORTED",
+      "unit": "cm",
+      "sourceIds": [
+        "S1"
+      ],
+      "rationale": "Synthetic stipulated adult height"
+    },
+    "weight": {
+      "value": 76,
+      "lower": 69,
+      "upper": 83,
+      "basis": "INFERRED_B_ONLY",
+      "unit": "kg",
+      "sourceIds": [
+        "S1"
+      ],
+      "rationale": "Synthetic contextual assumption; not measured"
+    }
+  }
 }
