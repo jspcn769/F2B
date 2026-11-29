@@ -1,0 +1,216 @@
+{
+  "runner": "V8 exact fetched module bodies; static ESM import/export syntax adapted only; native Node pending",
+  "passed": 50,
+  "total": 50,
+  "checks": [
+    {
+      "id": "five_cases",
+      "pass": true
+    },
+    {
+      "id": "four_complete",
+      "pass": true
+    },
+    {
+      "id": "one_conditional",
+      "pass": true
+    },
+    {
+      "id": "replay",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_bridge",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_attributes",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_identity",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_rating",
+      "pass": true
+    },
+    {
+      "id": "GD-G116-01_strict_separate",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_bridge",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_attributes",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_identity",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_rating",
+      "pass": true
+    },
+    {
+      "id": "GD-G123-01_strict_separate",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_bridge",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_attributes",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_identity",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_rating",
+      "pass": true
+    },
+    {
+      "id": "GD-G135-01_strict_separate",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_bridge",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_attributes",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_identity",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_rating",
+      "pass": true
+    },
+    {
+      "id": "GD-G132-01_strict_separate",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_bridge",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_attributes",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_identity",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_authority",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_physical",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_rating",
+      "pass": true
+    },
+    {
+      "id": "GD-G134-01_strict_separate",
+      "pass": true
+    },
+    {
+      "id": "holdout_rejected",
+      "pass": true
+    },
+    {
+      "id": "duplicate_rejected",
+      "pass": true
+    },
+    {
+      "id": "identity_rejected",
+      "pass": true
+    },
+    {
+      "id": "canonical_id_rejected",
+      "pass": true
+    },
+    {
+      "id": "protected_collision_rejected",
+      "pass": true
+    },
+    {
+      "id": "source_rejected",
+      "pass": true
+    },
+    {
+      "id": "changed_observation_rejected",
+      "pass": true
+    },
+    {
+      "id": "wrong_position_rejected",
+      "pass": true
+    },
+    {
+      "id": "injected_authority_rejected",
+      "pass": true
+    },
+    {
+      "id": "cross_case_proposal_rejected",
+      "pass": true
+    },
+    {
+      "id": "future_stage_rejected",
+      "pass": true
+    }
+  ],
+  "readback": {
+    "cases": 5,
+    "exactStageComparisons": 25,
+    "strictComparison": 5,
+    "referencePolicyExact": true,
+    "routeConfigExact": true,
+    "notes": "Direct comparison of fetched persisted outputs against R2/R3/R4/R5 and E01; no independent validation."
+  },
+  "nativeNode": "NOT_EXECUTED_DNS_CLONE_FAILED"
+}
