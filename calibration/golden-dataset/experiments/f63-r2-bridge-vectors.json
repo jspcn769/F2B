@@ -5328,8 +5328,8 @@
     "aggregateAnnotations": 2,
     "reopenedUniqueSources": 6,
     "sourceRecords": 23,
-    "testCases": 27,
-    "testPassed": 27,
+    "testCases": 31,
+    "testPassed": 31,
     "invariantCases": 10,
     "invariantPassed": 10
   }
