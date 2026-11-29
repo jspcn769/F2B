@@ -1,0 +1,2307 @@
+{
+  "inputs": [
+    {
+      "dossierId": "GD-G116-01",
+      "input": {
+        "identity": {
+          "name": "Jan Mølby",
+          "season": "1985/86",
+          "teamStage": "Liverpool",
+          "playerId": null,
+          "membershipId": null,
+          "caseId": "GD-G116-01",
+          "asOf": "2026-11-29"
+        },
+        "mode": "REAL_REVIEW",
+        "physical": {
+          "heightRealCm": 185,
+          "weightRealKg": 92.06,
+          "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+        },
+        "position": {
+          "eligibility": "REVIEW_REQUIRED",
+          "assessments": [],
+          "evidenceRecords": [],
+          "materialConflict": false
+        },
+        "attributes": {
+          "evidence": [
+            {
+              "identity": {
+                "name": "Jan Mølby",
+                "season": "1985/86",
+                "teamStage": "Liverpool",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G116-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2015-02-20",
+              "observationDate": "1985-11-26",
+              "id": "E01:GD-G116-01:E1:A",
+              "groupId": "GD-G116-01:1985-11-26",
+              "episodeId": "GD-G116-01:1985-11-26",
+              "sourceId": "E01-116-S01",
+              "sourceLocator": "https://www.theguardian.com/football/blog/2015/feb/20/golden-goal-jan-molby-liverpool-manchester-united # L59–83, 88",
+              "season": "1985/86",
+              "teamStage": "Liverpool",
+              "observation": "Individual progression before long-range finish in retrospective account.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "central progression",
+                "mechanism": "conducció i rematada",
+                "responsibility": "progressió situacional",
+                "transfer": "possible control amb pilota",
+                "counterEvidence": "Episodi excepcional; no freqüència ni tècnica manual."
+              },
+              "kind": "REAL",
+              "attribute": "C2",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            }
+          ]
+        },
+        "archetype": {
+          "evidenceRecords": []
+        },
+        "development": {
+          "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+          "knowledgeCutoff": "2026-11-29",
+          "evidence": [],
+          "scenarios": []
+        },
+        "expert": {
+          "position": {
+            "author": "ChatGPT E01 experimental single evaluator",
+            "positions": [
+              "BA",
+              "AP"
+            ],
+            "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+            "positionArguments": [
+              {
+                "position": "BA",
+                "routeId": "BA-ORG",
+                "evidenceIds": [],
+                "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              },
+              {
+                "position": "AP",
+                "routeId": "AP-CON",
+                "evidenceIds": [],
+                "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              }
+            ]
+          }
+        }
+      },
+      "excludedFromCoding": [
+        "FA Cup final detailed archives E01-116-S02/S03 have no explicit publication date; exclude from dated inputs.",
+        "Mixed midfield/sweeper role unresolved."
+      ],
+      "eligibilityRationale": "Some sweeper appearances reported in 1985/86; role proportions unresolved. Conditional midfield eligibility tested separately.",
+      "physicalAlternatives": {
+        "height": [
+          188
+        ],
+        "weight": []
+      },
+      "variants": [
+        {
+          "variant": "CONDITIONAL_MIDFIELD_ELIGIBILITY_NOT_ADJUDICATED",
+          "input": {
+            "identity": {
+              "name": "Jan Mølby",
+              "season": "1985/86",
+              "teamStage": "Liverpool",
+              "playerId": null,
+              "membershipId": null,
+              "caseId": "GD-G116-01",
+              "asOf": "2026-11-29"
+            },
+            "mode": "REAL_REVIEW",
+            "physical": {
+              "heightRealCm": 185,
+              "weightRealKg": 92.06,
+              "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+            },
+            "position": {
+              "eligibility": "ELIGIBLE",
+              "assessments": [],
+              "evidenceRecords": [],
+              "materialConflict": false
+            },
+            "attributes": {
+              "evidence": [
+                {
+                  "identity": {
+                    "name": "Jan Mølby",
+                    "season": "1985/86",
+                    "teamStage": "Liverpool",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G116-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2015-02-20",
+                  "observationDate": "1985-11-26",
+                  "id": "E01:GD-G116-01:E1:A",
+                  "groupId": "GD-G116-01:1985-11-26",
+                  "episodeId": "GD-G116-01:1985-11-26",
+                  "sourceId": "E01-116-S01",
+                  "sourceLocator": "https://www.theguardian.com/football/blog/2015/feb/20/golden-goal-jan-molby-liverpool-manchester-united # L59–83, 88",
+                  "season": "1985/86",
+                  "teamStage": "Liverpool",
+                  "observation": "Individual progression before long-range finish in retrospective account.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "central progression",
+                    "mechanism": "conducció i rematada",
+                    "responsibility": "progressió situacional",
+                    "transfer": "possible control amb pilota",
+                    "counterEvidence": "Episodi excepcional; no freqüència ni tècnica manual."
+                  },
+                  "kind": "REAL",
+                  "attribute": "C2",
+                  "sourceType": "DOCUMENTARY_MATCH_REPORT",
+                  "comparison": "CONTEXT",
+                  "anchor": null,
+                  "interpreter": "ChatGPT E01 experimental single evaluator",
+                  "rationale": "Qualitative context only; no anchor comparison defensible."
+                }
+              ]
+            },
+            "archetype": {
+              "evidenceRecords": []
+            },
+            "development": {
+              "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+              "knowledgeCutoff": "2026-11-29",
+              "evidence": [],
+              "scenarios": []
+            },
+            "expert": {
+              "position": {
+                "author": "ChatGPT E01 experimental single evaluator",
+                "positions": [
+                  "BA",
+                  "AP"
+                ],
+                "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                "positionArguments": [
+                  {
+                    "position": "BA",
+                    "routeId": "BA-ORG",
+                    "evidenceIds": [],
+                    "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  },
+                  {
+                    "position": "AP",
+                    "routeId": "AP-CON",
+                    "evidenceIds": [],
+                    "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "variant": "ALTERNATIVE_REPORTED_HEIGHT_CONDITIONAL",
+          "input": {
+            "identity": {
+              "name": "Jan Mølby",
+              "season": "1985/86",
+              "teamStage": "Liverpool",
+              "playerId": null,
+              "membershipId": null,
+              "caseId": "GD-G116-01",
+              "asOf": "2026-11-29"
+            },
+            "mode": "REAL_REVIEW",
+            "physical": {
+              "heightRealCm": 188,
+              "weightRealKg": 92.06,
+              "source": "F63-L01C-116-S4; 188 cm S5 alternative (excerpt 403); undated weight"
+            },
+            "position": {
+              "eligibility": "ELIGIBLE",
+              "assessments": [],
+              "evidenceRecords": [],
+              "materialConflict": false
+            },
+            "attributes": {
+              "evidence": [
+                {
+                  "identity": {
+                    "name": "Jan Mølby",
+                    "season": "1985/86",
+                    "teamStage": "Liverpool",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G116-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2015-02-20",
+                  "observationDate": "1985-11-26",
+                  "id": "E01:GD-G116-01:E1:A",
+                  "groupId": "GD-G116-01:1985-11-26",
+                  "episodeId": "GD-G116-01:1985-11-26",
+                  "sourceId": "E01-116-S01",
+                  "sourceLocator": "https://www.theguardian.com/football/blog/2015/feb/20/golden-goal-jan-molby-liverpool-manchester-united # L59–83, 88",
+                  "season": "1985/86",
+                  "teamStage": "Liverpool",
+                  "observation": "Individual progression before long-range finish in retrospective account.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "central progression",
+                    "mechanism": "conducció i rematada",
+                    "responsibility": "progressió situacional",
+                    "transfer": "possible control amb pilota",
+                    "counterEvidence": "Episodi excepcional; no freqüència ni tècnica manual."
+                  },
+                  "kind": "REAL",
+                  "attribute": "C2",
+                  "sourceType": "DOCUMENTARY_MATCH_REPORT",
+                  "comparison": "CONTEXT",
+                  "anchor": null,
+                  "interpreter": "ChatGPT E01 experimental single evaluator",
+                  "rationale": "Qualitative context only; no anchor comparison defensible."
+                }
+              ]
+            },
+            "archetype": {
+              "evidenceRecords": []
+            },
+            "development": {
+              "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+              "knowledgeCutoff": "2026-11-29",
+              "evidence": [],
+              "scenarios": []
+            },
+            "expert": {
+              "position": {
+                "author": "ChatGPT E01 experimental single evaluator",
+                "positions": [
+                  "BA",
+                  "AP"
+                ],
+                "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                "positionArguments": [
+                  {
+                    "position": "BA",
+                    "routeId": "BA-ORG",
+                    "evidenceIds": [],
+                    "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  },
+                  {
+                    "position": "AP",
+                    "routeId": "AP-CON",
+                    "evidenceIds": [],
+                    "rationale": "Central distribution/creation; potential big playmaker; initiating control and central contact unestablished.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dossierId": "GD-G123-01",
+      "input": {
+        "identity": {
+          "name": "David Beckham",
+          "season": "1998/99",
+          "teamStage": "Manchester United",
+          "playerId": null,
+          "membershipId": null,
+          "caseId": "GD-G123-01",
+          "asOf": "2026-11-29"
+        },
+        "mode": "REAL_REVIEW",
+        "physical": {
+          "heightRealCm": 183,
+          "weightRealKg": 73.94,
+          "source": "F63-L01C-123-S1/S2; corroborated adult height; undated profile weight"
+        },
+        "position": {
+          "eligibility": "ELIGIBLE",
+          "assessments": [
+            {
+              "key": "I13@WIDE",
+              "role": 2,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G123-01:E1",
+                  "primaryKey": "I13@WIDE",
+                  "groupId": "GD-G123-01:1999-03-03",
+                  "episodeId": "GD-G123-01:1999-03-03",
+                  "opportunity": "ADEQUATE"
+                },
+                {
+                  "id": "E01:GD-G123-01:E2",
+                  "primaryKey": "I13@WIDE",
+                  "groupId": "GD-G123-01:1999-04-14",
+                  "episodeId": "GD-G123-01:1999-04-14",
+                  "opportunity": "ADEQUATE"
+                }
+              ]
+            },
+            {
+              "key": "I10@EXEC",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G123-01:E3",
+                  "primaryKey": "I10@EXEC",
+                  "groupId": "GD-G123-01:1999-04-14",
+                  "episodeId": "GD-G123-01:1999-04-14",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            }
+          ],
+          "evidenceRecords": [
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-03-03",
+              "observationDate": "1999-03-03",
+              "id": "E01:GD-G123-01:E1",
+              "groupId": "GD-G123-01:1999-03-03",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "sourceId": "F63-L01C-123-S3",
+              "sourceLocator": "https://www.theguardian.com/football/1999/mar/03/newsstory.sport10 # L145–186,201,220,240–242",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Wide deliveries to Yorke and other receivers; one failed outcome.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "ADEQUATE",
+              "translation": {
+                "zone": "banda dreta",
+                "mechanism": "centrada ajustada a receptor mòbil",
+                "responsibility": "creació lateral en 4-4-2",
+                "transfer": "possible precisió i creació exterior F2B",
+                "counterEvidence": "Un partit; influència de receptor i defensor."
+              },
+              "kind": "REAL",
+              "primaryKey": "I13@WIDE",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-04-14",
+              "observationDate": "1999-04-14",
+              "id": "E01:GD-G123-01:E2",
+              "groupId": "GD-G123-01:1999-04-14",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "sourceId": "E01-123-S01",
+              "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Serves Solskjaer from both flanks; receiver misses.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "ADEQUATE",
+              "translation": {
+                "zone": "bandes",
+                "mechanism": "passada lateral a receptor en espai",
+                "responsibility": "creació lateral en partit diferent",
+                "transfer": "possible precisió de passada",
+                "counterEvidence": "Mateix editor però episodi diferent; selecció de partits destacats."
+              },
+              "kind": "REAL",
+              "primaryKey": "I13@WIDE",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-04-14",
+              "observationDate": "1999-04-14",
+              "id": "E01:GD-G123-01:E3",
+              "groupId": "GD-G123-01:1999-04-14",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "sourceId": "E01-123-S01",
+              "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Scores from distance after Sheringham lays the ball back.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona exterior",
+                "mechanism": "execució després de recepció",
+                "responsibility": "finalització situacional",
+                "transfer": "possible execució de recepció",
+                "counterEvidence": "Una rematada no acredita freqüència o rang de tir."
+              },
+              "kind": "REAL",
+              "primaryKey": "I10@EXEC",
+              "polarity": "SUPPORTS"
+            }
+          ],
+          "materialConflict": false
+        },
+        "attributes": {
+          "evidence": [
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-03-03",
+              "observationDate": "1999-03-03",
+              "id": "E01:GD-G123-01:E1:A",
+              "groupId": "GD-G123-01:1999-03-03",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "sourceId": "F63-L01C-123-S3",
+              "sourceLocator": "https://www.theguardian.com/football/1999/mar/03/newsstory.sport10 # L145–186,201,220,240–242",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Wide deliveries to Yorke and other receivers; one failed outcome.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "ADEQUATE",
+              "translation": {
+                "zone": "banda dreta",
+                "mechanism": "centrada ajustada a receptor mòbil",
+                "responsibility": "creació lateral en 4-4-2",
+                "transfer": "possible precisió i creació exterior F2B",
+                "counterEvidence": "Un partit; influència de receptor i defensor."
+              },
+              "kind": "REAL",
+              "attribute": "C1",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "LOWER",
+              "anchor": 70,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Provisional lower anchor 70 per F4.5: documented delivery to clear moving receiver in a match, no upper/point claim. Two distinct match episodes; editorial independence and selection bias not certified."
+            },
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-04-14",
+              "observationDate": "1999-04-14",
+              "id": "E01:GD-G123-01:E2:A",
+              "groupId": "GD-G123-01:1999-04-14",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "sourceId": "E01-123-S01",
+              "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Serves Solskjaer from both flanks; receiver misses.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "ADEQUATE",
+              "translation": {
+                "zone": "bandes",
+                "mechanism": "passada lateral a receptor en espai",
+                "responsibility": "creació lateral en partit diferent",
+                "transfer": "possible precisió de passada",
+                "counterEvidence": "Mateix editor però episodi diferent; selecció de partits destacats."
+              },
+              "kind": "REAL",
+              "attribute": "C1",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "LOWER",
+              "anchor": 70,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Provisional lower anchor 70 per F4.5: documented delivery to clear moving receiver in a match, no upper/point claim. Two distinct match episodes; editorial independence and selection bias not certified."
+            },
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-04-14",
+              "observationDate": "1999-04-14",
+              "id": "E01:GD-G123-01:E3:A",
+              "groupId": "GD-G123-01:1999-04-14",
+              "episodeId": "GD-G123-01:1999-04-14",
+              "sourceId": "E01-123-S01",
+              "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Scores from distance after Sheringham lays the ball back.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona exterior",
+                "mechanism": "execució després de recepció",
+                "responsibility": "finalització situacional",
+                "transfer": "possible execució de recepció",
+                "counterEvidence": "Una rematada no acredita freqüència o rang de tir."
+              },
+              "kind": "REAL",
+              "attribute": "S2",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            },
+            {
+              "identity": {
+                "name": "David Beckham",
+                "season": "1998/99",
+                "teamStage": "Manchester United",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G123-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "1999-03-03",
+              "observationDate": "1999-03-03",
+              "id": "E01:GD-G123-01:E4:A",
+              "groupId": "GD-G123-01:1999-03-03",
+              "episodeId": "GD-G123-01:1999-03-03",
+              "sourceId": "F63-L01C-123-S3",
+              "sourceLocator": "https://www.theguardian.com/football/1999/mar/03/newsstory.sport10 # L145–186,201,220,240–242",
+              "season": "1998/99",
+              "teamStage": "Manchester United",
+              "observation": "Change of play and delivery to Cole; unsuccessful set piece also reported.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "banda / espai transversal",
+                "mechanism": "passada llarga i servei a receptor",
+                "responsibility": "distribució complementària",
+                "transfer": "indici de detecció de finestres",
+                "counterEvidence": "Alternatives no reconstruïdes."
+              },
+              "kind": "REAL",
+              "attribute": "C5",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            }
+          ]
+        },
+        "archetype": {
+          "evidenceRecords": []
+        },
+        "development": {
+          "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+          "knowledgeCutoff": "2026-11-29",
+          "evidence": [],
+          "scenarios": []
+        },
+        "expert": {
+          "position": {
+            "author": "ChatGPT E01 experimental single evaluator",
+            "positions": [
+              "AL",
+              "ES"
+            ],
+            "rationale": "Wide creation documented; not automatically shooting or lead-ball handling. Revises previous ES/BA research hypothesis.",
+            "positionArguments": [
+              {
+                "position": "AL",
+                "routeId": "AL-CRE",
+                "evidenceIds": [
+                  "E01:GD-G123-01:E1",
+                  "E01:GD-G123-01:E2"
+                ],
+                "rationale": "Wide creation documented; not automatically shooting or lead-ball handling. Revises previous ES/BA research hypothesis.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              },
+              {
+                "position": "ES",
+                "routeId": "ES-EXE",
+                "evidenceIds": [
+                  "E01:GD-G123-01:E3"
+                ],
+                "rationale": "Wide creation documented; not automatically shooting or lead-ball handling. Revises previous ES/BA research hypothesis.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              }
+            ]
+          }
+        }
+      },
+      "excludedFromCoding": [
+        "Crosses and long shots do not certify S3 or S4.",
+        "No full-season receiving/defensive sample."
+      ],
+      "eligibilityRationale": "Midfield/right-wing function documented; single-evaluator provisional judgment.",
+      "physicalAlternatives": {
+        "height": [],
+        "weight": []
+      },
+      "variants": []
+    },
+    {
+      "dossierId": "GD-G135-01",
+      "input": {
+        "identity": {
+          "name": "Teun Koopmeiners",
+          "season": "2023/24",
+          "teamStage": "Atalanta",
+          "playerId": null,
+          "membershipId": null,
+          "caseId": "GD-G135-01",
+          "asOf": "2026-11-29"
+        },
+        "mode": "REAL_REVIEW",
+        "physical": {
+          "heightRealCm": 184,
+          "weightRealKg": 77,
+          "source": "F63-L01C-135-S1 dated roster 2024-03-10; not measured on date"
+        },
+        "position": {
+          "eligibility": "ELIGIBLE",
+          "assessments": [
+            {
+              "key": "I20@SUPPORT",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G135-01:E1",
+                  "primaryKey": "I20@SUPPORT",
+                  "groupId": "GD-G135-01:2024-04-11",
+                  "episodeId": "GD-G135-01:2024-04-11",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            },
+            {
+              "key": "I30@SUPPORT",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G135-01:E2",
+                  "primaryKey": "I30@SUPPORT",
+                  "groupId": "GD-G135-01:2024-05-22",
+                  "episodeId": "GD-G135-01:2024-05-22",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            },
+            {
+              "key": "I28@WIDE",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G135-01:E3",
+                  "primaryKey": "I28@WIDE",
+                  "groupId": "GD-G135-01:2024-04-11",
+                  "episodeId": "GD-G135-01:2024-04-11",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            }
+          ],
+          "evidenceRecords": [
+            {
+              "identity": {
+                "name": "Teun Koopmeiners",
+                "season": "2023/24",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G135-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2024-04-12",
+              "observationDate": "2024-04-11",
+              "id": "E01:GD-G135-01:E1",
+              "groupId": "GD-G135-01:2024-04-11",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "sourceId": "F63-L01C-135-S3",
+              "sourceLocator": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/ # L34–44",
+              "season": "2023/24",
+              "teamStage": "Atalanta",
+              "observation": "Tracking back and coordinated support outside possession; recovery starts counter.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "terç mitjà / banda",
+                "mechanism": "retorn i cobertura coordinada",
+                "responsibility": "suport compartit des d'AM",
+                "transfer": "possible treball de suport interior híbrida",
+                "counterEvidence": "Un partit i sistema col·lectiu; no protecció de cistella."
+              },
+              "kind": "REAL",
+              "primaryKey": "I20@SUPPORT",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "Teun Koopmeiners",
+                "season": "2023/24",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G135-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2024-08-12",
+              "observationDate": "2024-05-22",
+              "id": "E01:GD-G135-01:E2",
+              "groupId": "GD-G135-01:2024-05-22",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "sourceId": "F63-L01C-135-S4",
+              "sourceLocator": "https://www.uefa.com/uefasupercup/news/0290-1b97b9984530-2407a572d48e-1000--uefa-super-cup-the-tactical-trends-to-look-out-for/ # L34–49",
+              "season": "2023/24",
+              "teamStage": "Atalanta",
+              "observation": "Central pair with Ederson restricts Xhaka and Palacios passing options.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "mig camp central",
+                "mechanism": "contenció coordinada i tancament d'opcions",
+                "responsibility": "cobertura central compartida",
+                "transfer": "possible lectura defensiva",
+                "counterEvidence": "No atribuir al jugador tot l'èxit col·lectiu."
+              },
+              "kind": "REAL",
+              "primaryKey": "I30@SUPPORT",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "Teun Koopmeiners",
+                "season": "2023/24",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G135-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2024-04-12",
+              "observationDate": "2024-04-11",
+              "id": "E01:GD-G135-01:E3",
+              "groupId": "GD-G135-01:2024-04-11",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "sourceId": "F63-L01C-135-S3",
+              "sourceLocator": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/ # L34–44",
+              "season": "2023/24",
+              "teamStage": "Atalanta",
+              "observation": "Creates wide overload during recovery sequence.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona ampla",
+                "mechanism": "ajuda lateral després de pèrdua",
+                "responsibility": "cobertura auxiliar",
+                "transfer": "possible cobertura d'ala",
+                "counterEvidence": "No eix sostingut d'ala; mateix episodi."
+              },
+              "kind": "REAL",
+              "primaryKey": "I28@WIDE",
+              "polarity": "SUPPORTS"
+            }
+          ],
+          "materialConflict": false
+        },
+        "attributes": {
+          "evidence": [
+            {
+              "identity": {
+                "name": "Teun Koopmeiners",
+                "season": "2023/24",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G135-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2024-04-12",
+              "observationDate": "2024-04-11",
+              "id": "E01:GD-G135-01:E1:A",
+              "groupId": "GD-G135-01:2024-04-11",
+              "episodeId": "GD-G135-01:2024-04-11",
+              "sourceId": "F63-L01C-135-S3",
+              "sourceLocator": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/ # L34–44",
+              "season": "2023/24",
+              "teamStage": "Atalanta",
+              "observation": "Tracking back and coordinated support outside possession; recovery starts counter.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "terç mitjà / banda",
+                "mechanism": "retorn i cobertura coordinada",
+                "responsibility": "suport compartit des d'AM",
+                "transfer": "possible treball de suport interior híbrida",
+                "counterEvidence": "Un partit i sistema col·lectiu; no protecció de cistella."
+              },
+              "kind": "REAL",
+              "attribute": "D6",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            },
+            {
+              "identity": {
+                "name": "Teun Koopmeiners",
+                "season": "2023/24",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G135-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2024-08-12",
+              "observationDate": "2024-05-22",
+              "id": "E01:GD-G135-01:E2:A",
+              "groupId": "GD-G135-01:2024-05-22",
+              "episodeId": "GD-G135-01:2024-05-22",
+              "sourceId": "F63-L01C-135-S4",
+              "sourceLocator": "https://www.uefa.com/uefasupercup/news/0290-1b97b9984530-2407a572d48e-1000--uefa-super-cup-the-tactical-trends-to-look-out-for/ # L34–49",
+              "season": "2023/24",
+              "teamStage": "Atalanta",
+              "observation": "Central pair with Ederson restricts Xhaka and Palacios passing options.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "mig camp central",
+                "mechanism": "contenció coordinada i tancament d'opcions",
+                "responsibility": "cobertura central compartida",
+                "transfer": "possible lectura defensiva",
+                "counterEvidence": "No atribuir al jugador tot l'èxit col·lectiu."
+              },
+              "kind": "REAL",
+              "attribute": "D5",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            }
+          ]
+        },
+        "archetype": {
+          "evidenceRecords": []
+        },
+        "development": {
+          "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+          "knowledgeCutoff": "2026-11-29",
+          "evidence": [],
+          "scenarios": []
+        },
+        "expert": {
+          "position": {
+            "author": "ChatGPT E01 experimental single evaluator",
+            "positions": [
+              "AP",
+              "AL"
+            ],
+            "rationale": "Shared central cover and lateral support; roles not transferable without context.",
+            "positionArguments": [
+              {
+                "position": "AP",
+                "routeId": "AP-DEF",
+                "evidenceIds": [
+                  "E01:GD-G135-01:E1",
+                  "E01:GD-G135-01:E2"
+                ],
+                "rationale": "Shared central cover and lateral support; roles not transferable without context.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              },
+              {
+                "position": "AL",
+                "routeId": "AL-DEF",
+                "evidenceIds": [
+                  "E01:GD-G135-01:E3"
+                ],
+                "rationale": "Shared central cover and lateral support; roles not transferable without context.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              }
+            ]
+          }
+        }
+      },
+      "excludedFromCoding": [
+        "Distinct UEFA observers and episodes, same institution; not independent labels.",
+        "No season role distribution, shot opportunities or physical capacities."
+      ],
+      "eligibilityRationale": "AM and central midfield in two stage matches; provisional judgment.",
+      "physicalAlternatives": {
+        "height": [],
+        "weight": []
+      },
+      "variants": []
+    },
+    {
+      "dossierId": "GD-G132-01",
+      "input": {
+        "identity": {
+          "name": "Josip Iličić",
+          "season": "2019/20",
+          "teamStage": "Atalanta",
+          "playerId": null,
+          "membershipId": null,
+          "caseId": "GD-G132-01",
+          "asOf": "2026-11-29"
+        },
+        "mode": "REAL_REVIEW",
+        "physical": {
+          "heightRealCm": 190,
+          "weightRealKg": 79,
+          "source": "F63-L01C-132-S1 season roster, measurement date unknown"
+        },
+        "position": {
+          "eligibility": "ELIGIBLE",
+          "assessments": [
+            {
+              "key": "I10@EXEC",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G132-01:E1",
+                  "primaryKey": "I10@EXEC",
+                  "groupId": "GD-G132-01:2020-03-10",
+                  "episodeId": "GD-G132-01:2020-03-10",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            }
+          ],
+          "evidenceRecords": [
+            {
+              "identity": {
+                "name": "Josip Iličić",
+                "season": "2019/20",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G132-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2020-03-10",
+              "observationDate": "2020-03-10",
+              "id": "E01:GD-G132-01:E1",
+              "groupId": "GD-G132-01:2020-03-10",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "sourceId": "F63-L01C-132-S3",
+              "sourceLocator": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/ # L7–30,47–50",
+              "season": "2019/20",
+              "teamStage": "Atalanta",
+              "observation": "Open-play finish after teammate pass in exceptional four-goal match.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona de rematada",
+                "mechanism": "finalització assistida",
+                "responsibility": "execució ofensiva situacional",
+                "transfer": "possible resolució de recepció",
+                "counterEvidence": "EXEC context tentative; no typical opportunity or manual shot evidence."
+              },
+              "kind": "REAL",
+              "primaryKey": "I10@EXEC",
+              "polarity": "SUPPORTS"
+            }
+          ],
+          "materialConflict": false
+        },
+        "attributes": {
+          "evidence": [
+            {
+              "identity": {
+                "name": "Josip Iličić",
+                "season": "2019/20",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G132-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2020-03-10",
+              "observationDate": "2020-03-10",
+              "id": "E01:GD-G132-01:E1:A",
+              "groupId": "GD-G132-01:2020-03-10",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "sourceId": "F63-L01C-132-S3",
+              "sourceLocator": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/ # L7–30,47–50",
+              "season": "2019/20",
+              "teamStage": "Atalanta",
+              "observation": "Open-play finish after teammate pass in exceptional four-goal match.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona de rematada",
+                "mechanism": "finalització assistida",
+                "responsibility": "execució ofensiva situacional",
+                "transfer": "possible resolució de recepció",
+                "counterEvidence": "EXEC context tentative; no typical opportunity or manual shot evidence."
+              },
+              "kind": "REAL",
+              "attribute": "S1",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            },
+            {
+              "identity": {
+                "name": "Josip Iličić",
+                "season": "2019/20",
+                "teamStage": "Atalanta",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G132-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2020-03-10",
+              "observationDate": "2020-03-10",
+              "id": "E01:GD-G132-01:E2:A",
+              "groupId": "GD-G132-01:2020-03-10",
+              "episodeId": "GD-G132-01:2020-03-10",
+              "sourceId": "F63-L01C-132-S3",
+              "sourceLocator": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/ # L7–30,47–50",
+              "season": "2019/20",
+              "teamStage": "Atalanta",
+              "observation": "Two penalties converted in same match.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "punt de penal",
+                "mechanism": "execució estàtica",
+                "responsibility": "finalitzador a pilota aturada",
+                "transfer": "possible precisió estàtica",
+                "counterEvidence": "Mateix episodi; no equivalència amb tir lliure."
+              },
+              "kind": "REAL",
+              "attribute": "S4",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            }
+          ]
+        },
+        "archetype": {
+          "evidenceRecords": []
+        },
+        "development": {
+          "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+          "knowledgeCutoff": "2026-11-29",
+          "evidence": [],
+          "scenarios": []
+        },
+        "expert": {
+          "position": {
+            "author": "ChatGPT E01 experimental single evaluator",
+            "positions": [
+              "AL",
+              "AP"
+            ],
+            "rationale": "Hybrid creator between lines/right flank; contact and central support sustainability unresolved.",
+            "positionArguments": [
+              {
+                "position": "AL",
+                "routeId": "AL-CRE",
+                "evidenceIds": [],
+                "rationale": "Hybrid creator between lines/right flank; contact and central support sustainability unresolved.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              },
+              {
+                "position": "AP",
+                "routeId": "AP-CON",
+                "evidenceIds": [],
+                "rationale": "Hybrid creator between lines/right flank; contact and central support sustainability unresolved.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              }
+            ]
+          }
+        }
+      },
+      "excludedFromCoding": [
+        "TFA report 06/04 describes sustained connecting/creation but examples lack exact match date; non-scoring context.",
+        "UEFA match selected for extreme outcome."
+      ],
+      "eligibilityRationale": "FW/AM in stage tactical analysis; provisional judgment.",
+      "physicalAlternatives": {
+        "height": [],
+        "weight": []
+      },
+      "variants": []
+    },
+    {
+      "dossierId": "GD-G134-01",
+      "input": {
+        "identity": {
+          "name": "Wout Weghorst",
+          "season": "2020/21",
+          "teamStage": "Wolfsburg",
+          "playerId": null,
+          "membershipId": null,
+          "caseId": "GD-G134-01",
+          "asOf": "2026-11-29"
+        },
+        "mode": "REAL_REVIEW",
+        "physical": {
+          "heightRealCm": 197,
+          "weightRealKg": 82,
+          "source": "F63-L01C-134-S2 season roster; 83 kg alternative S6 excerpt"
+        },
+        "position": {
+          "eligibility": "ELIGIBLE",
+          "assessments": [
+            {
+              "key": "I23@CENTRAL_REF",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G134-01:E1",
+                  "primaryKey": "I23@CENTRAL_REF",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            },
+            {
+              "key": "I21@CENTRAL_REF",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G134-01:E2",
+                  "primaryKey": "I21@CENTRAL_REF",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            },
+            {
+              "key": "I22@CENTRAL_REF",
+              "role": 1,
+              "confidence": "MEDIUM",
+              "capacity": null,
+              "execution": null,
+              "evidence": [
+                {
+                  "id": "E01:GD-G134-01:E3",
+                  "primaryKey": "I22@CENTRAL_REF",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "opportunity": "UNKNOWN"
+                }
+              ]
+            }
+          ],
+          "evidenceRecords": [
+            {
+              "identity": {
+                "name": "Wout Weghorst",
+                "season": "2020/21",
+                "teamStage": "Wolfsburg",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G134-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2021-04-10",
+              "observationDate": "2021-04-10",
+              "id": "E01:GD-G134-01:E1",
+              "groupId": "GD-G134-01:2021-04-10",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "sourceId": "E01-134-S01",
+              "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "observation": "Receives with back to goal, lays ball into Baku for first goal; uses flick-ons and draws defenders.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "eix central",
+                "mechanism": "protecció i descàrrega com a referència",
+                "responsibility": "enllaç de punta en joc directe",
+                "transfer": "possible associació interior",
+                "counterEvidence": "Un partit; contacte específic al bàsquet desconegut."
+              },
+              "kind": "REAL",
+              "primaryKey": "I23@CENTRAL_REF",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "Wout Weghorst",
+                "season": "2020/21",
+                "teamStage": "Wolfsburg",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G134-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2021-04-10",
+              "observationDate": "2021-04-10",
+              "id": "E01:GD-G134-01:E2",
+              "groupId": "GD-G134-01:2021-04-10",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "sourceId": "E01-134-S01",
+              "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "observation": "Draws defenders then runs into box and creates depth.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona central / àrea",
+                "mechanism": "fixació i reocupació central",
+                "responsibility": "referència en atac directe",
+                "transfer": "possible ocupació interior",
+                "counterEvidence": "Mateix partit; no comptar com episodi independent."
+              },
+              "kind": "REAL",
+              "primaryKey": "I21@CENTRAL_REF",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "identity": {
+                "name": "Wout Weghorst",
+                "season": "2020/21",
+                "teamStage": "Wolfsburg",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G134-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2021-04-10",
+              "observationDate": "2021-04-10",
+              "id": "E01:GD-G134-01:E3",
+              "groupId": "GD-G134-01:2021-04-10",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "sourceId": "E01-134-S01",
+              "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "observation": "Finishes following opponent error forced by teammate's pressure.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona central de finalització",
+                "mechanism": "rematada després de recuperació col·lectiva",
+                "responsibility": "finalitzador",
+                "transfer": "possible resolució com a referència",
+                "counterEvidence": "Mecanisme detallat incomplet; no atribuir recuperació al jugador."
+              },
+              "kind": "REAL",
+              "primaryKey": "I22@CENTRAL_REF",
+              "polarity": "SUPPORTS"
+            }
+          ],
+          "materialConflict": false
+        },
+        "attributes": {
+          "evidence": [
+            {
+              "identity": {
+                "name": "Wout Weghorst",
+                "season": "2020/21",
+                "teamStage": "Wolfsburg",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G134-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2021-04-10",
+              "observationDate": "2021-04-10",
+              "id": "E01:GD-G134-01:E1:A",
+              "groupId": "GD-G134-01:2021-04-10",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "sourceId": "E01-134-S01",
+              "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "observation": "Receives with back to goal, lays ball into Baku for first goal; uses flick-ons and draws defenders.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "eix central",
+                "mechanism": "protecció i descàrrega com a referència",
+                "responsibility": "enllaç de punta en joc directe",
+                "transfer": "possible associació interior",
+                "counterEvidence": "Un partit; contacte específic al bàsquet desconegut."
+              },
+              "kind": "REAL",
+              "attribute": "F4",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            },
+            {
+              "identity": {
+                "name": "Wout Weghorst",
+                "season": "2020/21",
+                "teamStage": "Wolfsburg",
+                "playerId": null,
+                "membershipId": null,
+                "caseId": "GD-G134-01",
+                "asOf": "2026-11-29"
+              },
+              "publicationDate": "2021-04-10",
+              "observationDate": "2021-04-10",
+              "id": "E01:GD-G134-01:E3:A",
+              "groupId": "GD-G134-01:2021-04-10",
+              "episodeId": "GD-G134-01:2021-04-10",
+              "sourceId": "E01-134-S01",
+              "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "observation": "Finishes following opponent error forced by teammate's pressure.",
+              "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+              "confidence": "MEDIUM",
+              "opportunity": "UNKNOWN",
+              "translation": {
+                "zone": "zona central de finalització",
+                "mechanism": "rematada després de recuperació col·lectiva",
+                "responsibility": "finalitzador",
+                "transfer": "possible resolució com a referència",
+                "counterEvidence": "Mecanisme detallat incomplet; no atribuir recuperació al jugador."
+              },
+              "kind": "REAL",
+              "attribute": "S1",
+              "sourceType": "DOCUMENTARY_MATCH_REPORT",
+              "comparison": "CONTEXT",
+              "anchor": null,
+              "interpreter": "ChatGPT E01 experimental single evaluator",
+              "rationale": "Qualitative context only; no anchor comparison defensible."
+            }
+          ]
+        },
+        "archetype": {
+          "evidenceRecords": []
+        },
+        "development": {
+          "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+          "knowledgeCutoff": "2026-11-29",
+          "evidence": [],
+          "scenarios": []
+        },
+        "expert": {
+          "position": {
+            "author": "ChatGPT E01 experimental single evaluator",
+            "positions": [
+              "P",
+              "AP"
+            ],
+            "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+            "positionArguments": [
+              {
+                "position": "P",
+                "routeId": "P-ASS",
+                "evidenceIds": [
+                  "E01:GD-G134-01:E1",
+                  "E01:GD-G134-01:E2"
+                ],
+                "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              },
+              {
+                "position": "AP",
+                "routeId": "AP-CON",
+                "evidenceIds": [],
+                "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+                "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+              }
+            ]
+          }
+        }
+      },
+      "excludedFromCoding": [
+        "Opta 20 goals and five headers, but aggregate/undated and mixed-window counts cannot serve dated event.",
+        "No proof of rebounding, blocks or interior defense."
+      ],
+      "eligibilityRationale": "CF at Wolfsburg documented; provisional judgment.",
+      "physicalAlternatives": {
+        "height": [],
+        "weight": [
+          83
+        ]
+      },
+      "variants": [
+        {
+          "variant": "ALTERNATIVE_REPORTED_WEIGHT",
+          "input": {
+            "identity": {
+              "name": "Wout Weghorst",
+              "season": "2020/21",
+              "teamStage": "Wolfsburg",
+              "playerId": null,
+              "membershipId": null,
+              "caseId": "GD-G134-01",
+              "asOf": "2026-11-29"
+            },
+            "mode": "REAL_REVIEW",
+            "physical": {
+              "heightRealCm": 197,
+              "weightRealKg": 83,
+              "source": "F63-L01C-134-S2 season roster; 83 kg alternative S6 excerpt"
+            },
+            "position": {
+              "eligibility": "ELIGIBLE",
+              "assessments": [
+                {
+                  "key": "I23@CENTRAL_REF",
+                  "role": 1,
+                  "confidence": "MEDIUM",
+                  "capacity": null,
+                  "execution": null,
+                  "evidence": [
+                    {
+                      "id": "E01:GD-G134-01:E1",
+                      "primaryKey": "I23@CENTRAL_REF",
+                      "groupId": "GD-G134-01:2021-04-10",
+                      "episodeId": "GD-G134-01:2021-04-10",
+                      "opportunity": "UNKNOWN"
+                    }
+                  ]
+                },
+                {
+                  "key": "I21@CENTRAL_REF",
+                  "role": 1,
+                  "confidence": "MEDIUM",
+                  "capacity": null,
+                  "execution": null,
+                  "evidence": [
+                    {
+                      "id": "E01:GD-G134-01:E2",
+                      "primaryKey": "I21@CENTRAL_REF",
+                      "groupId": "GD-G134-01:2021-04-10",
+                      "episodeId": "GD-G134-01:2021-04-10",
+                      "opportunity": "UNKNOWN"
+                    }
+                  ]
+                },
+                {
+                  "key": "I22@CENTRAL_REF",
+                  "role": 1,
+                  "confidence": "MEDIUM",
+                  "capacity": null,
+                  "execution": null,
+                  "evidence": [
+                    {
+                      "id": "E01:GD-G134-01:E3",
+                      "primaryKey": "I22@CENTRAL_REF",
+                      "groupId": "GD-G134-01:2021-04-10",
+                      "episodeId": "GD-G134-01:2021-04-10",
+                      "opportunity": "UNKNOWN"
+                    }
+                  ]
+                }
+              ],
+              "evidenceRecords": [
+                {
+                  "identity": {
+                    "name": "Wout Weghorst",
+                    "season": "2020/21",
+                    "teamStage": "Wolfsburg",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G134-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2021-04-10",
+                  "observationDate": "2021-04-10",
+                  "id": "E01:GD-G134-01:E1",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "sourceId": "E01-134-S01",
+                  "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+                  "season": "2020/21",
+                  "teamStage": "Wolfsburg",
+                  "observation": "Receives with back to goal, lays ball into Baku for first goal; uses flick-ons and draws defenders.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "eix central",
+                    "mechanism": "protecció i descàrrega com a referència",
+                    "responsibility": "enllaç de punta en joc directe",
+                    "transfer": "possible associació interior",
+                    "counterEvidence": "Un partit; contacte específic al bàsquet desconegut."
+                  },
+                  "kind": "REAL",
+                  "primaryKey": "I23@CENTRAL_REF",
+                  "polarity": "SUPPORTS"
+                },
+                {
+                  "identity": {
+                    "name": "Wout Weghorst",
+                    "season": "2020/21",
+                    "teamStage": "Wolfsburg",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G134-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2021-04-10",
+                  "observationDate": "2021-04-10",
+                  "id": "E01:GD-G134-01:E2",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "sourceId": "E01-134-S01",
+                  "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+                  "season": "2020/21",
+                  "teamStage": "Wolfsburg",
+                  "observation": "Draws defenders then runs into box and creates depth.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "zona central / àrea",
+                    "mechanism": "fixació i reocupació central",
+                    "responsibility": "referència en atac directe",
+                    "transfer": "possible ocupació interior",
+                    "counterEvidence": "Mateix partit; no comptar com episodi independent."
+                  },
+                  "kind": "REAL",
+                  "primaryKey": "I21@CENTRAL_REF",
+                  "polarity": "SUPPORTS"
+                },
+                {
+                  "identity": {
+                    "name": "Wout Weghorst",
+                    "season": "2020/21",
+                    "teamStage": "Wolfsburg",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G134-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2021-04-10",
+                  "observationDate": "2021-04-10",
+                  "id": "E01:GD-G134-01:E3",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "sourceId": "E01-134-S01",
+                  "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+                  "season": "2020/21",
+                  "teamStage": "Wolfsburg",
+                  "observation": "Finishes following opponent error forced by teammate's pressure.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "zona central de finalització",
+                    "mechanism": "rematada després de recuperació col·lectiva",
+                    "responsibility": "finalitzador",
+                    "transfer": "possible resolució com a referència",
+                    "counterEvidence": "Mecanisme detallat incomplet; no atribuir recuperació al jugador."
+                  },
+                  "kind": "REAL",
+                  "primaryKey": "I22@CENTRAL_REF",
+                  "polarity": "SUPPORTS"
+                }
+              ],
+              "materialConflict": false
+            },
+            "attributes": {
+              "evidence": [
+                {
+                  "identity": {
+                    "name": "Wout Weghorst",
+                    "season": "2020/21",
+                    "teamStage": "Wolfsburg",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G134-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2021-04-10",
+                  "observationDate": "2021-04-10",
+                  "id": "E01:GD-G134-01:E1:A",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "sourceId": "E01-134-S01",
+                  "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+                  "season": "2020/21",
+                  "teamStage": "Wolfsburg",
+                  "observation": "Receives with back to goal, lays ball into Baku for first goal; uses flick-ons and draws defenders.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "eix central",
+                    "mechanism": "protecció i descàrrega com a referència",
+                    "responsibility": "enllaç de punta en joc directe",
+                    "transfer": "possible associació interior",
+                    "counterEvidence": "Un partit; contacte específic al bàsquet desconegut."
+                  },
+                  "kind": "REAL",
+                  "attribute": "F4",
+                  "sourceType": "DOCUMENTARY_MATCH_REPORT",
+                  "comparison": "CONTEXT",
+                  "anchor": null,
+                  "interpreter": "ChatGPT E01 experimental single evaluator",
+                  "rationale": "Qualitative context only; no anchor comparison defensible."
+                },
+                {
+                  "identity": {
+                    "name": "Wout Weghorst",
+                    "season": "2020/21",
+                    "teamStage": "Wolfsburg",
+                    "playerId": null,
+                    "membershipId": null,
+                    "caseId": "GD-G134-01",
+                    "asOf": "2026-11-29"
+                  },
+                  "publicationDate": "2021-04-10",
+                  "observationDate": "2021-04-10",
+                  "id": "E01:GD-G134-01:E3:A",
+                  "groupId": "GD-G134-01:2021-04-10",
+                  "episodeId": "GD-G134-01:2021-04-10",
+                  "sourceId": "E01-134-S01",
+                  "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+                  "season": "2020/21",
+                  "teamStage": "Wolfsburg",
+                  "observation": "Finishes following opponent error forced by teammate's pressure.",
+                  "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+                  "confidence": "MEDIUM",
+                  "opportunity": "UNKNOWN",
+                  "translation": {
+                    "zone": "zona central de finalització",
+                    "mechanism": "rematada després de recuperació col·lectiva",
+                    "responsibility": "finalitzador",
+                    "transfer": "possible resolució com a referència",
+                    "counterEvidence": "Mecanisme detallat incomplet; no atribuir recuperació al jugador."
+                  },
+                  "kind": "REAL",
+                  "attribute": "S1",
+                  "sourceType": "DOCUMENTARY_MATCH_REPORT",
+                  "comparison": "CONTEXT",
+                  "anchor": null,
+                  "interpreter": "ChatGPT E01 experimental single evaluator",
+                  "rationale": "Qualitative context only; no anchor comparison defensible."
+                }
+              ]
+            },
+            "archetype": {
+              "evidenceRecords": []
+            },
+            "development": {
+              "knowledgeMode": "RETROSPECTIVE_RECONSTRUCTION",
+              "knowledgeCutoff": "2026-11-29",
+              "evidence": [],
+              "scenarios": []
+            },
+            "expert": {
+              "position": {
+                "author": "ChatGPT E01 experimental single evaluator",
+                "positions": [
+                  "P",
+                  "AP"
+                ],
+                "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+                "positionArguments": [
+                  {
+                    "position": "P",
+                    "routeId": "P-ASS",
+                    "evidenceIds": [
+                      "E01:GD-G134-01:E1",
+                      "E01:GD-G134-01:E2"
+                    ],
+                    "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  },
+                  {
+                    "position": "AP",
+                    "routeId": "AP-CON",
+                    "evidenceIds": [],
+                    "rationale": "Central reference, lay-offs and box entries; no automatic P due to height.",
+                    "sustainability": "Insufficient season-representative evidence for this position; test hypothesis only.",
+                    "physicalRationale": "Reported adult height/weight, DEC-162 uncertainty; no exception approved.",
+                    "counterEvidence": "Missing alternative context, opponent variability and capacity/execution evidence."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "identity": {
+        "name": "Jan Mølby",
+        "season": "1985/86",
+        "teamStage": "Liverpool",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G116-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2015-02-20",
+      "observationDate": "1985-11-26",
+      "id": "E01:GD-G116-01:E1",
+      "groupId": "GD-G116-01:1985-11-26",
+      "episodeId": "GD-G116-01:1985-11-26",
+      "sourceId": "E01-116-S01",
+      "sourceLocator": "https://www.theguardian.com/football/blog/2015/feb/20/golden-goal-jan-molby-liverpool-manchester-united # L59–83, 88",
+      "season": "1985/86",
+      "teamStage": "Liverpool",
+      "observation": "Individual progression before long-range finish in retrospective account.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "central progression",
+        "mechanism": "conducció i rematada",
+        "responsibility": "progressió situacional",
+        "transfer": "possible control amb pilota",
+        "counterEvidence": "Episodi excepcional; no freqüència ni tècnica manual."
+      },
+      "kind": "REAL",
+      "selector": null,
+      "attribute": "C2",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "1999-03-03",
+      "observationDate": "1999-03-03",
+      "id": "E01:GD-G123-01:E1",
+      "groupId": "GD-G123-01:1999-03-03",
+      "episodeId": "GD-G123-01:1999-03-03",
+      "sourceId": "F63-L01C-123-S3",
+      "sourceLocator": "https://www.theguardian.com/football/1999/mar/03/newsstory.sport10 # L145–186,201,220,240–242",
+      "season": "1998/99",
+      "teamStage": "Manchester United",
+      "observation": "Wide deliveries to Yorke and other receivers; one failed outcome.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "ADEQUATE",
+      "translation": {
+        "zone": "banda dreta",
+        "mechanism": "centrada ajustada a receptor mòbil",
+        "responsibility": "creació lateral en 4-4-2",
+        "transfer": "possible precisió i creació exterior F2B",
+        "counterEvidence": "Un partit; influència de receptor i defensor."
+      },
+      "kind": "REAL",
+      "selector": "I13@WIDE",
+      "attribute": "C1",
+      "anchor": 70
+    },
+    {
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "1999-04-14",
+      "observationDate": "1999-04-14",
+      "id": "E01:GD-G123-01:E2",
+      "groupId": "GD-G123-01:1999-04-14",
+      "episodeId": "GD-G123-01:1999-04-14",
+      "sourceId": "E01-123-S01",
+      "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+      "season": "1998/99",
+      "teamStage": "Manchester United",
+      "observation": "Serves Solskjaer from both flanks; receiver misses.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "ADEQUATE",
+      "translation": {
+        "zone": "bandes",
+        "mechanism": "passada lateral a receptor en espai",
+        "responsibility": "creació lateral en partit diferent",
+        "transfer": "possible precisió de passada",
+        "counterEvidence": "Mateix editor però episodi diferent; selecció de partits destacats."
+      },
+      "kind": "REAL",
+      "selector": "I13@WIDE",
+      "attribute": "C1",
+      "anchor": 70
+    },
+    {
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "1999-04-14",
+      "observationDate": "1999-04-14",
+      "id": "E01:GD-G123-01:E3",
+      "groupId": "GD-G123-01:1999-04-14",
+      "episodeId": "GD-G123-01:1999-04-14",
+      "sourceId": "E01-123-S01",
+      "sourceLocator": "https://www.theguardian.com/football/1999/apr/14/newsstory.sport3 # L62,74,91,99,144,154,160",
+      "season": "1998/99",
+      "teamStage": "Manchester United",
+      "observation": "Scores from distance after Sheringham lays the ball back.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "zona exterior",
+        "mechanism": "execució després de recepció",
+        "responsibility": "finalització situacional",
+        "transfer": "possible execució de recepció",
+        "counterEvidence": "Una rematada no acredita freqüència o rang de tir."
+      },
+      "kind": "REAL",
+      "selector": "I10@EXEC",
+      "attribute": "S2",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "David Beckham",
+        "season": "1998/99",
+        "teamStage": "Manchester United",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G123-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "1999-03-03",
+      "observationDate": "1999-03-03",
+      "id": "E01:GD-G123-01:E4",
+      "groupId": "GD-G123-01:1999-03-03",
+      "episodeId": "GD-G123-01:1999-03-03",
+      "sourceId": "F63-L01C-123-S3",
+      "sourceLocator": "https://www.theguardian.com/football/1999/mar/03/newsstory.sport10 # L145–186,201,220,240–242",
+      "season": "1998/99",
+      "teamStage": "Manchester United",
+      "observation": "Change of play and delivery to Cole; unsuccessful set piece also reported.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "banda / espai transversal",
+        "mechanism": "passada llarga i servei a receptor",
+        "responsibility": "distribució complementària",
+        "transfer": "indici de detecció de finestres",
+        "counterEvidence": "Alternatives no reconstruïdes."
+      },
+      "kind": "REAL",
+      "selector": null,
+      "attribute": "C5",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2024-04-12",
+      "observationDate": "2024-04-11",
+      "id": "E01:GD-G135-01:E1",
+      "groupId": "GD-G135-01:2024-04-11",
+      "episodeId": "GD-G135-01:2024-04-11",
+      "sourceId": "F63-L01C-135-S3",
+      "sourceLocator": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/ # L34–44",
+      "season": "2023/24",
+      "teamStage": "Atalanta",
+      "observation": "Tracking back and coordinated support outside possession; recovery starts counter.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "terç mitjà / banda",
+        "mechanism": "retorn i cobertura coordinada",
+        "responsibility": "suport compartit des d'AM",
+        "transfer": "possible treball de suport interior híbrida",
+        "counterEvidence": "Un partit i sistema col·lectiu; no protecció de cistella."
+      },
+      "kind": "REAL",
+      "selector": "I20@SUPPORT",
+      "attribute": "D6",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2024-08-12",
+      "observationDate": "2024-05-22",
+      "id": "E01:GD-G135-01:E2",
+      "groupId": "GD-G135-01:2024-05-22",
+      "episodeId": "GD-G135-01:2024-05-22",
+      "sourceId": "F63-L01C-135-S4",
+      "sourceLocator": "https://www.uefa.com/uefasupercup/news/0290-1b97b9984530-2407a572d48e-1000--uefa-super-cup-the-tactical-trends-to-look-out-for/ # L34–49",
+      "season": "2023/24",
+      "teamStage": "Atalanta",
+      "observation": "Central pair with Ederson restricts Xhaka and Palacios passing options.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "mig camp central",
+        "mechanism": "contenció coordinada i tancament d'opcions",
+        "responsibility": "cobertura central compartida",
+        "transfer": "possible lectura defensiva",
+        "counterEvidence": "No atribuir al jugador tot l'èxit col·lectiu."
+      },
+      "kind": "REAL",
+      "selector": "I30@SUPPORT",
+      "attribute": "D5",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Teun Koopmeiners",
+        "season": "2023/24",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G135-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2024-04-12",
+      "observationDate": "2024-04-11",
+      "id": "E01:GD-G135-01:E3",
+      "groupId": "GD-G135-01:2024-04-11",
+      "episodeId": "GD-G135-01:2024-04-11",
+      "sourceId": "F63-L01C-135-S3",
+      "sourceLocator": "https://www.uefa.com/uefaeuropaleague/news/028c-1aa2e196ac4d-1e57ac12b25f-1000--swissquote-match-analysis-liverpool-0-3-atalanta/ # L34–44",
+      "season": "2023/24",
+      "teamStage": "Atalanta",
+      "observation": "Creates wide overload during recovery sequence.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "zona ampla",
+        "mechanism": "ajuda lateral després de pèrdua",
+        "responsibility": "cobertura auxiliar",
+        "transfer": "possible cobertura d'ala",
+        "counterEvidence": "No eix sostingut d'ala; mateix episodi."
+      },
+      "kind": "REAL",
+      "selector": "I28@WIDE",
+      "attribute": null,
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2020-03-10",
+      "observationDate": "2020-03-10",
+      "id": "E01:GD-G132-01:E1",
+      "groupId": "GD-G132-01:2020-03-10",
+      "episodeId": "GD-G132-01:2020-03-10",
+      "sourceId": "F63-L01C-132-S3",
+      "sourceLocator": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/ # L7–30,47–50",
+      "season": "2019/20",
+      "teamStage": "Atalanta",
+      "observation": "Open-play finish after teammate pass in exceptional four-goal match.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "zona de rematada",
+        "mechanism": "finalització assistida",
+        "responsibility": "execució ofensiva situacional",
+        "transfer": "possible resolució de recepció",
+        "counterEvidence": "EXEC context tentative; no typical opportunity or manual shot evidence."
+      },
+      "kind": "REAL",
+      "selector": "I10@EXEC",
+      "attribute": "S1",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Josip Iličić",
+        "season": "2019/20",
+        "teamStage": "Atalanta",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G132-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2020-03-10",
+      "observationDate": "2020-03-10",
+      "id": "E01:GD-G132-01:E2",
+      "groupId": "GD-G132-01:2020-03-10",
+      "episodeId": "GD-G132-01:2020-03-10",
+      "sourceId": "F63-L01C-132-S3",
+      "sourceLocator": "https://www.uefa.com/uefachampionsleague/news/025b-0ee5f6da1b58-262cdc0406c2-1000--ilicic-stars-as-atalanta-advance/ # L7–30,47–50",
+      "season": "2019/20",
+      "teamStage": "Atalanta",
+      "observation": "Two penalties converted in same match.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "punt de penal",
+        "mechanism": "execució estàtica",
+        "responsibility": "finalitzador a pilota aturada",
+        "transfer": "possible precisió estàtica",
+        "counterEvidence": "Mateix episodi; no equivalència amb tir lliure."
+      },
+      "kind": "REAL",
+      "selector": null,
+      "attribute": "S4",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2021-04-10",
+      "observationDate": "2021-04-10",
+      "id": "E01:GD-G134-01:E1",
+      "groupId": "GD-G134-01:2021-04-10",
+      "episodeId": "GD-G134-01:2021-04-10",
+      "sourceId": "E01-134-S01",
+      "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+      "season": "2020/21",
+      "teamStage": "Wolfsburg",
+      "observation": "Receives with back to goal, lays ball into Baku for first goal; uses flick-ons and draws defenders.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "eix central",
+        "mechanism": "protecció i descàrrega com a referència",
+        "responsibility": "enllaç de punta en joc directe",
+        "transfer": "possible associació interior",
+        "counterEvidence": "Un partit; contacte específic al bàsquet desconegut."
+      },
+      "kind": "REAL",
+      "selector": "I23@CENTRAL_REF",
+      "attribute": "F4",
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2021-04-10",
+      "observationDate": "2021-04-10",
+      "id": "E01:GD-G134-01:E2",
+      "groupId": "GD-G134-01:2021-04-10",
+      "episodeId": "GD-G134-01:2021-04-10",
+      "sourceId": "E01-134-S01",
+      "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+      "season": "2020/21",
+      "teamStage": "Wolfsburg",
+      "observation": "Draws defenders then runs into box and creates depth.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "zona central / àrea",
+        "mechanism": "fixació i reocupació central",
+        "responsibility": "referència en atac directe",
+        "transfer": "possible ocupació interior",
+        "counterEvidence": "Mateix partit; no comptar com episodi independent."
+      },
+      "kind": "REAL",
+      "selector": "I21@CENTRAL_REF",
+      "attribute": null,
+      "anchor": null
+    },
+    {
+      "identity": {
+        "name": "Wout Weghorst",
+        "season": "2020/21",
+        "teamStage": "Wolfsburg",
+        "playerId": null,
+        "membershipId": null,
+        "caseId": "GD-G134-01",
+        "asOf": "2026-11-29"
+      },
+      "publicationDate": "2021-04-10",
+      "observationDate": "2021-04-10",
+      "id": "E01:GD-G134-01:E3",
+      "groupId": "GD-G134-01:2021-04-10",
+      "episodeId": "GD-G134-01:2021-04-10",
+      "sourceId": "E01-134-S01",
+      "sourceLocator": "https://themastermindsite.com/2021/04/10/eintracht-frankfurt-4-3-vfl-wolfsburg-tactical-analysis/ # L61–75",
+      "season": "2020/21",
+      "teamStage": "Wolfsburg",
+      "observation": "Finishes following opponent error forced by teammate's pressure.",
+      "sampleScope": "SINGLE_MATCH_SELECTED_DOCUMENTARY",
+      "confidence": "MEDIUM",
+      "opportunity": "UNKNOWN",
+      "translation": {
+        "zone": "zona central de finalització",
+        "mechanism": "rematada després de recuperació col·lectiva",
+        "responsibility": "finalitzador",
+        "transfer": "possible resolució com a referència",
+        "counterEvidence": "Mecanisme detallat incomplet; no atribuir recuperació al jugador."
+      },
+      "kind": "REAL",
+      "selector": "I22@CENTRAL_REF",
+      "attribute": "S1",
+      "anchor": null
+    }
+  ],
+  "sourcePin": "d290eab96cc347f6452359206e658caa9a3a7eed"
+}
