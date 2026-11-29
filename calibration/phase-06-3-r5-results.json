@@ -3,7 +3,7 @@
   "program": "F6.3-R CCS 2.0",
   "version": "2.0-RC1",
   "date": "2026-11-29",
-  "status": "REVIEW_REQUIRED",
+  "status": "CLOSED_WITH_TRACKED_DEBT",
   "authority": [
     "DEC-164",
     "DEC-165",
@@ -241,23 +241,60 @@
     {
       "id": "A-R5-01",
       "title": "Motor OVR operatiu, pesos congelats, transformació i diagnòstics",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-188"
     },
     {
       "id": "A-R5-02",
       "title": "POT per tres escenaris, temporalitat, incertesa i M2 derivat",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-189"
     },
     {
       "id": "A-R5-03",
       "title": "Quatre valoracions provisionals i diagnòstic condicional Mølby",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-190"
     },
     {
       "id": "A-R5-04",
       "title": "Proves, deutes, limitacions i autorització R6",
-      "status": "PENDING_USER_APPROVAL"
+      "status": "APPROVED",
+      "decisionId": "DEC-191"
     }
   ],
-  "next": "R6 NOT_STARTED until A-R5-01–04 ratified; E02 full integration, no scaling or publication."
+  "next": "R6 READY",
+  "approval": {
+    "date": "2026-11-29",
+    "decisions": [
+      {
+        "id": "DEC-188",
+        "reviewId": "A-R5-01",
+        "title": "Motor OVR operatiu, pesos congelats, transformació i diagnòstics",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-189",
+        "reviewId": "A-R5-02",
+        "title": "POT per tres escenaris, temporalitat, incertesa i M2 derivat",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-190",
+        "reviewId": "A-R5-03",
+        "title": "Quatre valoracions provisionals i diagnòstic condicional Mølby",
+        "status": "APPROVED"
+      },
+      {
+        "id": "DEC-191",
+        "reviewId": "A-R5-04",
+        "title": "Proves, deutes, limitacions i autorització R6",
+        "status": "APPROVED"
+      }
+    ],
+    "observations": "Cap",
+    "baselineSHA": "c8b3763a9d8a91674688efba9e1f4827ad353c90",
+    "pinsVerified": 15,
+    "notes": "Aprovació metodològica, no ratificació individual ni validació empírica. 24 deutes preservats; R6 autoritzada."
+  }
 }
