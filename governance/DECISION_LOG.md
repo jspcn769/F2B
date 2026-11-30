@@ -425,3 +425,6 @@ Observacions: cap. 15 pins R5 verificats (9 fonts i 6 lliurables), baseline c8b3
 - DEC-194 — A-R6-03 Contrast A/B, diagnòstics esportius i deutes abans d'escalar: APPROVED.
 - DEC-195 — A-R6-04 Proves, limitacions i autorització condicionada R7: APPROVED.
 Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compartits), baseline 552c2eed1e5404fdf5e0f7f37dad93c081d82fbe preservada. R6 CLOSED_WITH_TRACKED_DEBT; R7 autoritzada amb anàlisi de debilitats E02. 4 completes, 1 condicional; 24 deutes preservats; Node pendent. Sense ratificació individual, F6.4, holdout ni publicació.
+
+## CCS · HCP-0 · 2026-11-30
+- DEC-196 — Registrar les 13 correccions explícites de l'usuari com a referències normatives de desenvolupament HCP; autoritzar primer bloc de deu i diagnòstic. APPROVED. No canvis a fórmules, cànon ni holdout. R7 continua oberta; arquetips nous de Laudrup, Savićević i Payet no especificats. Baseline R7 7bc1af2be006fceaffc1d213a6897eab02467b7b.
