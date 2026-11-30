@@ -9,7 +9,7 @@ export function applyCCS21Preview(conversion,teamProfiles,archetypeProfiles,pilo
   const result=rows.get(base.membershipId);check(result&&result.profile.playerId===base.playerId&&result.status==='WORKING_DRAFT','CCS21 membership/review mismatch');
   const p=result.profile;
   const oldArc=base.archetypeId;
-  Object.assign(base,p,{confirmed:{position:false,ovr:false,pot:false},role:p.role+' [CCS 2.1 · previsualització; OVR matemàtic '+result.math.ovr+', atributs estimats, físic pendent de recontrast.]',availability:pilot.minutes[p.membershipId]>0?'Rotació':'Reserva / desenvolupament'});
+  Object.assign(base,p,{confirmed:{position:result.authority.type==='HCP'||result.protectedFields.some(x=>x.field==='positions'&&JSON.stringify(x.value)===JSON.stringify(p.positions)),ovr:result.authority.type==='HCP'||result.protectedFields.some(x=>x.field==='ovr'&&x.value===p.ovr),pot:result.authority.type==='HCP'||result.protectedFields.some(x=>x.field==='pot'&&x.value===p.pot)},role:p.role+' [CCS 2.1 · previsualització; OVR matemàtic '+result.math.ovr+', atributs estimats, físic pendent de recontrast.]',availability:pilot.minutes[p.membershipId]>0?'Rotació':'Reserva / desenvolupament'});
   if(oldArc!==p.archetypeId){
    for(const ref of archetypeProfiles[oldArc].references)if(ref.membershipId===p.membershipId&&ref.kind==='pilot')ref.kind='contrast';
    const target=archetypeProfiles[p.archetypeId].references;
