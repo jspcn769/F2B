@@ -296,14 +296,20 @@
       "holdout": "QUARANTINED",
       "publication": false,
       "hcp": {
-        "status": "HCP_1_IN_PROGRESS",
+        "status": "HCP_1_AWAITING_HUMAN_REVIEW",
         "authority": "DEC-196",
         "references": "calibration/golden-dataset/experiments/f63-hcp-human-references.json",
         "initialReferenceCount": 13,
         "blockA": "Ten remaining R7 development cases",
         "blockB": "Ten diverse development candidates, not selected yet",
         "blockC": "Ten unseen HCP validation cases, separate from Golden holdout",
-        "publication": false
+        "publication": false,
+        "referenceSHA": "7fd0790a58716d45f0aac8079a23f9b4db646449",
+        "blockADrafts": "calibration/golden-dataset/experiments/f63-hcp-block-a-drafts.json",
+        "blockADraftsSHA": "1713b9ec5be7b987ff0cece40e43ac337ae50cfe",
+        "blockACount": 10,
+        "blockAR7Complete": 0,
+        "report": "calibration/F63_HCP_BLOCK_A.md"
       }
     }
   }
