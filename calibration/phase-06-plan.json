@@ -294,7 +294,17 @@
       ],
       "next": "Complete R7 remaining ten dossiers and conditional Mølby, address E0/viability debt; R8 not authorized",
       "holdout": "QUARANTINED",
-      "publication": false
+      "publication": false,
+      "hcp": {
+        "status": "HCP_1_IN_PROGRESS",
+        "authority": "DEC-196",
+        "references": "calibration/golden-dataset/experiments/f63-hcp-human-references.json",
+        "initialReferenceCount": 13,
+        "blockA": "Ten remaining R7 development cases",
+        "blockB": "Ten diverse development candidates, not selected yet",
+        "blockC": "Ten unseen HCP validation cases, separate from Golden holdout",
+        "publication": false
+      }
     }
   }
 }
