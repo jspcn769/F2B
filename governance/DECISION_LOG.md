@@ -431,3 +431,6 @@ Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compa
 
 ## CCS · HCP-M08 · 2026-11-30
 - DEC-197 — Registrar les quinze revisions explícites 2008/09 com a referències normatives de desenvolupament HCP, prioritzar jugadors moderns abans dels històrics i diagnosticar discrepàncies. APPROVED. 28 referències totals, dos mètodes no comparables com a validació independent. Young/Hamšík: arquetip principal pendent; conservar submissió literal. No canvis de fórmula, cànon ni holdout; R7 oberta, R8 no autoritzada. Blob revisió c29dc8ec691b1f11af31cd05e3ad7e7c7eac3dd8.
+
+## CCS · 2.1 · 2026-11-30
+- DEC-198 — Autorització de l'usuari per consolidar el CCS 2.1 i comprovar-lo amb el FC Barcelona 2008/09. EXECUTED_AS_WORKING_CANDIDATE. 28 referències confirmades, 15 no confirmades excloses; 12 esborranys, 17 proves d'orquestració, 8 d'overlay i 6 readback superades. Preview separat ae1c9086d2a8bb3c0336fb2dae3f43f440873478. Pesos i fórmula congelats, llindar diagnòstic provisional 3; atributs E0, físic pendent, no validació cega ni Node/navegador. R7 oberta, cànon i index oficial intactes; no autorització R8 o holdout.
