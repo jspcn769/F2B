@@ -1,0 +1,814 @@
+{
+  "version": "HCP-0.2",
+  "lot": "HCP-M08",
+  "date": "2026-11-30",
+  "status": "REVIEW_REGISTERED",
+  "authority": "DEC-197",
+  "userPreference": "Modern players familiar to user first; historic HCP-A drafts retained but deferred.",
+  "baselineMethod": "Quick expert chat conversions, not execution of frozen CCS, no independent attributes or sourced stage dossier. Baseline retained exactly including illustrative heights. User saw baseline; evaluator knew HCP0; not blind or directly comparable to R7 error.",
+  "priorRefPin": {
+    "path": "calibration/golden-dataset/experiments/f63-hcp-human-references.json",
+    "sha": "7fd0790a58716d45f0aac8079a23f9b4db646449"
+  },
+  "archetypePin": {
+    "path": "calibration/archetype-operational-v2.json",
+    "sha": "cabd1f56e591db4cb760f8be4407dfa3d172f5ab"
+  },
+  "rows": [
+    {
+      "referenceId": "HCP-M08-01",
+      "name": "Lionel Messi",
+      "team": "FC Barcelona",
+      "league": "LaLiga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 185,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "ES",
+          "BA"
+        ],
+        "ovr": 94,
+        "pot": 96,
+        "archetype": "ES-01",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "ES",
+          "BA"
+        ],
+        "ovr": 92,
+        "pot": 96,
+        "archetypeSubmitted": "ES-01",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "ES-01",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -2,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-02",
+      "name": "Xavi",
+      "team": "FC Barcelona",
+      "league": "LaLiga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 185,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "BA"
+        ],
+        "ovr": 92,
+        "pot": 93,
+        "archetype": "BA-01",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "BA"
+        ],
+        "ovr": 91,
+        "pot": 92,
+        "archetypeSubmitted": "BA-01",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "BA-01",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -1,
+        "pot": -1,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-03",
+      "name": "Yaya Touré",
+      "team": "FC Barcelona",
+      "league": "LaLiga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 204,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "AP",
+          "P"
+        ],
+        "ovr": 86,
+        "pot": 91,
+        "archetype": "AP-11",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "AP",
+          "P"
+        ],
+        "ovr": 85,
+        "pot": 88,
+        "archetypeSubmitted": "AP-11",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "AP-11",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -1,
+        "pot": -3,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-04",
+      "name": "David Villa",
+      "team": "Valencia CF",
+      "league": "LaLiga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 190,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 89,
+        "pot": 91,
+        "archetype": "ES-06",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 89,
+        "pot": 91,
+        "archetypeSubmitted": "ES-06",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "ES-06",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": 0,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": true,
+        "setPositionChanged": true
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-05",
+      "name": "Steven Gerrard",
+      "team": "Liverpool",
+      "league": "Premier League",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 198,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 92,
+        "pot": 93,
+        "archetype": "AP-08",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 92,
+        "pot": 93,
+        "archetypeSubmitted": "AP-08",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "AP-08",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": 0,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-06",
+      "name": "Ashley Young",
+      "team": "Aston Villa",
+      "league": "Premier League",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 190,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 83,
+        "pot": 87,
+        "archetype": "ES-04",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "AL",
+          "ES"
+        ],
+        "ovr": 80,
+        "pot": 86,
+        "archetypeSubmitted": "ES-04",
+        "archetypeMainCompatible": false,
+        "archetypeResolved": null,
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -3,
+        "pot": -1,
+        "mainPositionChanged": true,
+        "orderedPositionChanged": true,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-07",
+      "name": "Darren Fletcher",
+      "team": "Manchester United",
+      "league": "Premier League",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 198,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 82,
+        "pot": 85,
+        "archetype": "AP-02",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 81,
+        "pot": 83,
+        "archetypeSubmitted": "AP-02",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "AP-02",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -1,
+        "pot": -2,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-08",
+      "name": "Peter Crouch",
+      "team": "Portsmouth",
+      "league": "Premier League",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 216,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "P"
+        ],
+        "ovr": 82,
+        "pot": 83,
+        "archetype": "P-01",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "P"
+        ],
+        "ovr": 82,
+        "pot": 83,
+        "archetypeSubmitted": "P-01",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "P-01",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": 0,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-09",
+      "name": "Zlatan Ibrahimović",
+      "team": "Inter Milan",
+      "league": "Serie A",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 210,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "P",
+          "AP"
+        ],
+        "ovr": 92,
+        "pot": 94,
+        "archetype": "P-05",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "P",
+          "AP"
+        ],
+        "ovr": 89,
+        "pot": 92,
+        "archetypeSubmitted": "P-05",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "P-05",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -3,
+        "pot": -2,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-10",
+      "name": "Andrea Pirlo",
+      "team": "AC Milan",
+      "league": "Serie A",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 192,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "BA"
+        ],
+        "ovr": 87,
+        "pot": 92,
+        "archetype": "BA-03",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "BA"
+        ],
+        "ovr": 89,
+        "pot": 90,
+        "archetypeSubmitted": "BA-03",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "BA-03",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": 2,
+        "pot": -2,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-11",
+      "name": "Marek Hamšík",
+      "team": "Napoli",
+      "league": "Serie A",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 198,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 83,
+        "pot": 90,
+        "archetype": "AP-05",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "AL",
+          "AP"
+        ],
+        "ovr": 81,
+        "pot": 88,
+        "archetypeSubmitted": "AP-05",
+        "archetypeMainCompatible": false,
+        "archetypeResolved": null,
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -2,
+        "pot": -2,
+        "mainPositionChanged": true,
+        "orderedPositionChanged": true,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-12",
+      "name": "Simone Pepe",
+      "team": "Udinese",
+      "league": "Serie A",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 193,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 76,
+        "pot": 81,
+        "archetype": "ES-15",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 79,
+        "pot": 83,
+        "archetypeSubmitted": "ES-15",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "ES-15",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": 3,
+        "pot": 2,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-13",
+      "name": "Franck Ribéry",
+      "team": "Bayern Munich",
+      "league": "Bundesliga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 185,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "ES",
+          "BA"
+        ],
+        "ovr": 90,
+        "pot": 92,
+        "archetype": "ES-01",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "ES",
+          "BA"
+        ],
+        "ovr": 87,
+        "pot": 91,
+        "archetypeSubmitted": "ES-01",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "ES-01",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -3,
+        "pot": -1,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-14",
+      "name": "Edin Džeko",
+      "team": "Wolfsburg",
+      "league": "Bundesliga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 208,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "P"
+        ],
+        "ovr": 87,
+        "pot": 91,
+        "archetype": "P-02",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "P"
+        ],
+        "ovr": 84,
+        "pot": 89,
+        "archetypeSubmitted": "P-02",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "P-02",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -3,
+        "pot": -2,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    },
+    {
+      "referenceId": "HCP-M08-15",
+      "name": "Zvjezdan Misimović",
+      "team": "Wolfsburg",
+      "league": "Bundesliga",
+      "season": "2008/09",
+      "identityStatus": "NAME_TEAM_SEASON_NOT_LINKED_TO_CANONICAL_ID",
+      "heightF2BCm": {
+        "value": 195,
+        "status": "PREVIOUS_CHAT_ORIENTATIVE_UNVERIFIED"
+      },
+      "baseline": {
+        "position": [
+          "BA",
+          "ES"
+        ],
+        "ovr": 86,
+        "pot": 87,
+        "archetype": "BA-02",
+        "method": "EXPERT_QUICK_DRAFT_AWARE_OF_HCP0",
+        "attributes": null
+      },
+      "human": {
+        "position": [
+          "BA",
+          "ES"
+        ],
+        "ovr": 84,
+        "pot": 84,
+        "archetypeSubmitted": "BA-02",
+        "archetypeMainCompatible": true,
+        "archetypeResolved": "BA-02",
+        "attributes": null,
+        "notes": null
+      },
+      "delta": {
+        "ovr": -2,
+        "pot": -3,
+        "mainPositionChanged": false,
+        "orderedPositionChanged": false,
+        "setPositionChanged": false
+      },
+      "authority": "EXPLICIT_USER_HCP_DEVELOPMENT_REFERENCE",
+      "publication": false
+    }
+  ],
+  "metrics": {
+    "n": 15,
+    "ovrOld": 86.73333333333333,
+    "ovrNew": 85.66666666666667,
+    "ovrBias": -1.0666666666666667,
+    "ovrMAE": 1.7333333333333334,
+    "ovrRMSE": 2.065591117977289,
+    "potOld": 89.73333333333333,
+    "potNew": 88.6,
+    "potBias": -1.1333333333333333,
+    "potMAE": 1.4,
+    "gapOld": 3,
+    "gapNew": 2.933333333333333,
+    "ovrUp": 2,
+    "ovrDown": 10,
+    "ovrSame": 3,
+    "potUp": 1,
+    "potDown": 10,
+    "potSame": 4,
+    "within2": 10,
+    "mainMatches": 13,
+    "orderedMatches": 12,
+    "setMatches": 14,
+    "zeroGap": 1,
+    "secondaryCount": 11,
+    "bands": {
+      "70-74": {
+        "old": 0,
+        "human": 0
+      },
+      "75-79": {
+        "old": 1,
+        "human": 1
+      },
+      "80-84": {
+        "old": 4,
+        "human": 6
+      },
+      "85-89": {
+        "old": 5,
+        "human": 5
+      },
+      "90-94": {
+        "old": 5,
+        "human": 3
+      },
+      "95-97": {
+        "old": 0,
+        "human": 0
+      }
+    }
+  },
+  "priorMetrics": {
+    "n": 13,
+    "ovrOld": 79,
+    "ovrNew": 84.92307692307692,
+    "ovrBias": 5.923076923076923,
+    "ovrMAE": 5.923076923076923,
+    "ovrRMSE": 6.7425172199660315,
+    "potOld": 83.92307692307692,
+    "potNew": 86.15384615384616,
+    "potBias": 2.230769230769231,
+    "potMAE": 2.5384615384615383,
+    "gapOld": 4.923076923076923,
+    "gapNew": 1.2307692307692308,
+    "ovrUp": 13,
+    "ovrDown": 0,
+    "ovrSame": 0,
+    "potUp": 8,
+    "potDown": 2,
+    "potSame": 3,
+    "within2": 3,
+    "mainMatches": 10,
+    "orderedMatches": 9,
+    "setMatches": 9,
+    "zeroGap": 5,
+    "secondaryCount": 1,
+    "bands": {
+      "70-74": {
+        "old": 1,
+        "human": 0
+      },
+      "75-79": {
+        "old": 6,
+        "human": 0
+      },
+      "80-84": {
+        "old": 5,
+        "human": 6
+      },
+      "85-89": {
+        "old": 1,
+        "human": 6
+      },
+      "90-94": {
+        "old": 0,
+        "human": 1
+      },
+      "95-97": {
+        "old": 0,
+        "human": 0
+      }
+    }
+  },
+  "combined": {
+    "humanReferences": 28,
+    "distinctMethods": true,
+    "doNotPoolBaselineErrors": true
+  },
+  "flags": [
+    {
+      "id": "M08-F01",
+      "case": "Ashley Young",
+      "reason": "AL primary with ES-04 submitted; preserve exact, resolve primary AL archetype separately."
+    },
+    {
+      "id": "M08-F02",
+      "case": "Marek Hamšík",
+      "reason": "AL primary with AP-05 submitted; preserve exact, resolve primary AL archetype separately."
+    },
+    {
+      "id": "M08-F03",
+      "case": "All",
+      "reason": "No verified identity link, physical stage evidence or attribute vectors. Do not write main/official or protected references."
+    }
+  ],
+  "publication": false,
+  "canonicalWrites": false,
+  "holdout": "QUARANTINED"
+}
