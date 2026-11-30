@@ -1,0 +1,510 @@
+{
+  "version": "HCP-0.1",
+  "date": "2026-11-30",
+  "status": "REGISTERED_DEVELOPMENT_REFERENCES",
+  "authority": "User explicit corrections 2026-11-30 and approval to proceed; DEC-196",
+  "baselinePin": {
+    "path": "calibration/golden-dataset/experiments/f63-r7-results.json",
+    "sha": "7bc1af2be006fceaffc1d213a6897eab02467b7b"
+  },
+  "publication": false,
+  "canonicalWrites": false,
+  "holdout": "QUARANTINED",
+  "refs": [
+    {
+      "caseId": "GD-G118-01",
+      "name": "Hristo Stoichkov",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "baseline": {
+        "position": [
+          "ES"
+        ],
+        "archetype": "ES-06",
+        "ovr": 86,
+        "pot": 90,
+        "weightBPByTier": {
+          "E0": 8301,
+          "E1": 1699,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 88,
+        "pot": 90,
+        "archetype": "ES-06",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 2,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G120-01",
+      "name": "Roberto Baggio",
+      "season": "1992/93",
+      "team": "Juventus",
+      "baseline": {
+        "position": [
+          "ES"
+        ],
+        "archetype": "ES-05",
+        "ovr": 83,
+        "pot": 89,
+        "weightBPByTier": {
+          "E0": 8301,
+          "E1": 1699,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 91,
+        "pot": 91,
+        "archetype": "ES-05",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 8,
+        "pot": 2,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G129-01",
+      "name": "Mousa Dembélé",
+      "season": "2016/17",
+      "team": "Tottenham",
+      "baseline": {
+        "position": [
+          "AP"
+        ],
+        "archetype": "AP-11",
+        "ovr": 82,
+        "pot": 86,
+        "weightBPByTier": {
+          "E0": 8474,
+          "E1": 1526,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "AP"
+        ],
+        "ovr": 83,
+        "pot": 85,
+        "archetype": "AP-11",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 1,
+        "pot": -1,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G117-01",
+      "name": "Michael Laudrup",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "baseline": {
+        "position": [
+          "AL"
+        ],
+        "archetype": "AL-08",
+        "ovr": 81,
+        "pot": 91,
+        "weightBPByTier": {
+          "E0": 9063,
+          "E1": 937,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "AP"
+        ],
+        "ovr": 89,
+        "pot": 90,
+        "archetype": null,
+        "archetypeAuthority": "UNSPECIFIED_NEW_POSITION_REVIEW",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 8,
+        "pot": -1,
+        "mainPositionChanged": true,
+        "positionSetChanged": true
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G128-01",
+      "name": "Ivica Olić",
+      "season": "2009/10",
+      "team": "Bayern Munich",
+      "baseline": {
+        "position": [
+          "ES"
+        ],
+        "archetype": "ES-05",
+        "ovr": 81,
+        "pot": 82,
+        "weightBPByTier": {
+          "E0": 8908,
+          "E1": 1092,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 85,
+        "pot": 85,
+        "archetype": "ES-05",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 4,
+        "pot": 3,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G133-01",
+      "name": "James Ward-Prowse",
+      "season": "2021/22",
+      "team": "Southampton",
+      "baseline": {
+        "position": [
+          "BA"
+        ],
+        "archetype": "BA-01",
+        "ovr": 80,
+        "pot": 84,
+        "weightBPByTier": {
+          "E0": 7136,
+          "E1": 2864,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "BA"
+        ],
+        "ovr": 82,
+        "pot": 84,
+        "archetype": "BA-01",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 2,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G119-01",
+      "name": "Dejan Savićević",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "baseline": {
+        "position": [
+          "AL"
+        ],
+        "archetype": "AL-08",
+        "ovr": 78,
+        "pot": 86,
+        "weightBPByTier": {
+          "E0": 8688,
+          "E1": 1312,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 87,
+        "pot": 88,
+        "archetype": null,
+        "archetypeAuthority": "UNSPECIFIED_NEW_POSITION_REVIEW",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 9,
+        "pot": 2,
+        "mainPositionChanged": true,
+        "positionSetChanged": true
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "baseline": {
+        "position": [
+          "AP"
+        ],
+        "archetype": "AP-13",
+        "ovr": 78,
+        "pot": 82,
+        "weightBPByTier": {
+          "E0": 5974,
+          "E1": 4026,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "AP"
+        ],
+        "ovr": 82,
+        "pot": 85,
+        "archetype": "AP-13",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 4,
+        "pot": 3,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "baseline": {
+        "position": [
+          "AL"
+        ],
+        "archetype": "AL-08",
+        "ovr": 78,
+        "pot": 80,
+        "weightBPByTier": {
+          "E0": 4168,
+          "E1": 5832,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "AL",
+          "AP"
+        ],
+        "ovr": 84,
+        "pot": 84,
+        "archetype": "AL-08",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 6,
+        "pot": 4,
+        "mainPositionChanged": false,
+        "positionSetChanged": true
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G131-01",
+      "name": "Bas Dost",
+      "season": "2016/17",
+      "team": "Sporting CP",
+      "baseline": {
+        "position": [
+          "P"
+        ],
+        "archetype": "P-01",
+        "ovr": 76,
+        "pot": 82,
+        "weightBPByTier": {
+          "E0": 9266,
+          "E1": 734,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "P"
+        ],
+        "ovr": 82,
+        "pot": 82,
+        "archetype": "P-01",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 6,
+        "pot": 0,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G130-01",
+      "name": "Dimitri Payet",
+      "season": "2015/16",
+      "team": "West Ham",
+      "baseline": {
+        "position": [
+          "AL"
+        ],
+        "archetype": "AL-08",
+        "ovr": 75,
+        "pot": 83,
+        "weightBPByTier": {
+          "E0": 7564,
+          "E1": 2436,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "ES"
+        ],
+        "ovr": 85,
+        "pot": 85,
+        "archetype": null,
+        "archetypeAuthority": "UNSPECIFIED_NEW_POSITION_REVIEW",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 10,
+        "pot": 2,
+        "mainPositionChanged": true,
+        "positionSetChanged": true
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "baseline": {
+        "position": [
+          "P"
+        ],
+        "archetype": "P-01",
+        "ovr": 75,
+        "pot": 77,
+        "weightBPByTier": {
+          "E0": 7143,
+          "E1": 2857,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "P"
+        ],
+        "ovr": 80,
+        "pot": 82,
+        "archetype": "P-01",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 5,
+        "pot": 5,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    },
+    {
+      "caseId": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "baseline": {
+        "position": [
+          "AL"
+        ],
+        "archetype": "AL-08",
+        "ovr": 74,
+        "pot": 79,
+        "weightBPByTier": {
+          "E0": 5761,
+          "E1": 4239,
+          "E2": 0,
+          "E3": 0
+        }
+      },
+      "human": {
+        "position": [
+          "AL"
+        ],
+        "ovr": 86,
+        "pot": 89,
+        "archetype": "AL-08",
+        "archetypeAuthority": "RETAINED_AS_SHOWN_NOT_INDEPENDENT_ATTRIBUTE_RATIFICATION",
+        "attributes": null
+      },
+      "delta": {
+        "ovr": 12,
+        "pot": 10,
+        "mainPositionChanged": false,
+        "positionSetChanged": false
+      },
+      "scope": "HCP normative development reference; not independent Golden label or canonical publication"
+    }
+  ],
+  "metrics": {
+    "n": 13,
+    "meanOVROld": 79,
+    "meanOVRHuman": 84.92307692307692,
+    "maeOVR": 5.923076923076923,
+    "maePOT": 2.5384615384615383,
+    "meanGapOld": 4.923076923076923,
+    "meanGapHuman": 1.2307692307692308,
+    "mainMatches": 10,
+    "positionSetMatches": 9,
+    "within2": 3
+  },
+  "policy": "Keep exact originals, no fitting yet; only explicitly named fields or retained displayed archetypes. M2 derives from POT in candidate outputs only. No attributes inferred from human OVR. Not independent validation."
+}
