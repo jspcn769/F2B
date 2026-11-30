@@ -267,3 +267,6 @@ Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compa
 
 ## HCP · 2026-11-30
 DEC-196. [13 referències humanes](golden-dataset/experiments/f63-hcp-human-references.json) · [10 esborranys bloc A](golden-dataset/experiments/f63-hcp-block-a-drafts.json) · [Informe i límits](F63_HCP_BLOCK_A.md). HCP_1_AWAITING_HUMAN_REVIEW. OVR calculat amb índex congelat, POT i atributs hipòtesis expertes; no execució integral R7, cap canvi canònic ni holdout. R7 IN_PROGRESS; R8 NOT_STARTED.
+
+## HCP-M08 · revisió moderna (30/11/2026)
+DEC-197 · [15 revisions 2008/09](golden-dataset/experiments/f63-hcp-modern-0809-review.json) · [diagnòstic comparatiu](F63_HCP_MODERN_0809.md). 28 referències normatives; HCP-A històric ajornat i preservat. Propostes modernes expertes, no execució integral del CCS; no combinar errors entre mètodes. R7 oberta, cap modificació canònica, holdout protegit.
