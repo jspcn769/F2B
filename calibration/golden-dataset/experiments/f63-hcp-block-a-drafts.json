@@ -65,7 +65,7 @@
         "weightF2BKg": 82,
         "scope": "Reported profiles, measurements not stage dated; Wimmer weight unknown."
       },
-      "ageAtSeasonEnd": 25,
+      "ageAtSeasonEnd": 26,
       "role": "Interior obert amb tir de distància, cobertura i distribució auxiliar; no equiparar xut a triple.",
       "limitations": "Confirmar responsabilitat defensiva interior, funció de passada i elegibilitat MF en etapa.",
       "sources": [
@@ -1956,7 +1956,7 @@
         "weightF2BKg": 84,
         "scope": "Reported profiles, measurements not stage dated; Wimmer weight unknown."
       },
-      "ageAtSeasonEnd": 22,
+      "ageAtSeasonEnd": 23,
       "role": "Finalitzador interior híbrid, ocupació de zona de rematada i resolució; P requeriria excepció física.",
       "limitations": "197 cm F2B al límit excepcional de P; ni els gols ni el joc aeri acrediten ganxo, rebot o contacte.",
       "sources": [
@@ -6356,5 +6356,6 @@
       "caseId": "GD-G125-01",
       "pass": true
     }
-  ]
+  ],
+  "metadataCorrection": "Age at season end corrected for Bonhof and Dieter Müller before human review; no change to position, attributes, OVR or POT."
 }
