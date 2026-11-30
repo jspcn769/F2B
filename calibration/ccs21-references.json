@@ -1,0 +1,595 @@
+{
+  "version": "2.1-candidate",
+  "confirmedHCPCount": 28,
+  "refs": [
+    {
+      "id": "GD-G118-01",
+      "name": "Hristo Stoichkov",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "position": [
+        "ES"
+      ],
+      "ovr": 88,
+      "pot": 90,
+      "archetype": "ES-06",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G120-01",
+      "name": "Roberto Baggio",
+      "season": "1992/93",
+      "team": "Juventus",
+      "position": [
+        "ES"
+      ],
+      "ovr": 91,
+      "pot": 91,
+      "archetype": "ES-05",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G129-01",
+      "name": "Mousa Dembélé",
+      "season": "2016/17",
+      "team": "Tottenham",
+      "position": [
+        "AP"
+      ],
+      "ovr": 83,
+      "pot": 85,
+      "archetype": "AP-11",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G117-01",
+      "name": "Michael Laudrup",
+      "season": "1991/92",
+      "team": "FC Barcelona",
+      "position": [
+        "AP"
+      ],
+      "ovr": 89,
+      "pot": 90,
+      "archetype": null,
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G128-01",
+      "name": "Ivica Olić",
+      "season": "2009/10",
+      "team": "Bayern Munich",
+      "position": [
+        "ES"
+      ],
+      "ovr": 85,
+      "pot": 85,
+      "archetype": "ES-05",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G133-01",
+      "name": "James Ward-Prowse",
+      "season": "2021/22",
+      "team": "Southampton",
+      "position": [
+        "BA"
+      ],
+      "ovr": 82,
+      "pot": 84,
+      "archetype": "BA-01",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G119-01",
+      "name": "Dejan Savićević",
+      "season": "1993/94",
+      "team": "AC Milan",
+      "position": [
+        "ES"
+      ],
+      "ovr": 87,
+      "pot": 88,
+      "archetype": null,
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G135-01",
+      "name": "Teun Koopmeiners",
+      "season": "2023/24",
+      "team": "Atalanta",
+      "position": [
+        "AP"
+      ],
+      "ovr": 82,
+      "pot": 85,
+      "archetype": "AP-13",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G132-01",
+      "name": "Josip Iličić",
+      "season": "2019/20",
+      "team": "Atalanta",
+      "position": [
+        "AL",
+        "AP"
+      ],
+      "ovr": 84,
+      "pot": 84,
+      "archetype": "AL-08",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G131-01",
+      "name": "Bas Dost",
+      "season": "2016/17",
+      "team": "Sporting CP",
+      "position": [
+        "P"
+      ],
+      "ovr": 82,
+      "pot": 82,
+      "archetype": "P-01",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G130-01",
+      "name": "Dimitri Payet",
+      "season": "2015/16",
+      "team": "West Ham",
+      "position": [
+        "ES"
+      ],
+      "ovr": 85,
+      "pot": 85,
+      "archetype": null,
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G134-01",
+      "name": "Wout Weghorst",
+      "season": "2020/21",
+      "team": "Wolfsburg",
+      "position": [
+        "P"
+      ],
+      "ovr": 80,
+      "pot": 82,
+      "archetype": "P-01",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "GD-G123-01",
+      "name": "David Beckham",
+      "season": "1998/99",
+      "team": "Manchester United",
+      "position": [
+        "AL"
+      ],
+      "ovr": 86,
+      "pot": 89,
+      "archetype": "AL-08",
+      "authority": "DEC-196"
+    },
+    {
+      "id": "HCP-M08-01",
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "position": [
+        "ES",
+        "BA"
+      ],
+      "ovr": 92,
+      "pot": 96,
+      "archetype": "ES-01",
+      "archetypeSubmitted": "ES-01",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-02",
+      "name": "Xavi",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "position": [
+        "BA"
+      ],
+      "ovr": 91,
+      "pot": 92,
+      "archetype": "BA-01",
+      "archetypeSubmitted": "BA-01",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-03",
+      "name": "Yaya Touré",
+      "season": "2008/09",
+      "team": "FC Barcelona",
+      "position": [
+        "AP",
+        "P"
+      ],
+      "ovr": 85,
+      "pot": 88,
+      "archetype": "AP-11",
+      "archetypeSubmitted": "AP-11",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-04",
+      "name": "David Villa",
+      "season": "2008/09",
+      "team": "Valencia CF",
+      "position": [
+        "ES",
+        "AL"
+      ],
+      "ovr": 89,
+      "pot": 91,
+      "archetype": "ES-06",
+      "archetypeSubmitted": "ES-06",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-05",
+      "name": "Steven Gerrard",
+      "season": "2008/09",
+      "team": "Liverpool",
+      "position": [
+        "AP",
+        "AL"
+      ],
+      "ovr": 92,
+      "pot": 93,
+      "archetype": "AP-08",
+      "archetypeSubmitted": "AP-08",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-06",
+      "name": "Ashley Young",
+      "season": "2008/09",
+      "team": "Aston Villa",
+      "position": [
+        "AL",
+        "ES"
+      ],
+      "ovr": 80,
+      "pot": 86,
+      "archetype": null,
+      "archetypeSubmitted": "ES-04",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-07",
+      "name": "Darren Fletcher",
+      "season": "2008/09",
+      "team": "Manchester United",
+      "position": [
+        "AP",
+        "AL"
+      ],
+      "ovr": 81,
+      "pot": 83,
+      "archetype": "AP-02",
+      "archetypeSubmitted": "AP-02",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-08",
+      "name": "Peter Crouch",
+      "season": "2008/09",
+      "team": "Portsmouth",
+      "position": [
+        "P"
+      ],
+      "ovr": 82,
+      "pot": 83,
+      "archetype": "P-01",
+      "archetypeSubmitted": "P-01",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-09",
+      "name": "Zlatan Ibrahimović",
+      "season": "2008/09",
+      "team": "Inter Milan",
+      "position": [
+        "P",
+        "AP"
+      ],
+      "ovr": 89,
+      "pot": 92,
+      "archetype": "P-05",
+      "archetypeSubmitted": "P-05",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-10",
+      "name": "Andrea Pirlo",
+      "season": "2008/09",
+      "team": "AC Milan",
+      "position": [
+        "BA"
+      ],
+      "ovr": 89,
+      "pot": 90,
+      "archetype": "BA-03",
+      "archetypeSubmitted": "BA-03",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-11",
+      "name": "Marek Hamšík",
+      "season": "2008/09",
+      "team": "Napoli",
+      "position": [
+        "AL",
+        "AP"
+      ],
+      "ovr": 81,
+      "pot": 88,
+      "archetype": null,
+      "archetypeSubmitted": "AP-05",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-12",
+      "name": "Simone Pepe",
+      "season": "2008/09",
+      "team": "Udinese",
+      "position": [
+        "ES",
+        "AL"
+      ],
+      "ovr": 79,
+      "pot": 83,
+      "archetype": "ES-15",
+      "archetypeSubmitted": "ES-15",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-13",
+      "name": "Franck Ribéry",
+      "season": "2008/09",
+      "team": "Bayern Munich",
+      "position": [
+        "ES",
+        "BA"
+      ],
+      "ovr": 87,
+      "pot": 91,
+      "archetype": "ES-01",
+      "archetypeSubmitted": "ES-01",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-14",
+      "name": "Edin Džeko",
+      "season": "2008/09",
+      "team": "Wolfsburg",
+      "position": [
+        "P"
+      ],
+      "ovr": 84,
+      "pot": 89,
+      "archetype": "P-02",
+      "archetypeSubmitted": "P-02",
+      "authority": "DEC-197"
+    },
+    {
+      "id": "HCP-M08-15",
+      "name": "Zvjezdan Misimović",
+      "season": "2008/09",
+      "team": "Wolfsburg",
+      "position": [
+        "BA",
+        "ES"
+      ],
+      "ovr": 84,
+      "pot": 84,
+      "archetype": "BA-02",
+      "archetypeSubmitted": "BA-02",
+      "authority": "DEC-197"
+    }
+  ],
+  "protectedLegacy": [
+    {
+      "playerId": "PLY-FCB-2008-09-010",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-010",
+      "name": "Bojan Krkić",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 79,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-012",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-012",
+      "name": "Pedro Rodríguez",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 77,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-004",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-004",
+      "name": "Aleksandr Hleb",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-003",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-003",
+      "name": "Seydou Keita",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 83,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-WESLEY-SNEIJDER",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-003",
+      "name": "Wesley Sneijder",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-RUUD-VAN-NISTELROOY",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-017",
+      "name": "Ruud van Nistelrooy",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 85,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-KLAAS-JAN-HUNTELAAR",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-015",
+      "name": "Klaas-Jan Huntelaar",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 84,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-LASSANA-DIARRA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-001",
+      "name": "Lassana Diarra",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 82,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-JAVIER-SAVIOLA",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-016",
+      "name": "Javier Saviola",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 81,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FRANCISCO-JAVIER-GARCIA-FERNANDEZ",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-008",
+      "name": "Javi García",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 78,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-DANIEL-PAREJO",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-011",
+      "name": "Dani Parejo",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 76,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-JULIEN-FAUBERT",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-012",
+      "name": "Julien Faubert",
+      "season": "2008/09",
+      "field": "ovr",
+      "value": 74,
+      "decisionId": "DEC-016",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-007",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-007",
+      "name": "Eiður Guðjohnsen",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-GONZALO-HIGUAIN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-014",
+      "name": "Gonzalo Higuaín",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "P",
+        "AL",
+        "AP"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-ARJEN-ROBBEN",
+      "membershipId": "PS-ESP-PRI-2008-09-RMA-004",
+      "name": "Arjen Robben",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "AL",
+        "ES"
+      ],
+      "decisionId": "DEC-015",
+      "source": "phase-00-correction-audit.json"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-009",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-009",
+      "name": "Lionel Messi",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "ES"
+      ],
+      "decisionId": "DEC-009",
+      "source": "governance/DECISION_LOG.md"
+    },
+    {
+      "playerId": "PLY-FCB-2008-09-001",
+      "membershipId": "PS-ESP-PRI-2008-09-FCB-001",
+      "name": "Xavi Hernández",
+      "season": "2008/09",
+      "field": "positions",
+      "value": [
+        "BA"
+      ],
+      "decisionId": "DEC-013",
+      "source": "governance/DECISION_LOG.md"
+    }
+  ],
+  "excluded": "15 Modern II values were asserted in chat without submitted editor data; do not treat as human-confirmed or train on them. Historic HCP-A deferred. Golden holdout quarantined.",
+  "authority": "HCP normative development only; no promotion to official Golden labels; latest explicit HCP is pilot target for same stage, previous canon preserved until authorized publication."
+}
