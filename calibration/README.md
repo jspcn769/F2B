@@ -270,3 +270,6 @@ DEC-196. [13 referències humanes](golden-dataset/experiments/f63-hcp-human-refe
 
 ## HCP-M08 · revisió moderna (30/11/2026)
 DEC-197 · [15 revisions 2008/09](golden-dataset/experiments/f63-hcp-modern-0809-review.json) · [diagnòstic comparatiu](F63_HCP_MODERN_0809.md). 28 referències normatives; HCP-A històric ajornat i preservat. Propostes modernes expertes, no execució integral del CCS; no combinar errors entre mètodes. R7 oberta, cap modificació canònica, holdout protegit.
+
+## CCS 2.1 · mode operatiu candidat (30/11/2026)
+DEC-198 · [Protocol i prova Barça](CCS_2_1_OPERATIONAL.md) · [28 referències](ccs21-references.json) · [Resultats](ccs21-barca-0809-results.json) · [Preview](../index.ccs21-preview.html). R7 oberta; mode de treball separat, no cànon. Reproducció: node scripts/test-ccs21.mjs i node scripts/build-encyclopedia.mjs --ccs21-preview. Proves executades en V8, no Node natiu ni navegador.
