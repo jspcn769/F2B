@@ -306,7 +306,7 @@
         "publication": false,
         "referenceSHA": "7fd0790a58716d45f0aac8079a23f9b4db646449",
         "blockADrafts": "calibration/golden-dataset/experiments/f63-hcp-block-a-drafts.json",
-        "blockADraftsSHA": "1713b9ec5be7b987ff0cece40e43ac337ae50cfe",
+        "blockADraftsSHA": "6dad513b305c7d82b3826af090b72c107aeb1637",
         "blockACount": 10,
         "blockAR7Complete": 0,
         "report": "calibration/F63_HCP_BLOCK_A.md"
