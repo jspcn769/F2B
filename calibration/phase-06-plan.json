@@ -296,7 +296,7 @@
       "holdout": "QUARANTINED",
       "publication": false,
       "hcp": {
-        "status": "HCP_MODERN_REVIEW_REGISTERED",
+        "status": "CCS21_OPERATIONAL_CANDIDATE_PREVIEW_AVAILABLE",
         "authority": "DEC-196",
         "references": "calibration/golden-dataset/experiments/f63-hcp-human-references.json",
         "initialReferenceCount": 13,
@@ -320,7 +320,35 @@
           "report": "calibration/F63_HCP_MODERN_0809.md"
         },
         "blockAStatus": "DEFERRED_USER_PREFERS_MODERN",
-        "nextProposed": "Diversified 15 modern 2008/09 references; then controlled component experiments and separate blind validation; no formula changes authorized"
+        "nextProposed": "Diversified 15 modern 2008/09 references; then controlled component experiments and separate blind validation; no formula changes authorized",
+        "ccs21": {
+          "status": "WORKING_PREVIEW_AVAILABLE",
+          "decision": "DEC-198",
+          "references": {
+            "path": "calibration/ccs21-references.json",
+            "sha": "d57c058995f08a9f38087db7ff4ae1a1245ab8c1",
+            "count": 28
+          },
+          "unconfirmedModernII": 15,
+          "report": "calibration/CCS_2_1_OPERATIONAL.md",
+          "pilot": {
+            "path": "calibration/ccs21-barca-0809-results.json",
+            "sha": "559cc227e3748158bc2781b2ce076a3659e28703",
+            "count": 12,
+            "tests": 17,
+            "overlayChecks": 8,
+            "readbackChecks": 6
+          },
+          "preview": {
+            "path": "index.ccs21-preview.html",
+            "sha": "ae1c9086d2a8bb3c0336fb2dae3f43f440873478",
+            "officialIndexUnchanged": true
+          },
+          "next": "Work on real team drafts under CCS 2.1 with exception-only review; no automatic canonical publication or claim of independent accuracy",
+          "goldenHoldout": "QUARANTINED",
+          "nativeNode": "NOT_RUN",
+          "browser": "NOT_RUN"
+        }
       }
     }
   }
