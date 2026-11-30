@@ -264,3 +264,6 @@ Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compa
 
 ## R7 — pilot parcial, 2026-11-29
 [Informe](F63_REFORM_PILOT_R7.md) · [Estat](phase-06-3-r7-results.json) · [24 expedients](golden-dataset/experiments/f63-r7-results.json) · [Incidències](golden-dataset/experiments/f63-r7-incidents.json). IN_PROGRESS: 9 noves conversions; 13/24 completes provisionals, 1 condicional i 10 pendents; 45/45 comprovacions V8 noves. Objectiu 23/24 no assolit; 24 deutes preservats. R8 NOT_STARTED, F6.4 i holdout intactes. No ratificació ni publicació.
+
+## HCP · 2026-11-30
+DEC-196. [13 referències humanes](golden-dataset/experiments/f63-hcp-human-references.json) · [10 esborranys bloc A](golden-dataset/experiments/f63-hcp-block-a-drafts.json) · [Informe i límits](F63_HCP_BLOCK_A.md). HCP_1_AWAITING_HUMAN_REVIEW. OVR calculat amb índex congelat, POT i atributs hipòtesis expertes; no execució integral R7, cap canvi canònic ni holdout. R7 IN_PROGRESS; R8 NOT_STARTED.
