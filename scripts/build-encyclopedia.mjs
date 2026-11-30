@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import {createPlayerCorrections} from '../app/player-corrections.mjs';
+import {applyCCS21Preview} from '../app/ccs21-preview.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (file) => fs.readFile(new URL(file, root), 'utf8');
@@ -24,6 +25,8 @@ const [db, conversion, inter, catalog, dictionary, rules, competitionCatalog, ar
   read('app/styles.css'),
   read('app/app.js'),
 ]);
+const previewMode = process.argv.slice(2).includes('--ccs21-preview');
+if (previewMode) applyCCS21Preview(conversion,teamProfiles,archetypeProfiles,await json('calibration/ccs21-barca-0809-results.json'));
 const check = (condition, message) => {
   if (!condition) throw new Error(message);
 };
@@ -271,7 +274,7 @@ for (const profile of teamProfiles) {
   check(nextMinute === rules.regulationMinutes && lineups[0].players.every(row => stints[0].memberships.includes(row.membershipId)),
     teamSeasonId + ' cobertura de partit o quintet inicial invàlids');
   check(Object.keys(rotationRoles).length === activePlayers.size && [...activePlayers].every(id => hasText(rotationRoles[id])) &&
-    [...roster].every(id => members.get(id).conversion.status !== 'IN_REVIEW' || activePlayers.has(id)),
+    [...roster].every(id => members.get(id).conversion.status !== 'IN_REVIEW' || activePlayers.has(id) || (previewMode && profile.reserveMembershipIds?.includes(id))),
     teamSeasonId + ' rols de rotació incomplets');
   check(strategy.length > 0 && strategy.every(section => hasText(section.title) && section.items.length > 0 &&
     section.items.every(item => item.length === 2 && item.every(hasText))), teamSeasonId + ' sistema tàctic incomplet');
@@ -343,10 +346,11 @@ const canonical = corrections.parse(ledger);
 const args = process.argv.slice(2);
 const importing = args[0] === '--import-corrections';
 const checking = args[0] === '--check';
+const previewing = args.length === 1 && args[0] === '--ccs21-preview';
 check(
-  args.length === 0 || (checking && args.length === 1) ||
+  args.length === 0 || previewing || (checking && args.length === 1) ||
   (importing && (args.length === 2 || (args.length === 3 && args[2] === '--dry-run'))),
-  'Ús: node scripts/build-encyclopedia.mjs [--check | --import-corrections FITXER [--dry-run]]'
+  'Ús: node scripts/build-encyclopedia.mjs [--check | --ccs21-preview | --import-corrections FITXER [--dry-run]]'
 );
 const changes = importing
   ? corrections.merge(canonical, corrections.parse(JSON.parse(await fs.readFile(args[1], 'utf8'))))
@@ -364,7 +368,8 @@ for (const [token, content] of Object.entries(tokens)) {
   check(output.split(token).length === 2, 'Punt d’injecció únic: ' + token);
   output = output.replace(token, () => content);
 }
-const destination = new URL('index.html', root);
+const destination = new URL(previewing ? 'index.ccs21-preview.html' : 'index.html', root);
+if (previewing) output = output.replace(/<title>[^<]*<\/title>/, '<title>F2B · CCS 2.1 · PREVISUALITZACIÓ</title>');
 if (checking) {
   check((await fs.readFile(destination,'utf8')) === output, 'index.html requereix regeneració');
 } else if (!args.includes('--dry-run')) {
@@ -383,7 +388,7 @@ if (checking) {
       const temporary = new URL('player-corrections.json.tmp-' + process.pid, ledgerPath);
       await replaceFile(ledgerPath, temporary, JSON.stringify(corrections.pack(changes),null,2) + '\n');
     }
-    await replaceFile(destination, new URL('index.html.tmp-' + process.pid, root), output);
+    await replaceFile(destination, new URL((previewing ? 'index.ccs21-preview.html.tmp-' : 'index.html.tmp-') + process.pid, root), output);
   } finally {
     await lock.close();
     await fs.rm(lockPath, {force:true});
