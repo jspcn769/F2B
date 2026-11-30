@@ -296,7 +296,7 @@
       "holdout": "QUARANTINED",
       "publication": false,
       "hcp": {
-        "status": "HCP_1_AWAITING_HUMAN_REVIEW",
+        "status": "HCP_MODERN_REVIEW_REGISTERED",
         "authority": "DEC-196",
         "references": "calibration/golden-dataset/experiments/f63-hcp-human-references.json",
         "initialReferenceCount": 13,
@@ -309,7 +309,18 @@
         "blockADraftsSHA": "6dad513b305c7d82b3826af090b72c107aeb1637",
         "blockACount": 10,
         "blockAR7Complete": 0,
-        "report": "calibration/F63_HCP_BLOCK_A.md"
+        "report": "calibration/F63_HCP_BLOCK_A.md",
+        "humanReferenceCount": 28,
+        "modernReview": {
+          "path": "calibration/golden-dataset/experiments/f63-hcp-modern-0809-review.json",
+          "sha": "c29dc8ec691b1f11af31cd05e3ad7e7c7eac3dd8",
+          "count": 15,
+          "method": "EXPERT_QUICK_DRAFT_NOT_FULL_CCS",
+          "authority": "DEC-197",
+          "report": "calibration/F63_HCP_MODERN_0809.md"
+        },
+        "blockAStatus": "DEFERRED_USER_PREFERS_MODERN",
+        "nextProposed": "Diversified 15 modern 2008/09 references; then controlled component experiments and separate blind validation; no formula changes authorized"
       }
     }
   }
