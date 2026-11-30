@@ -428,3 +428,6 @@ Observacions: cap. 36 pins únics R6 verificats (31 fonts, 7 lliurables, 2 compa
 
 ## CCS · HCP-0 · 2026-11-30
 - DEC-196 — Registrar les 13 correccions explícites de l'usuari com a referències normatives de desenvolupament HCP; autoritzar primer bloc de deu i diagnòstic. APPROVED. No canvis a fórmules, cànon ni holdout. R7 continua oberta; arquetips nous de Laudrup, Savićević i Payet no especificats. Baseline R7 7bc1af2be006fceaffc1d213a6897eab02467b7b.
+
+## CCS · HCP-M08 · 2026-11-30
+- DEC-197 — Registrar les quinze revisions explícites 2008/09 com a referències normatives de desenvolupament HCP, prioritzar jugadors moderns abans dels històrics i diagnosticar discrepàncies. APPROVED. 28 referències totals, dos mètodes no comparables com a validació independent. Young/Hamšík: arquetip principal pendent; conservar submissió literal. No canvis de fórmula, cànon ni holdout; R7 oberta, R8 no autoritzada. Blob revisió c29dc8ec691b1f11af31cd05e3ad7e7c7eac3dd8.
