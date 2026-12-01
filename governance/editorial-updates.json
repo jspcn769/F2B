@@ -1,0 +1,440 @@
+[
+  {
+    "date": "2026-12-01",
+    "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
+    "note": "Validació explícita de POS, OVR i POT. Arquetips i tàctica proposats; atributs provisionals.",
+    "players": [
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 82,
+          "potential": 86,
+          "archetypeId": "ES-15",
+          "conversionNotes": "Defensa sobre pilota, corre el carril i pot obrir el costat feble sense consumir possessions. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "AL",
+          "secondaryPosition": "ES",
+          "tertiaryPosition": null,
+          "ovr": 82,
+          "potential": 85,
+          "archetypeId": "AL-11",
+          "conversionNotes": "Aler bidireccional: defensa exterior, transició i suport ofensiu. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
+        "before": {
+          "primaryPosition": "BA",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 79,
+          "potential": 81,
+          "archetypeId": "BA-12",
+          "conversionNotes": "Dificulta la primera passada i sosté la pressió sobre el base rival. Posa ordre amb pilota segura. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "AP",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 80,
+          "potential": 80,
+          "archetypeId": "AP-03",
+          "conversionNotes": "Interior baix de recuperació: contacte, anticipació, cobertura i continuïtat segura. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-003",
+        "before": {
+          "primaryPosition": "AL",
+          "secondaryPosition": "ES",
+          "tertiaryPosition": null,
+          "ovr": 74,
+          "potential": 83,
+          "archetypeId": "AL-02",
+          "conversionNotes": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador. Disponibilitat: Disponibilitat reduïda."
+        },
+        "after": {
+          "primaryPosition": "AL",
+          "secondaryPosition": "ES",
+          "tertiaryPosition": null,
+          "ovr": 77,
+          "potential": 82,
+          "archetypeId": "AL-02",
+          "conversionNotes": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador. Disponibilitat: Disponibilitat reduïda."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
+        "before": {
+          "primaryPosition": "AP",
+          "secondaryPosition": "P",
+          "tertiaryPosition": null,
+          "ovr": 83,
+          "potential": 85,
+          "archetypeId": "AP-04",
+          "conversionNotes": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "AP",
+          "secondaryPosition": "P",
+          "tertiaryPosition": null,
+          "ovr": 82,
+          "potential": 84,
+          "archetypeId": "AP-04",
+          "conversionNotes": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas. Disponibilitat: Plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "BA",
+          "tertiaryPosition": null,
+          "ovr": 87,
+          "potential": 91,
+          "archetypeId": "ES-03",
+          "conversionNotes": "Eleva el ritme, arrenca des del costat fort i força ajudes llargues amb el bot abans de descarregar. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 85,
+          "potential": 89,
+          "archetypeId": "ES-04",
+          "conversionNotes": "Escorta de desequilibri: atac vertical, conducció i passada després de ruptura. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+        "before": {
+          "primaryPosition": "BA",
+          "secondaryPosition": "AP",
+          "tertiaryPosition": null,
+          "ovr": 81,
+          "potential": 83,
+          "archetypeId": "BA-11",
+          "conversionNotes": "Tira de lluny rere bloqueig i canvia de costat amb passada llarga. Pot treballar al colze amb un altre base. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "AP",
+          "secondaryPosition": "BA",
+          "tertiaryPosition": null,
+          "ovr": 81,
+          "potential": 81,
+          "archetypeId": "AP-14",
+          "conversionNotes": "Interior de llarg abast amb capacitat de distribució i tir; base alternatiu. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-007",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 73,
+          "potential": 83,
+          "archetypeId": "ES-07",
+          "conversionNotes": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 76,
+          "potential": 83,
+          "archetypeId": "ES-07",
+          "conversionNotes": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix. Disponibilitat: Plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
+        "before": {
+          "primaryPosition": "AP",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 83,
+          "potential": 84,
+          "archetypeId": "AP-05",
+          "conversionNotes": "Castiga la segona rotació arribant amb retard i recol·loca el bloc quan acaba la possessió. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "BA",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 85,
+          "potential": 85,
+          "archetypeId": "BA-15",
+          "conversionNotes": "Base associatiu i anotador: organitza la circulació, connecta línies i ataca oportunitats. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-009",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 73,
+          "potential": 79,
+          "archetypeId": "ES-05",
+          "conversionNotes": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk. Disponibilitat: Primer tram, abans de la cessió al Genk."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 74,
+          "potential": 79,
+          "archetypeId": "ES-05",
+          "conversionNotes": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk. Disponibilitat: Primer tram, abans de la cessió al Genk."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 81,
+          "potential": 88,
+          "archetypeId": "ES-11",
+          "conversionNotes": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 83,
+          "potential": 88,
+          "archetypeId": "ES-11",
+          "conversionNotes": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat. Disponibilitat: Plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-011",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 77,
+          "potential": 82,
+          "archetypeId": "ES-08",
+          "conversionNotes": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 79,
+          "potential": 79,
+          "archetypeId": "ES-08",
+          "conversionNotes": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions. Disponibilitat: Plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
+        "before": {
+          "primaryPosition": "P",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 89,
+          "potential": 90,
+          "archetypeId": "P-05",
+          "conversionNotes": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "P",
+          "secondaryPosition": null,
+          "tertiaryPosition": null,
+          "ovr": 88,
+          "potential": 88,
+          "archetypeId": "P-05",
+          "conversionNotes": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs. Disponibilitat: Plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
+        "before": {
+          "primaryPosition": "P",
+          "secondaryPosition": "AP",
+          "tertiaryPosition": null,
+          "ovr": 87,
+          "potential": 89,
+          "archetypeId": "P-02",
+          "conversionNotes": "Ataca el cos del defensor i finalitza a través del contacte. Amb Kanouté és el tallador de la parella interior. Disponibilitat: Plantilla del curs."
+        },
+        "after": {
+          "primaryPosition": "P",
+          "secondaryPosition": "AP",
+          "tertiaryPosition": "AL",
+          "ovr": 87,
+          "potential": 88,
+          "archetypeId": "P-02",
+          "conversionNotes": "Referència interior de contacte amb mobilitat i recursos per exercir també d’AP o AL. Disponibilitat: plantilla del curs."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-014",
+        "before": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 74,
+          "potential": 86,
+          "archetypeId": "ES-04",
+          "conversionNotes": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial. Disponibilitat: Promoció des del filial."
+        },
+        "after": {
+          "primaryPosition": "ES",
+          "secondaryPosition": "AL",
+          "tertiaryPosition": null,
+          "ovr": 78,
+          "potential": 88,
+          "archetypeId": "ES-04",
+          "conversionNotes": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial. Disponibilitat: Promoció des del filial."
+        },
+        "approved": [
+          "positions",
+          "ovr",
+          "potential"
+        ],
+        "archetypeStatus": "DRAFT"
+      }
+    ],
+    "previousTacticalProfile": {
+      "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
+      "identity": "Ritme exterior de Navas i pes interior de Kanouté i Luís Fabiano. La plantilla pot alternar dues referències interiors amb un quintet més mòbil.",
+      "offense": "Navas inicia amb un bloqueig lateral. Kanouté rep al colze per trobar la continuació curta de Fabiano o invertir cap a Adriano. Romaric serveix de segon organitzador interior.",
+      "defense": "Adriano i Duscher poden pressionar des de primera línia. Renato i Kanouté donen cobertura per darrere i Fabiano ajuda a segellar el rebot.",
+      "closing": "Navas, Adriano, Renato, Luís Fabiano i Kanouté. Maresca substitueix Renato si cal espaiar més i el rival no castiga el rebot.",
+      "availability": "De Mul compta per a la primera part del curs. Perotti és una incorporació progressiva des del filial.",
+      "starters": [
+        "PS-ESP-PRI-2008-09-SEV-006",
+        "PS-ESP-PRI-2008-09-SEV-005",
+        "PS-ESP-PRI-2008-09-SEV-001",
+        "PS-ESP-PRI-2008-09-SEV-013",
+        "PS-ESP-PRI-2008-09-SEV-012"
+      ],
+      "rotation": [
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
+          "minutes": 35
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
+          "minutes": 34
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
+          "minutes": 32
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+          "minutes": 28
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
+          "minutes": 28
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+          "minutes": 24
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
+          "minutes": 24
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
+          "minutes": 19
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
+          "minutes": 16
+        }
+      ]
+    }
+  }
+]

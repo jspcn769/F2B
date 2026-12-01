@@ -94,8 +94,8 @@ for (const profile of conversion.profiles) {
     archetypeId:profile.archetypeId,archetype:profile.archetypeId+' · '+entries.get(profile.archetypeId).name,
     archetypeStatus:'DRAFT',ovr:profile.ovr,ovrStatus:status(profile.confirmed.ovr),potential:profile.pot,potentialStatus:status(profile.confirmed.pot),
     attributes:{lab:profile.attributes},attributeStatus:'DRAFT',
-    attributeNotes:'Valors estimats per al pilot. M2 reflecteix el POT.',
-    conversionNotes:profile.role+' Disponibilitat: '+profile.availability+'.',
+    attributeNotes:profile.attributeNotes ?? 'Valors estimats per al pilot. M2 reflecteix el POT.',
+    conversionNotes:profile.conversionNotes ?? (profile.role+' Disponibilitat: '+profile.availability+'.'),
     positionNotes:profile.positionNotes??m.conversion.positionNotes
   });
   if (profile.confirmed.allPositions) m.conversion.tertiaryPositionStatus = tertiary ? status(profile.confirmed.position) : 'PENDING';
@@ -352,6 +352,7 @@ const changes = importing
   : canonical;
 db.playerSeasons = corrections.replay(db.playerSeasons, changes, 'APPROVED');
 db.playerCorrections = changes;
+db.editorialUpdates = await json('governance/editorial-updates.json');
 const tokens = {
   __F2B_EMBEDDED_DATA__: JSON.stringify(db).replaceAll('<','\\u003c'),
   __F2B_CORRECTION_MODULE__: correctionSource.replace(/^export /, ''),

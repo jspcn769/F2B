@@ -63,3 +63,8 @@ For each new decision, add a unique ID, concise wording, status, date/context if
 ## 2026-12-01 — Sevilla i editor d’equip
 
 POS, OVR i POT dels 14 membres del Sevilla aprovats explícitament. Historial abans/després a `governance/sevilla-2008-09-validation.json`. Arquetips i tàctica continuen com a propostes. Editor personal local per equip/temporada: `docs/TEAM_WORKSPACE.md`.
+
+
+## 2026-12-01 — Recuperació de la base visual Claude v0.22
+
+L’artefacte v0.23 parteix de l’HTML aportat per l’usuari; totes les dades originals coincideixen amb la base anterior al primer editor. Es preserven disseny i funcions, i s’integra l’editor personal. La font `app/encyclopedia.template.html` i `index.html` s’actualitzen conjuntament. `governance/editorial-updates.json` conserva el registre editorial integrat a l’artefacte. Proves de sintaxi, model i renderitzat de cadenes HTML dels 20 equips; proves de navegador real bloquejades per la política de l’entorn.

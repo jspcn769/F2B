@@ -2945,7 +2945,9 @@
         "M2": 85
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Aler bidireccional: defensa exterior, transició i suport ofensiu. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
@@ -3012,7 +3014,9 @@
         "M2": 80
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Interior baix de recuperació: contacte, anticipació, cobertura i continuïtat segura. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-003",
@@ -3080,7 +3084,9 @@
         "M2": 82
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador. Disponibilitat: Disponibilitat reduïda."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
@@ -3148,7 +3154,9 @@
         "M2": 84
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas. Disponibilitat: Plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
@@ -3215,7 +3223,9 @@
         "M2": 89
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Escorta de desequilibri: atac vertical, conducció i passada després de ruptura. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
@@ -3283,7 +3293,9 @@
         "M2": 81
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Interior de llarg abast amb capacitat de distribució i tir; base alternatiu. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-007",
@@ -3350,7 +3362,9 @@
         "M2": 83
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix. Disponibilitat: Plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
@@ -3417,7 +3431,9 @@
         "M2": 85
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Base associatiu i anotador: organitza la circulació, connecta línies i ataca oportunitats. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-009",
@@ -3485,7 +3501,9 @@
         "M2": 79
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk. Disponibilitat: Primer tram, abans de la cessió al Genk."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
@@ -3553,7 +3571,9 @@
         "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat. Disponibilitat: Plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-011",
@@ -3620,7 +3640,9 @@
         "M2": 79
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions. Disponibilitat: Plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
@@ -3687,7 +3709,9 @@
         "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs. Disponibilitat: Plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
@@ -3756,7 +3780,9 @@
         "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Referència interior de contacte amb mobilitat i recursos per exercir també d’AP o AL. Disponibilitat: plantilla del curs."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-SEV-014",
@@ -3824,7 +3850,9 @@
         "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
-      "physicalSourceId": "SRC-F2B-0809-SEV"
+      "physicalSourceId": "SRC-F2B-0809-SEV",
+      "attributeNotes": "Atributs provisionals de la base original; M2 sincronitzat amb el POT validat. Pendent de recalibratge integral.",
+      "conversionNotes": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial. Disponibilitat: Promoció des del filial."
     },
     {
       "membershipId": "PS-ESP-PRI-2008-09-ATM-001",
