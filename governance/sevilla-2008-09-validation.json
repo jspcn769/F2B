@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-01",
+  "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
+  "approval": "User explicitly validated POS/OVR/POT. Archetypes and tactics provisional; attributes unchanged except M2 aligned with approved POT.",
+  "records": [
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+      "name": "Adriano Correia",
+      "before": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 82,
+        "pot": 86,
+        "archetypeId": "ES-15",
+        "role": "Defensa sobre pilota, corre el carril i pot obrir el costat feble sense consumir possessions.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "AL",
+          "ES"
+        ],
+        "ovr": 82,
+        "pot": 85,
+        "archetypeId": "AL-11",
+        "role": "Aler bidireccional: defensa exterior, transició i suport ofensiu sense exigir volum de possessió.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
+      "name": "Aldo Pedro Duscher",
+      "before": {
+        "positions": [
+          "BA"
+        ],
+        "ovr": 79,
+        "pot": 81,
+        "archetypeId": "BA-12",
+        "role": "Dificulta la primera passada i sosté la pressió sobre el base rival. Posa ordre amb pilota segura.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "AP"
+        ],
+        "ovr": 80,
+        "pot": 80,
+        "archetypeId": "AP-03",
+        "role": "Interior baix de recuperació: contacte, anticipació, cobertura i continuïtat segura.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-003",
+      "name": "Arouna Koné",
+      "before": {
+        "positions": [
+          "AL",
+          "ES"
+        ],
+        "ovr": 74,
+        "pot": 83,
+        "archetypeId": "AL-02",
+        "role": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "AL",
+          "ES"
+        ],
+        "ovr": 77,
+        "pot": 82,
+        "archetypeId": "AL-02",
+        "role": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
+      "name": "Romaric",
+      "before": {
+        "positions": [
+          "AP",
+          "P"
+        ],
+        "ovr": 83,
+        "pot": 85,
+        "archetypeId": "AP-04",
+        "role": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "AP",
+          "P"
+        ],
+        "ovr": 82,
+        "pot": 84,
+        "archetypeId": "AP-04",
+        "role": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
+      "name": "Jesús Navas",
+      "before": {
+        "positions": [
+          "ES",
+          "BA"
+        ],
+        "ovr": 87,
+        "pot": 91,
+        "archetypeId": "ES-03",
+        "role": "Eleva el ritme, arrenca des del costat fort i força ajudes llargues amb el bot abans de descarregar.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES"
+        ],
+        "ovr": 85,
+        "pot": 89,
+        "archetypeId": "ES-04",
+        "role": "Escorta de desequilibri: atac vertical, conducció, passada després de ruptura i creació secundària.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+      "name": "Enzo Maresca",
+      "before": {
+        "positions": [
+          "BA",
+          "AP"
+        ],
+        "ovr": 81,
+        "pot": 83,
+        "archetypeId": "BA-11",
+        "role": "Tira de lluny rere bloqueig i canvia de costat amb passada llarga. Pot treballar al colze amb un altre base.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "AP",
+          "BA"
+        ],
+        "ovr": 81,
+        "pot": 81,
+        "archetypeId": "AP-14",
+        "role": "Interior de llarg abast amb capacitat de distribució i tir; pot exercir de base en quintets alternatius.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-007",
+      "name": "Lautaro Acosta",
+      "before": {
+        "positions": [
+          "ES"
+        ],
+        "ovr": 73,
+        "pot": 83,
+        "archetypeId": "ES-07",
+        "role": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES"
+        ],
+        "ovr": 76,
+        "pot": 83,
+        "archetypeId": "ES-07",
+        "role": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
+      "name": "Renato Dirnei",
+      "before": {
+        "positions": [
+          "AP",
+          "AL"
+        ],
+        "ovr": 83,
+        "pot": 84,
+        "archetypeId": "AP-05",
+        "role": "Castiga la segona rotació arribant amb retard i recol·loca el bloc quan acaba la possessió.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "BA"
+        ],
+        "ovr": 85,
+        "pot": 85,
+        "archetypeId": "BA-15",
+        "role": "Base associatiu i anotador: organitza la circulació, connecta línies i ataca les oportunitats de segona onada.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-009",
+      "name": "Tom De Mul",
+      "before": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 73,
+        "pot": 79,
+        "archetypeId": "ES-05",
+        "role": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 74,
+        "pot": 79,
+        "archetypeId": "ES-05",
+        "role": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
+      "name": "Diego Capel",
+      "before": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 81,
+        "pot": 88,
+        "archetypeId": "ES-11",
+        "role": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 83,
+        "pot": 88,
+        "archetypeId": "ES-11",
+        "role": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-011",
+      "name": "Ernesto Chevantón",
+      "before": {
+        "positions": [
+          "ES"
+        ],
+        "ovr": 77,
+        "pot": 82,
+        "archetypeId": "ES-08",
+        "role": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES"
+        ],
+        "ovr": 79,
+        "pot": 79,
+        "archetypeId": "ES-08",
+        "role": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
+      "name": "Frédéric Kanouté",
+      "before": {
+        "positions": [
+          "P"
+        ],
+        "ovr": 89,
+        "pot": 90,
+        "archetypeId": "P-05",
+        "role": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "P"
+        ],
+        "ovr": 88,
+        "pot": 88,
+        "archetypeId": "P-05",
+        "role": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
+      "name": "Luís Fabiano",
+      "before": {
+        "positions": [
+          "P",
+          "AP"
+        ],
+        "ovr": 87,
+        "pot": 89,
+        "archetypeId": "P-02",
+        "role": "Ataca el cos del defensor i finalitza a través del contacte. Amb Kanouté és el tallador de la parella interior.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "P",
+          "AP",
+          "AL"
+        ],
+        "ovr": 87,
+        "pot": 88,
+        "archetypeId": "P-02",
+        "role": "Referència interior de contacte amb mobilitat i recursos per exercir també d’AP o AL.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    },
+    {
+      "membershipId": "PS-ESP-PRI-2008-09-SEV-014",
+      "name": "Diego Perotti",
+      "before": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 74,
+        "pot": 86,
+        "archetypeId": "ES-04",
+        "role": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial.",
+        "confirmed": {
+          "position": false,
+          "ovr": false,
+          "pot": false
+        }
+      },
+      "after": {
+        "positions": [
+          "ES",
+          "AL"
+        ],
+        "ovr": 78,
+        "pot": 88,
+        "archetypeId": "ES-04",
+        "role": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial.",
+        "confirmed": {
+          "position": true,
+          "ovr": true,
+          "pot": true,
+          "allPositions": true
+        }
+      },
+      "archetypeApproval": "DRAFT"
+    }
+  ],
+  "oldTacticalProfile": {
+    "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
+    "identity": "Ritme exterior de Navas i pes interior de Kanouté i Luís Fabiano. La plantilla pot alternar dues referències interiors amb un quintet més mòbil.",
+    "offense": "Navas inicia amb un bloqueig lateral. Kanouté rep al colze per trobar la continuació curta de Fabiano o invertir cap a Adriano. Romaric serveix de segon organitzador interior.",
+    "defense": "Adriano i Duscher poden pressionar des de primera línia. Renato i Kanouté donen cobertura per darrere i Fabiano ajuda a segellar el rebot.",
+    "closing": "Navas, Adriano, Renato, Luís Fabiano i Kanouté. Maresca substitueix Renato si cal espaiar més i el rival no castiga el rebot.",
+    "availability": "De Mul compta per a la primera part del curs. Perotti és una incorporació progressiva des del filial.",
+    "starters": [
+      "PS-ESP-PRI-2008-09-SEV-006",
+      "PS-ESP-PRI-2008-09-SEV-005",
+      "PS-ESP-PRI-2008-09-SEV-001",
+      "PS-ESP-PRI-2008-09-SEV-013",
+      "PS-ESP-PRI-2008-09-SEV-012"
+    ],
+    "rotation": [
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
+        "minutes": 35
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
+        "minutes": 34
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
+        "minutes": 32
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+        "minutes": 28
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
+        "minutes": 28
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+        "minutes": 24
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
+        "minutes": 24
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
+        "minutes": 19
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
+        "minutes": 16
+      }
+    ]
+  },
+  "newTacticalProfile": {
+    "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
+    "identity": "Renato governa el joc associatiu; Navas trenca des de l’exterior i Kanouté i Luís Fabiano són el doble focus interior. Adriano dona equilibri i Romaric, Maresca i Duscher ofereixen alternatives.",
+    "offense": "Renato inicia l’atac i canvia de costat. Navas rep amb avantatge per atacar el primer defensor. Kanouté distribueix al pal alt i Fabiano talla o finalitza al pal baix. Capel i Perotti aporten verticalitat.",
+    "defense": "Adriano sosté la defensa exterior, Duscher recupera i cobreix des de l’AP i Romaric ajuda al rebot. Kanouté i Fabiano protegeixen l’espai interior amb una estructura col·lectiva.",
+    "closing": "Renato, Navas, Adriano, Luís Fabiano i Kanouté com a referència. Capel entra si cal accelerar; Romaric o Duscher si cal reforçar el contacte i el rebot.",
+    "availability": "Rotació de referència del tram amb Perotti al primer equip. De Mul surt cedit al gener; Koné i Acosta tenen disponibilitat condicionada per lesions. Adriano continua pendent de revisió formal d’elegibilitat.",
+    "starters": [
+      "PS-ESP-PRI-2008-09-SEV-008",
+      "PS-ESP-PRI-2008-09-SEV-005",
+      "PS-ESP-PRI-2008-09-SEV-001",
+      "PS-ESP-PRI-2008-09-SEV-013",
+      "PS-ESP-PRI-2008-09-SEV-012"
+    ],
+    "rotation": [
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
+        "minutes": 30
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
+        "minutes": 30
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
+        "minutes": 30
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
+        "minutes": 28
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+        "minutes": 26
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
+        "minutes": 24
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
+        "minutes": 24
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+        "minutes": 20
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
+        "minutes": 16
+      },
+      {
+        "membershipId": "PS-ESP-PRI-2008-09-SEV-014",
+        "minutes": 12
+      }
+    ]
+  }
+}

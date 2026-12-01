@@ -90,7 +90,7 @@ for (const profile of conversion.profiles) {
     realHeightSource:physicalSource,realWeightSource:physicalSource,physicalDataStatus:'REVIEWED',
     f2bHeightCm:profile.heightF2bCm,f2bWeightKg:profile.weightF2bKg,
     primaryPosition:primary,secondaryPosition:secondary??null,tertiaryPosition:tertiary??null,
-    primaryPositionStatus:status(profile.confirmed.position),secondaryPositionStatus:secondary?status(!profile.bioSourceId && profile.confirmed.position):'PENDING',
+    primaryPositionStatus:status(profile.confirmed.position),secondaryPositionStatus:secondary?status(profile.confirmed.position && (profile.confirmed.allPositions || !profile.bioSourceId)):'PENDING',
     archetypeId:profile.archetypeId,archetype:profile.archetypeId+' · '+entries.get(profile.archetypeId).name,
     archetypeStatus:'DRAFT',ovr:profile.ovr,ovrStatus:status(profile.confirmed.ovr),potential:profile.pot,potentialStatus:status(profile.confirmed.pot),
     attributes:{lab:profile.attributes},attributeStatus:'DRAFT',
@@ -98,6 +98,7 @@ for (const profile of conversion.profiles) {
     conversionNotes:profile.role+' Disponibilitat: '+profile.availability+'.',
     positionNotes:profile.positionNotes??m.conversion.positionNotes
   });
+  if (profile.confirmed.allPositions) m.conversion.tertiaryPositionStatus = tertiary ? status(profile.confirmed.position) : 'PENDING';
   if(profile.name === 'Julien Faubert'){
     m.eligibilityStatus='REVIEW';
     m.eligibilityNotes='El rol de lateral durant la temporada requereix revisió.';

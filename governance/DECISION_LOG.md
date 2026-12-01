@@ -58,3 +58,8 @@ Especificació de conjunt al [cànon històric](../docs/HISTORICAL_CANON.md).
 
 ## Change protocol
 For each new decision, add a unique ID, concise wording, status, date/context if known, rationale and affected files. If a decision is superseded, preserve it and add a replacement entry rather than deleting history.
+
+
+## 2026-12-01 — Sevilla i editor d’equip
+
+POS, OVR i POT dels 14 membres del Sevilla aprovats explícitament. Historial abans/després a `governance/sevilla-2008-09-validation.json`. Arquetips i tàctica continuen com a propostes. Editor personal local per equip/temporada: `docs/TEAM_WORKSPACE.md`.

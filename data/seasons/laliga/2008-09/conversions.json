@@ -2892,18 +2892,19 @@
       "heightF2bCm": 187,
       "weightF2bKg": 74,
       "positions": [
-        "ES",
-        "AL"
+        "AL",
+        "ES"
       ],
       "ovr": 82,
-      "pot": 86,
-      "archetypeId": "ES-15",
+      "pot": 85,
+      "archetypeId": "AL-11",
       "availability": "Plantilla del curs",
-      "role": "Defensa sobre pilota, corre el carril i pot obrir el costat feble sense consumir possessions.",
+      "role": "Aler bidireccional: defensa exterior, transició i suport ofensiu sense exigir volum de possessió.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 85,
@@ -2941,7 +2942,7 @@
         "A5": 89,
         "A6": 82,
         "M1": 82,
-        "M2": 86
+        "M2": 85
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -2959,17 +2960,18 @@
       "heightF2bCm": 189,
       "weightF2bKg": 79,
       "positions": [
-        "BA"
+        "AP"
       ],
-      "ovr": 79,
-      "pot": 81,
-      "archetypeId": "BA-12",
+      "ovr": 80,
+      "pot": 80,
+      "archetypeId": "AP-03",
       "availability": "Plantilla del curs",
-      "role": "Dificulta la primera passada i sosté la pressió sobre el base rival. Posa ordre amb pilota segura.",
+      "role": "Interior baix de recuperació: contacte, anticipació, cobertura i continuïtat segura.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 75,
@@ -3007,7 +3009,7 @@
         "A5": 84,
         "A6": 90,
         "M1": 81,
-        "M2": 81
+        "M2": 80
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3028,15 +3030,16 @@
         "AL",
         "ES"
       ],
-      "ovr": 74,
-      "pot": 83,
+      "ovr": 77,
+      "pot": 82,
       "archetypeId": "AL-02",
       "availability": "Disponibilitat reduïda",
       "role": "Amenaça de potència quan pot córrer. En atac estàtic, millor amb una recepció en avantatge que com a iniciador.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 77,
@@ -3074,7 +3077,7 @@
         "A5": 75,
         "A6": 75,
         "M1": 74,
-        "M2": 83
+        "M2": 82
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3095,15 +3098,16 @@
         "AP",
         "P"
       ],
-      "ovr": 83,
-      "pot": 85,
+      "ovr": 82,
+      "pot": 84,
       "archetypeId": "AP-04",
       "availability": "Plantilla del curs",
       "role": "Té cos per posar un bloqueig dur i mans per repartir al pal alt quan la defensa puja sobre Navas.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 85,
@@ -3141,7 +3145,7 @@
         "A5": 83,
         "A6": 84,
         "M1": 84,
-        "M2": 85
+        "M2": 84
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3159,18 +3163,18 @@
       "heightF2bCm": 185,
       "weightF2bKg": 67,
       "positions": [
-        "ES",
-        "BA"
+        "ES"
       ],
-      "ovr": 87,
-      "pot": 91,
-      "archetypeId": "ES-03",
+      "ovr": 85,
+      "pot": 89,
+      "archetypeId": "ES-04",
       "availability": "Plantilla del curs",
-      "role": "Eleva el ritme, arrenca des del costat fort i força ajudes llargues amb el bot abans de descarregar.",
+      "role": "Escorta de desequilibri: atac vertical, conducció, passada després de ruptura i creació secundària.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 90,
@@ -3208,7 +3212,7 @@
         "A5": 88,
         "A6": 87,
         "M1": 87,
-        "M2": 91
+        "M2": 89
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3226,18 +3230,19 @@
       "heightF2bCm": 195,
       "weightF2bKg": 84,
       "positions": [
-        "BA",
-        "AP"
+        "AP",
+        "BA"
       ],
       "ovr": 81,
-      "pot": 83,
-      "archetypeId": "BA-11",
+      "pot": 81,
+      "archetypeId": "AP-14",
       "availability": "Plantilla del curs",
-      "role": "Tira de lluny rere bloqueig i canvia de costat amb passada llarga. Pot treballar al colze amb un altre base.",
+      "role": "Interior de llarg abast amb capacitat de distribució i tir; pot exercir de base en quintets alternatius.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 77,
@@ -3275,7 +3280,7 @@
         "A5": 83,
         "A6": 81,
         "M1": 88,
-        "M2": 83
+        "M2": 81
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3295,15 +3300,16 @@
       "positions": [
         "ES"
       ],
-      "ovr": 73,
+      "ovr": 76,
       "pot": 83,
       "archetypeId": "ES-07",
       "availability": "Plantilla del curs",
       "role": "Ataca espais en transició i accelera després de rebot llarg; el seu tir a peu parat encara limita l’encaix.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 79,
@@ -3359,18 +3365,18 @@
       "heightF2bCm": 192,
       "weightF2bKg": 78,
       "positions": [
-        "AP",
-        "AL"
+        "BA"
       ],
-      "ovr": 83,
-      "pot": 84,
-      "archetypeId": "AP-05",
+      "ovr": 85,
+      "pot": 85,
+      "archetypeId": "BA-15",
       "availability": "Plantilla del curs",
-      "role": "Castiga la segona rotació arribant amb retard i recol·loca el bloc quan acaba la possessió.",
+      "role": "Base associatiu i anotador: organitza la circulació, connecta línies i ataca les oportunitats de segona onada.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 90,
@@ -3408,7 +3414,7 @@
         "A5": 86,
         "A6": 85,
         "M1": 89,
-        "M2": 84
+        "M2": 85
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3429,15 +3435,16 @@
         "ES",
         "AL"
       ],
-      "ovr": 73,
+      "ovr": 74,
       "pot": 79,
       "archetypeId": "ES-05",
       "availability": "Primer tram, abans de la cessió al Genk",
       "role": "Obre la pista i finalitza talls sense pilota. Rotació exterior disponible fins a la cessió al Genk.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 82,
@@ -3496,15 +3503,16 @@
         "ES",
         "AL"
       ],
-      "ovr": 81,
+      "ovr": 83,
       "pot": 88,
       "archetypeId": "ES-11",
       "availability": "Plantilla del curs",
       "role": "Dona amplada i ataca línia de fons amb el primer pas; fora de l’estructura li costa donar continuïtat.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 90,
@@ -3562,15 +3570,16 @@
       "positions": [
         "ES"
       ],
-      "ovr": 77,
-      "pot": 82,
+      "ovr": 79,
+      "pot": 79,
       "archetypeId": "ES-08",
       "availability": "Plantilla del curs",
       "role": "Té llum verda per tirar després de bloqueig indirecte i pot canviar un quart amb poques recepcions.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 80,
@@ -3608,7 +3617,7 @@
         "A5": 84,
         "A6": 78,
         "M1": 77,
-        "M2": 82
+        "M2": 79
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3628,15 +3637,16 @@
       "positions": [
         "P"
       ],
-      "ovr": 89,
-      "pot": 90,
+      "ovr": 88,
+      "pot": 88,
       "archetypeId": "P-05",
       "availability": "Plantilla del curs",
       "role": "Referència al pal baix i alt. Absorbeix la segona ajuda, allibera els tiradors i finalitza amb braços llargs.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 97,
@@ -3674,7 +3684,7 @@
         "A5": 86,
         "A6": 89,
         "M1": 90,
-        "M2": 90
+        "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3693,17 +3703,19 @@
       "weightF2bKg": 88,
       "positions": [
         "P",
-        "AP"
+        "AP",
+        "AL"
       ],
       "ovr": 87,
-      "pot": 89,
+      "pot": 88,
       "archetypeId": "P-02",
       "availability": "Plantilla del curs",
-      "role": "Ataca el cos del defensor i finalitza a través del contacte. Amb Kanouté és el tallador de la parella interior.",
+      "role": "Referència interior de contacte amb mobilitat i recursos per exercir també d’AP o AL.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 98,
@@ -3741,7 +3753,7 @@
         "A5": 84,
         "A6": 88,
         "M1": 88,
-        "M2": 89
+        "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -3762,15 +3774,16 @@
         "ES",
         "AL"
       ],
-      "ovr": 74,
-      "pot": 86,
+      "ovr": 78,
+      "pot": 88,
       "archetypeId": "ES-04",
       "availability": "Promoció des del filial",
       "role": "Pot eliminar el primer defensor i aturar el bot per trobar una passada curta. Entra progressivament des del filial.",
       "confirmed": {
-        "position": false,
-        "ovr": false,
-        "pot": false
+        "position": true,
+        "ovr": true,
+        "pot": true,
+        "allPositions": true
       },
       "attributes": {
         "S1": 77,
@@ -3808,7 +3821,7 @@
         "A5": 75,
         "A6": 74,
         "M1": 74,
-        "M2": 86
+        "M2": 88
       },
       "bioSourceId": "SRC-F2B-0809-SEV",
       "physicalSourceId": "SRC-F2B-0809-SEV"
@@ -22299,13 +22312,13 @@
     },
     {
       "teamSeasonId": "TS-ESP-PRI-2008-09-SEV",
-      "identity": "Ritme exterior de Navas i pes interior de Kanouté i Luís Fabiano. La plantilla pot alternar dues referències interiors amb un quintet més mòbil.",
-      "offense": "Navas inicia amb un bloqueig lateral. Kanouté rep al colze per trobar la continuació curta de Fabiano o invertir cap a Adriano. Romaric serveix de segon organitzador interior.",
-      "defense": "Adriano i Duscher poden pressionar des de primera línia. Renato i Kanouté donen cobertura per darrere i Fabiano ajuda a segellar el rebot.",
-      "closing": "Navas, Adriano, Renato, Luís Fabiano i Kanouté. Maresca substitueix Renato si cal espaiar més i el rival no castiga el rebot.",
-      "availability": "De Mul compta per a la primera part del curs. Perotti és una incorporació progressiva des del filial.",
+      "identity": "Renato governa el joc associatiu; Navas trenca des de l’exterior i Kanouté i Luís Fabiano són el doble focus interior. Adriano dona equilibri i Romaric, Maresca i Duscher ofereixen alternatives.",
+      "offense": "Renato inicia l’atac i canvia de costat. Navas rep amb avantatge per atacar el primer defensor. Kanouté distribueix al pal alt i Fabiano talla o finalitza al pal baix. Capel i Perotti aporten verticalitat.",
+      "defense": "Adriano sosté la defensa exterior, Duscher recupera i cobreix des de l’AP i Romaric ajuda al rebot. Kanouté i Fabiano protegeixen l’espai interior amb una estructura col·lectiva.",
+      "closing": "Renato, Navas, Adriano, Luís Fabiano i Kanouté com a referència. Capel entra si cal accelerar; Romaric o Duscher si cal reforçar el contacte i el rebot.",
+      "availability": "Rotació de referència del tram amb Perotti al primer equip. De Mul surt cedit al gener; Koné i Acosta tenen disponibilitat condicionada per lesions. Adriano continua pendent de revisió formal d’elegibilitat.",
       "starters": [
-        "PS-ESP-PRI-2008-09-SEV-006",
+        "PS-ESP-PRI-2008-09-SEV-008",
         "PS-ESP-PRI-2008-09-SEV-005",
         "PS-ESP-PRI-2008-09-SEV-001",
         "PS-ESP-PRI-2008-09-SEV-013",
@@ -22314,27 +22327,23 @@
       "rotation": [
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-005",
-          "minutes": 35
+          "minutes": 30
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-012",
-          "minutes": 34
+          "minutes": 30
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-013",
-          "minutes": 32
-        },
-        {
-          "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
-          "minutes": 28
+          "minutes": 30
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-008",
           "minutes": 28
         },
         {
-          "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
-          "minutes": 24
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-001",
+          "minutes": 26
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-004",
@@ -22342,11 +22351,19 @@
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-010",
-          "minutes": 19
+          "minutes": 24
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-006",
+          "minutes": 20
         },
         {
           "membershipId": "PS-ESP-PRI-2008-09-SEV-002",
           "minutes": 16
+        },
+        {
+          "membershipId": "PS-ESP-PRI-2008-09-SEV-014",
+          "minutes": 12
         }
       ]
     },

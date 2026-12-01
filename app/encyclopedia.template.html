@@ -228,7 +228,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4479
     .team-market-table td:last-child{min-width:210px}.team-market-table td small{display:block;margin-top:4px}
     @media(max-width:730px){.team-court-layout{grid-template-columns:1fr}.team-court{width:min(100%,520px);margin-inline:auto}}
     @media(max-width:540px){.team-model-intro,.team-strategy,.team-stints>div{grid-template-columns:1fr}.team-model-coach{border-left:0;border-top:1px solid #55627a;padding:10px 0 0}.team-rotation-row small{font-size:10px;line-height:1.15}}
-  </style>
+  
+/* Editor personal d’equip */
+.ws-editor{display:grid;gap:18px}.ws-preview{margin-bottom:20px}.ws-editor form{display:grid;gap:12px;margin:12px 0}.ws-editor label{display:grid;gap:6px;min-width:0;font-size:.86rem}.ws-editor input:not([type=file]),.ws-editor select,.ws-editor textarea{width:100%;min-width:0;padding:9px 10px;border:1px solid #77847c66;border-radius:6px;background:var(--panel,#fff);color:var(--text,#18231e);font:inherit}.ws-editor textarea{resize:vertical}.ws-editor input[type=number]{min-width:65px;max-width:90px}.ws-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ws-grid p{white-space:pre-wrap;overflow-wrap:anywhere}.ws-editor .actions{flex-wrap:wrap;gap:8px}.ws-editor .actions select{width:auto;max-width:100%}.ws-bar-row{display:grid;grid-template-columns:minmax(80px,145px) 1fr 40px;gap:12px;align-items:center;margin:8px 0;font-size:.88rem}.ws-bar{height:9px;background:#81928b33;border-radius:8px;overflow:hidden}.ws-bar i{display:block;height:100%;background:#42896d;border-radius:8px}[data-ws-total]{font-weight:700}[data-ws-total][data-valid=false]{color:#b45309}[data-ws-total][data-valid=true]{color:#22865a}.ws-editor [data-ws-message]:empty{display:none}.ws-editor .team-court-layout{margin:12px 0}.ws-editor button[type=submit]{justify-self:start}.ws-editor .team-model-panel{min-width:0}@media(max-width:700px){.ws-grid{grid-template-columns:1fr}.ws-bar-row{grid-template-columns:minmax(70px,110px) 1fr 32px}}
+</style>
   <script>window.F2B_DATA=__F2B_EMBEDDED_DATA__;</script>
   <script>
 (() => {
@@ -611,6 +614,62 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4479
     const c=clubForTeam(t), e=edition(t.seasonId);
     return `<div class="banner"><div class="banner-left">${crest(c,e.id)}<div><h2>${esc(c.name)}</h2><p>${esc(editionTitle(e))} · ${esc(c.city??'')}</p></div></div></div>`;
   }
+  const teamWorkspace = (function createTeamWorkspace(){
+ const KEY="F2B_TEAM_WORKSPACE_V1:",FORMAT="F2B-team-workspace",slots=["BA","ES","AL","AP","P"],cache=new Map();
+ const fields={identity:"Identitat de joc",offense:"Atac",defense:"Defensa",closing:"Tancament",availability:"Disponibilitat",strategy:"Estratègia i ajustos",coachNotes:"Notes de banqueta",marketNotes:"Notes F2B de mercat",notes:"Altres observacions"};
+ const clone=x=>JSON.parse(JSON.stringify(x)),roster=t=>indexes.playerSeasonsByTeam.get(t.id)??[],max=()=>DB.rules.regulationMinutes,total=()=>DB.rules.teamPlayerMinutes;
+ const check=(c,m)=>{if(!c)throw new Error(m)},str=(s,n=4000)=>typeof s==="string"&&s.length<=n;
+ function validate(t,d){
+  const ids=new Set(roster(t).map(m=>m.id));check(d?.schemaVersion===1&&d.teamId===t.id,"Equip, temporada o versió incompatible.");
+  for(const [list,active] of [["lineups","activeLineup"],["rotations","activeRotation"]]){
+   check(Array.isArray(d[list])&&d[list].length>=1&&d[list].length<=40,"Cal entre 1 i 40 "+(list==="lineups"?"quintets":"rotacions")+".");
+   check(new Set(d[list].map(x=>x.id)).size===d[list].length&&d[list].some(x=>x.id===d[active]),"Identificador o selecció invàlida.");
+   for(const x of d[list])check(str(x.id,100)&&x.id&&str(x.name,100)&&x.name.trim()&&str(x.description),"Nom o descripció invàlids.");
+  }
+  for(const l of d.lineups)check(Array.isArray(l.players)&&l.players.length===5&&new Set(l.players.map(p=>p.membershipId)).size===5&&l.players.every(p=>ids.has(p.membershipId)&&str(p.role,1000)),"Cada quintet ha de tenir cinc jugadors diferents de l’equip.");
+  for(const r of d.rotations){check(Array.isArray(r.minutes)&&r.minutes.length===ids.size&&new Set(r.minutes.map(x=>x.membershipId)).size===ids.size&&r.minutes.every(x=>ids.has(x.membershipId)&&Number.isInteger(x.minutes)&&x.minutes>=0&&x.minutes<=max()&&str(x.role,1000)),"Cada jugador ha de tenir de 0 a "+max()+" minuts enters.");check(r.minutes.reduce((s,x)=>s+x.minutes,0)===total(),"La rotació ha de sumar exactament "+total()+" minuts.")}
+  check(d.tactics&&Object.keys(fields).every(k=>str(d.tactics[k],12000)),"Text tàctic invàlid.");check(Array.isArray(d.history)&&d.history.length<=30&&d.history.every(h=>h&&str(h.at,40)&&str(h.action,300)),"Historial invàlid.");return d;
+ }
+ function pack(d){return {format:FORMAT,schemaVersion:1,workspace:clone(d)}}
+ function unpack(t,p){check(p?.format===FORMAT&&p.schemaVersion===1,"Fitxer JSON d’espai de treball invàlid.");return clone(validate(t,p.workspace))}
+ function base(t){
+  const rr=roster(t),p=t.tacticalProfile??{},detail=t.teamProfile;
+  const starting=p.starters??detail?.lineups?.[0]?.players.map(x=>x.membershipId)??rr.slice(0,5).map(x=>x.id);
+  const lineups=detail?.lineups?.length?clone(detail.lineups):[{id:"base-lineup",name:"Quintet de referència",description:p.identity??"Quintet inicial proposat.",players:starting.map((membershipId,i)=>({membershipId,role:slots[i]}))}];
+  let mins=new Map((p.rotation??[]).map(x=>[x.membershipId,x.minutes]));
+  if(detail?.stints?.length){mins=new Map();for(const st of detail.stints)for(const id of st.memberships)mins.set(id,(mins.get(id)??0)+st.end-st.start)}
+  if([...mins.values()].reduce((s,v)=>s+v,0)!==total()){mins=new Map(starting.map(id=>[id,max()]))}
+  const rotations=[{id:"base-rotation",name:"Rotació de referència",description:"Còpia editable dels minuts originals.",minutes:rr.map(m=>({membershipId:m.id,minutes:mins.get(m.id)??0,role:detail?.rotationRoles?.[m.id]??""}))}];
+  return {schemaVersion:1,teamId:t.id,activeLineup:lineups[0].id,activeRotation:rotations[0].id,lineups,rotations,tactics:{identity:detail?.summary??p.identity??"",offense:p.offense??"",defense:p.defense??"",closing:p.closing??"",availability:p.availability??"",strategy:detail?.strategy?.map(s=>s.title+"\n"+s.items.map(([k,v])=>k+": "+v).join("\n")).join("\n\n")??"",coachNotes:"",marketNotes:detail?.market?.map(r=>r.name+": "+r.impact).join("\n")??"",notes:""},history:[]};
+ }
+ function load(t){if(cache.has(t.id))return cache.get(t.id);const raw=localStorage.getItem(KEY+t.id);if(!raw)return null;const d=unpack(t,JSON.parse(raw));cache.set(t.id,d);return d}
+ const state=t=>clone(load(t)??base(t)),active=d=>d.lineups.find(l=>l.id===d.activeLineup),activeR=d=>d.rotations.find(r=>r.id===d.activeRotation);
+ function save(t,d,action){d.history=[...(d.history??[]),{at:new Date().toISOString(),action:action.slice(0,300)}].slice(-30);validate(t,d);localStorage.setItem(KEY+t.id,JSON.stringify(pack(d)));cache.set(t.id,clone(d));render()}
+ const field=(name,value,n=100)=>`<input name="${esc(name)}" value="${esc(value)}" maxlength="${n}" required>`,area=(name,value,n=4000)=>`<textarea name="${esc(name)}" rows="3" maxlength="${n}">${esc(value)}</textarea>`;
+ const btn=(action,label)=>`<button type="button" class="btn" data-ws-action="${esc(action)}">${esc(label)}</button>`;
+ function select(name,options,value){return `<select name="${esc(name)}">${options.map(([id,label])=>`<option value="${esc(id)}"${id===value?" selected":""}>${esc(label)}</option>`).join("")}</select>`}
+ function memberOptions(t){return roster(t).map(m=>[m.id,teamPlayer(m.id).name+" · "+[m.conversion.primaryPosition,m.conversion.secondaryPosition,m.conversion.tertiaryPosition].filter(Boolean).join("/")+" · "+(m.conversion.ovr??"—")])}
+ function bars(r){return `<div class="ws-bars"><h3>${esc(r.name)} · ${total()} min</h3>${r.minutes.filter(x=>x.minutes>0).sort((a,b)=>b.minutes-a.minutes).map(x=>`<div class="ws-bar-row"><span>${esc(teamPlayer(x.membershipId).name)}</span><div class="ws-bar"><i style="width:${x.minutes/max()*100}%"></i></div><b>${x.minutes}′</b></div>`).join("")}</div>`}
+ function overview(t){if(roster(t).length<5)return "";try{const d=load(t);if(!d)return `<div class="actions">${routeLink(teamPath(t,"workspace"),"Personalitzar quintets, rotació i tàctica","btn")}</div>`;return `<section class="team-model-panel ws-preview"><div class="team-section-heading"><div><h2>La teva proposta personal</h2><p>Versió local · la referència original es conserva a continuació.</p></div>${routeLink(teamPath(t,"workspace"),"Editar","btn")}</div>${renderCourt(active(d))}${bars(activeR(d))}<div class="ws-grid">${Object.keys(fields).filter(k=>d.tactics[k].trim()).map(k=>`<div><h3>${esc(fields[k])}</h3><p>${esc(d.tactics[k])}</p></div>`).join("")}</div></section>`}catch(e){return `<div class="note">Espai personal no carregat: ${esc(e.message)}. ${routeLink(teamPath(t,"workspace"),"Revisar l’espai de treball","btn")}</div>`}}
+ function editor(t){
+  if(roster(t).length<5)return empty("◈","Plantilla insuficient","Calen cinc jugadors com a mínim.");
+  let d,error="";try{d=state(t);validate(t,d)}catch(e){error=e.message;d=base(t)}
+  const l=active(d),r=activeR(d),options=memberOptions(t);
+  return `<div class="ws-editor" data-ws-team="${esc(t.id)}"><section class="team-model-panel"><div class="team-section-heading"><div><h2>Espai de treball de l’equip</h2><p>Modifica les teves propostes sense alterar l’arxiu base. Desa cada apartat abans de canviar de selecció.</p></div>${routeLink(teamPath(t),"Veure resum","btn")}</div>${error?`<div class="note">${esc(error)}. Exporta una còpia del registre local abans de restablir-lo.</div>`:""}<div class="actions">${btn("export","Exportar JSON")}${btn("import","Importar JSON")}${btn("reset","Restablir referència")}</div><input type="file" accept=".json,application/json" data-ws-file hidden><p class="meta">${cache.has(t.id)?"Versió personal desada":"Còpia de la referència · encara no desada"} · Les posicions, OVR/POT, físic, atributs i estadístiques individuals s’editen a la fitxa de jugador.</p></section>
+  <section class="team-model-panel"><h2>Quintets personalitzats</h2><div class="actions">${select("activeLineup",d.lineups.map(x=>[x.id,x.name]),d.activeLineup)}${btn("new-lineup","Nou quintet")}${btn("copy-lineup","Duplicar")}${btn("delete-lineup","Eliminar")}</div><div data-ws-court>${renderCourt(l)}</div><form data-ws-form="lineup"><div class="ws-grid"><label>Nom${field("name",l.name)}</label><label>Descripció${area("description",l.description)}</label>${l.players.map((p,i)=>`<label>${slots[i]} · jugador${select("player"+i,options,p.membershipId)}</label><label>Rol / instrucció${area("role"+i,p.role,1000)}</label>`).join("")}</div><button class="btn" type="submit">Desar quintet</button></form></section>
+  <section class="team-model-panel"><h2>Rotacions i minuts</h2><div class="actions">${select("activeRotation",d.rotations.map(x=>[x.id,x.name]),d.activeRotation)}${btn("new-rotation","Nova rotació")}${btn("copy-rotation","Duplicar")}${btn("delete-rotation","Eliminar")}</div><form data-ws-form="rotation"><div class="ws-grid"><label>Nom${field("name",r.name)}</label><label>Descripció${area("description",r.description)}</label></div><p data-ws-total aria-live="polite">Total: ${total()} / ${total()} min</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Jugador</th><th>Minuts (0–${max()})</th><th>Rol de rotació</th></tr></thead><tbody>${r.minutes.map((x,i)=>`<tr><td>${esc(teamPlayer(x.membershipId).name)}</td><td><input aria-label="Minuts de ${esc(teamPlayer(x.membershipId).name)}" type="number" min="0" max="${max()}" step="1" name="minute${i}" value="${x.minutes}" required data-ws-minute></td><td><input aria-label="Rol de ${esc(teamPlayer(x.membershipId).name)}" name="rrole${i}" value="${esc(x.role)}" maxlength="1000"></td></tr>`).join("")}</tbody></table></div><p class="meta">La suma ha de ser exactament ${total()} minuts. Els totals no representen una seqüència minut a minut.</p><button class="btn" type="submit">Desar rotació</button></form>${bars(r)}</section>
+  <section class="team-model-panel"><h2>Sistema tàctic i notes</h2><form data-ws-form="tactics"><div class="ws-grid">${Object.keys(fields).map(k=>`<label>${esc(fields[k])}${area(k,d.tactics[k],12000)}</label>`).join("")}</div><button class="btn" type="submit">Desar sistema i notes</button></form></section><section class="team-model-panel"><h2>Historial local</h2>${d.history.length?`<ul>${d.history.slice().reverse().map(h=>`<li>${esc(h.at.replace("T"," ").slice(0,16))} UTC · ${esc(h.action)}</li>`).join("")}</ul>`:"<p>Encara no hi ha modificacions personals.</p>"}</section><p data-ws-message role="status" aria-live="polite"></p></div>`;
+ }
+ function message(root,e){const el=root.querySelector("[data-ws-message]");if(el){el.textContent=e.message??String(e);el.className="note";el.scrollIntoView({block:"nearest"})}}
+ function onSubmit(e){const f=e.target.closest("form[data-ws-form]");if(!f)return;e.preventDefault();const root=f.closest("[data-ws-team]"),t=team(root.dataset.wsTeam);try{const d=state(t),v=new FormData(f),s=k=>String(v.get(k)??"");if(f.dataset.wsForm==="lineup"){Object.assign(active(d),{name:s("name").trim(),description:s("description"),players:slots.map((_,i)=>({membershipId:s("player"+i),role:s("role"+i)}))});save(t,d,"Quintet desat: "+active(d).name)}else if(f.dataset.wsForm==="rotation"){const r=activeR(d);Object.assign(r,{name:s("name").trim(),description:s("description"),minutes:r.minutes.map((x,i)=>({membershipId:x.membershipId,minutes:s("minute"+i)===""?NaN:Number(s("minute"+i)),role:s("rrole"+i)}))});save(t,d,"Rotació desada: "+r.name)}else if(f.dataset.wsForm==="tactics"){d.tactics=Object.fromEntries(Object.keys(fields).map(k=>[k,s(k)]));save(t,d,"Sistema tàctic i notes desats")}}catch(err){message(root,err)}}
+ function onInput(e){const root=e.target.closest("[data-ws-team]");if(!root)return;if(e.target.matches("[data-ws-minute]")){const list=[...root.querySelectorAll("[data-ws-minute]")],sum=list.reduce((s,x)=>s+Number(x.value),0),valid=sum===total()&&list.every(x=>x.value!==""&&Number.isInteger(Number(x.value))&&Number(x.value)>=0&&Number(x.value)<=max());const el=root.querySelector("[data-ws-total]");el.textContent="Total: "+sum+" / "+total()+" min · "+(valid?"Correcte":"Cal ajustar");el.dataset.valid=String(valid)}if(e.target.closest('[data-ws-form="lineup"]')){const f=root.querySelector('[data-ws-form="lineup"]'),v=new FormData(f),players=slots.map((_,i)=>({membershipId:String(v.get("player"+i)),role:String(v.get("role"+i)??"")}));if(new Set(players.map(x=>x.membershipId)).size===5)root.querySelector("[data-ws-court]").innerHTML=renderCourt({name:String(v.get("name")),description:String(v.get("description")),players})}}
+ async function onChange(e){const root=e.target.closest("[data-ws-team]");if(!root)return;const t=team(root.dataset.wsTeam);try{if(e.target.matches("[data-ws-file]")){const file=e.target.files?.[0];if(!file)return;const d=unpack(t,JSON.parse(await file.text()));if(confirm("Substituir la proposta personal d’aquest equip pel fitxer importat?"))save(t,d,"Espai de treball importat");e.target.value="";return}if(["activeLineup","activeRotation"].includes(e.target.name)){const d=state(t);d[e.target.name]=e.target.value;save(t,d,"Selecció activa actualitzada")}}catch(err){message(root,err)}}
+ function onClick(e){const b=e.target.closest("[data-ws-action]");if(!b)return;const root=b.closest("[data-ws-team]"),t=team(root.dataset.wsTeam),a=b.dataset.wsAction;try{if(a==="reset"){if(confirm("Eliminar només els canvis personals d’aquest equip i recuperar la referència?")){localStorage.removeItem(KEY+t.id);cache.delete(t.id);render()}return}if(a==="import"){root.querySelector("[data-ws-file]").click();return}if(a==="export"){const raw=localStorage.getItem(KEY+t.id);let out;try{out=raw?JSON.parse(raw):pack(state(t))}catch{out={raw}}downloadJson(out,"F2B-"+t.id+"-espai.json");return}
+ const d=state(t),isLineup=a.endsWith("lineup"),list=isLineup?"lineups":"rotations",key=isLineup?"activeLineup":"activeRotation",selected=isLineup?active(d):activeR(d);
+ if(a.startsWith("delete-")){check(d[list].length>1,"Conserva almenys una proposta.");if(!confirm("Eliminar aquesta proposta personal?"))return;d[list]=d[list].filter(x=>x.id!==selected.id);d[key]=d[list][0].id}else{const n=clone(a.startsWith("new-")?base(t)[list][0]:selected);n.id=list+"-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,9);n.name=(a.startsWith("new-")?(isLineup?"Nou quintet":"Nova rotació"):selected.name+" · còpia").slice(0,100);d[list].push(n);d[key]=n.id}save(t,d,(isLineup?"Quintets":"Rotacions")+": "+a)}catch(err){message(root,err)}}
+ function install(){const content=$("#content");content.addEventListener("submit",onSubmit);content.addEventListener("input",onInput);content.addEventListener("change",onChange);content.addEventListener("click",onClick);window.addEventListener("storage",e=>{if(e.key?.startsWith(KEY)){cache.delete(e.key.slice(KEY.length));if(route.page==="team"&&route.tab!=="workspace")render()}})}
+ return {editor,overview,install,base,validate,pack,unpack};
+})();
   function renderTeam(){
     const t=team(route.teamId);
     if(!t) return empty('◈','Equip no trobat','Aquesta participació de club no consta a l’arxiu.');
@@ -618,18 +677,20 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4479
     const tabs=[['overview','Resum'],['calendar','Enfrontaments'],['stats','Estadístiques'],['roster','Plantilla']];
     const views={overview:renderTeamOverview,calendar:renderTeamCalendar,stats:renderTeamStats,roster:renderTeamRoster};
     if(t.teamProfile){tabs.push(['market','Fitxatges i vendes']);views.market=renderTeamMarket;}
+    if((indexes.playerSeasonsByTeam.get(t.id)??[]).length>=5){tabs.push(['workspace','Editor']);views.workspace=teamWorkspace.editor;}
     return `${breadcrumbRow([{label:c.name,path:clubPath(c.id)},{label:editionTitle(e),path:pathSeason('teams',e.id)},{label:'Equip'}])}
       ${teamBanner(t)}<nav class="tabs" aria-label="Apartats de l’equip">${tabs.map(([id,label])=>routeLink(teamPath(t,id),label,active===id?'active':'')).join('')}</nav>
       <div class="tab-content">${(Object.hasOwn(views,active)?views[active]:views.overview)(t)}</div>`;
   }
   function renderTeamOverview(t){
-    if(t.teamProfile) return renderDetailedTeamOverview(t,t.teamProfile);
+    if(t.teamProfile) return teamWorkspace.overview(t)+renderDetailedTeamOverview(t,t.teamProfile);
     const c=clubForTeam(t), e=edition(t.seasonId);
     const fs=teamFixtures(t.id), roster=indexes.playerSeasonsByTeam.get(t.id)??[];
     const sameYear=clubTeams(c.id).filter(other=>other.id!==t.id&&indexes.seasons.get(other.seasonId).seasonKey===indexes.seasons.get(t.seasonId).seasonKey);
     return `<div class="stats-grid">${stat(fs.length,'Enfrontaments')}${stat(homeFixtures(t.id).length,'Com a local')}${stat(awayFixtures(t.id).length,'Com a visitant')}${stat(roster.length,'Fitxes de jugador')}</div>
       <div class="actions">${routeLink(clubPath(c.id),'Fitxa de club','btn')}${routeLink(editionPath(e),'Fitxa de l’edició','btn')}${routeLink(competitionPath(e.competitionId),'Fitxa de competició','btn')}</div>
       ${sameYear.length?`<section class="archive-section"><h2>Altres competicions del curs</h2><div class="actions">${sameYear.map(other=>routeLink(teamPath(other),esc(editionTitle(edition(other.seasonId))),'btn')).join('')}</div></section>`:''}
+      ${teamWorkspace.overview(t)}
       ${t.coachingStaff?renderTeamCoaches(t.coachingStaff):''}
       ${t.tacticalProfile?renderTeamTactics(t.tacticalProfile):''}
       ${fs.length?`<section class="archive-section"><h2>Primer enfrontament</h2>${fixtureRow(fs[0])}</section>`:''}`;
@@ -1276,6 +1337,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4479
     catch(error) { setSaveState(error.message,'error'); }
     event.target.value='';
   });
+  teamWorkspace.install();
   $('#content').addEventListener('submit',submitCorrection);
   $('#content').addEventListener('change',syncArchetypeSelect);
   $('#content').addEventListener('change',changeTeamLineup);
